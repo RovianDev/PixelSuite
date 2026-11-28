@@ -773,7 +773,7 @@ Allow update notifications	Güncelleme bildirimlerine izin ver
 Always show Clear all	Tümünü temizle'yi her zaman göster
 Always-on display	Her zaman açık ekran
 Always-on display while plugged in	Şarjdayken her zaman açık ekran
-App & folder lock	Uygulama ve klasör kilidi
+Apps & folders lock	Uygulama ve klasör kilidi
 App drawer	Uygulama çekmecesi
 App drawer folders	Uygulama çekmecesi klasörleri
 App name	Uygulama adı
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	Pixel
 Couldn't install: root access needed	Yüklenemedi: root erişimi gerekli
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	Açın, Pixel Suite sizin için yüklesin. Ardından aramaları kaydedebilmesi için telefonunuzu bir kez yeniden başlatın.
 Pixel PDF is installed	Pixel PDF yüklendi
+Hold menu	Basılı tutma menüsü
+Choose what you see when you hold an app, a folder or the home screen.	Bir uygulamayı, klasörü veya ana ekranı basılı tuttuğunuzda ne göreceğinizi seçin.
+Hold an app and choose Force stop to close it completely.	Bir uygulamayı basılı tutup tamamen kapatmak için Durmaya zorla'yı seçin.
+Rename folders	Klasörleri yeniden adlandır
+Hold a folder on the home screen and choose Rename.	Ana ekrandaki bir klasörü basılı tutup Yeniden adlandır'ı seçin.
+Sort folders	Klasörleri sırala
+Hold a folder on the home screen and choose Sort.	Ana ekrandaki bir klasörü basılı tutup Sırala'yı seçin.
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	Bir uygulamayı, klasörü veya ana ekranı basılı tuttuğunuzda görmek istediklerinizi açın. Kapalı olanlar gösterilmez.
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	Rozeti temizle, kapatılabilen bildirimleri temizler ve nokta kaybolur.
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — basılı tutma menüsü\n• **Sistem Çerçevesi** (system) — Durmaya zorla
+Hold the home screen and choose Pixel Suite settings.	Ana ekranı basılı tutup Pixel Suite ayarları'nı seçin.
+One panel	Tek panel
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	Basılı tutma menülerini Pixel Başlatıcı'nın ayrı kartları yerine tek panelde gösterin.
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	Tek panel kapalıyken, bir uygulamanın kısayolları gizli değilse kendi kartında görünür.

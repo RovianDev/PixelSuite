@@ -19,6 +19,7 @@ import java.util.List;
 final class HomeOptions {
     static final String LABEL = "Pixel Suite settings";
     static final String HIDE_APPS_KEY = "pixelsuite_hide_apps_list";
+    static final String SETTINGS_KEY = "pixelsuite_home_settings_menu";
     static final String PACKAGE = "io.github.roviandev.pixelsuite";
     static final String ACTIVITY = "io.github.pixelsuite.SettingsActivity";
 
@@ -138,7 +139,7 @@ final class HomeOptions {
         android.view.ViewGroup popup=(android.view.ViewGroup)sPopupField.get(builder);
         if(popup!=null)removeAppsList(popup);
         if(popup!=null)follow(popup);
-        if(popup==null||popup.findViewWithTag("pixelsuite_settings")!=null)return;
+        if(popup==null||popup.findViewWithTag("pixelsuite_settings")!=null||!Feature.on(popup.getContext(),SETTINGS_KEY))return;
         Context context=popup.getContext();int homeId=context.getResources().getIdentifier("settings_button_text","string",context.getPackageName());
         if(homeId==0)return;CharSequence home=context.getText(homeId);View sample=null;android.widget.TextView sampleLabel=null;int at=-1;
         for(int i=0;i<popup.getChildCount();i++){
@@ -199,6 +200,7 @@ final class HomeOptions {
             for (Object item : items) { CharSequence l = item == null ? "" : label(item); if (!(apps.toString().contentEquals(l) || "Apps list".contentEquals(l))) kept.add(item); }
             if (kept.size() != items.size()) { items = kept; }
         }
+        if (!Feature.on(a, SETTINGS_KEY)) return items;
         int home = -1;
         for (int i = 0; i < items.size(); i++) {
             Object item = items.get(i);

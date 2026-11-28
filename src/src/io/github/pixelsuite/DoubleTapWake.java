@@ -2115,9 +2115,23 @@ final class DoubleTapWake {
         return t != 0 && SystemClock.uptimeMillis() - t <= CHIP_WINDOW_MS;
     }
 
+    private static boolean openedAfterWait() {
+        long id = android.os.Binder.clearCallingIdentity();
+        try {
+            long at = Settings.Global.getLong(sCtx.getContentResolver(), LockChipTap.OPEN_AT_KEY, 0L);
+            long since = SystemClock.uptimeMillis() - at;
+            return at > 0 && since >= 0 && since <= 1500L;
+        } catch (Throwable t) {
+            return false;
+        } finally {
+            android.os.Binder.restoreCallingIdentity(id);
+        }
+    }
+
     private static void onChipTap() {
         if (!undoingChips()) return;
         if (android.os.Binder.getCallingUid() != sSystemUiUid) return;
+        if (openedAfterWait()) { sDropArmed = false; sChipTapAt = 0; return; }
         if (!lockScreenShowing()) return;
         long now = SystemClock.uptimeMillis();
         long prev = sChipTapAt;
@@ -2851,7 +2865,9 @@ final class DoubleTapWake {
                     boolean close = dx * dx + dy * dy <= (float) sDoubleTapSlop * sDoubleTapSlop;
                     if (mPrevUpAt != 0 && close && mDownAt - mPrevUpAt <= DOUBLE_GAP_MS) {
                         mPrevUpAt = 0;
-                        if (SystemClock.uptimeMillis() - up <= STALE_TOUCH_MS && mArmed) {
+                        if (onFingerprintSensor(mDownX, mDownY) || onFingerprintSensor(mPrevX, mPrevY)) {
+
+                        } else if (SystemClock.uptimeMillis() - up <= STALE_TOUCH_MS && mArmed) {
                             onLockDoubleTap();
                         }
                     } else {
@@ -2957,6 +2973,40 @@ final class DoubleTapWake {
     }
 
     private static volatile boolean sPinUp;
+    private static volatile float[] sSensorSpot;
+    private static volatile boolean sSensorRead;
+
+    static boolean onFingerprintSensor(float x, float y) {
+        if (!sSensorRead && sCtx != null) {
+            sSensorRead = true;
+            long id = android.os.Binder.clearCallingIdentity();
+            try {
+                Object fm = sCtx.getSystemService("fingerprint");
+                java.util.List<?> props = fm == null ? null : (java.util.List<?>) fm.getClass().getMethod("getSensorPropertiesInternal").invoke(fm);
+                if (props != null) for (Object pr : props) {
+                    Object loc = pr.getClass().getMethod("getLocation").invoke(pr);
+                    int sx = loc.getClass().getField("sensorLocationX").getInt(loc), sy = loc.getClass().getField("sensorLocationY").getInt(loc), r = loc.getClass().getField("sensorRadius").getInt(loc);
+                    if (r <= 0) continue;
+                    float scale = 1f;
+                    try {
+                        android.view.Display d = ((android.hardware.display.DisplayManager) sCtx.getSystemService(Context.DISPLAY_SERVICE)).getDisplay(0);
+                        int most = 0;
+                        for (android.view.Display.Mode m : d.getSupportedModes()) most = Math.max(most, Math.min(m.getPhysicalWidth(), m.getPhysicalHeight()));
+                        android.graphics.Point now = new android.graphics.Point(); d.getRealSize(now);
+                        int small = Math.min(now.x, now.y);
+                        if (most > 0 && small > 0) scale = small / (float) most;
+                    } catch (Throwable ignored) { }
+                    sSensorSpot = new float[]{sx * scale, sy * scale, r * scale};
+                    break;
+                }
+            } catch (Throwable ignored) {
+            } finally { android.os.Binder.restoreCallingIdentity(id); }
+        }
+        float[] s = sSensorSpot;
+        if (s == null) return false;
+        float dx = x - s[0], dy = y - s[1], reach = s[2] * 2f;
+        return dx * dx + dy * dy <= reach * reach;
+    }
 
     private static void onLockDoubleTap() {
         if (sPinUp) return;

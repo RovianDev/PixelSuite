@@ -773,7 +773,7 @@ Allow update notifications	Izinkan notifikasi update
 Always show Clear all	Selalu tampilkan Hapus semua
 Always-on display	Tampilan Selalu Aktif
 Always-on display while plugged in	Tampilan Selalu Aktif saat terhubung ke daya
-App & folder lock	Kunci aplikasi & folder
+Apps & folders lock	Kunci aplikasi & folder
 App drawer	Panel aplikasi
 App drawer folders	Folder panel aplikasi
 App name	Nama aplikasi
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	Diale
 Couldn't install: root access needed	Tidak dapat memasang: perlu akses root
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	Aktifkan dan Pixel Suite akan memasangnya untuk Anda. Setelah itu, mulai ulang ponsel sekali agar bisa merekam panggilan.
 Pixel PDF is installed	Pixel PDF sudah terpasang
+Hold menu	Menu tahan
+Choose what you see when you hold an app, a folder or the home screen.	Pilih yang muncul saat Anda menahan aplikasi, folder, atau layar utama.
+Hold an app and choose Force stop to close it completely.	Tahan aplikasi lalu pilih Paksa berhenti untuk menutupnya sepenuhnya.
+Rename folders	Ganti nama folder
+Hold a folder on the home screen and choose Rename.	Tahan folder di layar utama lalu pilih Ganti nama.
+Sort folders	Urutkan folder
+Hold a folder on the home screen and choose Sort.	Tahan folder di layar utama lalu pilih Urutkan.
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	Aktifkan yang ingin Anda lihat saat menahan aplikasi, folder, atau layar utama. Yang nonaktif tidak muncul.
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	Hapus badge menghapus notifikasi yang bisa ditutup, dan titiknya hilang.
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — menu tahan\n• **Framework Sistem** (system) — Paksa berhenti
+Hold the home screen and choose Pixel Suite settings.	Tahan layar utama lalu pilih Setelan Pixel Suite.
+One panel	Satu panel
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	Tampilkan menu tahan dalam satu panel, bukan kartu terpisah dari Peluncur Pixel.
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	Saat Satu panel nonaktif, pintasan aplikasi tampil di kartunya sendiri jika tidak disembunyikan.

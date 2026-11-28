@@ -773,7 +773,7 @@ Allow update notifications	اجازه اعلان‌های به‌روزرسان�
 Always show Clear all	همیشه نمایش «پاک کردن همه»
 Always-on display	نمایشگر همیشه روشن
 Always-on display while plugged in	نمایشگر همیشه روشن هنگام شارژ
-App & folder lock	قفل برنامه و پوشه
+Apps & folders lock	قفل برنامه‌ها و پوشه‌ها
 App drawer	کشوی برنامه
 App drawer folders	پوشه‌های کشوی برنامه
 App name	نام برنامه
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	شم�
 Couldn't install: root access needed	نصب نشد: دسترسی روت لازم است
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	روشنش کن تا Pixel Suite خودش نصبش کنه. بعدش یک بار گوشی رو ری‌استارت کن تا بتونه تماس‌ها رو ضبط کنه.
 Pixel PDF is installed	Pixel PDF نصب شد
+Hold menu	منوی نگه‌داشتن
+Choose what you see when you hold an app, a folder or the home screen.	انتخاب کنید با نگه‌داشتن برنامه، پوشه یا صفحه اصلی چه چیزی ببینید.
+Hold an app and choose Force stop to close it completely.	برنامه‌ای را نگه دارید و «توقف اجباری» را انتخاب کنید تا کاملاً بسته شود.
+Rename folders	تغییر نام پوشه‌ها
+Hold a folder on the home screen and choose Rename.	پوشه‌ای را در صفحه اصلی نگه دارید و «تغییر نام» را انتخاب کنید.
+Sort folders	مرتب‌سازی پوشه‌ها
+Hold a folder on the home screen and choose Sort.	پوشه‌ای را در صفحه اصلی نگه دارید و «مرتب‌سازی» را انتخاب کنید.
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	آنچه می‌خواهید هنگام نگه‌داشتن برنامه، پوشه یا صفحه اصلی ببینید روشن کنید. موارد خاموش نشان داده نمی‌شوند.
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	«پاک کردن نشان» اعلان‌های قابل رد کردن را پاک می‌کند و نقطه از بین می‌رود.
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — منوی نگه‌داشتن\n• **چارچوب سیستم** (system) — توقف اجباری
+Hold the home screen and choose Pixel Suite settings.	صفحه اصلی را نگه دارید و «تنظیمات Pixel Suite» را انتخاب کنید.
+One panel	یک پنل
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	منوهای نگه‌داشتن را به‌جای کارت‌های جداگانه لانچر Pixel در یک پنل نشان دهید.
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	وقتی «یک پنل» خاموش است، میان‌برهای برنامه اگر پنهان نباشند در کارت جداگانه‌ای نشان داده می‌شوند.

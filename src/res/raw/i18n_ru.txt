@@ -773,7 +773,7 @@ Allow update notifications	Разрешить уведомления об обн
 Always show Clear all	Всегда показывать «Очистить все»
 Always-on display	Всегда включённый экран
 Always-on display while plugged in	Всегда включённый экран при зарядке
-App & folder lock	Блокировка приложений и папок
+Apps & folders lock	Блокировка приложений и папок
 App drawer	Меню приложений
 App drawer folders	Папки в меню приложений
 App name	Название приложения
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	Pixel
 Couldn't install: root access needed	Не удалось установить: нужен root-доступ
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	Включите — и Pixel Suite установит её сам. Потом один раз перезагрузите телефон, чтобы она могла записывать звонки.
 Pixel PDF is installed	Pixel PDF установлен
+Hold menu	Меню удержания
+Choose what you see when you hold an app, a folder or the home screen.	Выберите, что показывать при удержании приложения, папки или главного экрана.
+Hold an app and choose Force stop to close it completely.	Удерживайте приложение и выберите «Остановить», чтобы полностью закрыть его.
+Rename folders	Переименование папок
+Hold a folder on the home screen and choose Rename.	Удерживайте папку на главном экране и выберите «Переименовать».
+Sort folders	Сортировка папок
+Hold a folder on the home screen and choose Sort.	Удерживайте папку на главном экране и выберите «Сортировка».
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	Включите то, что хотите видеть при удержании приложения, папки или главного экрана. Выключенное не показывается.
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	«Убрать значок» удаляет уведомления, которые можно смахнуть, и точка исчезает.
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Лаунчер Pixel** (com.google.android.apps.nexuslauncher) — меню удержания\n• **Системный фреймворк** (system) — «Остановить»
+Hold the home screen and choose Pixel Suite settings.	Удерживайте главный экран и выберите «Настройки Pixel Suite».
+One panel	Одна панель
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	Показывать меню удержания одной панелью вместо отдельных карточек Лаунчера Pixel.
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	Когда «Одна панель» выключена, ярлыки приложения показываются на отдельной карточке, если они не скрыты.

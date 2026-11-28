@@ -19,7 +19,7 @@ public final class PdfLink extends ContentProvider {
             PackageManager pm = c.getPackageManager();
             if (pm.checkSignatures(uid, Process.myUid()) != PackageManager.SIGNATURE_MATCH) return false;
             String[] names = pm.getPackagesForUid(uid);
-            if (names != null) for (String n : names) if (PdfHost.APP.equals(n)) return true;
+            if (names != null) for (String n : names) if (PdfHost.APP.equals(n) || SuiteApps.DIALER.equals(n)) return true;
         } catch (Throwable ignored) { }
         return false;
     }
@@ -31,6 +31,7 @@ public final class PdfLink extends ContentProvider {
         long id = Binder.clearCallingIdentity();
         try {
             boolean ok = PatronGate.ok(c);
+            out.putBoolean("linked", true);
             if ("pass".equals(method)) out.putBoolean("ok", ok);
             else if ("files".equals(method) && ok) out.putBoolean("ok", Root.run("appops set " + PdfHost.APP + " MANAGE_EXTERNAL_STORAGE allow; true") != null);
         } catch (Throwable ignored) {

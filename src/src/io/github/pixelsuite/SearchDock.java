@@ -308,8 +308,7 @@ final class SearchDock extends View implements Choreographer.FrameCallback {
 
     static boolean wanted(Context c) {
         try {
-            if (!PixelSearch.on(c) || !PatronGate.ok(c)) return false;
-            return Settings.Secure.getInt(c.getContentResolver(), LauncherFeatures.HIDE_SEARCH, 0) != 1;
+            return PixelSearch.on(c) && PatronGate.ok(c);
         } catch (Throwable t) { return false; }
     }
 

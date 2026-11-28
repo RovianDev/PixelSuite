@@ -71,6 +71,7 @@ public class Module extends XposedModule {
             Safe.run(() -> SuperDark.installSystemUi(cl));
             Safe.run(() -> StatusBarFade.installSystemUi(cl));
             Safe.run(() -> LockChipTap.installSystemUi(cl));
+            Safe.run(() -> LockTapHistory.install(cl));
             Safe.run(() -> SystemToasts.install(cl));
             Safe.run(() -> PromptStyle.install(cl));
             Safe.run(() -> AodPlus.installSystemUi(cl));

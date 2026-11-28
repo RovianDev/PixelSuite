@@ -1,3 +1,35 @@
+## v3.2.2
+Escolha o que o menu ao tocar e segurar mostra, Um painel, atalhos para Discador Pixel e Pixel PDF, menus mais suaves na gaveta de apps e muitas correções.
+
+✨ Novidades
+• **Seu menu, do seu jeito**: escolha o que aparece ao tocar e segurar um app, uma pasta ou a tela inicial. É só ativar Limpar selo, Forçar parada, Renomear pastas, Ordenar pastas ou Configurações do Pixel Suite. (Inicializador Pixel › Menu ao tocar e segurar)
+• **Um painel**: prefere o menu original do Inicializador Pixel? É só desativar Um painel: Informações do app, Pausar app e Balão voltam como linhas próprias, e os atalhos de um app ganham um cartão próprio como no Google, tudo no seu visual. (Inicializador Pixel › Menu ao tocar e segurar)
+• **Tudo em um só lugar**: ocultar os atalhos dos apps (na tela inicial ou na gaveta de apps) e Ocultar Lista de apps foram para a página Menu ao tocar e segurar, ao lado das opções do menu e de Um painel. (Inicializador Pixel › Menu ao tocar e segurar)
+
+💎 Patreon
+• **Atalhos do Discador Pixel**: toque e segure o ícone do Discador Pixel para ligar na hora para um favorito, ou abrir o teclado, Gravações, Chamadas ou Contatos. Seus favoritos também aparecem na pesquisa do inicializador.
+• **Atalhos do Pixel PDF**: toque e segure o ícone do Pixel PDF para ir direto para Digitalização inteligente, Imagem para PDF, Juntar PDF ou seus arquivos.
+
+🪄 Refinamentos
+• **Menus mais suaves na gaveta de apps**: com Vidro fosco ativado, tocar e segurar um app na gaveta de apps ficou muito mais suave.
+• **Pedido de digital**: ao bloquear ou desbloquear um app ou pasta, o pedido segue seu visual: vidro fosco com bordas, preto no Modo Super Escuro. (Privacidade e segurança › Bloqueio de apps e pastas)
+• **Menu de pastas**: todos os ícones combinam com as cores do menu.
+
+🐞 Correções do Pixel Suite
+• **Pressionar duas vezes diminuir volume (segurança)**: com o telefone bloqueado, sempre abre a câmera bloqueada, e Voltar volta para a tela de bloqueio. Antes, logo depois de desligar a tela, podia abrir a câmera normal, e Voltar ia para a tela inicial sem seu PIN. (Botões › Pressionar duas vezes diminuir volume)
+• **Voltar fecha o menu primeiro**: com o menu de um app aberto na tela inicial, em uma pasta ou na gaveta de apps, Voltar fecha só o menu, e outro Voltar fecha a pasta ou a gaveta.
+• **Os menus não cobrem mais o app que você segura**, nem na segunda linha de uma pasta.
+• **Ocultar barra de pesquisa** só oculta a barra do Google, e a Pesquisa Pixel continua, mesmo depois que o inicializador reinicia. (Inicializador Pixel › Ocultar barra de pesquisa)
+• **Pesquisa Pixel** mantém o tema que você escolhe: Escuro continua escuro mesmo com o Modo Super Escuro. (Apps do Pixel Suite › Pesquisa Pixel)
+• **Tela de bloqueio**: tocar no relógio, alarme, clima ou data não faz nada com o telefone bloqueado, e um toque duplo desliga a tela. (Gestos › Toque ou toque duplo para ativar › Comportamento da tela de bloqueio › Pixel Suite)
+• **Toque duplo para ativar**: tocar no relógio, alarme ou clima na tela sempre ativa não os abre mais, e tocar para ativar funciona logo depois de desligar a tela com um toque duplo.
+• **Toque duplo para desligar** não desliga mais a tela quando você toca duas vezes no ícone de digital.
+• **Gravação de tela**: os botões X e Iniciar não pulam mais quando o painel abre, e todo o texto agora fica centralizado.
+• **Bloquear app** e **Bloquear pasta** só aparecem nos menus com o Bloqueio de apps e pastas ativado. (Privacidade e segurança › Bloqueio de apps e pastas)
+
+Instale por cima da sua versão atual e reinicie.
+
+
 ## v3.2.1
 Suporte completo à atualização de novembro, Pesquisa Pixel, Discador Pixel, Pixel PDF, um menu de pastas na tela inicial, Forçar parada, Verificação do telefone e muitas correções.
 
@@ -137,23 +169,5 @@ Dois jogos novos chegam ao Pixel Arcade! Além de um Pixel Stack reformulado, Oc
 • 📦 **Pixel Launcher do Android 16**: mover vários apps dizia "Sem espaço nesta página", e as pastas da gaveta de apps não funcionavam.
 • 🔢 **Confirmar automaticamente PIN de 4 dígitos**: agora funciona na tela de bloqueio mais nova.
 • 🔍 **Ocultar barra de pesquisa**: funciona em mais versões do Pixel Launcher que diziam não ter suporte.
-
-Instale por cima da sua versão atual e reinicie.
-
-## v3.1.1
-Desative o bloqueio de anúncios em todo o sistema, Ocultar barra de pesquisa em mais inicializadores, nomes mais longos na discagem rápida do Chrome e correções.
-
-💎 Patreon
-• 🛡️ **Bloquear anúncios em todos os apps**: desative para bloquear anúncios só no Chrome e no Google News. O arquivo hosts do seu celular volta ao original na hora, e remover o módulo do bloqueador de anúncios no seu gerenciador de root agora também o desativa. (Patreon › Apps do Google)
-• ⭐ **Discagem rápida**: os nomes de sites e pastas agora usam a coluna inteira, então nomes longos mostram muito mais antes do "…".
-
-🪄 Refinamentos
-• 🗂️ **Gaveta de apps**: uma pasta ou app que você solta de volta no próprio lugar agora se encaixa com a mesma tremidinha de quando é movido.
-
-🐞 Correções
-• 🔢 **Tela de bloqueio**: digitar seu PIN depois de reiniciar podia desligar a tela. Agora ela fica ligada.
-• 🧹 **Ocultar barra de pesquisa**: versões mais antigas do Pixel Launcher diziam que não era compatível. Agora funciona nelas também.
-• 🧭 **Botões de navegação**: uma tentativa de corrigir um segundo par de botões aparecendo no topo da tela em alguns celulares.
-• 📁 **Discagem rápida**: nomes longos de pasta perdiam as primeiras letras. Agora aparecem desde o início.
 
 Instale por cima da sua versão atual e reinicie.

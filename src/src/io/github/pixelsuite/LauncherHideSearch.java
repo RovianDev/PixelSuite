@@ -35,7 +35,7 @@ final class LauncherHideSearch {
     private static void warn(Throwable t){if(!warned){warned=true;android.util.Log.w(TAG,"Unsupported home-search layout; keeping stock",t);}}
     private static void read(Context c){
         if(read||c==null)return;
-        try{enabled=Settings.Secure.getInt(c.getContentResolver(),LauncherFeatures.HIDE_SEARCH,0)==1;read=true;}
+        try{enabled=Settings.Secure.getInt(c.getContentResolver(),LauncherFeatures.HIDE_SEARCH,0)==1&&!SearchDock.wanted(c);read=true;}
         catch(Throwable t){warn(t);}
     }
     private static boolean phone(Object properties)throws Exception {

@@ -31,6 +31,8 @@ final class VolumeCamera {
     static final int SOURCE_POWER_DOUBLE_TAP = 1;
     private static final int WAKE_REASON_CAMERA_LAUNCH = 5;
     private static final long DOUBLE_PRESS_MS = 400L;
+    private static final long WAKE_FALLBACK_MS = 600L;
+    private static final long LOCK_WAIT_MS = 2500L, LOCK_POLL_MS = 50L;
     private static final int RESULT_CONSUMED = 0;
 
     private static ClassLoader sClassLoader;
@@ -182,19 +184,50 @@ final class VolumeCamera {
                 Haptics.click(ctx);
             }
         });
+        final Object policy = pwm;
+        Bg.handler().post(new Runnable() {
+            @Override
+            public void run() {
+                final KeyguardManager km = (KeyguardManager) ctx.getSystemService(Context.KEYGUARD_SERVICE);
+                boolean secure = false, locked = false;
+                try { secure = km != null && km.isDeviceSecure(); locked = km != null && km.isDeviceLocked(); } catch (Throwable ignored) { }
+                if (!secure) { startCamera(ctx); return; }
+                if (locked) { startSecureCamera(ctx); return; }
+                if (!lockNow(policy)) return;
+                final long until = SystemClock.uptimeMillis() + LOCK_WAIT_MS;
+                Bg.handler().postDelayed(new Runnable() {
+                    @Override
+                    public void run() {
+                        boolean now = false;
+                        try { now = km.isDeviceLocked(); } catch (Throwable ignored) { }
+                        if (now) { startSecureCamera(ctx); return; }
+                        if (SystemClock.uptimeMillis() < until) Bg.handler().postDelayed(this, LOCK_POLL_MS);
+                    }
+                }, LOCK_POLL_MS);
+            }
+        });
+    }
 
+    private static boolean lockNow(Object pwm) {
+        for (Class<?> k = pwm.getClass(); k != null; k = k.getSuperclass()) {
+            for (Method m : k.getDeclaredMethods()) {
+                if (!m.getName().equals("lockNow") || m.getParameterTypes().length != 1) continue;
+                try {
+                    m.setAccessible(true);
+                    m.invoke(pwm, new Object[]{null});
+                    return true;
+                } catch (Throwable t) {
+                    return false;
+                }
+            }
+        }
+        return false;
+    }
+
+    private static void startCamera(final Context ctx) {
         try {
             Settings.Global.putLong(ctx.getContentResolver(), KEY_LAUNCH_AT,
                     SystemClock.uptimeMillis());
-        } catch (Throwable t) {
-        }
-
-        try {
-            Xp.setBooleanField(pwm, "mPowerButtonLaunchGestureTriggered", true);
-            if (Xp.getBooleanField(pwm, "mRequestedOrSleepingDefaultDisplay")) {
-                Xp.setBooleanField(
-                        pwm, "mPowerButtonLaunchGestureTriggeredDuringGoingToSleep", true);
-            }
         } catch (Throwable t) {
         }
 
@@ -210,25 +243,60 @@ final class VolumeCamera {
         } catch (Throwable t) {
         }
 
-        wake(pwm, ctx);
+        wakeIfStillAsleep(ctx);
     }
 
-    private static void wake(Object pwm, Context ctx) {
+    private static void startSecureCamera(final Context ctx) {
         try {
-            Object policy = Xp.getObjectField(pwm, "mWindowWakeUpPolicy");
-            if (policy != null) {
-                Xp.callMethod(policy, "wakeUpFromPowerKeyCameraGesture");
-                return;
-            }
+            android.content.Intent i = new android.content.Intent("android.media.action.STILL_IMAGE_CAMERA_SECURE");
+            android.content.pm.ActivityInfo ai = secureCamera(ctx, i);
+            if (ai == null) return;
+            i.setClassName(ai.packageName, ai.name);
+            i.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK | android.content.Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS);
+            Object current = android.os.UserHandle.class.getField("CURRENT").get(null);
+            Context.class.getMethod("startActivityAsUser", android.content.Intent.class, android.os.UserHandle.class).invoke(ctx, i, current);
         } catch (Throwable t) {
+            return;
         }
         try {
             PowerManager pm = (PowerManager) ctx.getSystemService(Context.POWER_SERVICE);
-            PowerManager.class.getMethod("wakeUp", long.class, int.class, String.class)
-                    .invoke(pm, SystemClock.uptimeMillis(), WAKE_REASON_CAMERA_LAUNCH,
-                            "CAMERA_GESTURE_PREVENT_LOCK");
+            if (pm != null && !pm.isInteractive()) {
+                PowerManager.class.getMethod("wakeUp", long.class, int.class, String.class)
+                        .invoke(pm, SystemClock.uptimeMillis(), WAKE_REASON_CAMERA_LAUNCH,
+                                "io.github.pixelsuite:VOLUME_CAMERA");
+            }
         } catch (Throwable t) {
         }
+    }
+
+    private static android.content.pm.ActivityInfo secureCamera(Context ctx, android.content.Intent i) {
+        List<android.content.pm.ResolveInfo> all = ctx.getPackageManager().queryIntentActivities(i, android.content.pm.PackageManager.MATCH_DEFAULT_ONLY);
+        if (all == null || all.isEmpty()) return null;
+        android.content.pm.ActivityInfo system = null, first = null;
+        for (android.content.pm.ResolveInfo r : all) {
+            android.content.pm.ActivityInfo a = r.activityInfo;
+            if (a == null || "android".equals(a.packageName)) continue;
+            if ("com.google.android.GoogleCamera".equals(a.packageName)) return a;
+            if (first == null) first = a;
+            if (system == null && a.applicationInfo != null && (a.applicationInfo.flags & android.content.pm.ApplicationInfo.FLAG_SYSTEM) != 0) system = a;
+        }
+        return system != null ? system : first;
+    }
+
+    private static void wakeIfStillAsleep(final Context ctx) {
+        Bg.handler().postDelayed(new Runnable() {
+            @Override
+            public void run() {
+                try {
+                    PowerManager pm = (PowerManager) ctx.getSystemService(Context.POWER_SERVICE);
+                    if (pm == null || pm.isInteractive()) return;
+                    PowerManager.class.getMethod("wakeUp", long.class, int.class, String.class)
+                            .invoke(pm, SystemClock.uptimeMillis(), WAKE_REASON_CAMERA_LAUNCH,
+                                    "io.github.pixelsuite:VOLUME_CAMERA");
+                } catch (Throwable t) {
+                }
+            }
+        }, WAKE_FALLBACK_MS);
     }
 
     private static void ensureInit(final Context ctx) {

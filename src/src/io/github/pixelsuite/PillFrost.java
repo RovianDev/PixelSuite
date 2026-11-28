@@ -79,6 +79,65 @@ final class PillFrost extends Drawable {
             });
         } else makeRegion();
     }
+    boolean gone; float seen = -1f;
+    void gone() {
+        if (gone) return;
+        gone = true;
+        if (region != null) {
+            try { Xp.callMethod(region, "setBlurRadius", 0); } catch (Throwable ignored) { }
+            region.setAlpha(0);
+        }
+        region = null;
+        invalidateSelf(); host.invalidate();
+    }
+    float shown() {
+        float alpha = 1f;
+        for (View v = host; v != null; v = v.getParent() instanceof View ? (View) v.getParent() : null) {
+            if (v.getVisibility() != View.VISIBLE) return 0f;
+            alpha *= v.getAlpha();
+        }
+        return alpha;
+    }
+    void follow() {
+        final ViewTreeObserver.OnPreDrawListener l = new ViewTreeObserver.OnPreDrawListener() {
+            public boolean onPreDraw() {
+                if (gone || !host.isAttachedToWindow()) { host.getViewTreeObserver().removeOnPreDrawListener(this); return true; }
+                float now = shown();
+                if (seen >= 0f && now < seen - 0.005f) ride();
+                seen = now;
+                return true;
+            }
+        };
+        host.getViewTreeObserver().addOnPreDrawListener(l);
+    }
+
+    boolean riding;
+    private final int[] onScreen = new int[2];
+    void ride() {
+        if (riding || gone || region == null) return;
+        riding = true;
+        try { if (FLAGS == null) { Field f = View.class.getDeclaredField("mPrivateFlags"); f.setAccessible(true); FLAGS = f; } } catch (Throwable ignored) { }
+        final long until = android.os.SystemClock.uptimeMillis() + 1500;
+        final android.view.Choreographer frames = android.view.Choreographer.getInstance();
+        frames.postFrameCallback(new android.view.Choreographer.FrameCallback() {
+            public void doFrame(long time) {
+                if (gone) return;
+                if (!host.isAttachedToWindow() || android.os.SystemClock.uptimeMillis() > until) { gone(); return; }
+                float a = shown();
+                host.getLocationOnScreen(onScreen);
+                if (a < 0.03f || onScreen[1] >= host.getResources().getDisplayMetrics().heightPixels) { gone(); return; }
+                region.setAlpha(Math.round(255 * Math.min(1f, a)));
+                try {
+                    if (FLAGS != null) {
+                        FLAGS.setInt(host, (FLAGS.getInt(host) | DIRTY | INVALIDATED) & ~CACHE_VALID);
+                        for (ViewParent p = host.getParent(); p instanceof View; p = p.getParent()) FLAGS.setInt((View) p, (FLAGS.getInt((View) p) | DIRTY) & ~CACHE_VALID);
+                    }
+                } catch (Throwable ignored) { }
+                invalidateSelf(); host.invalidate();
+                frames.postFrameCallback(this);
+            }
+        });
+    }
     void makeRegion() {
         try {
             Object root = Xp.callMethod(host, "getViewRootImpl");
@@ -87,6 +146,7 @@ final class PillFrost extends Drawable {
             try { Xp.callMethod(d, "setColor", Color.TRANSPARENT); } catch (Throwable ignored) { }
             region = d;
             onBoundsChange(getBounds());
+            follow();
         } catch (Throwable unavailable) { solid("window blur", unavailable); }
     }
 
@@ -260,7 +320,7 @@ final class PillFrost extends Drawable {
     @Override public void draw(Canvas c) {
         Rect b = getBounds(); if (b.isEmpty()) return;
         float r = radius(b);
-        if (region != null) region.draw(c);
+        if (region != null) { if (!gone) region.draw(c); }
         else if (blur && sameWindow && !off && !c.isHardwareAccelerated()) softwareFrost(c, b);
         else if (blur && sameWindow && !off && c.isHardwareAccelerated() && record(b.width(), b.height())) {
             int save = c.save(); c.clipPath(clip); c.translate(b.left, b.top);

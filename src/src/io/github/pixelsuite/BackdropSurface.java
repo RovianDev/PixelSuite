@@ -33,6 +33,32 @@ final class BackdropSurface extends GradientDrawable {
     Drawable region;Object regionRoot;
     final RectF lastFrame=new RectF(),requestedFrame=new RectF();float lastAlpha=-1f,requestedAlpha=-1f;
     ViewTreeObserver.OnPreDrawListener preDraw;
+    java.util.List<RectF> cardRects;Path cardPath;float cardRadius;
+    final java.util.List<Drawable> cardRegions=new ArrayList<Drawable>();Object cardRegionsRoot;
+
+    void cards(java.util.List<RectF> rects,float radius){
+        if(rects!=null&&cardRects!=null&&radius==cardRadius&&rects.equals(cardRects))return;
+        cardRadius=radius;
+        if(rects==null){cardRects=null;cardPath=null;invalidateSelf();return;}
+        if(rects.isEmpty()){cardRects=new ArrayList<RectF>();cardPath=new Path();invalidateSelf();return;}
+        cardRects=new ArrayList<RectF>(rects);
+        Path p=new Path();
+        for(RectF r:cardRects){float rr=Math.max(0f,Math.min(radius,Math.min(r.width(),r.height())/2f));p.addRoundRect(r,rr,rr,Path.Direction.CW);}
+        cardPath=p;invalidateSelf();
+    }
+    private Drawable cardRegion(View view,int i){
+        try{
+            Object root=LauncherFeatures.call(view,"getViewRootImpl");
+            if(root==null)return null;
+            if(cardRegionsRoot!=root){cardRegions.clear();cardRegionsRoot=root;}
+            while(cardRegions.size()<=i){
+                Drawable created=(Drawable)LauncherFeatures.call(root,"createBackgroundBlurDrawable");
+                try{call(created,"setColor",Color.TRANSPARENT);}catch(Throwable ignored){}
+                cardRegions.add(created);
+            }
+            return cardRegions.get(i);
+        }catch(Throwable unavailable){return null;}
+    }
 
     BackdropSurface(Context c,float radius){context=c;night=mode();allowed=FrostedSurface.blurEnabled(c)&&c.getPackageName().equals(LAUNCHER);radiusPx=FrostedSurface.depthBlurRadius(c);colors();setOrientation(Orientation.TOP_BOTTOM);setColors(FrostedSurface.colors(c));setCornerRadius(FrostedSurface.dp(c,radius));}
     static final String LAUNCHER="com.google.android.apps.nexuslauncher";
@@ -98,7 +124,7 @@ final class BackdropSurface extends GradientDrawable {
         if(host.get()==view)return;
         unwatch();
         host=new WeakReference<View>(view);
-        synchronized(hosts){hosts.put(view,new WeakReference<BackdropSurface>(this));}
+        synchronized(hosts){hosts.put(view,new WeakReference<BackdropSurface>(this));}version++;
         if(view.isAttachedToWindow())watch(view);
         view.addOnAttachStateChangeListener(new View.OnAttachStateChangeListener(){
             public void onViewAttachedToWindow(View v){if(host.get()==v)watch(v);}
@@ -120,14 +146,17 @@ final class BackdropSurface extends GradientDrawable {
                 failed=true;refresh();
             }
         }
-        super.draw(canvas);
+        java.util.List<RectF> split=cardPath==null?null:cardRects;
+        if(split!=null){int keep=canvas.save();try{canvas.clipPath(cardPath);super.draw(canvas);}finally{canvas.restoreToCount(keep);}}
+        else super.draw(canvas);
         if(GlassRim.wanted(context)&&context.getPackageName().equals(LAUNCHER)){
             try{
                 int m=GlassRim.mode(context);
                 if(rim==null||rimMode!=m){rim=GlassRim.of(context,radius());rimMode=m;}
                 float s=view==null?1f:Math.max(0f,Math.min(1f,rimStrength(view)));
                 android.graphics.Rect b=getBounds();
-                if(s>0.01f&&!b.isEmpty())rim.draw(canvas,b.left,b.top,b.right,b.bottom,Math.min(radius(),Math.min(b.width(),b.height())/2f),Math.round(255*s));
+                if(split!=null){if(s>0.01f)for(RectF c:split)rim.draw(canvas,c.left,c.top,c.right,c.bottom,Math.min(cardRadius,Math.min(c.width(),c.height())/2f),Math.round(255*s));}
+                else if(s>0.01f&&!b.isEmpty())rim.draw(canvas,b.left,b.top,b.right,b.bottom,Math.min(radius(),Math.min(b.width(),b.height())/2f),Math.round(255*s));
             }catch(Throwable ignored){}
         }
     }
@@ -148,7 +177,19 @@ final class BackdropSurface extends GradientDrawable {
         int save=canvas.save();
         try{
             canvas.clipPath(frame);
-            Drawable wallpaper=region(view);
+            java.util.List<RectF> split=cardPath==null?null:cardRects;
+            if(split!=null){
+                for(int i=0;i<split.size();i++){
+                    Drawable w=cardRegion(view,i);if(w==null)break;
+                    RectF c=split.get(i);Rect r=new Rect();c.roundOut(r);
+                    w.setBounds(r);
+                    call(w,"setBlurRadius",blur);
+                    call(w,"setCornerRadius",Math.max(0f,Math.min(cardRadius,Math.min(c.width(),c.height())/2f)));
+                    w.setAlpha(Math.round(255*alpha));
+                    w.draw(canvas);
+                }
+            }
+            Drawable wallpaper=split!=null?null:region(view);
             if(wallpaper!=null){
                 Rect r=new Rect();bounds.roundOut(r);
                 wallpaper.setBounds(r);
@@ -161,7 +202,7 @@ final class BackdropSurface extends GradientDrawable {
             if(toLayer.invert(toLocal)){
                 RectF area=new RectF(bounds);toLayer.mapRect(area);
                 int under=recordUnder(layer,top,area,blur);
-                if(under>0){canvas.concat(toLocal);DRAW_NODE.invoke(canvas,node);}
+                if(under>0){canvas.concat(toLocal);canvas.translate(recordedArea.left,recordedArea.top);if(recordedScale>1)canvas.scale(recordedScale,recordedScale);DRAW_NODE.invoke(canvas,node);}
             }
         }finally{canvas.restoreToCount(save);}
         lastFrame.set(frameInLayer(view,this,layer,null));lastAlpha=alpha;
@@ -174,16 +215,33 @@ final class BackdropSurface extends GradientDrawable {
         }
         int pad=radiusPx*2;
         Rect r=new Rect();area.roundOut(r);r.inset(-pad,-pad);
+
+        r.set(Math.floorDiv(r.left,GRID)*GRID,Math.floorDiv(r.top,GRID)*GRID,-Math.floorDiv(-r.right,GRID)*GRID,-Math.floorDiv(-r.bottom,GRID)*GRID);
         if(!r.intersect(0,0,layer.getWidth(),layer.getHeight()))return 0;
-        POSITION.invoke(node,r.left,r.top,r.right,r.bottom);
-        if(blur!=effectRadius){
-            effect=blur>0?CREATE_BLUR.invoke(null,(float)blur,(float)blur,Shader.TileMode.CLAMP):null;effectRadius=blur;
+        java.util.Set<View> panels=activeTops(layer);
+        java.util.ArrayList<View> drawn=new java.util.ArrayList<View>();
+        for(int i=0;i<layer.getChildCount();i++){
+            View child=layer.getChildAt(i);
+            if(!drawnUnder(layer,child,top)||child.getVisibility()!=View.VISIBLE||child.getAlpha()<=0f)continue;
+            drawn.add(child);
+        }
+
+        int scale=blur>=48?4:blur>=20?2:1;
+
+        StringBuilder underKey=new StringBuilder();
+        for(Object[] panel:panels(layer)){View t=(View)panel[1];if(!drawn.contains(t))continue;Path p=(Path)panel[3];if(p==null)continue;RectF b=new RectF();p.computeBounds(b,true);if(!RectF.intersects(b,new RectF(r)))continue;underKey.append(Math.round(b.left)).append(',').append(Math.round(b.top)).append(',').append(Math.round(b.right)).append(',').append(Math.round(b.bottom)).append(';');}
+        String under=underKey.toString();boolean panelUnder=!under.equals(recordedUnder);
+        if(!panelUnder&&recordedCount>0&&r.equals(recordedArea)&&blur==effectRadius&&scale==recordedScale&&layer.getScrollX()==recordedScrollX&&layer.getScrollY()==recordedScrollY&&drawn.equals(recordedViews)&&recorded())return recordedCount;
+        int w=(r.width()+scale-1)/scale,h=(r.height()+scale-1)/scale;
+        POSITION.invoke(node,0,0,w,h);
+        if(blur!=effectRadius||scale!=effectScale){
+            effect=blur>0?CREATE_BLUR.invoke(null,(float)blur/scale,(float)blur/scale,Shader.TileMode.CLAMP):null;effectRadius=blur;effectScale=scale;
         }
         SET_EFFECT.invoke(node,effect);
-        java.util.Set<View> panels=activeTops(layer);
-        Canvas recording=(Canvas)BEGIN.invoke(node,r.width(),r.height());
+        Canvas recording=(Canvas)BEGIN.invoke(node,w,h);
         int count=0;
         try{
+            if(scale>1)recording.scale(1f/scale,1f/scale);
             recording.translate(-r.left-layer.getScrollX(),-r.top-layer.getScrollY());
             for(int i=0;i<layer.getChildCount();i++){
                 View child=layer.getChildAt(i);
@@ -194,8 +252,13 @@ final class BackdropSurface extends GradientDrawable {
                 DRAW_NODE.invoke(recording,childNode);count++;
             }
         }finally{END.invoke(node);}
+        recordedArea.set(r);recordedScale=scale;recordedUnder=under;recordedScrollX=layer.getScrollX();recordedScrollY=layer.getScrollY();recordedViews=drawn;recordedCount=count;
         return count;
     }
+    private static final int GRID=96;
+    private static Method HAS_LIST;
+    private boolean recorded(){try{if(HAS_LIST==null)HAS_LIST=node.getClass().getMethod("hasDisplayList");return Boolean.TRUE.equals(HAS_LIST.invoke(node));}catch(Throwable unknown){return false;}}
+    private final Rect recordedArea=new Rect();private int recordedScrollX,recordedScrollY,recordedCount,recordedScale=1;private java.util.List<View> recordedViews=new java.util.ArrayList<View>();private String recordedUnder="";
 
     private static int recordPanel(Canvas recording,View panel)throws Exception{
         if(!(panel instanceof ViewGroup)||panel.getVisibility()!=View.VISIBLE||panel.getAlpha()<.99f)return 0;
@@ -246,6 +309,7 @@ final class BackdropSurface extends GradientDrawable {
                 if(clip!=null&&surface.strength(view)<.5f)return null;
             }catch(Throwable ignored){}
         }
+        if(surface.cardPath!=null)return new Path(surface.cardPath);
         Rect bounds=surface.getBounds();
         if(bounds.isEmpty())return null;
         RectF rect=new RectF(bounds);float radius=surface.radius();
@@ -347,22 +411,39 @@ final class BackdropSurface extends GradientDrawable {
         }
         return out;
     }
-    static java.util.Set<View> activeTops(ViewGroup layer){return new java.util.HashSet<View>(active(layer).values());}
+    static java.util.Set<View> activeTops(ViewGroup layer){
+        java.util.Set<View> out=new java.util.HashSet<View>();
+        for(Object[] panel:panels(layer))out.add((View)panel[1]);
+        return out;
+    }
+
+    private static WeakReference<ViewGroup> frameLayer=new WeakReference<ViewGroup>(null);private static long frameTime=Long.MIN_VALUE;private static int frameVersion=-1;
+    private static final ArrayList<Object[]> framePanels=new ArrayList<Object[]>();
+    static volatile int version;
+    static ArrayList<Object[]> panels(ViewGroup layer){
+        long time=layer.getDrawingTime();
+        if(layer==frameLayer.get()&&time==frameTime&&version==frameVersion)return framePanels;
+        framePanels.clear();frameLayer=new WeakReference<ViewGroup>(layer);frameTime=time;frameVersion=version;
+        for(Map.Entry<View,View> entry:active(layer).entrySet()){
+            View view=entry.getKey(),top=entry.getValue();
+            BackdropSurface surface;synchronized(hosts){WeakReference<BackdropSurface> r=hosts.get(view);surface=r==null?null:r.get();}
+            if(surface==null)continue;
+            Path path=new Path();RectF bounds=frameInLayer(view,surface,layer,path);
+            framePanels.add(new Object[]{view,top,surface,bounds.isEmpty()?null:path,effectiveAlpha(view,layer)});
+        }
+        return framePanels;
+    }
 
     static void beforeDrawChild(ViewGroup layer,Canvas canvas,View child){
         int save=-1;
         try{
-            Map<View,View> panels=canvas.isHardwareAccelerated()?active(layer):null;
+            ArrayList<Object[]> panels=canvas.isHardwareAccelerated()?panels(layer):null;
             if(panels!=null&&!panels.isEmpty()){
-                for(Map.Entry<View,View> entry:panels.entrySet()){
-                    View view=entry.getKey(),top=entry.getValue();
-                    if(top==child)continue;
-                    BackdropSurface surface;synchronized(hosts){WeakReference<BackdropSurface> r=hosts.get(view);surface=r==null?null:r.get();}
-                    if(surface==null)continue;
+                for(Object[] panel:panels){
+                    View top=(View)panel[1];Path path=(Path)panel[3];
+                    if(top==child||path==null)continue;
                     if(!drawnUnder(layer,child,top))continue;
-                    if(effectiveAlpha(view,layer)<.99f)continue;
-                    Path path=new Path();RectF bounds=frameInLayer(view,surface,layer,path);
-                    if(bounds.isEmpty())continue;
+                    if((Float)panel[4]<.99f)continue;
                     if(save<0)save=canvas.save();
                     canvas.clipPath(path,Region.Op.DIFFERENCE);
                 }
@@ -400,7 +481,7 @@ final class BackdropSurface extends GradientDrawable {
     private void unwatch(){
         View view=host.get();
         if(view!=null&&preDraw!=null&&view.getViewTreeObserver().isAlive())view.getViewTreeObserver().removeOnPreDrawListener(preDraw);
-        preDraw=null;lastFrame.setEmpty();lastAlpha=-1f;requestedFrame.setEmpty();requestedAlpha=-1f;
+        version++;preDraw=null;lastFrame.setEmpty();lastAlpha=-1f;requestedFrame.setEmpty();requestedAlpha=-1f;
     }
 
     private static Class<?> folderType;private static boolean folderMissing;
@@ -409,7 +490,7 @@ final class BackdropSurface extends GradientDrawable {
         return folderType!=null&&folderType.isInstance(view);
     }
     static Class<?> NODE;static Method BEGIN,END,POSITION,SET_EFFECT,CREATE_BLUR,DRAW_NODE;static Field RENDER_NODE;
-    Object effect;int effectRadius=-1;
+    Object effect;int effectRadius=-1,effectScale=1;
     private static Class<?> dragLayer;private static boolean dragLayerMissing;
     static void init()throws Exception{
         if(NODE!=null)return;

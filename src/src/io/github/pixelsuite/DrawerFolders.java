@@ -42,6 +42,7 @@ final class DrawerFolders {
         Xp.hookAllMethods(Xp.findClass("com.google.android.apps.nexuslauncher.NexusLauncherActivity",LauncherFeatures.loader),"onStateBack",new Xp.Callback(){
             protected void beforeHookedMethod(Xp.Param p){
                 if(FrostedSurface.dismissOpenDialogs()){p.setResult(null);return;}
+                if(closeMenuFirst()){p.setResult(null);return;}
                 long ago=android.os.SystemClock.uptimeMillis()-folderClosedAt;
                 Object top=null;try{top=Xp.callStaticMethod(type("AbstractFloatingView"),"getTopOpenView",p.thisObject);}catch(Throwable ignored){}
                 View open=openDrawerFolder();
@@ -76,6 +77,7 @@ final class DrawerFolders {
                             View folder=openDrawerFolder();long ago=android.os.SystemClock.uptimeMillis()-folderClosedAt;
                             if(folder==null&&ago>=700)return;
                             String n=((java.lang.reflect.Method)p.method).getName();
+                            if(folder!=null&&menuOverFolder()){if(n.equals("onBackInvoked"))closeMenuFirst();p.setResult(null);return;}
                             if(n.equals("onBackInvoked")&&folder!=null){folderClosedAt=android.os.SystemClock.uptimeMillis();try{call(folder,"close",true);}catch(Throwable ignored){}}
                             if(n.equals("onBackStarted")&&folder!=null)folderClosedAt=android.os.SystemClock.uptimeMillis();
                             p.setResult(null);
@@ -88,13 +90,17 @@ final class DrawerFolders {
             try{
                 Xp.hookAllMethods(Xp.findClass(launcherClass,LauncherFeatures.loader),"getOnBackAnimationCallback",new Xp.Callback(){
                     protected void afterHookedMethod(Xp.Param p){
-                        final View folder=openDrawerFolder();if(folder==null)return;
+                        final boolean menu=menuOverFolder();
+                        final View folder=openDrawerFolder();if(folder==null&&!menu)return;
                         Class<?> want=((java.lang.reflect.Method)p.method).getReturnType();
                         if(!want.isInterface())return;
                         p.setResult(java.lang.reflect.Proxy.newProxyInstance(LauncherFeatures.loader,new Class<?>[]{want},new java.lang.reflect.InvocationHandler(){
                             public Object invoke(Object proxy,java.lang.reflect.Method m,Object[] args){
                                 String n=m.getName();
-                                if(n.equals("onBackInvoked")){try{folderClosedAt=android.os.SystemClock.uptimeMillis();call(folder,"close",true);}catch(Throwable error){}return null;}
+                                if(n.equals("onBackInvoked")){
+                                    if(menu){closeMenuFirst();return null;}
+                                    try{folderClosedAt=android.os.SystemClock.uptimeMillis();call(folder,"close",true);}catch(Throwable error){}return null;
+                                }
                                 if(n.equals("equals"))return proxy==(args==null?null:args[0]);
                                 if(n.equals("hashCode"))return System.identityHashCode(proxy);
                                 if(n.equals("toString"))return "PixelSuiteDrawerFolderBack";
@@ -116,7 +122,7 @@ final class DrawerFolders {
         }catch(Throwable missing){}
         try{
             Xp.hookAllMethods(Xp.findClass("com.android.launcher3.Launcher",LauncherFeatures.loader),"onBackPressed",new Xp.Callback(){
-                protected void beforeHookedMethod(Xp.Param p){View folder=openDrawerFolder();if(folder!=null){folderClosedAt=android.os.SystemClock.uptimeMillis();call(folder,"close",true);p.setResult(null);}}
+                protected void beforeHookedMethod(Xp.Param p){if(closeMenuFirst()){p.setResult(null);return;}View folder=openDrawerFolder();if(folder!=null){folderClosedAt=android.os.SystemClock.uptimeMillis();call(folder,"close",true);p.setResult(null);}}
             });
         }catch(Throwable missing){}
         Xp.hookAllMethods(type("statemanager.StateManager"),"goToState",new Xp.Callback(){
@@ -395,13 +401,20 @@ final class DrawerFolders {
         java.util.List<Class<?>> faces=new java.util.ArrayList<Class<?>>();
         for(Class<?> k=original.getClass();k!=null;k=k.getSuperclass())for(Class<?> f:k.getInterfaces())if(f.getName().startsWith("android.window.")&&!faces.contains(f))faces.add(f);
         if(faces.isEmpty())return;
-        final boolean[] mine=new boolean[1];
+        final boolean[] mine=new boolean[1],menu=new boolean[1];
         Object wrapper=java.lang.reflect.Proxy.newProxyInstance(LauncherFeatures.loader,faces.toArray(new Class<?>[0]),new java.lang.reflect.InvocationHandler(){
             public Object invoke(Object proxy,java.lang.reflect.Method m,Object[] args)throws Throwable{
                 String n=m.getName();
                 if(n.equals("equals"))return proxy==(args==null?null:args[0]);
                 if(n.equals("hashCode"))return System.identityHashCode(proxy);
                 if(n.equals("toString"))return "PixelSuiteBack("+original+")";
+                if(n.equals("onBackStarted")){menu[0]=menuOverFolder();}
+                if(menu[0]){
+                    if(n.equals("onBackInvoked")){menu[0]=false;closeMenuFirst();}
+                    else if(n.equals("onBackCancelled"))menu[0]=false;
+                    return null;
+                }
+                if(n.equals("onBackInvoked")&&closeMenuFirst())return null;
                 if(n.equals("onBackStarted")){
                     mine[0]=openDrawerFolder()!=null;
                     long shutAgo=android.os.SystemClock.uptimeMillis()-folderShutAt;
@@ -580,6 +593,37 @@ final class DrawerFolders {
         if(top!=null&&type("folder.Folder").isInstance(top)){call(top,"close",false);}
     }
     static java.lang.ref.WeakReference<View> heldView=new java.lang.ref.WeakReference<View>(null);
+
+    static boolean menuOverFolder(){
+        Activity a=LauncherFeatures.activity.get();if(a==null)return false;
+        if(DrawerFolderMenu.open!=null&&DrawerFolderMenu.open.isShowing())return true;
+        return openPopup(a)!=null;
+    }
+    private static Object openPopup(Activity a){
+        try{
+            ViewGroup layer=(ViewGroup)call(a,"getDragLayer");Class<?> popup=type("popup.PopupContainer");
+            for(int i=layer.getChildCount()-1;i>=0;i--){View c=layer.getChildAt(i);if(popup.isInstance(c)&&c.isAttachedToWindow()&&c.getVisibility()==View.VISIBLE)return c;}
+        }catch(Throwable ignored){}
+        try{Object companion=type("popup.PopupContainer").getField("Companion").get(null);return call(companion,"getOpen",a);}catch(Throwable ignored){}
+        try{return Xp.callStaticMethod(type("popup.PopupContainer$Companion"),"getOpen",a);}catch(Throwable ignored){return null;}
+    }
+    private static View openHomeFolder(Activity a){
+        try{
+            ViewGroup layer=(ViewGroup)call(a,"getDragLayer");
+            for(int i=layer.getChildCount()-1;i>=0;i--){View c=layer.getChildAt(i);if(type("folder.Folder").isInstance(c)&&c.isAttachedToWindow()&&c.isShown())return c;}
+        }catch(Throwable ignored){}
+        return null;
+    }
+
+    static boolean closeMenuFirst(){
+        boolean over=menuOverFolder();
+        if(!over)return false;
+        if(DrawerFolderMenu.open!=null&&DrawerFolderMenu.open.isShowing()){DrawerFolderMenu.dismiss();return true;}
+        Activity a=LauncherFeatures.activity.get();Object popup=a==null?null:openPopup(a);
+        if(popup==null)return false;
+        try{call(popup,"close",true);return true;}catch(Throwable t){return false;}
+    }
+
     static void showPopup(View view){
         heldView=new java.lang.ref.WeakReference<View>(view);
         Activity a=LauncherFeatures.activity.get();if(a!=null)call(get(a,"mPopupControllerForAppIcons"),"show",view);

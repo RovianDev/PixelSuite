@@ -773,7 +773,7 @@ Allow update notifications	允许更新通知
 Always show Clear all	始终显示“全部清除”
 Always-on display	息屏显示
 Always-on display while plugged in	充电时息屏显示
-App & folder lock	应用和文件夹锁
+Apps & folders lock	应用和文件夹锁
 App drawer	应用抽屉
 App drawer folders	应用抽屉文件夹
 App name	应用名称
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	Pixel
 Couldn't install: root access needed	无法安装：需要 root 权限
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	开启后 Pixel Suite 会为你安装。之后请重启一次手机，以便它可以录制通话。
 Pixel PDF is installed	Pixel PDF 已安装
+Hold menu	长按菜单
+Choose what you see when you hold an app, a folder or the home screen.	选择按住应用、文件夹或主屏幕时显示的内容。
+Hold an app and choose Force stop to close it completely.	按住应用并选择“强行停止”，即可完全关闭它。
+Rename folders	重命名文件夹
+Hold a folder on the home screen and choose Rename.	在主屏幕上按住文件夹，然后选择“重命名”。
+Sort folders	排序文件夹
+Hold a folder on the home screen and choose Sort.	在主屏幕上按住文件夹，然后选择“排序”。
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	打开你想在按住应用、文件夹或主屏幕时看到的选项。关闭的选项不会显示。
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	“清除标记”会清除可关闭的通知，圆点随之消失。
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 长按菜单\n• **系统框架** (system) — 强行停止
+Hold the home screen and choose Pixel Suite settings.	按住主屏幕，然后选择“Pixel Suite 设置”。
+One panel	单一面板
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	将长按菜单显示为一个面板，而不是 Pixel 启动器的独立卡片。
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	关闭“单一面板”时，未隐藏的应用快捷方式会显示在单独的卡片中。

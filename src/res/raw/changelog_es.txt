@@ -1,3 +1,35 @@
+## v3.2.2
+Elige lo que muestra tu menú al mantener pulsado, Un solo panel, accesos directos para Marcador Pixel y Pixel PDF, menús más fluidos en el cajón de apps y muchas correcciones.
+
+✨ Novedades
+• **Tu menú, a tu manera**: elige lo que aparece al mantener pulsada una app, una carpeta o la pantalla de inicio. Solo activa Borrar insignia, Forzar detención, Cambiar nombre de carpetas, Ordenar carpetas o Ajustes de Pixel Suite. (Lanzador Pixel › Menú al mantener pulsado)
+• **Un solo panel**: ¿prefieres el menú original del Lanzador Pixel? Solo desactiva Un solo panel: Información de la app, Pausar app y Burbuja vuelven como filas propias, y los accesos directos de una app tienen su propia tarjeta como en Google, todo con tu estilo. (Lanzador Pixel › Menú al mantener pulsado)
+• **Todo en un mismo lugar**: ocultar los accesos directos de las apps (en la pantalla de inicio o en el cajón de apps) y Ocultar Lista de apps pasan a la página Menú al mantener pulsado, junto a las opciones del menú y Un solo panel. (Lanzador Pixel › Menú al mantener pulsado)
+
+💎 Patreon
+• **Accesos directos de Marcador Pixel**: mantén pulsado el icono de Marcador Pixel para llamar al instante a un favorito, o abrir el teclado, Grabaciones, Llamadas o Contactos. Tus favoritos también aparecen en la búsqueda del lanzador.
+• **Accesos directos de Pixel PDF**: mantén pulsado el icono de Pixel PDF para ir directo a Escaneo inteligente, Imagen a PDF, Unir PDF o tus archivos.
+
+🪄 Pulido
+• **Menús más fluidos en el cajón de apps**: con Cristal esmerilado activado, mantener pulsada una app en el cajón de apps es mucho más fluido.
+• **Aviso de huella**: al bloquear o desbloquear una app o carpeta, el aviso sigue tu estilo: cristal esmerilado con bordes, negro en Modo Súper Oscuro. (Privacidad y seguridad › Bloqueo de apps y carpetas)
+• **Menú de carpetas**: cada icono combina con los colores del menú.
+
+🐞 Correcciones de Pixel Suite
+• **Pulsar dos veces bajar volumen (seguridad)**: con el teléfono bloqueado, siempre abre la cámara bloqueada, y Atrás vuelve a la pantalla de bloqueo. Antes, justo después de apagar la pantalla, podía abrir la cámara normal, y Atrás iba a la pantalla de inicio sin tu PIN. (Botones › Pulsar dos veces bajar volumen)
+• **Atrás cierra primero el menú**: con el menú de una app abierto en la pantalla de inicio, en una carpeta o en el cajón de apps, Atrás cierra solo el menú, y otro Atrás cierra la carpeta o el cajón.
+• **Los menús ya no tapan la app que mantienes pulsada**, ni siquiera en la segunda fila de una carpeta.
+• **Ocultar barra de búsqueda** solo oculta la barra de Google, y Búsqueda Pixel se queda, incluso después de reiniciar el lanzador. (Lanzador Pixel › Ocultar barra de búsqueda)
+• **Búsqueda Pixel** mantiene el tema que eliges: Oscuro sigue oscuro incluso con Modo Súper Oscuro. (Apps de Pixel Suite › Búsqueda Pixel)
+• **Pantalla de bloqueo**: tocar el reloj, la alarma, el tiempo o la fecha no hace nada con el teléfono bloqueado, y un doble toque apaga la pantalla. (Gestos › Tocar o doble toque para activar › Comportamiento de la pantalla de bloqueo › Pixel Suite)
+• **Doble toque para activar**: tocar el reloj, la alarma o el tiempo en la pantalla siempre activa ya no los abre, y tocar para activar funciona justo después de apagar la pantalla con un doble toque.
+• **Doble toque para apagar** ya no apaga la pantalla si tocas dos veces el icono de huella.
+• **Grabación de pantalla**: los botones X e Iniciar ya no saltan al abrirse el panel, y todo el texto está centrado.
+• **Bloquear app** y **Bloquear carpeta** solo aparecen en los menús con Bloqueo de apps y carpetas activado. (Privacidad y seguridad › Bloqueo de apps y carpetas)
+
+Instala sobre tu versión actual y reinicia.
+
+
 ## v3.2.1
 Compatibilidad total con la actualización de noviembre, Búsqueda Pixel, Marcador Pixel, Pixel PDF, un menú de carpetas en la pantalla de inicio, Forzar detención, Comprobación del teléfono y muchas correcciones.
 
@@ -137,23 +169,5 @@ Instala sobre tu versión actual y reinicia.
 • 📦 **Pixel Launcher de Android 16**: al mover varias apps decía "No hay espacio en esta página", y las carpetas del cajón de apps no funcionaban.
 • 🔢 **Confirmar automáticamente un PIN de 4 dígitos**: ahora funciona en la pantalla de bloqueo más reciente.
 • 🔍 **Ocultar barra de búsqueda**: funciona en más versiones de Pixel Launcher que decían que no era compatible.
-
-Instala sobre tu versión actual y reinicia.
-
-## v3.1.1
-Desactiva el bloqueo de anuncios en todo el sistema, Ocultar barra de búsqueda en más launchers, nombres más largos en la marcación rápida de Chrome y correcciones.
-
-💎 Patreon
-• 🛡️ **Bloquear anuncios en todas las apps**: desactívalo para bloquear anuncios solo en Chrome y Google News. El archivo hosts de tu teléfono vuelve a ser el original al instante, y quitar el módulo del bloqueador de anuncios en tu gestor de root ahora también lo desactiva. (Patreon › Apps de Google)
-• ⭐ **Marcación rápida**: los nombres de sitios web y carpetas ahora usan toda su columna, así que los nombres largos muestran mucho más antes del "…".
-
-🪄 Pulido
-• 🗂️ **Cajón de apps**: una carpeta o app que sueltas en su mismo sitio ahora se coloca con la misma pequeña sacudida que al moverla.
-
-🐞 Correcciones
-• 🔢 **Pantalla de bloqueo**: escribir tu PIN después de reiniciar podía apagar la pantalla. Ahora se queda encendida.
-• 🧹 **Ocultar barra de búsqueda**: las versiones antiguas de Pixel Launcher decían que no era compatible. Ahora funciona también ahí.
-• 🧭 **Botones de navegación**: un intento de corregir un segundo par de botones que aparecía en la parte superior de la pantalla en algunos teléfonos.
-• 📁 **Marcación rápida**: los nombres largos de carpeta perdían sus primeras letras. Ahora se ven desde el principio.
 
 Instala sobre tu versión actual y reinicia.

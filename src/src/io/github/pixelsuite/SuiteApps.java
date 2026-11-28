@@ -101,30 +101,55 @@ final class SuiteApps {
             android.content.SharedPreferences p = c.getSharedPreferences("suite_apps", 0);
             firstSeen(c, p);
             java.util.Set<String> off = new java.util.HashSet<String>(p.getStringSet("lapse_off", java.util.Collections.<String>emptySet()));
-            StringBuilder cmd = new StringBuilder();
+            java.util.Set<String> removed = new java.util.HashSet<String>(p.getStringSet("lapse_removed", java.util.Collections.<String>emptySet()));
+            boolean role = p.getBoolean("lapse_dialer_role", false);
             if (allowed) {
-                if (off.isEmpty()) return;
+                if (off.isEmpty() && removed.isEmpty()) return;
+                StringBuilder cmd = new StringBuilder();
                 for (String pkg : off) cmd.append("pm enable ").append(pkg).append(" >/dev/null 2>&1;");
-                if (off.contains(DIALER) && p.getBoolean("lapse_dialer_role", false))
-                    cmd.append("cmd role add-role-holder --user 0 android.app.role.DIALER ").append(DIALER).append(" >/dev/null 2>&1;");
-                if (Root.run(cmd.toString()) == null) return;
-                p.edit().remove("lapse_off").remove("lapse_dialer_role").apply();
+                for (String pkg : removed) cmd.append("pm install-existing --user 0 ").append(pkg).append(" >/dev/null 2>&1; pm enable ").append(pkg).append(" >/dev/null 2>&1;");
+                Root.run(cmd.toString() + " true");
+                for (String pkg : removed) if (installedVersion(c, pkg) < 0) install(c, pkg);
+                for (String pkg : removed) if (installedVersion(c, pkg) < 0) return;
+                if (role && (off.contains(DIALER) || removed.contains(DIALER)))
+                    Root.run("cmd role add-role-holder --user 0 android.app.role.DIALER " + DIALER + " >/dev/null 2>&1; true");
+                p.edit().remove("lapse_off").remove("lapse_removed").remove("lapse_dialer_role").apply();
                 return;
             }
-            boolean role = p.getBoolean("lapse_dialer_role", false);
+            StringBuilder cmd = new StringBuilder();
             for (String pkg : new String[]{DIALER, PdfHost.APP}) {
-                if (!enabled(c, pkg)) continue;
+                if (installedVersion(c, pkg) < 0) continue;
                 if (DIALER.equals(pkg)) {
                     if (inCall(c)) continue;
-                    role = role || DIALER.equals(defaultDialer(c));
+                    if (DIALER.equals(defaultDialer(c))) {
+                        role = true;
+                        String other = otherDialer(c);
+                        if (other != null) cmd.append("cmd role add-role-holder --user 0 android.app.role.DIALER ").append(other).append(" >/dev/null 2>&1;");
+                    }
                 }
-                off.add(pkg);
-                cmd.append("pm disable-user --user 0 ").append(pkg).append(" >/dev/null 2>&1;");
+                removed.add(pkg); off.remove(pkg);
+                cmd.append("am force-stop ").append(pkg).append(" >/dev/null 2>&1; pm uninstall -k --user 0 ").append(pkg).append(" >/dev/null 2>&1;");
             }
             if (cmd.length() == 0) return;
-            if (Root.run(cmd.toString()) == null) return;
-            p.edit().putStringSet("lapse_off", off).putBoolean("lapse_dialer_role", role).apply();
+            if (Root.run(cmd.toString() + " true") == null) return;
+            p.edit().putStringSet("lapse_removed", removed).putStringSet("lapse_off", off).putBoolean("lapse_dialer_role", role).apply();
         } catch (Throwable ignored) { }
+    }
+
+    private static String otherDialer(Context c) {
+        try {
+            PackageManager pm = c.getPackageManager();
+            java.util.List<android.content.pm.ResolveInfo> all = pm.queryIntentActivities(new Intent(Intent.ACTION_DIAL), 0);
+            String system = null, any = null;
+            for (android.content.pm.ResolveInfo r : all) {
+                String pkg = r.activityInfo == null ? null : r.activityInfo.packageName;
+                if (pkg == null || DIALER.equals(pkg)) continue;
+                if ("com.google.android.dialer".equals(pkg) || "com.android.dialer".equals(pkg)) return pkg;
+                boolean sys = (r.activityInfo.applicationInfo.flags & ApplicationInfo.FLAG_SYSTEM) != 0;
+                if (sys && system == null) system = pkg; else if (any == null) any = pkg;
+            }
+            return system != null ? system : any;
+        } catch (Throwable t) { return null; }
     }
 
     private static void firstSeen(Context c, android.content.SharedPreferences p) {
@@ -248,6 +273,7 @@ final class SuiteApps {
     private static String q(String s) { return "'" + s.replace("'", "'\\''") + "'"; }
 
     static boolean install(Context c, String pkg) {
+        if (!PatronAccess.unlocked()) return false;
         java.io.File dir = unpacked(c);
         if (dir == null) return false;
         java.io.File f = apk(dir, pkg);

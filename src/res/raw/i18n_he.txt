@@ -773,7 +773,7 @@ Allow update notifications	לאפשר התראות על עדכונים
 Always show Clear all	להציג תמיד את ״ניקוי הכול״
 Always-on display	תצוגה פעילה תמידית
 Always-on display while plugged in	תצוגה פעילה תמידית בזמן טעינה
-App & folder lock	נעילת אפליקציות ותיקיות
+Apps & folders lock	נעילת אפליקציות ותיקיות
 App drawer	מגירת האפליקציות
 App drawer folders	תיקיות במגירת האפליקציות
 App name	שם האפליקציה
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	חי�
 Couldn't install: root access needed	לא ניתן להתקין: נדרשת הרשאת root
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	מפעילים אותו ו-Pixel Suite מתקין אותו בשבילך. אחר כך יש להפעיל מחדש את הטלפון פעם אחת כדי שיוכל להקליט שיחות.
 Pixel PDF is installed	Pixel PDF הותקן
+Hold menu	תפריט לחיצה ארוכה
+Choose what you see when you hold an app, a folder or the home screen.	בוחרים מה מופיע בלחיצה ארוכה על אפליקציה, תיקייה או מסך הבית.
+Hold an app and choose Force stop to close it completely.	לוחצים לחיצה ארוכה על אפליקציה ובוחרים ״אילוץ עצירה״ כדי לסגור אותה לגמרי.
+Rename folders	שינוי שם של תיקיות
+Hold a folder on the home screen and choose Rename.	לוחצים לחיצה ארוכה על תיקייה במסך הבית ובוחרים ״שינוי שם״.
+Sort folders	מיון תיקיות
+Hold a folder on the home screen and choose Sort.	לוחצים לחיצה ארוכה על תיקייה במסך הבית ובוחרים ״מיון״.
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	מפעילים את מה שרוצים לראות בלחיצה ארוכה על אפליקציה, תיקייה או מסך הבית. מה שכבוי לא מופיע.
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	״ניקוי התג״ מנקה את ההתראות שאפשר לסגור, והנקודה נעלמת.
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — תפריט הלחיצה הארוכה\n• **מסגרת המערכת** (system) — אילוץ עצירה
+Hold the home screen and choose Pixel Suite settings.	לוחצים לחיצה ארוכה על מסך הבית ובוחרים ״ההגדרות של Pixel Suite״.
+One panel	לוח אחד
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	הצגת תפריטי הלחיצה הארוכה בלוח אחד במקום הכרטיסים הנפרדים של משגר Pixel.
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	כש״לוח אחד״ כבוי, קיצורי הדרך של אפליקציה מופיעים בכרטיס משלהם, אלא אם הם מוסתרים.

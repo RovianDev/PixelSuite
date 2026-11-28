@@ -773,7 +773,7 @@ Allow update notifications	السماح بإشعارات التحديث
 Always show Clear all	إظهار محو الكل دائمًا
 Always-on display	ميزة "الشاشة النشطة دائمًا"
 Always-on display while plugged in	ميزة "الشاشة النشطة دائمًا" أثناء الشحن
-App & folder lock	قفل التطبيقات والمجلدات
+Apps & folders lock	قفل التطبيقات والمجلدات
 App drawer	درج التطبيقات
 App drawer folders	مجلدات درج التطبيقات
 App name	اسم التطبيق
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	تم 
 Couldn't install: root access needed	تعذّر التثبيت: يلزم الوصول إلى الروت
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	شغّله وسيثبّته Pixel Suite لك. بعد ذلك أعد تشغيل هاتفك مرة واحدة ليتمكن من تسجيل المكالمات.
 Pixel PDF is installed	تم تثبيت Pixel PDF
+Hold menu	قائمة الضغط المطوّل
+Choose what you see when you hold an app, a folder or the home screen.	اختر ما يظهر عند الضغط مع الاستمرار على تطبيق أو مجلد أو الشاشة الرئيسية.
+Hold an app and choose Force stop to close it completely.	اضغط مع الاستمرار على تطبيق واختر فرض الإيقاف لإغلاقه تمامًا.
+Rename folders	إعادة تسمية المجلدات
+Hold a folder on the home screen and choose Rename.	اضغط مع الاستمرار على مجلد في الشاشة الرئيسية واختر إعادة التسمية.
+Sort folders	ترتيب المجلدات
+Hold a folder on the home screen and choose Sort.	اضغط مع الاستمرار على مجلد في الشاشة الرئيسية واختر ترتيب.
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	فعّل ما تريد رؤيته عند الضغط مع الاستمرار على تطبيق أو مجلد أو الشاشة الرئيسية. ما يكون متوقفًا لا يظهر.
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	محو الشارة يمحو الإشعارات التي يمكن تجاهلها، وتختفي النقطة.
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **مشغّل Pixel** (com.google.android.apps.nexuslauncher) — قائمة الضغط المطوّل\n• **إطار عمل النظام** (system) — فرض الإيقاف
+Hold the home screen and choose Pixel Suite settings.	اضغط مع الاستمرار على الشاشة الرئيسية واختر إعدادات Pixel Suite.
+One panel	لوحة واحدة
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	اعرض قوائم الضغط المطوّل في لوحة واحدة بدلاً من بطاقات مشغّل Pixel المنفصلة.
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	عند إيقاف «لوحة واحدة»، تظهر اختصارات التطبيق في بطاقة خاصة بها ما لم تكن مخفية.

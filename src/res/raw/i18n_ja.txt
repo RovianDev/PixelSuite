@@ -773,7 +773,7 @@ Allow update notifications	アップデート通知を許可
 Always show Clear all	「すべてクリア」を常に表示
 Always-on display	常に表示状態のディスプレイ
 Always-on display while plugged in	充電中は常に表示状態のディスプレイ
-App & folder lock	アプリとフォルダのロック
+Apps & folders lock	アプリとフォルダのロック
 App drawer	アプリドロワー
 App drawer folders	アプリドロワーのフォルダ
 App name	アプリ名
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	Pixel
 Couldn't install: root access needed	インストールできませんでした：root アクセスが必要です
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	オンにすると Pixel Suite がインストールします。その後、通話を録音できるようにスマートフォンを一度再起動してください。
 Pixel PDF is installed	Pixel PDF をインストールしました
+Hold menu	長押しメニュー
+Choose what you see when you hold an app, a folder or the home screen.	アプリ、フォルダ、ホーム画面を長押ししたときに表示する項目を選びます。
+Hold an app and choose Force stop to close it completely.	アプリを長押しして「強制停止」を選ぶと、完全に終了します。
+Rename folders	フォルダ名を変更
+Hold a folder on the home screen and choose Rename.	ホーム画面のフォルダを長押しして「名前を変更」を選びます。
+Sort folders	フォルダを並べ替え
+Hold a folder on the home screen and choose Sort.	ホーム画面のフォルダを長押しして「並べ替え」を選びます。
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	アプリ、フォルダ、ホーム画面を長押ししたときに表示したい項目をオンにします。オフの項目は表示されません。
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	「バッジを消去」は消去できる通知を消し、ドットも消えます。
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — 長押しメニュー\n• **システム フレームワーク** (system) — 強制停止
+Hold the home screen and choose Pixel Suite settings.	ホーム画面を長押しして「Pixel Suite の設定」を選びます。
+One panel	1 つのパネル
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	長押しメニューを Pixel ランチャーの別々のカードではなく、1 つのパネルで表示します。
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	「1 つのパネル」がオフのとき、アプリのショートカットは非表示でなければ専用のカードに表示されます。

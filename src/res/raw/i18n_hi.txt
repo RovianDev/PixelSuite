@@ -773,7 +773,7 @@ Allow update notifications	अपडेट की सूचनाओं की �
 Always show Clear all	सभी हटाएं हमेशा दिखाएं
 Always-on display	हमेशा चालू रहने वाला डिसप्ले
 Always-on display while plugged in	चार्ज होते समय हमेशा चालू रहने वाला डिसप्ले
-App & folder lock	ऐप्लिकेशन और फ़ोल्डर लॉक
+Apps & folders lock	ऐप्लिकेशन और फ़ोल्डर लॉक
 App drawer	ऐप्लिकेशन ड्रॉअर
 App drawer folders	ऐप्लिकेशन ड्रॉअर फ़ोल्डर
 App name	ऐप्लिकेशन का नाम
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	Pixel
 Couldn't install: root access needed	इंस्टॉल नहीं हो सका: रूट ऐक्सेस ज़रूरी है
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	इसे चालू करें और Pixel Suite इसे आपके लिए इंस्टॉल कर देगा। उसके बाद कॉल रिकॉर्ड करने के लिए फ़ोन एक बार रीस्टार्ट करें।
 Pixel PDF is installed	Pixel PDF इंस्टॉल हो गया
+Hold menu	दबाकर रखने वाला मेन्यू
+Choose what you see when you hold an app, a folder or the home screen.	चुनें कि किसी ऐप्लिकेशन, फ़ोल्डर या होम स्क्रीन को दबाकर रखने पर क्या दिखे।
+Hold an app and choose Force stop to close it completely.	किसी ऐप्लिकेशन को दबाकर रखें और उसे पूरी तरह बंद करने के लिए ज़बरदस्ती रोकें चुनें।
+Rename folders	फ़ोल्डर का नाम बदलें
+Hold a folder on the home screen and choose Rename.	होम स्क्रीन पर किसी फ़ोल्डर को दबाकर रखें और नाम बदलें चुनें।
+Sort folders	फ़ोल्डर क्रम से लगाएं
+Hold a folder on the home screen and choose Sort.	होम स्क्रीन पर किसी फ़ोल्डर को दबाकर रखें और क्रम से लगाएं चुनें।
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	किसी ऐप्लिकेशन, फ़ोल्डर या होम स्क्रीन को दबाकर रखने पर आप जो देखना चाहते हैं, उसे चालू करें। जो बंद है, वह नहीं दिखता।
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	बैज हटाएं हटाई जा सकने वाली सूचनाएं साफ़ करता है, और बिंदु हट जाता है।
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel लॉन्चर** (com.google.android.apps.nexuslauncher) — दबाकर रखने वाला मेन्यू\n• **सिस्टम फ़्रेमवर्क** (system) — ज़बरदस्ती रोकें
+Hold the home screen and choose Pixel Suite settings.	होम स्क्रीन को दबाकर रखें और Pixel Suite सेटिंग चुनें।
+One panel	एक पैनल
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	दबाकर रखने वाले मेन्यू Pixel लॉन्चर के अलग-अलग कार्ड के बजाय एक पैनल में दिखाएं।
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	एक पैनल बंद होने पर, ऐप के शॉर्टकट छिपे न हों तो वे अपने अलग कार्ड में दिखते हैं।

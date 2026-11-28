@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="io.github.roviandev.pixelsuite"
-    android:versionCode="800"
-    android:versionName="3.2.1">
+    android:versionCode="840"
+    android:versionName="3.2.2">
     <uses-permission android:name="android.permission.USE_BIOMETRIC" />
     <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
@@ -110,6 +110,9 @@
         </activity>
         <receiver android:name="io.github.pixelsuite.DoNotAnnoyReceiver" android:exported="true" android:permission="android.permission.MODIFY_PHONE_STATE">
             <intent-filter><action android:name="io.github.pixelsuite.action.DNA_DEFLECTED" /><action android:name="io.github.pixelsuite.action.DNA_STATE" /></intent-filter>
+        </receiver>
+        <receiver android:name="io.github.pixelsuite.HoldMenu$Updated" android:exported="false">
+            <intent-filter><action android:name="android.intent.action.MY_PACKAGE_REPLACED" /></intent-filter>
         </receiver>
         <receiver android:name="io.github.pixelsuite.DoNotAnnoyWaReceiver" android:exported="true">
             <intent-filter><action android:name="io.github.pixelsuite.action.DNA_WA" /></intent-filter>

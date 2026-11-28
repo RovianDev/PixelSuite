@@ -773,7 +773,7 @@ Allow update notifications	আপডেটের বিজ্ঞপ্তি দ
 Always show Clear all	সব মুছুন সবসময় দেখান
 Always-on display	সবসময় চালু থাকা ডিসপ্লে
 Always-on display while plugged in	চার্জে থাকলে সবসময় চালু থাকা ডিসপ্লে
-App & folder lock	অ্যাপ ও ফোল্ডার লক
+Apps & folders lock	অ্যাপ ও ফোল্ডার লক
 App drawer	অ্যাপ ড্রয়ার
 App drawer folders	অ্যাপ ড্রয়ারের ফোল্ডার
 App name	অ্যাপের নাম
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	Pixel
 Couldn't install: root access needed	ইনস্টল করা যায়নি: রুট অ্যাক্সেস দরকার
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	চালু করলে Pixel Suite নিজেই এটি ইনস্টল করে দেবে। তারপর কল রেকর্ড করার জন্য একবার ফোন রিস্টার্ট করুন।
 Pixel PDF is installed	Pixel PDF ইনস্টল হয়েছে
+Hold menu	ধরে রাখার মেনু
+Choose what you see when you hold an app, a folder or the home screen.	কোনো অ্যাপ, ফোল্ডার বা হোম স্ক্রিন ধরে রাখলে কী দেখাবে তা বেছে নিন।
+Hold an app and choose Force stop to close it completely.	একটি অ্যাপ ধরে রেখে জোর করে থামান বেছে নিন, এটি পুরোপুরি বন্ধ হবে।
+Rename folders	ফোল্ডারের নাম বদলান
+Hold a folder on the home screen and choose Rename.	হোম স্ক্রিনে একটি ফোল্ডার ধরে রেখে নাম বদলান বেছে নিন।
+Sort folders	ফোল্ডার সাজান
+Hold a folder on the home screen and choose Sort.	হোম স্ক্রিনে একটি ফোল্ডার ধরে রেখে সাজান বেছে নিন।
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	অ্যাপ, ফোল্ডার বা হোম স্ক্রিন ধরে রাখলে যা দেখতে চান তা চালু করুন। যা বন্ধ, তা দেখাবে না।
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	ব্যাজ মুছুন সরানো যায় এমন বিজ্ঞপ্তি মুছে দেয়, আর বিন্দুটি চলে যায়।
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — ধরে রাখার মেনু\n• **সিস্টেম ফ্রেমওয়ার্ক** (system) — জোর করে থামান
+Hold the home screen and choose Pixel Suite settings.	হোম স্ক্রিন ধরে রেখে Pixel Suite সেটিংস বেছে নিন।
+One panel	একটি প্যানেল
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	ধরে রাখার মেনুগুলো Pixel লঞ্চারের আলাদা কার্ডের বদলে একটি প্যানেলে দেখান।
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	একটি প্যানেল বন্ধ থাকলে, অ্যাপের শর্টকাটগুলো লুকানো না থাকলে নিজস্ব কার্ডে দেখা যায়।

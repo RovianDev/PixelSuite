@@ -132,7 +132,7 @@ public class PdfApp extends Activity {
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
         if (!PdfHost.ok(this)) { PdfHost.locked(this); finish(); return; }
-        scanShortcut();
+        final Context app = getApplicationContext(); new Thread(() -> PdfShortcuts.update(app), "shortcuts").start();
         d = getResources().getDisplayMetrics().density;
         palette();
         worker = new HandlerThread("pdf"); worker.start(); bg = new Handler(worker.getLooper());
@@ -164,6 +164,7 @@ public class PdfApp extends Activity {
     @Override protected void onNewIntent(Intent i) { super.onNewIntent(i); setIntent(i); handle(i); }
 
     private void handle(Intent i) {
+        if (i != null && i.getIntExtra(PdfShortcuts.TAB, 0) == 1) { i.removeExtra(PdfShortcuts.TAB); main.post(() -> { if (tab != 1) show(1); }); return; }
         String t = i == null ? null : i.getStringExtra(TOOL);
         if (t == null) return;
         i.removeExtra(TOOL);
@@ -206,22 +207,6 @@ public class PdfApp extends Activity {
         v.setText(I18n.cs(s)); v.setTextSize(TypedValue.COMPLEX_UNIT_SP, size); v.setTextColor(color);
         if (bold) v.setTypeface(Typeface.create("sans-serif-medium", Typeface.NORMAL));
         return v;
-    }
-
-    private void scanShortcut() {
-        if (!PdfHost.APP.equals(getPackageName())) return;
-        try {
-            Object sm = getSystemService(Class.forName("android.content.pm.ShortcutManager"));
-            if (sm == null) return;
-            int icon = getResources().getIdentifier("ic_pdf_scan", "drawable", getPackageName());
-            Intent go = new Intent(Intent.ACTION_VIEW).setClassName(getPackageName(), "io.github.pixelsuite.SearchScan").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
-            Class<?> kind = Class.forName("android.content.pm.ShortcutInfo$Builder");
-            Object b = kind.getConstructor(Context.class, String.class).newInstance(this, "scan");
-            kind.getMethod("setShortLabel", CharSequence.class).invoke(b, I18n.cs("Smart Scan"));
-            kind.getMethod("setIntent", Intent.class).invoke(b, go);
-            if (icon != 0) kind.getMethod("setIcon", android.graphics.drawable.Icon.class).invoke(b, android.graphics.drawable.Icon.createWithResource(this, icon));
-            sm.getClass().getMethod("setDynamicShortcuts", java.util.List.class).invoke(sm, java.util.Collections.singletonList(kind.getMethod("build").invoke(b)));
-        } catch (Throwable ignored) { }
     }
 
     void toast(String s) { PdfHost.toast(this, I18n.cs(s)); }

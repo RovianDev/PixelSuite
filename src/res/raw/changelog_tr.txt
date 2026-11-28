@@ -1,3 +1,35 @@
+## v3.2.2
+Basılı tutma menüsünde ne görüneceğini seçin, Tek panel, Pixel çevirici ve Pixel PDF için kısayollar, uygulama çekmecesinde daha akıcı menüler ve birçok düzeltme.
+
+✨ Yeni
+• **Basılı tutma menüsü istediğiniz gibi**: bir uygulamayı, klasörü veya ana ekranı basılı tuttuğunuzda ne görüneceğini seçin. Rozeti temizle, Durmaya zorla, Klasörleri yeniden adlandır, Klasörleri sırala veya Pixel Suite ayarları'nı açmanız yeterli. (Pixel Başlatıcı › Basılı tutma menüsü)
+• **Tek panel**: Pixel Başlatıcı'nın orijinal menüsünü mü tercih edersiniz? Tek panel'i kapatmanız yeterli: Uygulama bilgileri, Uygulamayı duraklat ve Baloncuk yeniden ayrı satırlar olur, bir uygulamanın kısayolları da Google'daki gibi kendi kartını alır, hepsi sizin görünümünüzde. (Pixel Başlatıcı › Basılı tutma menüsü)
+• **Hepsi tek yerde**: uygulama kısayollarını gizleme (ana ekranda veya uygulama çekmecesinde) ve Uygulama listesini gizle artık Basılı tutma menüsü sayfasında, menünün seçenekleri ve Tek panel'in yanında. (Pixel Başlatıcı › Basılı tutma menüsü)
+
+💎 Patreon
+• **Pixel çevirici kısayolları**: Pixel çevirici simgesini basılı tutarak bir favoriyi hemen arayın ya da tuş takımını, Kayıtlar'ı, Aramalar'ı veya Kişiler'i açın. Favorileriniz başlatıcının aramasında da görünür.
+• **Pixel PDF kısayolları**: Pixel PDF simgesini basılı tutarak doğrudan Akıllı Tarama, Görüntüden PDF'ye, PDF birleştir veya dosyalarınıza gidin.
+
+🪄 İnce ayarlar
+• **Uygulama çekmecesinde daha akıcı menüler**: Buzlu Cam açıkken uygulama çekmecesinde bir uygulamayı basılı tutmak çok daha akıcı.
+• **Parmak izi istemi**: bir uygulamayı veya klasörü kilitlediğinizde ya da kilidini açtığınızda istem görünümünüze uyar: çerçeveli buzlu cam, Süper Karanlık Mod'da siyah. (Gizlilik ve Güvenlik › Uygulama ve klasör kilidi)
+• **Klasör menüsü**: her simge menünün renklerine uyuyor.
+
+🐞 Pixel Suite düzeltmeleri
+• **Ses kısma düğmesine iki kez basma (güvenlik)**: telefon kilitliyken her zaman kilitli kamerayı açar ve Geri kilit ekranına döner. Önceden ekranı kapattıktan hemen sonra normal kamera açılabiliyor, Geri de PIN'iniz olmadan ana ekrana gidiyordu. (Düğmeler › Ses kısma düğmesine iki kez basma)
+• **Geri önce menüyü kapatır**: ana ekranda, bir klasörde veya uygulama çekmecesinde bir uygulamanın menüsü açıkken Geri yalnızca menüyü kapatır, bir Geri daha klasörü veya çekmeceyi kapatır.
+• **Menüler artık basılı tuttuğunuz uygulamayı örtmüyor**, bir klasörün ikinci satırında bile.
+• **Arama çubuğunu gizle** yalnızca Google'ın arama çubuğunu gizler ve Pixel Arama, başlatıcı yeniden başladıktan sonra bile kalır. (Pixel Başlatıcı › Arama çubuğunu gizle)
+• **Pixel Arama** seçtiğiniz temayı korur: Karanlık, Süper Karanlık Mod açıkken bile karanlık kalır. (Pixel Suite uygulamaları › Pixel Arama)
+• **Kilit ekranı**: telefon kilitliyken saate, alarma, hava durumuna veya tarihe dokunmak hiçbir şey yapmaz, çift dokunma ekranı kapatır. (Hareketler › Uyandırmak için dokunun veya çift dokunun › Kilit ekranı davranışı › Pixel Suite)
+• **Uyandırmak için çift dokunma**: her zaman açık ekranda saate, alarma veya hava durumuna dokunmak artık onları açmıyor ve ekranı çift dokunarak kapattıktan hemen sonra dokunarak uyandırma çalışıyor.
+• **Uyutmak için çift dokunma**, parmak izi simgesine iki kez dokunduğunuzda artık ekranı kapatmıyor.
+• **Ekran kaydı**: panel açılırken X ve Başlat düğmeleri artık zıplamıyor ve tüm metinler ortalanmış.
+• **Uygulamayı kilitle** ve **Klasörü kilitle**, menülerde yalnızca Uygulama ve klasör kilidi açıkken görünür. (Gizlilik ve Güvenlik › Uygulama ve klasör kilidi)
+
+Mevcut sürümün üzerine kurun ve yeniden başlatın.
+
+
 ## v3.2.1
 Kasım güncellemesine tam destek, Pixel Arama, Pixel çevirici, Pixel PDF, ana ekranda klasör menüsü, Durmaya zorla, Telefon kontrolü ve birçok düzeltme.
 
@@ -137,23 +169,5 @@ Pixel Arcade'e iki yeni oyun geldi! Ayrıca yenilenen Pixel Stack, Bir Bakışta
 • 📦 **Android 16'nın Pixel Launcher'ı**: birkaç uygulamayı taşırken "Bu sayfada yer yok" diyordu ve uygulama çekmecesi klasörleri çalışmıyordu.
 • 🔢 **4 haneli PIN'i otomatik onayla**: artık yeni kilit ekranında da çalışıyor.
 • 🔍 **Arama çubuğunu gizle**: desteklenmediğini söyleyen daha fazla Pixel Launcher sürümünde çalışıyor.
-
-Mevcut sürümün üzerine kurun ve yeniden başlatın.
-
-## v3.1.1
-Sistem genelinde reklam engellemeyi kapatma, daha fazla başlatıcıda arama çubuğunu gizleme, Chrome'un hızlı aramasında daha uzun adlar ve düzeltmeler.
-
-💎 Patreon
-• 🛡️ **Tüm uygulamalarda reklamları engelle**: reklamları yalnızca Chrome ve Google News'te engellemek için kapatın. Telefonunuzun hosts dosyası hemen orijinal haline döner ve root yöneticinizde reklam engelleyici modülünü kaldırmak da artık bunu kapatır. (Patreon › Google uygulamaları)
-• ⭐ **Hızlı arama**: site ve klasör adları artık sütunlarının tamamını kullanıyor, böylece uzun adlar "…" işaretinden önce çok daha fazla görünüyor.
-
-🪄 İnce ayarlar
-• 🗂️ **Uygulama çekmecesi**: kendi yerine geri bıraktığınız bir klasör ya da uygulama artık taşırken olduğu gibi aynı küçük sarsıntıyla yerine oturuyor.
-
-🐞 Hata düzeltmeleri
-• 🔢 **Kilit ekranı**: yeniden başlattıktan sonra PIN'inizi yazmak ekranı kapatabiliyordu. Artık açık kalıyor.
-• 🧹 **Arama çubuğunu gizle**: Pixel Launcher'ın eski sürümleri bunun desteklenmediğini söylüyordu. Artık orada da çalışıyor.
-• 🧭 **Gezinme düğmeleri**: bazı telefonlarda ekranın üstünde ikinci bir düğme çiftinin görünmesini düzeltme denemesi.
-• 📁 **Hızlı arama**: uzun klasör adlarının ilk harfleri kayboluyordu. Artık baştan görünüyorlar.
 
 Mevcut sürümün üzerine kurun ve yeniden başlatın.

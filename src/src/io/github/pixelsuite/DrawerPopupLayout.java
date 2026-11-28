@@ -182,6 +182,7 @@ final class DrawerPopupLayout {
     private static void placeNow(ViewGroup popup){
         if(!eligible(popup)||!(popup.getParent() instanceof ViewGroup))return;
         ViewGroup layer=(ViewGroup)popup.getParent();Rect insets=(Rect)LauncherFeatures.call(layer,"getInsets");
+        if(!LauncherFeatures.panelMenu(popup)){placeStock(popup,layer,insets);return;}
         float y;
         int[] slot=slot(popup,layer,popup.getMeasuredHeight());
         if(slot!=null)y=slot[0];
@@ -193,5 +194,33 @@ final class DrawerPopupLayout {
             popup.setY(y);
             View arrow=(View)LauncherFeatures.get(popup,"mArrow");if(arrow!=null)arrow.setVisibility(View.INVISIBLE);
         }
+    }
+
+    private static void placeStock(ViewGroup popup,ViewGroup layer,Rect insets){
+        Float had=(Float)Xp.getAdditionalInstanceField(popup,"pixelsuite_drawer_shift");
+        float shift=had==null?0f:had,natural=popup.getY()-shift;
+        int h=popup.getMeasuredHeight();
+        int lowest=layer.getHeight()-insets.bottom-FrostedSurface.dp(popup.getContext(),12);
+        View arrow=(View)LauncherFeatures.get(popup,"mArrow");
+        if(natural>=floor(layer)&&natural+h<=lowest){
+            if(had!=null){popup.setY(natural);Xp.setAdditionalInstanceField(popup,"pixelsuite_drawer_shift",null);}
+            if(arrow!=null&&Boolean.TRUE.equals(Xp.getAdditionalInstanceField(popup,"pixelsuite_arrow_hidden"))){
+                arrow.setVisibility(View.VISIBLE);Xp.setAdditionalInstanceField(popup,"pixelsuite_arrow_hidden",null);
+
+            }
+            return;
+        }
+        float y;
+        int[] slot=slot(popup,layer,h);
+        if(slot!=null)y=slot[0];
+        else{
+            int minimum=floor(layer)+(int)Math.ceil(h*.03f);
+            y=Math.max(minimum,Math.min(natural,lowest-h));
+        }
+        if(Math.abs(y-popup.getY())>.5f)popup.setY(y);
+        float moved=y-natural;
+        Xp.setAdditionalInstanceField(popup,"pixelsuite_drawer_shift",Math.abs(moved)>.5f?Float.valueOf(moved):null);
+        if(arrow!=null&&Math.abs(moved)>.5f&&arrow.getVisibility()==View.VISIBLE){arrow.setVisibility(View.INVISIBLE);Xp.setAdditionalInstanceField(popup,"pixelsuite_arrow_hidden",Boolean.TRUE);}
+
     }
 }

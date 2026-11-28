@@ -28,8 +28,13 @@ final class Backup {
 
     private static final Set<String> PATREON = new HashSet<String>(Arrays.asList(AdBlock.KEY, GoogleFeedAds.KEY, CallRecording.KEY));
 
+    private static final String[] PATREON_PREFIXES = {"pixelsuite_adblock", "pixelsuite_chrome_", "pixelsuite_dark_pages", "pixelsuite_gboard_",
+            "pixelsuite_search_", "pixelsuite_call_recording", "pixelsuite_scan_", "pixelsuite_vpn", "pixelsuite_google_feed", "pixelsuite_suite_"};
+
     static boolean patreon(String key) {
-        return PatronAccess.protectedKey(key) || key.startsWith(WidgetPanel.KEY) || key.startsWith(WidgetPanel.LOCK_KEY);
+        if (PatronAccess.protectedKey(key) || key.startsWith(WidgetPanel.KEY) || key.startsWith(WidgetPanel.LOCK_KEY)) return true;
+        for (String p : PATREON_PREFIXES) if (key.startsWith(p)) return true;
+        return false;
     }
 
     static boolean wanted(String key) {

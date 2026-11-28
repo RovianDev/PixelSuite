@@ -1,3 +1,35 @@
+## v3.2.2
+Choisissez ce que montre votre menu d'appui prolongé, Un seul panneau, des raccourcis pour Téléphone Pixel et Pixel PDF, des menus plus fluides dans le tiroir d'applis, et de nombreuses corrections.
+
+✨ Nouveautés
+• **Votre menu, à votre façon** : choisissez ce qui s'affiche quand vous maintenez une appli, un dossier ou l'écran d'accueil. Activez simplement Effacer le badge, Forcer l'arrêt, Renommer les dossiers, Trier les dossiers ou Paramètres Pixel Suite. (Lanceur Pixel › Menu d'appui prolongé)
+• **Un seul panneau** : vous préférez le menu d'origine du Lanceur Pixel ? Désactivez simplement Un seul panneau : Infos sur l'appli, Suspendre l'appli et Bulle redeviennent des lignes à part, et les raccourcis d'une appli ont leur propre carte comme chez Google, le tout dans votre style. (Lanceur Pixel › Menu d'appui prolongé)
+• **Tout au même endroit** : masquer les raccourcis d'applis (sur l'écran d'accueil ou dans le tiroir d'applis) et Masquer Liste des applis sont maintenant sur la page Menu d'appui prolongé, à côté des options du menu et d'Un seul panneau. (Lanceur Pixel › Menu d'appui prolongé)
+
+💎 Patreon
+• **Raccourcis de Téléphone Pixel** : maintenez l'icône de Téléphone Pixel pour appeler un favori tout de suite, ou ouvrir le clavier, les Enregistrements, les Appels ou les Contacts. Vos favoris apparaissent aussi dans la recherche du lanceur.
+• **Raccourcis de Pixel PDF** : maintenez l'icône de Pixel PDF pour aller directement à Scan intelligent, Image vers PDF, Fusionner des PDF ou vos fichiers.
+
+🪄 Finitions
+• **Menus plus fluides dans le tiroir d'applis** : avec Verre dépoli activé, maintenir une appli dans le tiroir d'applis est bien plus fluide.
+• **Demande d'empreinte** : quand vous verrouillez ou déverrouillez une appli ou un dossier, la demande suit votre style : verre dépoli avec bordures, noir en Mode Super Sombre. (Confidentialité et sécurité › Verrouillage des applis et dossiers)
+• **Menu des dossiers** : chaque icône suit les couleurs du menu.
+
+🐞 Corrections de Pixel Suite
+• **Appuyer deux fois sur Volume - (sécurité)** : téléphone verrouillé, il ouvre toujours l'appareil photo verrouillé, et Retour revient à l'écran de verrouillage. Avant, juste après avoir éteint l'écran, il pouvait ouvrir l'appareil photo normal, et Retour menait à l'écran d'accueil sans votre code. (Boutons › Appuyer deux fois sur Volume -)
+• **Retour ferme d'abord le menu** : avec le menu d'une appli ouvert sur l'écran d'accueil, dans un dossier ou dans le tiroir d'applis, Retour ferme seulement le menu, et un second Retour ferme le dossier ou le tiroir.
+• **Les menus ne cachent plus l'appli que vous maintenez**, même dans la deuxième ligne d'un dossier.
+• **Masquer la barre de recherche** ne masque que la barre de Google, et Recherche Pixel reste, même après un redémarrage du lanceur. (Lanceur Pixel › Masquer la barre de recherche)
+• **Recherche Pixel** garde le thème que vous choisissez : Sombre reste sombre même avec le Mode Super Sombre. (Applis Pixel Suite › Recherche Pixel)
+• **Écran de verrouillage** : appuyer sur l'horloge, l'alarme, la météo ou la date ne fait rien quand le téléphone est verrouillé, et un double appui éteint l'écran. (Gestes › Appuyer une ou deux fois pour activer l'écran › Comportement de l'écran de verrouillage › Pixel Suite)
+• **Double appui pour activer** : appuyer sur l'horloge, l'alarme ou la météo sur l'écran toujours activé ne les ouvre plus, et l'appui pour activer marche juste après avoir éteint l'écran d'un double appui.
+• **Double appui pour éteindre** n'éteint plus l'écran quand vous appuyez deux fois sur l'icône d'empreinte.
+• **Enregistrement d'écran** : les boutons X et Démarrer ne sautent plus à l'ouverture du panneau, et tout le texte est maintenant centré.
+• **Verrouiller l'appli** et **Verrouiller le dossier** n'apparaissent dans les menus que si le Verrouillage des applis et dossiers est activé. (Confidentialité et sécurité › Verrouillage des applis et dossiers)
+
+Installez par-dessus votre version actuelle et redémarrez.
+
+
 ## v3.2.1
 Prise en charge complète de la mise à jour de novembre, Recherche Pixel, Téléphone Pixel, Pixel PDF, un menu de dossiers sur l'écran d'accueil, Forcer l'arrêt, Vérification du téléphone et beaucoup de corrections.
 
@@ -137,23 +169,5 @@ Deux nouveaux jeux débarquent dans Pixel Arcade ! Avec un Pixel Stack retravail
 • 📦 **Pixel Launcher d'Android 16** : déplacer plusieurs applis affichait « Pas de place sur cette page », et les dossiers du panneau des applis ne fonctionnaient pas.
 • 🔢 **Confirmer automatiquement un code à 4 chiffres** : fonctionne désormais sur le nouvel écran de verrouillage.
 • 🔍 **Masquer la barre de recherche** : fonctionne sur davantage de versions de Pixel Launcher qui l'annonçaient comme non pris en charge.
-
-Installez par-dessus votre version actuelle et redémarrez.
-
-## v3.1.1
-Le blocage des pubs dans tout le système peut s'éteindre, Masquer la barre de recherche sur plus de lanceurs, des noms plus longs dans l'accès rapide de Chrome, et des corrections.
-
-💎 Patreon
-• 🛡️ **Bloquer les pubs dans toutes les applis** : désactivez-le pour bloquer les pubs seulement dans Chrome et Google News. Le fichier hosts de votre téléphone redevient celui d'origine aussitôt, et supprimer le module du bloqueur de pubs dans votre gestionnaire root le désactive désormais aussi. (Patreon › Applis Google)
-• ⭐ **Accès rapide** : les noms des sites et des dossiers utilisent maintenant toute leur colonne, donc les noms longs en montrent bien plus avant le « … ».
-
-🪄 Finitions
-• 🗂️ **Panneau des applis** : un dossier ou une appli que vous reposez à sa propre place se pose maintenant avec le même petit tremblement qu'un déplacement.
-
-🐞 Corrections
-• 🔢 **Écran de verrouillage** : saisir votre code après un redémarrage pouvait éteindre l'écran. Il reste allumé maintenant.
-• 🧹 **Masquer la barre de recherche** : les anciennes versions de Pixel Launcher disaient que ce n'était pas pris en charge. Ça marche aussi maintenant.
-• 🧭 **Boutons de navigation** : une tentative de correction d'une deuxième paire de boutons affichée en haut de l'écran sur certains téléphones.
-• 📁 **Accès rapide** : les noms de dossier longs perdaient leurs premières lettres. Ils s'affichent depuis le début maintenant.
 
 Installez par-dessus votre version actuelle et redémarrez.

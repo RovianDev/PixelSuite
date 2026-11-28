@@ -144,6 +144,13 @@ final class FrostedSurface {
         panel.setClipToOutline(true);
         frost(panel,24,"Dialog");
     }
+    static BackdropSurface split(ViewGroup popup){
+        Drawable now=popup.getBackground();
+        if(now instanceof BackdropSurface&&((BackdropSurface)now).host.get()==popup)return (BackdropSurface)now;
+        BackdropSurface background=new BackdropSurface(popup.getContext(),24);background.bind(popup);background.cards(java.util.Collections.<android.graphics.RectF>emptyList(),dp(popup.getContext(),24));popup.setBackground(background);
+        try{View arrow=(View)LauncherFeatures.get(popup,"mArrow");if(arrow.getBackground()!=null)arrow.getBackground().setColorFilter(colors(popup.getContext())[0],PorterDuff.Mode.SRC_IN);}catch(Throwable ignored){}
+        return background;
+    }
     static void popup(ViewGroup popup){
         if(!blurEnabled(popup.getContext()))popup.setBackground(GlassRim.over(popup.getContext(),solidMenu(popup.getContext(),24),dp(popup.getContext(),24)));
         else{BackdropSurface background=new BackdropSurface(popup.getContext(),24);background.bind(popup);popup.setBackground(background);}

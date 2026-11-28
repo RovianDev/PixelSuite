@@ -189,7 +189,7 @@ final class SearchHearts {
         strip.setOverScrollMode(View.OVER_SCROLL_NEVER);
         strip.setClickable(true);
         final FrameLayout panel = new FrameLayout(c);
-        final boolean black = SuperDark.inEffect(c);
+        final boolean black = look.rimmed;
         if (black || !look.glass) {
             GradientDrawable bg = new GradientDrawable(); bg.setColor(black ? FrostedSurface.SUPER_DARK_PANEL : look.card); bg.setCornerRadius(30 * d);
             panel.setBackground(bg);

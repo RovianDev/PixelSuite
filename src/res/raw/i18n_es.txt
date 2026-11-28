@@ -773,7 +773,7 @@ Allow update notifications	Permitir notificaciones de actualización
 Always show Clear all	Mostrar siempre Borrar todo
 Always-on display	Pantalla siempre activa
 Always-on display while plugged in	Pantalla siempre activa mientras se carga
-App & folder lock	Bloqueo de apps y carpetas
+Apps & folders lock	Bloqueo de apps y carpetas
 App drawer	Cajón de apps
 App drawer folders	Carpetas del cajón de apps
 App name	Nombre de la app
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	Marca
 Couldn't install: root access needed	No se pudo instalar: se necesita acceso root
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	Actívalo y Pixel Suite lo instala por ti. Después, reinicia el teléfono una vez para que pueda grabar llamadas.
 Pixel PDF is installed	Pixel PDF está instalado
+Hold menu	Menú al mantener pulsado
+Choose what you see when you hold an app, a folder or the home screen.	Elige qué ves al mantener pulsada una app, una carpeta o la pantalla de inicio.
+Hold an app and choose Force stop to close it completely.	Mantén pulsada una app y elige Forzar detención para cerrarla por completo.
+Rename folders	Cambiar nombre de carpetas
+Hold a folder on the home screen and choose Rename.	Mantén pulsada una carpeta en la pantalla de inicio y elige Cambiar nombre.
+Sort folders	Ordenar carpetas
+Hold a folder on the home screen and choose Sort.	Mantén pulsada una carpeta en la pantalla de inicio y elige Ordenar.
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	Activa lo que quieras ver al mantener pulsada una app, una carpeta o la pantalla de inicio. Lo desactivado no aparece.
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	Borrar insignia borra las notificaciones que se pueden descartar y el punto desaparece.
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Lanzador Pixel** (com.google.android.apps.nexuslauncher) — el menú al mantener pulsado\n• **Framework del sistema** (system) — Forzar detención
+Hold the home screen and choose Pixel Suite settings.	Mantén pulsada la pantalla de inicio y elige Ajustes de Pixel Suite.
+One panel	Un solo panel
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	Muestra los menús al mantener pulsado en un solo panel en lugar de las tarjetas separadas del Lanzador Pixel.
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	Con Un solo panel desactivado, los atajos de una app tienen su propia tarjeta si no están ocultos.

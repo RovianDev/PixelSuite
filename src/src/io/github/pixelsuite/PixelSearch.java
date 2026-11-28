@@ -342,7 +342,7 @@ final class PixelSearch {
             boolean systemDark = FrostedSurface.dark(c);
             boolean superDark = SuperDark.inEffect(c);
             String night = darkChoice(c);
-            black = "black".equals(theme) || (superDark && !"light".equals(theme)) || ("auto".equals(theme) && "black".equals(night) && systemDark);
+            black = "black".equals(theme) || ("auto".equals(theme) && systemDark && ("black".equals(night) || (superDark && !"dark".equals(night))));
             dark = black || "dark".equals(theme) || ("auto".equals(theme) && systemDark);
             glass = number(c, GLASS_KEY, 0) == 1;
             colorful = number(c, COLORFUL_KEY, 0) == 1;
@@ -360,7 +360,8 @@ final class PixelSearch {
                 accent = ink;
             } else if (dark) {
                 pill = LauncherFeatures.surface(c, "system_accent2_900", 0xff0f2b33);
-                shell = mix(LauncherFeatures.surface(c, "system_accent2_800", 0xff23393f), pill, 0.35f);
+                int tone20 = superDark ? mix(LauncherFeatures.surface(c, "system_accent2_700", 0xff3a4f56), pill, 0.5f) : LauncherFeatures.surface(c, "system_accent2_800", 0xff23393f);
+                shell = mix(tone20, pill, 0.35f);
                 ink = LauncherFeatures.surface(c, "system_accent1_100", 0xffd6e3ff);
                 accent = a1;
             } else {
@@ -371,6 +372,13 @@ final class PixelSearch {
             }
             muted = mix(ink, pill, 0.35f);
             if (black) { surface = Color.BLACK; card = 0xff161616; text = 0xffededed; subText = 0xffa0a0a0; chip = 0xff1c1c1c; chipOn = 0xffe6e6e6; onChip = Color.BLACK; line = 0xff222222; }
+            else if (dark && superDark) {
+                surface = 0xff1d2024; card = 0xff272a2f;
+                text = LauncherFeatures.surface(c, "system_on_surface_dark", 0xffe2e2e9);
+                subText = LauncherFeatures.surface(c, "system_on_surface_variant_dark", 0xffc4c6d0);
+                chip = 0xff32353a;
+                chipOn = a1; onChip = LauncherFeatures.surface(c, "system_accent1_800", 0xff0a305f); line = 0x1fffffff;
+            }
             else if (dark) {
                 surface = LauncherFeatures.surface(c, "system_surface_container_dark", 0xff1d2024);
                 card = LauncherFeatures.surface(c, "system_surface_container_high_dark", 0xff272a2f);

@@ -299,6 +299,7 @@ final class ScreenRecordTidy {
                     boolean on = enabled();
                     armed.set(on ? Boolean.TRUE : null);
                     if (!on) return;
+                    opened();
                     for (Object arg : p.args) if (arg instanceof android.graphics.Region) { noteRegion((android.graphics.Region) arg); break; }
                 } catch (Throwable ignored) { }
             }
@@ -309,7 +310,7 @@ final class ScreenRecordTidy {
                 try {
                     boolean on = enabled();
                     armed.set(on ? Boolean.TRUE : null);
-                    if (on) noteToolbar(p.thisObject);
+                    if (on) { opened(); noteToolbar(p.thisObject); }
                 } catch (Throwable ignored) { }
             }
             protected void afterHookedMethod(Xp.Param p) { armed.set(null); }
@@ -342,10 +343,15 @@ final class ScreenRecordTidy {
             }
         } catch (Throwable error) { }
         final java.lang.reflect.Method spaced = gapOf; final Object spacing = arrangements;
+        toolbarLambda = content == null ? null : content.getName();
         Xp.hookAllMethods(columnKt, "columnMeasurePolicy", new Xp.Callback() {
             protected void beforeHookedMethod(Xp.Param p) {
                 try {
-                    if (spaced == null || armed.get() == null || p.args.length < 1) return;
+                    if (armed.get() == null) return;
+                    boolean mine = toolbarColumn();
+                    toolbarCall.set(mine ? Boolean.TRUE : Boolean.FALSE);
+                    if (!mine) return;
+                    if (spaced == null || p.args.length < 1) return;
                     Class<?>[] t = ((java.lang.reflect.Method) p.method).getParameterTypes();
                     if (!t[0].getName().endsWith("Arrangement$Vertical")) return;
                     Object gap = spaced.invoke(spacing, 5f);
@@ -355,6 +361,8 @@ final class ScreenRecordTidy {
             protected void afterHookedMethod(Xp.Param p) {
                 try {
                     if (armed.get() == null) return;
+                    Boolean mine = toolbarCall.get(); toolbarCall.set(null);
+                    if (Boolean.FALSE.equals(mine)) return;
                     armed.set(null);
                     final Object original = p.getResult();
                     if (original == null) return;
@@ -389,6 +397,9 @@ final class ScreenRecordTidy {
             }
             final java.lang.reflect.Method height = tall;
             final java.lang.reflect.Method alpha = Xp.findClass("androidx.compose.ui.draw.AlphaKt", cl).getMethod("alpha", modifier, float.class);
+            Object empty = null;
+            try { for (java.lang.reflect.Field f : modifier.getFields()) if (java.lang.reflect.Modifier.isStatic(f.getModifiers()) && modifier.isAssignableFrom(f.getType())) { empty = f.get(null); break; } } catch (Throwable ignored) { }
+            final Object bare = empty;
             final java.util.Map<Object, Object> gone = new java.util.WeakHashMap<Object, Object>();
             Xp.hookAllMethods(Xp.findClass(COMPOSE + "CaptureTargetSelectorKt", cl), "CaptureTargetSelector", new Xp.Callback() {
                 protected void beforeHookedMethod(Xp.Param p) {
@@ -400,7 +411,8 @@ final class ScreenRecordTidy {
                             Object made;
                             synchronized (gone) {
                                 made = gone.get(p.args[i]);
-                                if (made == null) { made = alpha.invoke(null, height.invoke(null, p.args[i], 0f), 0f); gone.put(p.args[i], made); }
+                                if (made == null) { made = alpha.invoke(null, height.invoke(null, bare != null ? bare : p.args[i], 0f), 0f); gone.put(p.args[i], made); }
+
                             }
                             p.args[i] = made;
                             return;
@@ -428,13 +440,97 @@ final class ScreenRecordTidy {
                         java.lang.reflect.Field f = arg.getClass().getDeclaredField("f$0"); f.setAccessible(true);
                         Object owner = f.get(arg);
                         if (owner != null && owner.getClass().getName().endsWith("RecordDetailsTargetViewModel")) {
+
                             p.setResult(null);
                             return;
                         }
                     }
                 } catch (Throwable error) { }
+                try { if (enabled()) selfieRow(p); } catch (Throwable error) { }
             }
         });
+        try {
+            Xp.hookAllMethods(settings, "RichSwitch", new Xp.Callback() {
+                protected void beforeHookedMethod(Xp.Param p) {
+                    try { if (enabled() && selfieMarks()) inSelfie.set(mentions(p.args, 1) ? Boolean.TRUE : null); } catch (Throwable error) { }
+                }
+                protected void afterHookedMethod(Xp.Param p) { inSelfie.set(null); }
+            });
+        } catch (Throwable error) { }
+    }
+
+    static final String SELFIE_KEY = "pixelsuite_record_selfie_seen";
+    private static final ThreadLocal<Boolean> toolbarCall = new ThreadLocal<Boolean>();
+    private static final ThreadLocal<Boolean> inSelfie = new ThreadLocal<Boolean>();
+    private static volatile String toolbarLambda;
+    private static volatile long sheetOpenedAt, lastToolbarAt;
+    private static volatile int selfieSeen = -1;
+    private static int selfieLabel = -1, selfieIcon;
+    private static String selfieText;
+
+    private static void opened() {
+        long now = android.os.SystemClock.uptimeMillis();
+        if (now - lastToolbarAt > 1500) { sheetOpenedAt = now; }
+        lastToolbarAt = now;
+    }
+
+    private static boolean toolbarColumn() {
+        for (StackTraceElement e : new Throwable().getStackTrace()) {
+            String c = e.getClassName();
+            if (!c.startsWith("com.android.systemui.")) continue;
+            boolean mine = (c.equals(COMPOSE + "SmallScreenCaptureRecordContent") && e.getMethodName().startsWith("Toolbar")) || c.equals(toolbarLambda);
+
+            return mine;
+        }
+        return true;
+    }
+
+    private static boolean selfieMarks() {
+        if (selfieLabel != -1) return selfieLabel != 0 || selfieIcon != 0;
+        try {
+            android.content.res.Resources r = systemUiApp.getResources();
+            selfieLabel = r.getIdentifier("screen_record_should_show_camera_label", "string", "com.android.systemui");
+            selfieIcon = r.getIdentifier("ic_selfie_expressive", "drawable", "com.android.systemui");
+            selfieText = selfieLabel != 0 ? r.getString(selfieLabel) : null;
+        } catch (Throwable t) { selfieLabel = 0; selfieIcon = 0; }
+        return selfieLabel != 0 || selfieIcon != 0;
+    }
+
+    private static boolean mentions(Object[] args, int depth) {
+        for (Object a : args) if (marks(a, depth)) return true;
+        return false;
+    }
+
+    private static boolean marks(Object o, int depth) {
+        if (o == null) return false;
+        if (o instanceof Integer) { int v = (Integer) o; return v != 0 && (v == selfieLabel || v == selfieIcon); }
+        if (o instanceof CharSequence) return selfieText != null && selfieText.equals(o.toString());
+        if (depth <= 0) return false;
+        String n = o.getClass().getName();
+        if (!n.startsWith("com.android.systemui.") && !n.endsWith("ComposableLambdaImpl")) return false;
+        for (Class<?> t = o.getClass(); t != null && t != Object.class; t = t.getSuperclass()) {
+            for (java.lang.reflect.Field f : t.getDeclaredFields()) {
+                if (java.lang.reflect.Modifier.isStatic(f.getModifiers())) continue;
+                try { f.setAccessible(true); Object v = f.get(o); if (v != o && marks(v, depth - 1)) return true; } catch (Throwable ignored) { }
+            }
+        }
+        return false;
+    }
+
+    private static void selfieRow(Xp.Param p) {
+        if (!selfieMarks()) return;
+        if (!Boolean.TRUE.equals(inSelfie.get()) && !mentions(p.args, 2)) return;
+        int at = -1, flags = 0;
+        for (int i = 0; i < p.args.length; i++) if (p.args[i] instanceof Boolean) { at = i; flags++; }
+        if (flags != 1) { return; }
+        android.content.Context c = systemUiApp;
+        if (selfieSeen == -1) { try { selfieSeen = android.provider.Settings.Secure.getInt(c.getContentResolver(), SELFIE_KEY, 0); } catch (Throwable t) { selfieSeen = 0; } }
+        long since = android.os.SystemClock.uptimeMillis() - sheetOpenedAt;
+        if ((Boolean) p.args[at]) {
+            if (selfieSeen != 1) { selfieSeen = 1; try { android.provider.Settings.Secure.putInt(c.getContentResolver(), SELFIE_KEY, 1); } catch (Throwable ignored) { } }
+        } else if (selfieSeen == 1 && since < 1500) {
+            p.args[at] = Boolean.TRUE;
+        }
     }
 
     private static final Feature.Cached switchCache = new Feature.Cached(KEY);

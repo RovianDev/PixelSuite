@@ -28,6 +28,9 @@ final class DrawerHomeTarget {
     static boolean overRemove;
     static void arm(View source){
         if(!LauncherFeatures.on(LauncherFeatures.DRAG_PILL)||LauncherFeatures.privateItem(source.getTag()))return;
+        armPill(source);
+    }
+    private static void armPill(View source){
         final Activity a=LauncherFeatures.activity.get();if(a==null)return;
         if(owner==a&&pill!=null)return;hide();
         try{

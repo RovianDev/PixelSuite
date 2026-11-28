@@ -773,7 +773,7 @@ Allow update notifications	Autoriser les notifications de mise à jour
 Always show Clear all	Toujours afficher Tout effacer
 Always-on display	Écran toujours allumé
 Always-on display while plugged in	Écran toujours allumé pendant la charge
-App & folder lock	Verrouillage des applis et dossiers
+Apps & folders lock	Verrouillage des applis et dossiers
 App drawer	Panneau des applis
 App drawer folders	Dossiers du panneau des applis
 App name	Nom de l'appli
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	Tél�
 Couldn't install: root access needed	Impossible d'installer : accès root requis
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	Activez-le et Pixel Suite l'installe pour vous. Redémarrez ensuite votre téléphone une fois pour qu'il puisse enregistrer les appels.
 Pixel PDF is installed	Pixel PDF est installé
+Hold menu	Menu d'appui prolongé
+Choose what you see when you hold an app, a folder or the home screen.	Choisissez ce qui s'affiche quand vous maintenez une appli, un dossier ou l'écran d'accueil.
+Hold an app and choose Force stop to close it completely.	Maintenez une appli et choisissez Forcer l'arrêt pour la fermer complètement.
+Rename folders	Renommer les dossiers
+Hold a folder on the home screen and choose Rename.	Maintenez un dossier sur l'écran d'accueil et choisissez Renommer.
+Sort folders	Trier les dossiers
+Hold a folder on the home screen and choose Sort.	Maintenez un dossier sur l'écran d'accueil et choisissez Trier.
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	Activez ce que vous voulez voir quand vous maintenez une appli, un dossier ou l'écran d'accueil. Ce qui est désactivé ne s'affiche pas.
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	Effacer le badge efface les notifications qui peuvent être ignorées, et le point disparaît.
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — le menu d'appui prolongé\n• **Framework système** (system) — Forcer l'arrêt
+Hold the home screen and choose Pixel Suite settings.	Maintenez l'écran d'accueil et choisissez Paramètres Pixel Suite.
+One panel	Un seul panneau
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	Affiche les menus d'appui prolongé dans un seul panneau au lieu des cartes séparées du Lanceur Pixel.
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	Quand Un seul panneau est désactivé, les raccourcis d'une appli ont leur propre carte s'ils ne sont pas masqués.

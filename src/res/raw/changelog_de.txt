@@ -1,3 +1,35 @@
+## v3.2.2
+Wähle, was dein Halte-Menü zeigt, Ein Feld, Verknüpfungen für Pixel Telefon und Pixel PDF, flüssigere Menüs in der App-Übersicht und viele Fehlerbehebungen.
+
+✨ Neu
+• **Dein Halte-Menü, wie du es willst**: Wähle, was erscheint, wenn du eine App, einen Ordner oder den Startbildschirm hältst. Schalte einfach Badge löschen, Beenden erzwingen, Ordner umbenennen, Ordner sortieren oder Pixel Suite-Einstellungen ein. (Pixel-Launcher › Halte-Menü)
+• **Ein Feld**: Lieber das Original-Halte-Menü des Pixel-Launchers? Schalte einfach Ein Feld aus: App-Info, App pausieren und Bubble sind wieder eigene Zeilen, und die Verknüpfungen einer App bekommen wie bei Google eine eigene Karte, alles in deinem Look. (Pixel-Launcher › Halte-Menü)
+• **Alles an einem Ort**: Das Ausblenden der App-Verknüpfungen (auf dem Startbildschirm oder in der App-Übersicht) und „App-Liste“ ausblenden sind auf die Seite Halte-Menü gezogen, neben die Optionen des Menüs und Ein Feld. (Pixel-Launcher › Halte-Menü)
+
+💎 Patreon
+• **Verknüpfungen für Pixel Telefon**: Halte das Symbol von Pixel Telefon, um einen Favoriten sofort anzurufen oder Wähltasten, Aufnahmen, Anrufe oder Kontakte zu öffnen. Deine Favoriten erscheinen auch in der Suche des Launchers.
+• **Verknüpfungen für Pixel PDF**: Halte das Symbol von Pixel PDF, um direkt zu Smart-Scan, Bild zu PDF, PDFs zusammenführen oder deinen Dateien zu springen.
+
+🪄 Feinschliff
+• **Flüssigere Menüs in der App-Übersicht**: Mit Milchglas ist das Halten einer App in der App-Übersicht viel flüssiger.
+• **Fingerabdruck-Abfrage**: Wenn du eine App oder einen Ordner sperrst oder entsperrst, folgt die Abfrage deinem Look: Milchglas mit Rahmen, schwarz im Super-Dunkelmodus. (Datenschutz & Sicherheit › App- & Ordnersperre)
+• **Halte-Menü von Ordnern**: Jedes Symbol passt zu den Farben des Menüs.
+
+🐞 Fehlerbehebungen in Pixel Suite
+• **Leiser-Taste zweimal drücken (Sicherheit)**: Bei gesperrtem Handy öffnet sich immer die gesperrte Kamera, und Zurück führt zum Sperrbildschirm. Vorher konnte sich direkt nach dem Ausschalten des Bildschirms die normale Kamera öffnen, und Zurück führte ohne PIN zum Startbildschirm. (Schaltflächen › Leiser-Taste zweimal drücken)
+• **Zurück schließt zuerst das Menü**: Ist das Menü einer App auf dem Startbildschirm, in einem Ordner oder in der App-Übersicht offen, schließt Zurück nur das Menü, und ein weiteres Zurück schließt den Ordner oder die App-Übersicht.
+• **Halte-Menüs verdecken die gehaltene App nicht mehr**, auch nicht in der zweiten Reihe eines Ordners.
+• **Suchleiste ausblenden** blendet nur die Suchleiste von Google aus, und die Pixel-Suche bleibt, auch nach einem Neustart des Launchers. (Pixel-Launcher › Suchleiste ausblenden)
+• **Pixel-Suche** behält das gewählte Design: Dunkel bleibt dunkel, auch mit Super-Dunkelmodus. (Pixel Suite-Apps › Pixel-Suche)
+• **Sperrbildschirm**: Ein Tippen auf Uhr, Wecker, Wetter oder Datum bewirkt bei gesperrtem Handy nichts, und ein Doppeltippen schaltet den Bildschirm aus. (Gesten › Zum Aktivieren tippen oder doppeltippen › Verhalten auf dem Sperrbildschirm › Pixel Suite)
+• **Doppeltippen zum Aktivieren**: Ein Tippen auf Uhr, Wecker oder Wetter im Always-on-Display öffnet sie nicht mehr, und Tippen zum Aktivieren funktioniert direkt, nachdem du den Bildschirm mit einem Doppeltippen ausgeschaltet hast.
+• **Doppeltippen zum Ausschalten** schaltet den Bildschirm nicht mehr aus, wenn du zweimal auf das Fingerabdruck-Symbol tippst.
+• **Bildschirmaufnahme**: Die Schaltflächen X und Starten springen beim Öffnen nicht mehr, und alle Texte sind jetzt zentriert.
+• **App sperren** und **Ordner sperren** erscheinen in Halte-Menüs nur, wenn die App- & Ordnersperre an ist. (Datenschutz & Sicherheit › App- & Ordnersperre)
+
+Über die aktuelle Version installieren und neu starten.
+
+
 ## v3.2.1
 Volle Unterstützung für das November-Update, Pixel-Suche, Pixel Telefon, Pixel PDF, ein Ordnermenü auf dem Startbildschirm, Beenden erzwingen, Handy-Check und viele Fehlerbehebungen.
 
@@ -137,23 +169,5 @@ Zwei neue Spiele in Pixel Arcade! Dazu ein überarbeitetes Pixel Stack, „Auf e
 • 📦 **Pixel Launcher von Android 16**: Beim Verschieben mehrerer Apps erschien „Kein Platz auf dieser Seite“, und Ordner in der App-Übersicht funktionierten nicht.
 • 🔢 **4-stellige PIN automatisch bestätigen**: funktioniert jetzt auf dem neueren Sperrbildschirm.
 • 🔍 **Suchleiste ausblenden**: funktioniert auf weiteren Pixel Launcher-Versionen, die es als nicht unterstützt meldeten.
-
-Über die aktuelle Version installieren und neu starten.
-
-## v3.1.1
-Systemweiten Werbeblocker abschalten, Suchleiste ausblenden auf mehr Launchern, längere Namen in Chromes Schnellwahl und Fehlerbehebungen.
-
-💎 Patreon
-• 🛡️ **Werbung in allen Apps blockieren**: schalte es aus, um Werbung nur in Chrome und Google News zu blockieren. Die hosts-Datei deines Smartphones ist sofort wieder im Originalzustand, und wenn du das Werbeblocker-Modul im Root-Manager entfernst, wird es jetzt ebenfalls ausgeschaltet. (Patreon › Google-Apps)
-• ⭐ **Schnellwahl**: Website- und Ordnernamen nutzen jetzt ihre ganze Spalte, lange Namen zeigen also viel mehr vor dem „…“.
-
-🪄 Feinschliff
-• 🗂️ **App-Übersicht**: ein Ordner oder eine App, die du an derselben Stelle ablegst, landet jetzt mit demselben kleinen Rütteln wie beim Verschieben.
-
-🐞 Fehlerbehebungen
-• 🔢 **Sperrbildschirm**: die PIN-Eingabe nach einem Neustart konnte den Bildschirm ausschalten. Er bleibt jetzt an.
-• 🧹 **Suchleiste ausblenden**: ältere Versionen von Pixel Launcher meldeten, es werde nicht unterstützt. Dort funktioniert es jetzt.
-• 🧭 **Navigationsschaltflächen**: ein Versuch, ein zweites Tastenpaar oben auf dem Bildschirm bei manchen Smartphones zu beheben.
-• 📁 **Schnellwahl**: lange Ordnernamen verloren ihre ersten Buchstaben. Sie werden jetzt von Anfang an angezeigt.
 
 Über die aktuelle Version installieren und neu starten.

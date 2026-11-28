@@ -1,3 +1,35 @@
+## v3.2.2
+Pilih isi menu tahan, Satu panel, pintasan untuk Dialer Pixel dan Pixel PDF, menu yang lebih mulus di laci aplikasi, dan banyak perbaikan.
+
+✨ Baru
+• **Menu tahan sesuai keinginan Anda**: pilih apa yang muncul saat Anda menahan aplikasi, folder, atau layar utama. Cukup aktifkan Hapus badge, Paksa berhenti, Ganti nama folder, Urutkan folder, atau Setelan Pixel Suite. (Peluncur Pixel › Menu tahan)
+• **Satu panel**: lebih suka menu tahan asli Peluncur Pixel? Cukup matikan Satu panel: Info aplikasi, Jeda aplikasi, dan Balon kembali sebagai baris sendiri, dan pintasan aplikasi mendapat kartu sendiri seperti milik Google, semuanya dengan tampilan Anda. (Peluncur Pixel › Menu tahan)
+• **Semua di satu tempat**: menyembunyikan pintasan aplikasi (di layar utama atau di laci aplikasi) dan Sembunyikan Daftar aplikasi kini ada di halaman Menu tahan, di samping opsi menu dan Satu panel. (Peluncur Pixel › Menu tahan)
+
+💎 Patreon
+• **Pintasan Dialer Pixel**: tahan ikon Dialer Pixel untuk langsung menelepon favorit, atau membuka papan tombol, Rekaman, Panggilan, atau Kontak. Favorit Anda juga muncul di penelusuran peluncur.
+• **Pintasan Pixel PDF**: tahan ikon Pixel PDF untuk langsung ke Pindai Pintar, Gambar ke PDF, Gabung PDF, atau file Anda.
+
+🪄 Penyempurnaan
+• **Menu lebih mulus di laci aplikasi**: dengan Kaca Buram aktif, menahan aplikasi di laci aplikasi jauh lebih mulus.
+• **Permintaan sidik jari**: saat Anda mengunci atau membuka kunci aplikasi atau folder, permintaannya mengikuti tampilan Anda: kaca buram dengan bingkai, hitam di Mode Super Gelap. (Privasi & Keamanan › Kunci aplikasi & folder)
+• **Menu tahan folder**: setiap ikon cocok dengan warna menu.
+
+🐞 Perbaikan Pixel Suite
+• **Tekan dua kali volume turun (keamanan)**: saat ponsel terkunci, selalu membuka kamera terkunci, dan Kembali kembali ke layar kunci. Sebelumnya, tepat setelah Anda mematikan layar, bisa membuka kamera biasa, dan Kembali menuju layar utama tanpa PIN Anda. (Tombol › Tekan dua kali volume turun)
+• **Kembali menutup menu dulu**: saat menu aplikasi terbuka di layar utama, di folder, atau di laci aplikasi, Kembali hanya menutup menu, dan Kembali lagi menutup folder atau laci.
+• **Menu tahan tidak lagi menutupi aplikasi yang Anda tahan**, bahkan di baris kedua folder.
+• **Sembunyikan kotak penelusuran** hanya menyembunyikan kotak penelusuran Google, dan Pencarian Pixel tetap ada, bahkan setelah peluncur dimulai ulang. (Peluncur Pixel › Sembunyikan kotak penelusuran)
+• **Pencarian Pixel** mempertahankan tema yang Anda pilih: Gelap tetap gelap bahkan dengan Mode Super Gelap. (Aplikasi Pixel Suite › Pencarian Pixel)
+• **Layar kunci**: mengetuk jam, alarm, cuaca, atau tanggal tidak melakukan apa pun saat ponsel terkunci, dan ketuk dua kali mematikan layar. (Gestur › Ketuk atau ketuk dua kali untuk membangunkan › Perilaku layar kunci › Pixel Suite)
+• **Ketuk dua kali untuk membangunkan**: mengetuk jam, alarm, atau cuaca di layar selalu aktif tidak lagi membukanya, dan ketuk untuk membangunkan langsung berfungsi setelah Anda mematikan layar dengan ketuk dua kali.
+• **Ketuk dua kali untuk tidur** tidak lagi mematikan layar saat Anda mengetuk ikon sidik jari dua kali.
+• **Rekaman layar**: tombol X dan Mulai tidak lagi melompat saat panel terbuka, dan semua teks kini rata tengah.
+• **Kunci aplikasi** dan **Kunci folder** hanya muncul di menu tahan saat Kunci aplikasi & folder aktif. (Privasi & Keamanan › Kunci aplikasi & folder)
+
+Pasang di atas versi Anda saat ini lalu mulai ulang.
+
+
 ## v3.2.1
 Dukungan penuh untuk pembaruan November, Pencarian Pixel, Dialer Pixel, Pixel PDF, menu folder di layar utama, Paksa berhenti, Cek ponsel, dan banyak perbaikan.
 
@@ -137,23 +169,5 @@ Dua game baru hadir di Pixel Arcade! Ditambah Pixel Stack yang dirombak, Sembuny
 • 📦 **Pixel Launcher Android 16**: memindahkan beberapa aplikasi memunculkan "Tidak ada ruang di halaman ini", dan folder Panel aplikasi tidak berfungsi.
 • 🔢 **Konfirmasi otomatis PIN 4 digit**: kini berfungsi di layar kunci yang lebih baru.
 • 🔍 **Sembunyikan kotak penelusuran**: berfungsi di lebih banyak versi Pixel Launcher yang menyebutnya tidak didukung.
-
-Pasang di atas versi Anda saat ini lalu mulai ulang.
-
-## v3.1.1
-Matikan pemblokiran iklan di seluruh sistem, Sembunyikan kotak penelusuran di lebih banyak peluncur, nama lebih panjang di speed dial Chrome, dan perbaikan.
-
-💎 Patreon
-• 🛡️ **Blokir iklan di semua aplikasi**: matikan untuk memblokir iklan hanya di Chrome dan Google News. File hosts ponsel Anda langsung kembali seperti semula, dan menghapus modul pemblokir iklan di pengelola root kini juga mematikannya. (Patreon › Aplikasi Google)
-• ⭐ **Speed dial**: nama situs dan folder kini memakai seluruh kolomnya, jadi nama panjang tampil jauh lebih banyak sebelum "…".
-
-🪄 Penyempurnaan
-• 🗂️ **Panel aplikasi**: folder atau aplikasi yang Anda lepas kembali di tempatnya sendiri kini mendarat dengan getaran kecil yang sama seperti saat dipindah.
-
-🐞 Perbaikan bug
-• 🔢 **Layar kunci**: mengetik PIN setelah memulai ulang bisa mematikan layar. Sekarang layar tetap menyala.
-• 🧹 **Sembunyikan kotak penelusuran**: versi Pixel Launcher yang lebih lama bilang fitur ini tidak didukung. Sekarang berfungsi di sana.
-• 🧭 **Tombol navigasi**: upaya memperbaiki pasangan tombol kedua yang muncul di bagian atas layar di beberapa ponsel.
-• 📁 **Speed dial**: nama folder yang panjang kehilangan huruf pertamanya. Sekarang tampil dari awal.
 
 Pasang di atas versi Anda saat ini lalu mulai ulang.

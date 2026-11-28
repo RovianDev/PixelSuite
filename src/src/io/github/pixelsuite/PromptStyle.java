@@ -45,6 +45,21 @@ final class PromptStyle {
                     } catch (Throwable error) { }
                 }
             });
+            for (java.lang.reflect.Method m : container.getDeclaredMethods()) {
+                final String low = m.getName().toLowerCase(java.util.Locale.ROOT);
+                if (!low.contains("away") && !low.contains("dismiss") && !low.contains("removewindow") && !low.equals("ondetachedfromwindow")) continue;
+                try {
+                    Xp.hookMethod(m, new Xp.Callback() {
+                        @Override protected void beforeHookedMethod(Xp.Param p) {
+                            try {
+                                View panel = panel((View) p.thisObject);
+                                Object d = panel == null ? null : Xp.getAdditionalInstanceField(panel, "pixelsuite_frost_d");
+                                if (d instanceof PillFrost) { if (low.equals("ondetachedfromwindow")) ((PillFrost) d).gone(); else ((PillFrost) d).ride(); }
+                            } catch (Throwable ignored) { }
+                        }
+                    });
+                } catch (Throwable ignored) { }
+            }
             warmLater(0);
         } catch (Throwable error) { }
     }
@@ -67,6 +82,7 @@ final class PromptStyle {
     private static void style(View root) {
         if (!ours(root)) return;
         float dp = root.getResources().getDisplayMetrics().density;
+        try { frostPanel(root); } catch (Throwable ignored) { }
         logo(root);
         View neg = find(root, "button_negative");
         if (!(neg instanceof TextView) || neg.getVisibility() != View.VISIBLE || !pinText(((TextView) neg).getText())) return;
@@ -123,6 +139,73 @@ final class PromptStyle {
             if (Math.abs(note.getTranslationY() - ny) > 0.5f) note.setTranslationY(ny);
             note.setVisibility(core ? pin.getVisibility() : View.GONE);
         }
+    }
+
+    private static void frostPanel(View root) {
+        Context c = root.getContext();
+        if (!SurfaceStyle.restyled(c)) return;
+        View panel = panel(root);
+        if (panel == null || panel.getWidth() == 0 || panel.getBackground() == Xp.getAdditionalInstanceField(panel, "pixelsuite_frost")) return;
+        float r = FrostedSurface.dp(c, 28);
+        View parent = panel.getParent() instanceof View ? (View) panel.getParent() : root;
+        boolean sheet = panel.getBottom() >= parent.getHeight() - FrostedSurface.dp(c, 2);
+        int below = sheet ? Math.round(r * 2) : 0;
+        PillFrost d = new PillFrost(panel, false);
+        d.corner = r;
+        panel.setBackgroundTintList(null);
+        panel.setBackground(below > 0 ? new android.graphics.drawable.InsetDrawable(d, 0, 0, 0, -below) : d);
+        Drawable rim = d.superDark && GlassRim.superDarkRims(c) ? new DoodleOverlay.Rim(r, FrostedSurface.dp(c, 1.5f)) : GlassRim.wanted(c) ? GlassRim.of(c, r) : null;
+        panel.setForeground(rim == null ? null : below > 0 ? new android.graphics.drawable.InsetDrawable(rim, 0, 0, 0, -below) : rim);
+        panel.setOutlineProvider(android.view.ViewOutlineProvider.BACKGROUND);
+        panel.setClipToOutline(true);
+        Xp.setAdditionalInstanceField(panel, "pixelsuite_frost", panel.getBackground());
+        Xp.setAdditionalInstanceField(panel, "pixelsuite_frost_d", d);
+        leaving(root, panel, d);
+    }
+
+    private static void leaving(final View root, final View panel, final PillFrost d) {
+        final float step = FrostedSurface.dp(root.getContext(), 24);
+        final int[] at = new int[2]; final float[] top = { Float.NaN };
+        root.getViewTreeObserver().addOnPreDrawListener(new ViewTreeObserver.OnPreDrawListener() {
+            public boolean onPreDraw() {
+                if (d.gone || d.riding || !root.isAttachedToWindow()) { root.getViewTreeObserver().removeOnPreDrawListener(this); return true; }
+                float a = 1f;
+                for (View v = panel; v != null; v = v.getParent() instanceof View ? (View) v.getParent() : null) {
+                    if (v.getVisibility() != View.VISIBLE) { a = 0f; break; }
+                    a *= v.getAlpha();
+                }
+                panel.getLocationOnScreen(at);
+                float y = at[1];
+                if (Float.isNaN(top[0]) || y < top[0]) top[0] = y;
+                if (y > top[0] + step || a < 0.9f && y > top[0] + 1) d.ride();
+                return true;
+            }
+        });
+    }
+
+    private static View panel(View root) {
+        View panel = find(root, "panel");
+        if (panel != null && panel.getBackground() != null) return panel;
+        View title = find(root, "title");
+        if (title == null) return null;
+        android.graphics.Rect t = new android.graphics.Rect();
+        title.getDrawingRect(t);
+        try { ((ViewGroup) root).offsetDescendantRectToMyCoords(title, t); } catch (Throwable notInside) { return null; }
+        for (android.view.ViewParent p = title.getParent(); p instanceof ViewGroup && p != root.getParent(); p = p.getParent()) {
+            ViewGroup g = (ViewGroup) p;
+            for (int i = 0; i < g.getChildCount(); i++) {
+                View v = g.getChildAt(i);
+                Drawable bg = v.getBackground();
+                if (bg == null || bg instanceof android.graphics.drawable.ColorDrawable && ((android.graphics.drawable.ColorDrawable) bg).getColor() == 0) continue;
+                if (v.getWidth() < root.getWidth() * 0.8f || v.getVisibility() != View.VISIBLE) continue;
+                android.graphics.Rect b = new android.graphics.Rect();
+                v.getDrawingRect(b);
+                try { ((ViewGroup) root).offsetDescendantRectToMyCoords(v, b); } catch (Throwable notInside) { continue; }
+                if (b.contains(t)) return v;
+            }
+            if (p == root) break;
+        }
+        return null;
     }
 
     private static boolean aboutApp(View root) {

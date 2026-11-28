@@ -170,7 +170,7 @@ public class SettingsActivity extends Activity {
 
     protected void onCreate(Bundle savedInstanceState) {
         I18n.refresh(this);
-        IO.execute(new Runnable(){public void run(){Defaults.decide();}});
+        IO.execute(new Runnable(){public void run(){Defaults.decide();HoldMenu.keep(getApplicationContext(),false);}});
         if(savedInstanceState==null&&getIntent().getStringExtra("page")==null){final android.content.Context app=getApplicationContext();IO.execute(new Runnable(){public void run(){SuiteApps.freshen(app);}});}
 
         mDark = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
@@ -605,11 +605,7 @@ public class SettingsActivity extends Activity {
 
         new FeaturePage("launcher",LauncherHideGlance.KEY,"ic_ps_hide_glance","Hide At a Glance","Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets."),
 
-        new FeaturePage("launcher",HomeOptions.HIDE_APPS_KEY,"ic_ps_apps_list_hide","Hide Apps list","Removes Apps list from the menu you see when you hold the home screen."),
-
-        new FeaturePage("launcher",LauncherFeatures.HIDE_HOME_SHORTCUTS,"ic_ps_shortcuts","App shortcuts","Hide the shortcuts you see when you hold an app, like View orders."),
-
-        new FeaturePage("launcher","clear_badge","ic_ps_clear_badge","Clear badge","Hold an app or folder with a notification dot and choose Clear badge."),
+        new FeaturePage("launcher","hold_menu","ic_ps_hold_menu","Hold menu","Choose what you see when you hold an app, a folder or the home screen."),
 
         new FeaturePage("recents",Feature.CLEAR_ALL,"ic_ps_clearall","Clear all in recents","Clear all is always there in recents, no scrolling."),
 
@@ -631,6 +627,11 @@ public class SettingsActivity extends Activity {
 
     private final Map<String,String[]> mChoiceItems=new LinkedHashMap<String,String[]>();
 
+    private void searchBarPill(String key){
+        if(LauncherFeatures.HIDE_SEARCH.equals(key)&&SearchDock.wanted(this))return;
+        if(PixelSearch.KEY.equals(key)&&Feature.on(this,LauncherFeatures.HIDE_SEARCH)){RestartPill.changed(LauncherFeatures.HIDE_SEARCH);return;}
+        RestartPill.changed(key);
+    }
     private FeaturePage feature(String id){for(FeaturePage f:PAGES)if(f.key.equals(id))return f;return null;}
 
     private static boolean premiumPage(String id){
@@ -872,12 +873,6 @@ public class SettingsActivity extends Activity {
                 explanation(page,"For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.");
                 return;
             }
-            if(HomeOptions.HIDE_APPS_KEY.equals(f.key)){
-                LinearLayout controls=group(page);row(controls,f.key,f.icon,mAccent,f.title,f.summary);finishGroup(controls);
-                section(page,"How it works");
-                explanation(page,"Hold an empty spot on the home screen to see the menu. Swipe up to open your apps.");
-                return;
-            }
             if(LauncherFeatures.HIDE_SEARCH.equals(f.key)){
                 LinearLayout controls=group(page);row(controls,f.key,f.icon,mAccent,f.title,f.summary);finishGroup(controls);
                 section(page,"How it works");
@@ -886,11 +881,36 @@ public class SettingsActivity extends Activity {
                 featurePreview(page,f);
                 return;
             }
-            if("clear_badge".equals(f.key)){
+            if("hold_menu".equals(f.key)){
+                LinearLayout controls=group(page);
+                row(controls,LauncherFeatures.CLEAR_BADGE_MENU,"ic_ps_clear_badge",mAccent,"Clear badge","Hold an app or folder with a notification dot and choose Clear badge.");
+                row(controls,LauncherFeatures.FORCE_STOP_MENU,"ic_ps_force_stop",mAccent,"Force stop","Hold an app and choose Force stop to close it completely.");
+                row(controls,LauncherFeatures.FOLDER_RENAME_MENU,"ic_ps_rename_folder",mAccent,"Rename folders","Hold a folder on the home screen and choose Rename.");
+                row(controls,LauncherFeatures.FOLDER_SORT_MENU,"ic_ps_folder_sort",mAccent,"Sort folders","Hold a folder on the home screen and choose Sort.");
+                row(controls,HomeOptions.SETTINGS_KEY,"ic_ps_home_settings",mAccent,"Pixel Suite settings","Hold the home screen and choose Pixel Suite settings.");
+                finishGroup(controls);
+                section(page,"App shortcuts");
+                LinearLayout shortcuts=group(page);
+                row(shortcuts,LauncherFeatures.HIDE_HOME_SHORTCUTS,"ic_ps_shortcuts",mAccent,"Hide on the home screen","Home screen, dock and folders.");
+                row(shortcuts,LauncherFeatures.HIDE_SHORTCUTS,"ic_ps_shortcuts_drawer",mAccent,"Hide in the app drawer","App drawer and its folders.");
+                finishGroup(shortcuts);
+                section(page,"Home screen");
+                LinearLayout home=group(page);
+                row(home,HomeOptions.HIDE_APPS_KEY,"ic_ps_apps_list_hide",mAccent,"Hide Apps list","Removes Apps list from the menu you see when you hold the home screen.");
+                finishGroup(home);
+                section(page,"Look");
+                LinearLayout look=group(page);
+                row(look,LauncherFeatures.ONE_PANEL_MENU,"ic_ps_one_panel",mAccent,"One panel","Show hold menus as one panel instead of Pixel Launcher's separate cards.");
+                finishGroup(look);
                 section(page,"How it works");
-                explanation(page,f.summary);
-                explanation(page,"Notifications that can be dismissed are cleared, and the dot goes away.");
-                featurePreview(page,f);return;
+                explanation(page,"Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.");
+                explanation(page,"Hide the shortcuts you see when you hold an app, like View orders.");
+                explanation(page,"With One panel off, an app's shortcuts get their own card when they aren't hidden.");
+                explanation(page,"Clear badge clears the notifications that can be dismissed, and the dot goes away.");
+                explanation(page,"Hold an empty spot on the home screen to see the menu. Swipe up to open your apps.");
+                extraPreview(page,LauncherFeatures.HIDE_HOME_SHORTCUTS,"App shortcuts");
+                extraPreview(page,"clear_badge","Clear badge");
+                return;
             }
 
             LinearLayout controls=group(page);row(controls,f.key,Feature.TAP_CHECK.equals(f.key)?"ic_ps_tapwake_toggle":f.icon,mAccent,(Feature.SCREENSHOT_DOODLES.equals(f.key)||Feature.PHOTOS_DOODLES.equals(f.key)?"Use Doodles":LauncherFeatures.HIDE_HOME_SHORTCUTS.equals(f.key)?"Hide on the home screen":LauncherFeatures.ICONS.equals(f.key)?"Use custom app icons":LauncherFeatures.LABEL_SIZE.equals(f.key)?"Customize icon labels":SuperDark.KEY.equals(f.key)?"Use Super Dark-Mode":"Use "+(I18n.on()?f.title:f.title.toLowerCase(java.util.Locale.ROOT))),LauncherFeatures.HIDE_HOME_SHORTCUTS.equals(f.key)?"Home screen, dock and folders.":"Turn this feature on or off.");if(LauncherFeatures.ICONS.equals(f.key))row(controls,DrawerIconColors.KEY,"ic_ps_drawer",mAccent,"Colorful icons in the app drawer (Stock)","With themed icons on, the app drawer keeps each app's own colors.");if(LauncherFeatures.HIDE_HOME_SHORTCUTS.equals(f.key)){row(controls,LauncherFeatures.HIDE_SHORTCUTS,"ic_ps_shortcuts_drawer",mAccent,"Hide in the app drawer","App drawer and its folders.");}finishGroup(controls);
@@ -1452,7 +1472,7 @@ public class SettingsActivity extends Activity {
         if("privacy".equals(id)){
             LinearLayout protection=group(page);
 
-            row(protection,PrivacyLock.ENABLED_KEY,"ic_ps_app_folder_lock",mAccent,"App & folder lock","Fingerprint or PIN before locked apps and folders open");
+            row(protection,PrivacyLock.ENABLED_KEY,"ic_ps_app_folder_lock",mAccent,"Apps & folders lock","Fingerprint or PIN before locked apps and folders open");
 
             row(protection,PrivacyLock.PROTECT_KEY,"ic_ps_protect_apps",mAccent,"Protect locked apps","Asks before a locked app is uninstalled or paused");
 
@@ -1474,7 +1494,7 @@ public class SettingsActivity extends Activity {
         if("updates".equals(id)){buildUpdates(page);return;}
 
         if("about".equals(id)){
-            explanation(page,"To come back here, long-press the home screen and choose Pixel Suite settings. Needs root and LSPosed.");
+            if(Feature.on(this,HomeOptions.SETTINGS_KEY))explanation(page,"To come back here, long-press the home screen and choose Pixel Suite settings. Needs root and LSPosed.");
 
             section(page,"Backup");LinearLayout backup=group(page);
             navigation(backup,"Back up","Save your settings, folders and icons to a file","ic_ps_backup",new Runnable(){public void run(){startBackup();}});
@@ -2559,7 +2579,7 @@ public class SettingsActivity extends Activity {
                     public void run() {
                         if (isFinishing() || isDestroyed()) return;
 
-                        if (ok) {searchSaved(key,on);if(SearchIndex.AUTO_KEY.equals(key)&&PixelSearch.active(SettingsActivity.this)){SearchIndex.watch(SettingsActivity.this,on);if(on)SearchIndex.refreshSoon(SettingsActivity.this,0);}if(PixelSearch.KEY.equals(key)||PixelSearch.FEED_PULL_KEY.equals(key)){if(PixelSearch.active(SettingsActivity.this)){SearchIndex.schedule(SettingsActivity.this);SearchIndex.refreshSoon(SettingsActivity.this,0);}else SearchIndex.cancel(SettingsActivity.this);}if(mSearchPage!=null&&key.startsWith("pixelsuite_search_"))mSearchPage.refresh();if(DoNotAnnoy.KEY.equals(key)){DoNotAnnoyTile.refresh(SettingsActivity.this);if(on)DoNotAnnoyPermissions.request(SettingsActivity.this);}updateMiscPicker();if(MiscSystem.DEV_KEY.equals(key))AppToast.makeText(SettingsActivity.this,I18n.cs("Reopen apps that were already open."),Toast.LENGTH_LONG).show();if(MiscSystem.A11Y_KEY.equals(key))AppToast.makeText(SettingsActivity.this,I18n.cs("Changes apply the next time the chosen apps open."),Toast.LENGTH_LONG).show();RestartPill.changed(key); if (mRestart != null) mRestart.refresh(); return; }
+                        if (ok) {searchSaved(key,on);if(SearchIndex.AUTO_KEY.equals(key)&&PixelSearch.active(SettingsActivity.this)){SearchIndex.watch(SettingsActivity.this,on);if(on)SearchIndex.refreshSoon(SettingsActivity.this,0);}if(PixelSearch.KEY.equals(key)||PixelSearch.FEED_PULL_KEY.equals(key)){if(PixelSearch.active(SettingsActivity.this)){SearchIndex.schedule(SettingsActivity.this);SearchIndex.refreshSoon(SettingsActivity.this,0);}else SearchIndex.cancel(SettingsActivity.this);}if(mSearchPage!=null&&key.startsWith("pixelsuite_search_"))mSearchPage.refresh();if(DoNotAnnoy.KEY.equals(key)){DoNotAnnoyTile.refresh(SettingsActivity.this);if(on)DoNotAnnoyPermissions.request(SettingsActivity.this);}updateMiscPicker();if(MiscSystem.DEV_KEY.equals(key))AppToast.makeText(SettingsActivity.this,I18n.cs("Reopen apps that were already open."),Toast.LENGTH_LONG).show();if(MiscSystem.A11Y_KEY.equals(key))AppToast.makeText(SettingsActivity.this,I18n.cs("Changes apply the next time the chosen apps open."),Toast.LENGTH_LONG).show();searchBarPill(key); if (mRestart != null) mRestart.refresh(); return; }
 
                         mUpdating = true;
 

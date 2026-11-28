@@ -125,8 +125,13 @@ final class PrivacyFolders {
         } catch (Throwable error) { }
     }
 
+    static boolean lockOn(Context c) {
+        try { return PrivacyLock.enabledValue(Settings.Secure.getString(c.getContentResolver(), PrivacyLock.ENABLED_KEY)); } catch (Throwable t) { return true; }
+    }
+
     static void addHomeRow(final ViewGroup rows, final Object popup, final Object info) {
         try {
+            if (!lockOn(rows.getContext())) return;
             final String key = key(info); if (key == null) return;
             final boolean isLocked = locked(rows.getContext()).contains(key);
             int at = rows.getChildCount();
@@ -151,6 +156,7 @@ final class PrivacyFolders {
 
     static void addDrawerRow(final android.widget.LinearLayout card, final Object info, final Runnable dismiss) {
         try {
+            if (!lockOn(card.getContext())) return;
             final String key = key(info); if (key == null) return;
             final boolean isLocked = locked(card.getContext()).contains(key);
             FolderOptions.row(card, isLocked ? "Unlock folder" : "Lock folder", 1, false, new Runnable() { public void run() { dismiss.run(); change(key, name(info), isLocked); } });

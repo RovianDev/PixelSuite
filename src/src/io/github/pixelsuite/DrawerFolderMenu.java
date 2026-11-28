@@ -16,7 +16,7 @@ import android.widget.ScrollView;
 import android.widget.Toast;
 
 final class DrawerFolderMenu {
-    private static PopupWindow open;
+    static PopupWindow open;
 
     private DrawerFolderMenu() {}
 
@@ -98,8 +98,8 @@ final class DrawerFolderMenu {
 
     private static void fillHome(final LinearLayout card, final Object info, final View icon) {
         card.removeAllViews();
-        FolderOptions.row(card, "Rename", 1, false, new Runnable() { public void run() { dismiss(); FolderSort.homeRename(info); } });
-        FolderOptions.sortGroup(card, FolderSort.homeMode(info) == FolderSort.AUTO, new Runnable() { public void run() {
+        if (LauncherFeatures.on(LauncherFeatures.FOLDER_RENAME_MENU)) FolderOptions.row(card, "Rename", 1, false, new Runnable() { public void run() { dismiss(); FolderSort.homeRename(info); } });
+        if (LauncherFeatures.on(LauncherFeatures.FOLDER_SORT_MENU)) FolderOptions.sortGroup(card, FolderSort.homeMode(info) == FolderSort.AUTO, new Runnable() { public void run() {
             dismiss();
             if (FolderSort.homeMode(info) == FolderSort.AUTO) return;
             confirm("Sort apps?", "Sort the apps in “" + title(info) + "” from A to Z?", new Runnable() { public void run() { FolderSort.sortHome(info); } });
@@ -109,7 +109,7 @@ final class DrawerFolderMenu {
         }});
         PrivacyFolders.addDrawerRow(card, info, new Runnable() { public void run() { dismiss(); } });
         FolderOptions.row(card, "Remove", 8, false, new Runnable() { public void run() { dismiss(); removeHome(info, icon); } });
-        if (BadgeClear.has(info)) {
+        if (LauncherFeatures.on(LauncherFeatures.CLEAR_BADGE_MENU) && BadgeClear.has(info)) {
             FolderOptions.row(card, "Clear badge", 16, false, new Runnable() { public void run() { dismiss(); BadgeClear.clear(info); } });
             View badge = card.getChildAt(card.getChildCount() - 1);
             card.removeView(badge); card.addView(badge, 0);
@@ -147,7 +147,7 @@ final class DrawerFolderMenu {
         }});
         PrivacyFolders.addDrawerRow(card, info, new Runnable() { public void run() { dismiss(); } });
         FolderOptions.row(card, "Remove", 8, false, new Runnable() { public void run() { dismiss(); remove(info); } });
-        if (BadgeClear.has(info)) {
+        if (LauncherFeatures.on(LauncherFeatures.CLEAR_BADGE_MENU) && BadgeClear.has(info)) {
             FolderOptions.row(card, "Clear badge", 16, false, new Runnable() { public void run() { dismiss(); BadgeClear.clear(info); } });
             View badge = card.getChildAt(card.getChildCount() - 1);
             card.removeView(badge); card.addView(badge, 0);

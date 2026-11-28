@@ -3138,7 +3138,7 @@ final class WidgetPanel {
                     Xp.hookAllMethods(udfps, "onFingerDown", new Xp.Callback() {
                         @Override protected void beforeHookedMethod(Xp.Param p) {
                             if (ownDriving && android.os.SystemClock.uptimeMillis() - ownEventAt < 300) { p.setResult(null); return; }
-                            if (sensorOff && android.os.SystemClock.uptimeMillis() - sensorAt < 1500) p.setResult(null);
+                            if (sensorOff && android.os.SystemClock.uptimeMillis() - sensorAt < 1500) { p.setResult(null); }
                         }
                     });
                     Xp.deoptimizeAll(udfps, "onTouch");
@@ -3750,7 +3750,6 @@ final class WidgetPanel {
             if (!feedShowing()) return;
             if (Math.hypot(e.getRawX() - fpX0, e.getRawY() - fpY0) > dp(sceneRoot.getContext(), 12)) fingerprintPause(true);
         }
-
 
         static java.lang.reflect.Field overlaysField;
         static Method flowRead, stateNow, stateOverlays;

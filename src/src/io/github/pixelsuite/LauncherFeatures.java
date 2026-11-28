@@ -40,6 +40,9 @@ final class LauncherFeatures {
     static final String DRAG_PILL = "pixelsuite_drawer_home_target";
     static final String HIDE_SHORTCUTS = "pixelsuite_drawer_hide_shortcuts";
     static final String HIDE_HOME_SHORTCUTS = "pixelsuite_home_hide_shortcuts";
+    static final String CLEAR_BADGE_MENU = "pixelsuite_clear_badge_menu", FORCE_STOP_MENU = "pixelsuite_force_stop_menu";
+    static final String FOLDER_RENAME_MENU = "pixelsuite_home_folder_rename", FOLDER_SORT_MENU = "pixelsuite_home_folder_sort";
+    static final String ONE_PANEL_MENU = "pixelsuite_menu_one_panel";
     static final String NO_SWIPE_HINT = "pixelsuite_drawer_no_swipe_hint";
     static final String LABEL_SIZE = "pixelsuite_icon_label_size";
     static final String HIDE_SEARCH = "pixelsuite_hide_search_bar";
@@ -64,7 +67,7 @@ final class LauncherFeatures {
     static boolean on(String key){return Boolean.TRUE.equals(enabled.get(key));}
     static void reload(Activity a){
         Map<String,Boolean> next=new java.util.HashMap<String,Boolean>();
-        for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,DrawerIconColors.KEY})next.put(key,Feature.on(a,key));
+        for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,DrawerIconColors.KEY,CLEAR_BADGE_MENU,FORCE_STOP_MENU,FOLDER_RENAME_MENU,FOLDER_SORT_MENU,ONE_PANEL_MENU})next.put(key,Feature.on(a,key));
         labelLevel=IconLabelScale.level(Settings.Secure.getInt(a.getContentResolver(),LABEL_LEVEL,2));
         SurfaceStyle.refresh();restyle=SurfaceStyle.restyled(a);styleDisc=restyle||!FrostedSurface.dark(a);
         enabled=next;
@@ -94,7 +97,7 @@ final class LauncherFeatures {
                             refresh();
                         }
                     };
-                    for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,LABEL_LEVEL,GRID_SIZE,DRAWER_GRID_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,SurfaceStyle.KEY,DrawerIconColors.KEY})
+                    for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,LABEL_LEVEL,GRID_SIZE,DRAWER_GRID_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,SurfaceStyle.KEY,DrawerIconColors.KEY,CLEAR_BADGE_MENU,FORCE_STOP_MENU,FOLDER_RENAME_MENU,FOLDER_SORT_MENU,ONE_PANEL_MENU})
                         a.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(key),false,observer);
                     Xp.setAdditionalInstanceField(a,"pixelsuite_settings_observer",observer);
                     GoogleAliases.publish();
@@ -201,6 +204,14 @@ final class LauncherFeatures {
         for (String name : new String[]{"originalView", "mOriginalView"}) { try { view = get(popup, name); if (view != null) break; } catch (Throwable ignored) { } }
         for (Object v = view; v instanceof android.view.View; v = ((android.view.View) v).getParent()) if (v.getClass().getName().contains("AllAppsContainerView")) return true;
         return false;
+    }
+    static boolean cardMenu(Object popup) {
+        try { return ComposeMenu.active && ComposeMenu.splitReady() && popup instanceof View && SurfaceStyle.get(((View) popup).getContext()) != SurfaceStyle.STOCK && !privateItem(get(popup, "itemInfo")); } catch (Throwable ignored) { return false; }
+    }
+    static boolean frostedMenu(Object popup) { return panelMenu(popup) || cardMenu(popup); }
+    static boolean panelMenu(Object popup) {
+        if (on(ONE_PANEL_MENU)) return true;
+        try { return type("model.data.FolderInfo").isInstance(get(popup, "itemInfo")); } catch (Throwable ignored) { return false; }
     }
     static boolean privateItem(Object info) {
         try { return (((Number) get(info, "runtimeStatusFlags")).intValue() & 8192) != 0; }
@@ -912,7 +923,9 @@ final class LauncherFeatures {
             if(p.args.length>0&&p.args[0]==p.thisObject&&type("popup.PopupContainer").isInstance(p.thisObject)&&!privateItem(get(p.thisObject,"itemInfo"))){
                 try{DrawerPopupLayout.compact((ViewGroup)p.thisObject);}catch(Throwable error){}
                 try{MenuFont.match((ViewGroup)p.thisObject);}catch(Throwable error){}
-                FrostedSurface.popup((ViewGroup)p.thisObject);
+
+                if(panelMenu(p.thisObject))FrostedSurface.popup((ViewGroup)p.thisObject);
+                else if(cardMenu(p.thisObject))ComposeMenu.cardHost((ViewGroup)p.thisObject,FrostedSurface.split((ViewGroup)p.thisObject));
                 try{if(Xp.getAdditionalInstanceField(p.thisObject,"pixelsuite_compact_menu")==null)PopupAbove.place((ViewGroup)p.thisObject);}catch(Throwable error){}
             }
         }});
@@ -930,13 +943,13 @@ final class LauncherFeatures {
                 }}catch(Throwable ignored){}
         }});
         Xp.hookAllMethods(type("popup.ArrowPopup"),"addArrow",new Xp.Callback(){protected void afterHookedMethod(Xp.Param p){
-            if(type("popup.PopupContainer").isInstance(p.thisObject)&&!privateItem(get(p.thisObject,"itemInfo"))){ View arrow=(View)get(p.thisObject,"mArrow");if(arrow.getBackground()!=null)arrow.getBackground().setColorFilter(FrostedSurface.colors(arrow.getContext())[0],android.graphics.PorterDuff.Mode.SRC_IN);}
+            if(type("popup.PopupContainer").isInstance(p.thisObject)&&!privateItem(get(p.thisObject,"itemInfo"))&&frostedMenu(p.thisObject)){ View arrow=(View)get(p.thisObject,"mArrow");if(arrow.getBackground()!=null)arrow.getBackground().setColorFilter(FrostedSurface.colors(arrow.getContext())[0],android.graphics.PorterDuff.Mode.SRC_IN);}
         }});
         Xp.hookAllMethods(type("popup.ArrowPopup"), "show", new Xp.Callback() {
             protected void beforeHookedMethod(Xp.Param p) {
                 if (!type("popup.PopupContainer").isInstance(p.thisObject)) return;
                 final Object popup = p.thisObject; final Object info = get(popup, "itemInfo");
-                if (frosted() && !privateItem(info)) openingUntil.put(popup, android.os.SystemClock.uptimeMillis() + 450);
+                if (frosted() && !privateItem(info) && frostedMenu(popup)) openingUntil.put(popup, android.os.SystemClock.uptimeMillis() + 450);
                 if (info != null && type("model.data.FolderInfo").isInstance(info) && !DrawerFolders.isFolder(info)) { try { addHomeFolderRows(popup, info); } catch (Throwable error) { } return; }
 
                 if (searchWidget(popup)) { try { searchRows(popup); } catch (Throwable error) { } return; }
@@ -1011,29 +1024,30 @@ final class LauncherFeatures {
         if (on(RENAME)) addMenuRow(rows, "Rename", "pixelsuite_rename", new View.OnClickListener() {
             public void onClick(View v) { call(popup,"close",true); rename(info); }
         }, false);
-        if (!drawer || !DrawerFolders.isFolder(info)) PrivacyLock.addRow(rows, popup, info);
-        boolean badge = BadgeClear.has(info);
+        if ((!drawer || !DrawerFolders.isFolder(info)) && PrivacyFolders.lockOn(rows.getContext())) PrivacyLock.addRow(rows, popup, info);
+        boolean badge = on(CLEAR_BADGE_MENU) && BadgeClear.has(info);
         if (badge) addFolderRow(rows, "Clear badge", "pixelsuite_badge", 16, 0, new View.OnClickListener() {
             public void onClick(View v) { call(popup, "close", true); BadgeClear.clear(info); }
         });
-        if (ForceStop.target(info) != null) addFolderRow(rows, "Force stop", "pixelsuite_force_stop", 18, badge ? 1 : 0, new View.OnClickListener() {
+        if (on(FORCE_STOP_MENU) && ForceStop.target(info) != null) addFolderRow(rows, "Force stop", "pixelsuite_force_stop", 18, badge ? 1 : 0, new View.OnClickListener() {
             public void onClick(View v) { call(popup, "close", true); ForceStop.request(info); }
         });
     }
     static void addHomeFolderRows(final Object popup, final Object info) {
         ViewGroup rows = (ViewGroup) get(popup, "systemShortcutContainer");
         if (rows == null) return;
-        if (rows.findViewWithTag("pixelsuite_folder_rename") != null) return;
+        if (rows.findViewWithTag("pixelsuite_folder_rename") != null || rows.findViewWithTag("pixelsuite_folder_sort") != null || rows.findViewWithTag("pixelsuite_folder_privacy") != null || rows.findViewWithTag("pixelsuite_badge") != null) return;
         ScatterEffect.arm(info);
-        addFolderRow(rows, "Rename", "pixelsuite_folder_rename", 1, 0, new View.OnClickListener() {
+        int at = 0;
+        if (on(FOLDER_RENAME_MENU)) addFolderRow(rows, "Rename", "pixelsuite_folder_rename", 1, at++, new View.OnClickListener() {
             public void onClick(View v) { call(popup, "close", true); FolderSort.homeRename(info); }
         });
         final ViewGroup list = rows;
-        addFolderRow(rows, "Sort", "pixelsuite_folder_sort", 9, 1, new View.OnClickListener() {
+        if (on(FOLDER_SORT_MENU)) addFolderRow(rows, "Sort", "pixelsuite_folder_sort", 9, at, new View.OnClickListener() {
             public void onClick(View v) { toggleHomeSort(popup, list, v, info); }
         });
         PrivacyFolders.addHomeRow(rows, popup, info);
-        if (BadgeClear.has(info)) addFolderRow(rows, "Clear badge", "pixelsuite_badge", 16, 0, new View.OnClickListener() {
+        if (on(CLEAR_BADGE_MENU) && BadgeClear.has(info)) addFolderRow(rows, "Clear badge", "pixelsuite_badge", 16, 0, new View.OnClickListener() {
             public void onClick(View v) { call(popup, "close", true); BadgeClear.clear(info); }
         });
     }

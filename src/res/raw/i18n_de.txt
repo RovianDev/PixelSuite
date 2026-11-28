@@ -773,7 +773,7 @@ Allow update notifications	Update-Benachrichtigungen erlauben
 Always show Clear all	„Alle löschen“ immer anzeigen
 Always-on display	Always-on-Display
 Always-on display while plugged in	Always-on-Display beim Laden
-App & folder lock	App- & Ordnersperre
+Apps & folders lock	App- & Ordnersperre
 App drawer	App-Übersicht
 App drawer folders	Ordner in der App-Übersicht
 App name	App-Name
@@ -2174,3 +2174,17 @@ Pixel dialer is installed. Restart your phone once so it can record calls.	Pixel
 Couldn't install: root access needed	Installation nicht möglich: Root-Zugriff erforderlich
 Turn it on and Pixel Suite installs it for you. Restart your phone once after that so it can record calls.	Schalte es ein und Pixel Suite installiert es für dich. Starte danach dein Smartphone einmal neu, damit es Anrufe aufnehmen kann.
 Pixel PDF is installed	Pixel PDF ist installiert
+Hold menu	Halte-Menü
+Choose what you see when you hold an app, a folder or the home screen.	Wähle, was du siehst, wenn du eine App, einen Ordner oder den Startbildschirm gedrückt hältst.
+Hold an app and choose Force stop to close it completely.	Halte eine App gedrückt und wähle „Beenden erzwingen“, um sie ganz zu schließen.
+Rename folders	Ordner umbenennen
+Hold a folder on the home screen and choose Rename.	Halte einen Ordner auf dem Startbildschirm gedrückt und wähle „Umbenennen“.
+Sort folders	Ordner sortieren
+Hold a folder on the home screen and choose Sort.	Halte einen Ordner auf dem Startbildschirm gedrückt und wähle „Sortieren“.
+Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	Schalte ein, was du beim Gedrückthalten einer App, eines Ordners oder des Startbildschirms sehen willst. Was aus ist, wird nicht angezeigt.
+Clear badge clears the notifications that can be dismissed, and the dot goes away.	„Badge löschen“ entfernt die Benachrichtigungen, die sich schließen lassen, und der Punkt verschwindet.
+• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel-Launcher** (com.google.android.apps.nexuslauncher) – das Halte-Menü\n• **System-Framework** (system) – Beenden erzwingen
+Hold the home screen and choose Pixel Suite settings.	Halte den Startbildschirm gedrückt und wähle „Pixel Suite-Einstellungen“.
+One panel	Ein Feld
+Show hold menus as one panel instead of Pixel Launcher's separate cards.	Halte-Menüs als ein Feld statt als die getrennten Karten des Pixel-Launchers anzeigen.
+With One panel off, an app's shortcuts get their own card when they aren't hidden.	Ist „Ein Feld“ aus, bekommen die Verknüpfungen einer App eine eigene Karte, sofern sie nicht ausgeblendet sind.
