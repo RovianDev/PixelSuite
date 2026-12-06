@@ -2268,3 +2268,7 @@ Hold an app on the home screen once, then come back: Pixel launcher's shortcuts 
 Hold and drag a shortcut to move it. Turn its switch off to hide it.	לחצו לחיצה ארוכה וגררו קיצור דרך כדי להזיז אותו. כבו את המתג שלו כדי להסתיר אותו.
 Reorder and hide shortcuts	סידור והסתרה של קיצורי דרך
 Syncing dialer notes	מסנכרן את הערות החייגן
+Kept from updates while {0} is on, so an update can't break it. Turn that off, or turn on Unlock OEM apps, to let it update.	לא מתעדכנת כל עוד {0} פועל, כדי שעדכון לא ישבור אותו. כדי לאפשר עדכון, כבה אותו או הפעל ״ביטול הנעילה של אפליקציות OEM״.
+Updating it may break {0}.	עדכון שלה עלול לשבור את {0}.
+Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	אפשרויות שפועלות בתוך אפליקציה, כמו "חסימת שיחות WhatsApp", מונעות את עדכון האפליקציה כל עוד הן פועלות. כדי לבטל את הסימון שלה צריך להפעיל ״ביטול הנעילה של אפליקציות OEM״.
+Grouped in a section you open and close with its arrows. Off: listed in the menu.	מקובצים בקטע שנפתח ונסגר עם החצים שלו. כשכבוי: מופיעים ברשימה של התפריט.

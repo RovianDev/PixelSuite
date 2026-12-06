@@ -2268,3 +2268,7 @@ Hold an app on the home screen once, then come back: Pixel launcher's shortcuts 
 Hold and drag a shortcut to move it. Turn its switch off to hide it.	按住并拖动快捷方式即可移动。关闭它的开关即可隐藏。
 Reorder and hide shortcuts	重新排序和隐藏快捷方式
 Syncing dialer notes	正在同步拨号器笔记
+Kept from updates while {0} is on, so an update can't break it. Turn that off, or turn on Unlock OEM apps, to let it update.	开启“{0}”期间不会更新，以免更新导致其失效。关闭它，或开启“解锁 OEM 应用”，即可更新。
+Updating it may break {0}.	更新它可能会导致“{0}”失效。
+Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	在应用内运作的选项（例如“屏蔽 WhatsApp 通话”）开启期间，该应用不会更新。开启“解锁 OEM 应用”即可取消勾选。
+Grouped in a section you open and close with its arrows. Off: listed in the menu.	归入一个用箭头展开和收起的分区。关闭：直接列在菜单中。

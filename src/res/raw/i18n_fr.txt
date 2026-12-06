@@ -2268,3 +2268,7 @@ Hold an app on the home screen once, then come back: Pixel launcher's shortcuts 
 Hold and drag a shortcut to move it. Turn its switch off to hide it.	Maintenez et faites glisser un raccourci pour le déplacer. Désactivez son interrupteur pour le masquer.
 Reorder and hide shortcuts	Réorganiser et masquer les raccourcis
 Syncing dialer notes	Synchronisation des notes du téléphone
+Kept from updates while {0} is on, so an update can't break it. Turn that off, or turn on Unlock OEM apps, to let it update.	Reste sans mises à jour tant que {0} est activé, pour qu’une mise à jour ne le casse pas. Désactivez-le, ou activez Déverrouiller les applis OEM, pour autoriser la mise à jour.
+Updating it may break {0}.	La mettre à jour peut casser {0}.
+Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Les options qui agissent dans une app, comme « Bloquer les appels WhatsApp », empêchent sa mise à jour tant qu’elles sont activées. Activez Déverrouiller les applis OEM pour la décocher.
+Grouped in a section you open and close with its arrows. Off: listed in the menu.	Regroupés dans une section qui s'ouvre et se ferme avec ses flèches. Désactivé : listés dans le menu.

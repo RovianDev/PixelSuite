@@ -2268,3 +2268,7 @@ Hold an app on the home screen once, then come back: Pixel launcher's shortcuts 
 Hold and drag a shortcut to move it. Turn its switch off to hide it.	Taşımak için kısayolu basılı tutup sürükleyin. Gizlemek için anahtarını kapatın.
 Reorder and hide shortcuts	Kısayolları sırala ve gizle
 Syncing dialer notes	Çevirici notları eşitleniyor
+Kept from updates while {0} is on, so an update can't break it. Turn that off, or turn on Unlock OEM apps, to let it update.	{0} açıkken güncellenmez, böylece bir güncelleme onu bozmaz. Güncellenmesine izin vermek için onu kapatın ya da OEM uygulamalarının kilidini aç'ı açın.
+Updating it may break {0}.	Güncellemek {0} özelliğini bozabilir.
+Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Bir uygulamanın içinde çalışan seçenekler, örneğin "WhatsApp aramalarını engelle", açık oldukları sürece o uygulamanın güncellenmesini engeller. İşaretini kaldırmak için OEM uygulamalarının kilidini aç'ı açın.
+Grouped in a section you open and close with its arrows. Off: listed in the menu.	Okları ile açıp kapattığınız bir bölümde toplanır. Kapalı: menüde liste halinde görünür.

@@ -918,7 +918,8 @@ public class SettingsActivity extends Activity {
                 final MenuOrderList orderLists=new MenuOrderList(this,IO,mText,mTextSecondary,new MenuOrderList.Switches(){
                     public Switch make(String key,String title,Runnable changed){return menuSwitch(key,title,changed);}
                     public void style(Switch sw){sw.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mAccent,mTextSecondary}));tintSwitchTrack("",sw);}});
-                section(page,"Pixel Suite shortcuts");
+
+                switchSection(page,"Pixel Suite shortcuts",MenuSection.KEY,"Grouped in a section you open and close with its arrows. Off: listed in the menu.");
                 LinearLayout oursGroup=group(page);
                 oursGroup.addView(orderLists.oursView(),new LinearLayout.LayoutParams(-1,-2));
                 finishGroup(oursGroup);
@@ -940,12 +941,6 @@ public class SettingsActivity extends Activity {
                 LinearLayout home=group(page);
                 row(home,HomeOptions.HIDE_APPS_KEY,"ic_ps_apps_list_hide",mAccent,"Hide Apps list","Removes Apps list from the menu you see when you hold the home screen.");
                 finishGroup(home);
-                section(page,"Look");
-                LinearLayout look=group(page);
-                row(look,MenuSection.KEY,"ic_ps_menu_section",mAccent,"Pixel Suite section","Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.");
-                row(look,MenuSection.BOTH,"ic_ps_menu_both",mAccent,"Open both at once","Keep the Pixel Suite section open when you open Shortcuts or Actions.");
-                row(look,LauncherFeatures.ONE_PANEL_MENU,"ic_ps_one_panel",mAccent,"One panel","Show hold menus as one panel instead of Pixel launcher's separate cards.");
-                finishGroup(look);
                 section(page,"How it works");
                 explanation(page,"Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.");
                 explanation(page,"Hold and drag a shortcut to move it. Turn its switch off to hide it.");
@@ -1073,7 +1068,7 @@ public class SettingsActivity extends Activity {
             explanation(page,"When you untick apps, Back up saves their current versions first.");
             explanation(page,"The green button puts a saved version back, with its data and sign-ins.");
             explanation(page,"Backup & Restore keeps every saved version, also of uninstalled apps.");
-            explanation(page,"Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.");
+            explanation(page,"Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.");
 
             mStoreBlockerPage=new StoreBlockerPage(this,STORE_IO,mText,mTextSecondary,mAccent,mOnAccent,mSwitches.get(StoreBlocker.UNLOCK_KEY),selectedCount);
 
@@ -1559,7 +1554,7 @@ public class SettingsActivity extends Activity {
 
             String[] entries=Changelog.read(this).split("(?m)^## ");int shown=0;
 
-            for(String entry:entries){if(entry.trim().isEmpty())continue;if(shown++>=3)break;int end=entry.indexOf('\n');String heading=end<0?entry.trim():entry.substring(0,end).trim();String body=end<0?"":entry.substring(end+1).trim();int introEnd=body.indexOf("\n\n");if(introEnd>=0&&!body.startsWith("✨")&&!body.startsWith("•")&&!body.startsWith("-"))body=body.substring(introEnd+2).trim();changelogEntry(page,heading,body);}
+            for(String entry:entries){if(entry.trim().isEmpty())continue;if(shown++>=3)break;int end=entry.indexOf('\n');String heading=end<0?entry.trim():entry.substring(0,end).trim();String body=end<0?"":entry.substring(end+1).trim();int introEnd=body.indexOf("\n\n");int items=changelogItems(body);if(introEnd>=0&&body.substring(0,introEnd).indexOf('\n')<0&&!body.startsWith("✨")&&!body.startsWith("•")&&!body.startsWith("-"))body=body.substring(introEnd+2).trim();if(changelogItems(body)!=items)Health.problem("SettingsActivity","changelog items hidden",heading+": "+(items-changelogItems(body))+" of "+items+" items not shown");changelogEntry(page,heading,body);}
 
             return;
         }
@@ -2148,6 +2143,8 @@ public class SettingsActivity extends Activity {
         else if(v instanceof ViewGroup)for(int i=0;i<((ViewGroup)v).getChildCount();i++)healthTexts(((ViewGroup)v).getChildAt(i),out);
     }
 
+    private static int changelogItems(String body){int n=0;for(String line:body.split("\n"))if(line.trim().startsWith("\u2022"))n++;return n;}
+
     private void changelogEntry(LinearLayout page,String heading,String body){
         section(page,heading);
 
@@ -2258,9 +2255,10 @@ public class SettingsActivity extends Activity {
 
         image.setPadding(dp(9),dp(9),dp(9),dp(9));image.setScaleType(ImageView.ScaleType.FIT_CENTER);GradientDrawable badge=new GradientDrawable();badge.setShape(GradientDrawable.OVAL);badge.setColor(sectionColor(icon));image.setBackground(badge);
 
-        LinearLayout.LayoutParams iconParams=new LinearLayout.LayoutParams(dp(44),dp(44));iconParams.rightMargin=dp(16);row.addView(image,iconParams);
+        LinearLayout.LayoutParams iconParams=new LinearLayout.LayoutParams(dp(44),dp(44));iconParams.setMarginEnd(dp(16));row.addView(image,iconParams);
 
-        LinearLayout labels=new LinearLayout(this);labels.setOrientation(1);labels.addView(text(title,18,mText,false));
+        final LinearLayout labels=new LinearLayout(this);labels.setOrientation(1);labels.addView(text(title,18,mText,false));
+        final ImageView rowIcon=image;final String rowTitle=title;row.addOnLayoutChangeListener(new View.OnLayoutChangeListener(){public void onLayoutChange(View v,int l,int t,int r,int b,int ol,int ot,int or,int ob){checkRowGap(rowIcon,labels,rowTitle);}});
 
         TextView description=text(summary,14,mTextSecondary,false);description.setMaxLines(2);description.setEllipsize(android.text.TextUtils.TruncateAt.END);description.setPadding(0,dp(4),0,0);labels.addView(description);
 
@@ -2269,6 +2267,18 @@ public class SettingsActivity extends Activity {
         if("Google apps".equals(title)||("Widgets feed".equals(title)&&"ic_ps_widget_panel".equals(icon))||"google_apps".equals(getIntent().getStringExtra("page")))PatronUi.navigationBadge(this,row,title);
 
         row.setClickable(true);row.setFocusable(true);row.setContentDescription(I18n.cs(title));row.setTag("search.anchor:"+title);row.setOnClickListener(new View.OnClickListener(){public void onClick(View v){if(PatronAccess.protectedPage(getIntent().getStringExtra("page"))&&!PatronAccess.unlocked()){PatronPaper.open(SettingsActivity.this,0,null);return;}action.run();}});group.addView(row,new LinearLayout.LayoutParams(-1,-2));
+    }
+
+    private static boolean sRowGapSaid;
+    private void checkRowGap(View icon,View labels,String title){
+        try{
+            if(sRowGapSaid||icon.getWidth()<=0||labels.getWidth()<=0)return;
+            boolean rtl=icon.getLayoutDirection()==View.LAYOUT_DIRECTION_RTL;
+            int gap=rtl?icon.getLeft()-labels.getRight():labels.getLeft()-icon.getRight();
+            if(gap>=dp(8))return;
+            sRowGapSaid=true;
+            Health.problem("SettingsActivity","row text under its icon","\""+title+"\" in "+(I18n.lang()==null?"English":I18n.lang())+(rtl?" (right-to-left)":"")+": "+gap+" px between the icon and the text (needs "+dp(16)+")");
+        }catch(Throwable error){Health.caught(error);}
     }
 
     private void updateChoiceLabel(String key,int value){
@@ -2989,7 +2999,7 @@ public class SettingsActivity extends Activity {
                 java.util.Set<String> blocked="null".equals(values.get(0))?new java.util.HashSet<String>(java.util.Arrays.asList(StoreBlocker.CORE)):MiscOptions.parse(values.get(0));
 
                 if(!"1".equals(values.get(2)))blocked.addAll(java.util.Arrays.asList(StoreBlocker.CORE));
-                blocked.addAll(StoreBlocker.featureApps(getContentResolver()).keySet());
+                java.util.Set<String> released=StoreBlocker.released(getContentResolver(),values.get(2));for(String pkg:StoreBlocker.featureApps(getContentResolver()).keySet())if(!released.contains(pkg))blocked.add(pkg);
 
                 int count=0;for(String pkg:blocked)if(rooted.contains(pkg))count++;else try{getPackageManager().getApplicationInfo(pkg,0);count++;}catch(Exception missing){}
 
@@ -3171,6 +3181,15 @@ public class SettingsActivity extends Activity {
         }
         @Override public boolean onInterceptTouchEvent(android.view.MotionEvent e){return locked||super.onInterceptTouchEvent(e);}
         @Override public boolean onTouchEvent(android.view.MotionEvent e){return locked||super.onTouchEvent(e);}
+    }
+
+    private void switchSection(LinearLayout page,String label,String key,String description){
+        LinearLayout head=new LinearLayout(this);head.setOrientation(LinearLayout.HORIZONTAL);head.setGravity(Gravity.CENTER_VERTICAL);
+        head.setPaddingRelative(dp(8),dp(16),dp(16),0);
+        TextView t=text(label,14,mAccent,true);head.addView(t,new LinearLayout.LayoutParams(0,-2,1));
+        Switch sw=menuSwitch(key,label,null);head.addView(sw,new LinearLayout.LayoutParams(-2,-2));
+        head.setTag("ps_section");page.addView(head);
+        TextView d=text(description,14,mTextSecondary,false);d.setPaddingRelative(dp(8),0,dp(72),dp(10));page.addView(d);
     }
 
     private void section(LinearLayout page, String label) {

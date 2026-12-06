@@ -1,3 +1,14 @@
+## v3.2.6
+🔄 Cambios en el menú al mantener pulsado
+• **Abrir ambas a la vez** y **Un solo panel** ya no están: quería quitarlas en la 3.2.5, pero olvidé sacarlas de esa versión. Ahora todos los menús al mantener pulsado usan las tarjetas separadas del Lanzador Pixel, con tu estilo. (Estaban en Lanzador Pixel › Menú al mantener pulsado)
+• **Sección de Pixel Suite**: su interruptor está ahora junto a **Accesos directos de Pixel Suite**, arriba de la página, y está activado para todos. Desactívalo y los accesos directos de Pixel Suite aparecen sin más en la lista del menú. (Lanzador Pixel › Menú al mantener pulsado)
+
+🐞 Correcciones de Pixel Suite
+• **Bloqueador de Play Store**: con **Desbloquear apps OEM** activado, puedes desmarcar WhatsApp y dejar que se actualice. Se quedaba bloqueado y no se podía desmarcar mientras **Bloquear llamadas de WhatsApp** estaba activado. (Bloqueador OTA y de Store › Bloqueador de Play Store › Seleccionar apps)
+• **Persa, árabe, hebreo**: en las páginas de Pixel Suite, el texto de cada opción vuelve a estar junto a su icono en lugar de quedar debajo.
+
+Instala sobre tu versión actual y reinicia.
+
 ## v3.2.5
 Revisión de estado, un menú al mantener pulsado que ordenas tú, la sincronización con Keep a tu manera y una tarjeta de llamada que se queda arriba en Marcador Pixel, Google Wallet en el botón de encendido y muchas correcciones.
 

@@ -42,7 +42,6 @@ final class LauncherFeatures {
     static final String HIDE_HOME_SHORTCUTS = "pixelsuite_home_hide_shortcuts";
     static final String CLEAR_BADGE_MENU = "pixelsuite_clear_badge_menu", FORCE_STOP_MENU = "pixelsuite_force_stop_menu";
     static final String FOLDER_RENAME_MENU = "pixelsuite_home_folder_rename", FOLDER_SORT_MENU = "pixelsuite_home_folder_sort";
-    static final String ONE_PANEL_MENU = "pixelsuite_menu_one_panel";
     static final String NO_SWIPE_HINT = "pixelsuite_drawer_no_swipe_hint";
     static final String LABEL_SIZE = "pixelsuite_icon_label_size";
     static final String HIDE_SEARCH = "pixelsuite_hide_search_bar";
@@ -67,7 +66,7 @@ final class LauncherFeatures {
     static boolean on(String key){return Boolean.TRUE.equals(enabled.get(key));}
     static void reload(Activity a){
         Map<String,Boolean> next=new java.util.HashMap<String,Boolean>();
-        for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,DrawerIconColors.KEY,CLEAR_BADGE_MENU,FORCE_STOP_MENU,FOLDER_RENAME_MENU,FOLDER_SORT_MENU,ONE_PANEL_MENU})next.put(key,Feature.on(a,key));
+        for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,DrawerIconColors.KEY,CLEAR_BADGE_MENU,FORCE_STOP_MENU,FOLDER_RENAME_MENU,FOLDER_SORT_MENU})next.put(key,Feature.on(a,key));
         labelLevel=IconLabelScale.level(Settings.Secure.getInt(a.getContentResolver(),LABEL_LEVEL,2));
         SurfaceStyle.refresh();restyle=SurfaceStyle.restyled(a);styleDisc=restyle||!FrostedSurface.dark(a);
         enabled=next;
@@ -97,7 +96,7 @@ final class LauncherFeatures {
                             refresh();
                         }
                     };
-                    for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,LABEL_LEVEL,GRID_SIZE,DRAWER_GRID_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,SurfaceStyle.KEY,DrawerIconColors.KEY,CLEAR_BADGE_MENU,FORCE_STOP_MENU,FOLDER_RENAME_MENU,FOLDER_SORT_MENU,ONE_PANEL_MENU})
+                    for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,LABEL_LEVEL,GRID_SIZE,DRAWER_GRID_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,SurfaceStyle.KEY,DrawerIconColors.KEY,CLEAR_BADGE_MENU,FORCE_STOP_MENU,FOLDER_RENAME_MENU,FOLDER_SORT_MENU})
                         a.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(key),false,observer);
                     Xp.setAdditionalInstanceField(a,"pixelsuite_settings_observer",observer);
                     GoogleAliases.publish();
@@ -211,7 +210,6 @@ final class LauncherFeatures {
     }
     static boolean frostedMenu(Object popup) { return panelMenu(popup) || cardMenu(popup); }
     static boolean panelMenu(Object popup) {
-        if (on(ONE_PANEL_MENU)) return true;
         try { return type("model.data.FolderInfo").isInstance(get(popup, "itemInfo")); } catch (Throwable ignored) { return false; }
     }
     static boolean privateItem(Object info) {

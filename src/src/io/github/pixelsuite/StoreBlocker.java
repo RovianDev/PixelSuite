@@ -22,6 +22,8 @@ final class StoreBlocker {
     static final String PLAY = "com.android.vending";
     static final String KEY = "pixelsuite_store_block";
     static final String UNLOCK_KEY = "pixelsuite_store_unlock_oem";
+
+    static final String RELEASED_KEY = "pixelsuite_store_released";
     static final String[] CORE = {
             "com.google.android.apps.nexuslauncher",
             "com.google.android.dialer",
@@ -79,8 +81,19 @@ final class StoreBlocker {
         if (list == null) Collections.addAll(out, CORE);
         else for (String p : list.split(",")) if (!p.trim().isEmpty()) out.add(p.trim());
         if (!"1".equals(unlock)) Collections.addAll(out, CORE);
-        out.addAll(featureApps(cr).keySet());
+        Set<String> released = released(cr, unlock);
+        for (String pkg : featureApps(cr).keySet()) if (!released.contains(pkg)) out.add(pkg);
         return Collections.unmodifiableSet(out);
+    }
+
+    static Set<String> released(ContentResolver cr, String unlock) {
+        Set<String> out = new HashSet<String>();
+        if (!"1".equals(unlock)) return out;
+        try {
+            String v = Settings.Secure.getString(cr, RELEASED_KEY);
+            if (v != null && !"null".equals(v)) for (String p : v.split(",")) if (!p.trim().isEmpty()) out.add(p.trim());
+        } catch (Throwable ignored) { }
+        return out;
     }
     static Set<String> guarded(ContentResolver cr) {
         String unlock = null;
@@ -117,6 +130,7 @@ final class StoreBlocker {
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(KEY), false, o);
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(StoreBackup.ALLOW_KEY), false, o);
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(UNLOCK_KEY), false, o);
+            c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(RELEASED_KEY), false, o);
             for (String[] f : FEATURE_APPS) c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(f[0]), false, o);
             return s;
         } catch (Throwable t) { return Collections.emptySet(); }

@@ -74,6 +74,8 @@ final class Rtl {
             ViewGroup.MarginLayoutParams m = (ViewGroup.MarginLayoutParams) p;
             if (m.leftMargin != m.rightMargin && !m.isMarginRelative()) {
                 int ml = m.leftMargin, mr = m.rightMargin; m.setMarginStart(ml); m.setMarginEnd(mr); changed = true;
+
+                v.setLayoutParams(m);
             }
         }
         if (p instanceof LinearLayout.LayoutParams) { int g = relative(((LinearLayout.LayoutParams) p).gravity); if (g != ((LinearLayout.LayoutParams) p).gravity) { ((LinearLayout.LayoutParams) p).gravity = g; changed = true; } }

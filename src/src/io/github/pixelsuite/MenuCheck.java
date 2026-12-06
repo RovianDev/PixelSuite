@@ -84,8 +84,7 @@ final class MenuCheck {
 
     private static void check(final ViewGroup menu, final MenuSection.Section s, String when) {
         final Context c = menu.getContext();
-        final boolean one = ComposeMenu.onePanel();
-        final String look = LookCheck.look(c) + (one ? ", One panel" : "") + ", " + when;
+        final String look = LookCheck.look(c) + ", " + when;
         float d = c.getResources().getDisplayMetrics().density;
 
         String why = s.overflow(0);
@@ -122,7 +121,7 @@ final class MenuCheck {
             if (!s.isAttachedToWindow()) return;
             if ((section >>> 24) < 0x28) { Health.problem("MenuSection", "section not painted", "the Pixel Suite section has no card on screen: its rows are drawn over what is behind the menu (" + look + ")"); return; }
             if (flat && !LookCheck.near(section, want, 16)) Health.problem("MenuSection", "section colour", "the Pixel Suite section is " + LookCheck.hex(section) + " on screen, " + LookCheck.hex(want) + " expected (" + look + ")");
-            if (one || !flat) return;
+            if (!flat) return;
 
             View card = null;
             for (int i = 0; i < menu.getChildCount(); i++) { View v = menu.getChildAt(i); if (v != s && v.getVisibility() == View.VISIBLE && v.getHeight() >= 52 * c.getResources().getDisplayMetrics().density && v.getClass().getName().contains("ComposeView")) { card = v; break; } }

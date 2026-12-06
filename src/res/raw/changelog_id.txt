@@ -1,3 +1,14 @@
+## v3.2.6
+🔄 Perubahan menu tahan
+• **Buka keduanya sekaligus** dan **Satu panel** dihapus: saya berniat menghapusnya di 3.2.5, tetapi lupa mengeluarkannya dari build tersebut. Kini setiap menu tahan memakai kartu terpisah Peluncur Pixel, sesuai tampilan Anda. (Dulu ada di Peluncur Pixel › Menu tahan)
+• **Bagian Pixel Suite**: tombolnya kini ada di samping **Pintasan Pixel Suite** di bagian atas halaman, dan aktif untuk semua orang. Matikan, dan pintasan Pixel Suite cukup tampil di daftar menu. (Peluncur Pixel › Menu tahan)
+
+🐞 Perbaikan Pixel Suite
+• **Pemblokir Play Store**: dengan **Buka kunci aplikasi OEM** aktif, Anda bisa menghapus centang WhatsApp dan membiarkannya diperbarui. Sebelumnya WhatsApp tetap terkunci dan centangnya tidak bisa dihapus selama **Blokir panggilan WhatsApp** aktif. (Pemblokir OTA & Store › Pemblokir Play Store › Pilih aplikasi)
+• **Persia, Arab, Ibrani**: di halaman Pixel Suite, teks setiap opsi kembali berada di samping ikonnya, tidak lagi masuk ke bawahnya.
+
+Pasang di atas versi Anda saat ini lalu mulai ulang.
+
 ## v3.2.5
 Pemeriksaan kesehatan, menu tahan yang Anda atur sendiri, sinkronisasi Keep sesuai keinginan Anda dan kartu panggilan yang tetap di atas di Dialer Pixel, Google Wallet di tombol daya, dan banyak perbaikan.
 

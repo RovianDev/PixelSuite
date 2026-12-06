@@ -1,3 +1,14 @@
+## v3.2.6
+🔄 Changements du menu d'appui prolongé
+• **Ouvrir les deux à la fois** et **Un seul panneau** ont disparu : je voulais les retirer dans la 3.2.5, mais j'ai oublié de les enlever de cette version. Tous les menus d'appui prolongé utilisent désormais les cartes séparées du Lanceur Pixel, avec votre style. (Ils se trouvaient dans Lanceur Pixel › Menu d'appui prolongé)
+• **Section Pixel Suite** : son interrupteur est maintenant à côté de **Raccourcis Pixel Suite**, en haut de la page, et il est activé pour tout le monde. Désactivez-le et les raccourcis de Pixel Suite sont simplement listés dans le menu. (Lanceur Pixel › Menu d'appui prolongé)
+
+🐞 Corrections de Pixel Suite
+• **Bloqueur du Play Store** : avec **Déverrouiller les applis OEM** activé, vous pouvez décocher WhatsApp et le laisser se mettre à jour. Il restait verrouillé et impossible à décocher tant que **Bloquer les appels WhatsApp** était activé. (Bloqueur OTA et Store › Bloqueur du Play Store › Sélectionner des applis)
+• **Persan, arabe, hébreu** : sur les pages de Pixel Suite, le texte de chaque option est de nouveau à côté de son icône au lieu de passer dessous.
+
+Installez par-dessus votre version actuelle et redémarrez.
+
 ## v3.2.5
 Bilan de santé, un menu d'appui prolongé que vous organisez vous-même, la synchronisation Keep à votre façon et une carte d'appel qui reste en haut dans Téléphone Pixel, Google Wallet sur le bouton Marche/Arrêt, et de nombreuses corrections.
 

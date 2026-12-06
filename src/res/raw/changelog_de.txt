@@ -1,3 +1,14 @@
+## v3.2.6
+🔄 Änderungen am Halte-Menü
+• **Beide gleichzeitig öffnen** und **Ein Feld** sind weg: Ich wollte sie schon in 3.2.5 entfernen, habe aber vergessen, sie aus diesem Build zu nehmen. Jedes Halte-Menü nutzt jetzt die getrennten Karten des Pixel-Launchers in deinem Look. (Sie waren unter Pixel-Launcher › Halte-Menü)
+• **Pixel Suite-Bereich**: Sein Schalter steht jetzt oben auf der Seite neben **Pixel Suite-Verknüpfungen** und ist für alle an. Schalte ihn aus, und die Verknüpfungen von Pixel Suite stehen einfach in der Liste des Menüs. (Pixel-Launcher › Halte-Menü)
+
+🐞 Fehlerbehebungen in Pixel Suite
+• **Play Store-Blocker**: Wenn **OEM-Apps freigeben** an ist, kannst du WhatsApp abwählen und aktualisieren lassen. Solange **WhatsApp-Anrufe blockieren** an war, blieb es gesperrt und ließ sich nicht abwählen. (OTA- & Store-Blocker › Play Store-Blocker › Apps auswählen)
+• **Persisch, Arabisch, Hebräisch**: Auf den Seiten von Pixel Suite steht der Text jeder Option wieder neben ihrem Symbol statt darunter.
+
+Über die aktuelle Version installieren und neu starten.
+
 ## v3.2.5
 Gesundheitscheck, ein Halte-Menü, das du selbst anordnest, Keep-Synchronisierung nach deinem Wunsch und eine Anrufkarte, die in Pixel Telefon oben bleibt, Google Wallet auf der Ein-/Aus-Taste und viele Fehlerbehebungen.
 

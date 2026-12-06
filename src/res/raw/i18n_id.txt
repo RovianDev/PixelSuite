@@ -2268,3 +2268,7 @@ Hold an app on the home screen once, then come back: Pixel launcher's shortcuts 
 Hold and drag a shortcut to move it. Turn its switch off to hide it.	Tahan dan seret pintasan untuk memindahkannya. Matikan tombolnya untuk menyembunyikannya.
 Reorder and hide shortcuts	Atur ulang dan sembunyikan pintasan
 Syncing dialer notes	Menyinkronkan catatan dialer
+Kept from updates while {0} is on, so an update can't break it. Turn that off, or turn on Unlock OEM apps, to let it update.	Tidak diperbarui selama {0} aktif, agar pembaruan tidak merusaknya. Nonaktifkan, atau aktifkan Buka kunci aplikasi OEM, untuk mengizinkan pembaruan.
+Updating it may break {0}.	Memperbaruinya dapat merusak {0}.
+Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Opsi yang bekerja di dalam aplikasi, seperti "Blokir panggilan WhatsApp", mencegah aplikasi itu diperbarui selama aktif. Aktifkan Buka kunci aplikasi OEM untuk menghapus centangnya.
+Grouped in a section you open and close with its arrows. Off: listed in the menu.	Dikelompokkan dalam bagian yang dibuka dan ditutup dengan panahnya. Nonaktif: tampil di daftar menu.

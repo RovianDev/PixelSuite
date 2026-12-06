@@ -29,7 +29,7 @@ final class MenuSection {
     private MenuSection() {}
 
     static final String KEY = "pixelsuite_menu_section";
-    static final String BOTH = "pixelsuite_menu_section_both";
+
     private static final String PKG = "com.google.android.apps.nexuslauncher";
     private static final String TAG = "pixelsuite_menu_section_view";
     private static final int R_PLAIN = 0x7f5e0101;
@@ -47,19 +47,18 @@ final class MenuSection {
 
     static boolean switching() { Section s = current.get(); return s != null && s.running; }
 
-    static boolean on(Context c) { try { return Settings.Secure.getInt(c.getContentResolver(), KEY, 0) == 1; } catch (Throwable t) { return false; } }
-    private static boolean both(Context c) { try { return Settings.Secure.getInt(c.getContentResolver(), BOTH, 0) == 1; } catch (Throwable t) { return false; } }
+    static boolean on(Context c) { try { return Settings.Secure.getInt(c.getContentResolver(), KEY, 1) == 1; } catch (Throwable t) { return true; } }
 
     private static volatile boolean pendingOpen;
 
-    static void pending(Context c) { try { pendingOpen = prefs(c).getBoolean("open", false) && !both(c) && !LauncherFeatures.on(LauncherFeatures.ONE_PANEL_MENU); } catch (Throwable t) { pendingOpen = false; } }
+    static void pending(Context c) { try { pendingOpen = prefs(c).getBoolean("open", false); } catch (Throwable t) { pendingOpen = false; } }
 
     static void noPending() { pendingOpen = false; }
 
     static boolean stockClosed() {
         if (pendingOpen) return true;
         Section s = current.get();
-        return s != null && s.isAttachedToWindow() && s.open && !s.bothNow();
+        return s != null && s.isAttachedToWindow() && s.open;
     }
 
     static boolean listOpen() {
@@ -73,7 +72,7 @@ final class MenuSection {
         Boolean prev = lastWants; lastWants = stockWantsOpen;
         if (pendingOpen) return true;
         final Section s = current.get();
-        if (s == null || !s.isAttachedToWindow() || !s.open || s.bothNow()) return false;
+        if (s == null || !s.isAttachedToWindow() || !s.open) return false;
         if (!stockWantsOpen) return true;
 
         if (prev == null || prev || android.os.SystemClock.uptimeMillis() - s.closedAt < 350) return true;
@@ -119,11 +118,10 @@ final class MenuSection {
         lastWants = null;
         describe(popup, "opened, section " + (s.open ? "open" : "closed"));
 
-        if (!s.bothNow() && s.style("ACCORDION")) s.wasList = true;
+        if (s.style("ACCORDION")) s.wasList = true;
         if (s.open) s.closeStock();
 
         else if (s.wasList) s.wake();
-        s.watchFit();
         pendingOpen = false;
         MenuCheck.later(popup, s, "opened");
     }
@@ -139,7 +137,7 @@ final class MenuSection {
 
     static void stockOpened() {
         Section s = current.get();
-        if (s == null || !s.isAttachedToWindow() || !s.open || s.bothNow()) return;
+        if (s == null || !s.isAttachedToWindow() || !s.open) return;
         s.toggle(false, false);
     }
 
@@ -411,10 +409,6 @@ final class MenuSection {
 
         boolean wasList;
 
-        private boolean crowded;
-
-        boolean bothNow() { return ComposeMenu.onePanel() || (both(getContext()) && !crowded); }
-
         private void wake() {
             try {
                 Object vm = LauncherFeatures.get(popup, "viewModel");
@@ -432,47 +426,6 @@ final class MenuSection {
                 if (pick == null) { Health.problem("MenuSection", "launcher card names not found", "the launcher's card names (ExpandedSection) weren't found; the menu falls back to its plain list"); wasList = false; style("LIST"); return; }
                 for (Method m : section.getClass().getMethods()) if (m.getName().equals("setValue") && m.getParameterTypes().length == 1) { m.invoke(section, pick); break; }
             } catch (Throwable t) { Health.problem("MenuSection", "launcher cards not redrawn", "the launcher's menu state couldn't be changed (redraw): " + t); wasList = false; style("LIST"); }
-        }
-
-        void watchFit() {
-            if (!both(getContext()) || ComposeMenu.onePanel()) return;
-            final View menu = (View) popup;
-
-            show(menu, false);
-            final long start = android.os.SystemClock.uptimeMillis();
-            final int[] frames = {0}, calm = {0};
-            final android.view.ViewTreeObserver.OnPreDrawListener watch = new android.view.ViewTreeObserver.OnPreDrawListener() {
-                @Override public boolean onPreDraw() {
-                    try {
-                        boolean give = !menu.isAttachedToWindow() || ++frames[0] > 14 || android.os.SystemClock.uptimeMillis() - start > 260;
-                        if (!give) {
-                            if (menu.getHeight() <= 0) return true;
-                            String why = overflow(0);
-                            if (why != null) {
-                                calm[0] = 0;
-                                if (!crowded) { crowded = true; Health.trace("MenuSection", "menu: both open " + why + ", one at a time for this menu"); closeStock(); }
-                                placeAgain();
-                                return true;
-                            }
-                            if (++calm[0] < 2) return true;
-                        }
-                        menu.getViewTreeObserver().removeOnPreDrawListener(this);
-                        show(menu, true);
-                        if (give && menu.isAttachedToWindow() && overflow(0) != null) Health.trace("MenuSection", "menu: shown after " + frames[0] + " frames while it still " + overflow(0));
-                    } catch (Throwable t) { show(menu, true); Health.caught(t); }
-                    return true;
-                }
-            };
-            menu.getViewTreeObserver().addOnPreDrawListener(watch);
-            menu.postDelayed(new Runnable() { @Override public void run() { try { menu.getViewTreeObserver().removeOnPreDrawListener(watch); } catch (Throwable ignored) { } show(menu, true); } }, 340);
-        }
-
-        private static java.lang.reflect.Method transitionAlpha;
-        private static void show(View menu, boolean yes) {
-            try {
-                if (transitionAlpha == null) transitionAlpha = View.class.getMethod("setTransitionAlpha", float.class);
-                transitionAlpha.invoke(menu, yes ? 1f : 0f);
-            } catch (Throwable t) { Health.caught(t); }
         }
 
         String overflow(int extra) {
@@ -499,20 +452,8 @@ final class MenuSection {
                 float h = mb - mt;
                 int ceiling = top; try { if (DrawerPopupLayout.eligible(popup)) ceiling = Math.max(top, DrawerPopupLayout.floor(layer)); } catch (Throwable ignored) { }
                 boolean room = icon.top - ceiling >= h + slack || layer.getHeight() - bottom - icon.bottom >= h + slack;
-                return room || (!ComposeMenu.onePanel() && both(getContext()) && !crowded) ? "covers its icon" : null;
+                return room ? "covers its icon" : null;
             } catch (Throwable t) { return null; }
-        }
-
-        boolean fitCheck() {
-            try {
-                if (!isAttachedToWindow() || !open || crowded || !both(getContext()) || ComposeMenu.onePanel()) return false;
-                String why = overflow(0);
-                if (why == null) return false;
-                crowded = true;
-                Health.trace("MenuSection", "menu: both open " + why + ", one at a time for this menu");
-                closeStock();
-                return true;
-            } catch (Throwable ignored) { return false; }
         }
 
         private boolean style(String want) {
@@ -557,13 +498,8 @@ final class MenuSection {
                 ends(true);
             } catch (Throwable ignored) { swMenu0 = -1; }
             size.target = fade.target = open ? 1f : 0f;
-
-            if (open && !crowded && both(getContext()) && !ComposeMenu.onePanel() && overflow(bodyFull()) != null) {
-                crowded = true;
-                Health.trace("MenuSection", "menu: both open wouldn't fit with the section open, one at a time for this menu");
-            }
             if (open) closeStock();
-            else if (wasList && !bothNow()) wake();
+            else if (wasList) wake();
             else if (restore) reopenStock();
             describe(popup, "after the section " + (open ? "opened" : "closed"));
             MenuCheck.later(popup, this, open ? "section opened" : "section closed");
@@ -571,7 +507,6 @@ final class MenuSection {
         }
 
         void closeStock() {
-            if (bothNow()) return;
             if (style("ACCORDION")) wasList = true;
             try {
                 Object vm = LauncherFeatures.get(popup, "viewModel");
@@ -590,7 +525,7 @@ final class MenuSection {
         }
 
         void reopenStock() {
-            if (stockBefore == null || bothNow()) return;
+            if (stockBefore == null) return;
             try {
                 Object vm = LauncherFeatures.get(popup, "viewModel");
                 Object section = LauncherFeatures.get(vm, "expandedSection$delegate");
@@ -604,11 +539,12 @@ final class MenuSection {
             float hz = 60f;
             try { if (getDisplay() != null) hz = getDisplay().getRefreshRate(); } catch (Throwable ignored) { }
             float dt = last == 0 ? 1f / Math.max(30f, Math.min(240f, hz)) : Math.min(0.05f, (now - last) / 1e9f);
+
             last = now;
 
             ViewGroup menuNow = (ViewGroup) popup;
             int full = bodyFull(), stockNow = menuNow.getHeight() - body.getHeight();
-            if (!swMoved && (swStock0 < 0 || Math.abs(stockNow - swStock0) > 3 || now - swAt > 70_000_000L || bothNow())) swMoved = true;
+            if (!swMoved && (swStock0 < 0 || Math.abs(stockNow - swStock0) > 3 || now - swAt > 70_000_000L)) swMoved = true;
             int stockEnd = open ? stockWhenOpen : stockWhenClosed;
 
             if (last != 0 && clampedAhead && glideWait < 150_000_000L && clamp((now - swAt - glideWait) / 330e6f) < 0.5f) glideWait += now - last;
@@ -665,7 +601,6 @@ final class MenuSection {
                     } catch (Throwable error) { Health.caught(error); }
                 } }, 400);
                 post(this::keepOnScreen);
-                post(new Runnable() { @Override public void run() { if (fitCheck()) postDelayed(new Runnable() { @Override public void run() { placeAgain(); } }, 220); } });
 
                 final boolean keep = oursAtFirst && Math.abs(((View) popup).getX() - xAtFirst) < 2f;
                 if (!open && PopupAbove.ours(popup) && keep) Health.trace("MenuSection", "menu: the section closed; the menu stays where it opened (placed by Pixel Suite at its first switch)");

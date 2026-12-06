@@ -2268,3 +2268,7 @@ Hold an app on the home screen once, then come back: Pixel launcher's shortcuts 
 Hold and drag a shortcut to move it. Turn its switch off to hide it.	Halte und ziehe eine Verknüpfung, um sie zu verschieben. Schalte ihren Schalter aus, um sie auszublenden.
 Reorder and hide shortcuts	Verknüpfungen sortieren und ausblenden
 Syncing dialer notes	Dialer-Notizen werden synchronisiert
+Kept from updates while {0} is on, so an update can't break it. Turn that off, or turn on Unlock OEM apps, to let it update.	Bleibt ohne Updates, solange {0} an ist, damit kein Update es kaputt macht. Schalte das aus oder aktiviere „OEM-Apps freigeben“, um Updates zuzulassen.
+Updating it may break {0}.	Ein Update kann {0} beeinträchtigen.
+Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Optionen, die in einer App arbeiten, wie „WhatsApp-Anrufe blockieren“, halten diese App von Updates ab, solange sie an sind. Aktiviere „OEM-Apps freigeben“, um sie abzuwählen.
+Grouped in a section you open and close with its arrows. Off: listed in the menu.	In einem Bereich gesammelt, den du mit seinen Pfeilen öffnest und schließt. Aus: in der Liste des Menüs.

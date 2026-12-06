@@ -2268,3 +2268,7 @@ Hold an app on the home screen once, then come back: Pixel launcher's shortcuts 
 Hold and drag a shortcut to move it. Turn its switch off to hide it.	সরাতে শর্টকাট চেপে ধরে টানুন। লুকাতে এর সুইচ বন্ধ করুন।
 Reorder and hide shortcuts	শর্টকাট সাজান ও লুকান
 Syncing dialer notes	ডায়ালারের নোট সিঙ্ক হচ্ছে
+Kept from updates while {0} is on, so an update can't break it. Turn that off, or turn on Unlock OEM apps, to let it update.	{0} চালু থাকা অবস্থায় আপডেট বন্ধ থাকে, যাতে কোনো আপডেট এটি নষ্ট না করে। আপডেট হতে দিতে ওটি বন্ধ করুন, অথবা OEM অ্যাপ আনলক করুন চালু করুন।
+Updating it may break {0}.	আপডেট করলে {0} নষ্ট হতে পারে।
+Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	যেসব অপশন কোনো অ্যাপের ভেতরে কাজ করে, যেমন "WhatsApp কল ব্লক করুন", সেগুলো চালু থাকলে সেই অ্যাপ আপডেট হয় না। টিক তুলতে OEM অ্যাপ আনলক করুন চালু করুন।
+Grouped in a section you open and close with its arrows. Off: listed in the menu.	একটি বিভাগে একসাথে থাকে, যা তীরচিহ্ন দিয়ে খোলা ও বন্ধ করা যায়। বন্ধ থাকলে: মেনুতে তালিকাভুক্ত থাকে।

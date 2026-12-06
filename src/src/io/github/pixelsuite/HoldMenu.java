@@ -12,9 +12,20 @@ final class HoldMenu {
 
     static final String KEPT = "pixelsuite_hold_menu_seeded";
     static final String[] KEYS = { LauncherFeatures.CLEAR_BADGE_MENU, LauncherFeatures.FORCE_STOP_MENU,
-            LauncherFeatures.FOLDER_RENAME_MENU, LauncherFeatures.FOLDER_SORT_MENU, HomeOptions.SETTINGS_KEY, LauncherFeatures.ONE_PANEL_MENU };
+            LauncherFeatures.FOLDER_RENAME_MENU, LauncherFeatures.FOLDER_SORT_MENU, HomeOptions.SETTINGS_KEY };
+
+    static final String LOOK_APPLIED = "pixelsuite_menu_look_applied";
+    static void applyLook() {
+        try {
+            if ("1".equals(get(LOOK_APPLIED))) return;
+            List<String> done = Root.run("settings put secure " + MenuSection.KEY + " 1; settings delete secure pixelsuite_menu_stock_arrows; settings delete secure pixelsuite_menu_section_both; settings delete secure pixelsuite_menu_one_panel; settings put secure " + LOOK_APPLIED + " 1");
+            if (done == null) { Health.trace("HoldMenu", "hold menu: couldn't turn the Pixel Suite section on yet (no root), next time"); return; }
+            Health.trace("HoldMenu", "hold menu: Pixel Suite section turned on (once, for everyone)");
+        } catch (Throwable t) { Health.caught(t); }
+    }
 
     static void keep(Context c, boolean updated) {
+        applyLook();
         try {
             if ("1".equals(get(KEPT))) return;
             if (!updated) {

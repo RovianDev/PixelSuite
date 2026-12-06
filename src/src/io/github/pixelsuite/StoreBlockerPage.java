@@ -25,7 +25,13 @@ final class StoreBlockerPage {
     private final Set<String> core=new HashSet<String>(Arrays.asList(StoreBlocker.CORE));
 
     private final Map<String,String> kept=new HashMap<String,String>();
-    private boolean locked(String pkg){return (!unlock&&core.contains(pkg))||kept.containsKey(pkg);}
+    private boolean locked(String pkg){return !unlock&&(core.contains(pkg)||kept.containsKey(pkg));}
+
+    private final Set<String> released=new TreeSet<String>();private Set<String> releasedSaved=new TreeSet<String>();
+    private boolean heldByFeature(String pkg){return kept.containsKey(pkg)&&!(unlock&&released.contains(pkg));}
+
+    private boolean heldApplied(String pkg){return saved.contains(pkg)||(!unlock&&core.contains(pkg))||(kept.containsKey(pkg)&&!(unlock&&releasedSaved.contains(pkg)));}
+    private boolean same(){return selected.equals(saved)&&released.equals(releasedSaved);}
     private final Set<String> selected=new TreeSet<String>();
     private final Set<String> installedPackages=new HashSet<String>();
     private final Map<String,StoreUpdates.Available> updates=new HashMap<String,StoreUpdates.Available>();
@@ -98,8 +104,9 @@ final class StoreBlockerPage {
         if(!live())return;if(loading||saving){reload=true;return;}loading=true;
         io.execute(new Runnable(){public void run(){
             try{
-                List<String> values=Root.run("settings get secure "+StoreBlocker.KEY+"; settings get secure "+StoreBlocker.UNLOCK_KEY+"; settings get secure pixelsuite_store_scope_defaults_cleaned");
-                if(values==null||values.size()<3)throw new IllegalStateException("Root unavailable");
+                List<String> values=Root.run("settings get secure "+StoreBlocker.KEY+"; settings get secure "+StoreBlocker.UNLOCK_KEY+"; settings get secure pixelsuite_store_scope_defaults_cleaned; settings get secure "+StoreBlocker.RELEASED_KEY);
+                if(values==null||values.size()<4)throw new IllegalStateException("Root unavailable");
+                final Set<String> releasedNow="null".equals(values.get(3))?new TreeSet<String>():MiscOptions.parse(values.get(3));
                 final boolean unlocked="1".equals(values.get(1));
                 final Map<String,String> keptNow=StoreBlocker.featureApps(activity.getContentResolver());
                 final boolean cleanOldDefaults=!"1".equals(values.get(2));
@@ -127,12 +134,13 @@ final class StoreBlockerPage {
                     if(Root.run("settings put secure "+StoreBlocker.KEY+" '"+MiscOptions.join(original)+"'")==null)throw new IllegalStateException("Root unavailable");
                 }
                 if(cleanOldDefaults&&Root.run("settings put secure pixelsuite_store_scope_defaults_cleaned 1")==null)throw new IllegalStateException("Root unavailable");
-                Set<String> heldNow=new HashSet<String>(original);if(!unlocked)heldNow.addAll(core);heldNow.addAll(keptNow.keySet());heldNow.retainAll(installed);
+                Set<String> heldNow=new HashSet<String>(original);if(!unlocked)heldNow.addAll(core);for(String k:keptNow.keySet())if(!(unlocked&&releasedNow.contains(k)))heldNow.add(k);heldNow.retainAll(installed);
                 final Map<String,StoreUpdates.Available> found=StoreUpdates.read(activity,heldNow);
                 final Map<String,List<StoreBackup.Saved>> savedApks=StoreBackup.all();
                 main.post(new Runnable(){public void run(){
                     if(!live())return;loading=false;
                     kept.clear();kept.putAll(keptNow);
+                    if(!saving&&(panel==null||!loaded)){releasedSaved=new TreeSet<String>(releasedNow);released.clear();released.addAll(releasedNow);}
                     if(!loaded){loaded=true;unlock=unlocked;saved=new TreeSet<String>(original);selected.addAll(original);}
                     else if(panel==null&&!saving){unlock=unlocked;saved=new TreeSet<String>(original);selected.clear();selected.addAll(original);}
                     selected.removeAll(removed);saved.removeAll(removed);
@@ -145,7 +153,7 @@ final class StoreBlockerPage {
             }catch(Exception failure){main.post(new Runnable(){public void run(){if(live()){loading=false;count.setText(I18n.cs("Couldn't load apps"));if(status!=null)status.setText(I18n.cs("Check root access and reopen this page."));ready();}}});}
         }});
     }
-    void unlockChanged(boolean value){if(!loaded||unlock==value)return;unlock=value;if(!unlock)selected.addAll(core);refresh(false);}
+    void unlockChanged(boolean value){if(!loaded||unlock==value)return;unlock=value;if(!unlock){selected.addAll(core);released.clear();released.addAll(releasedSaved);}refresh(false);}
     void show(){
         if(panel!=null)return;
         expanded=false;versionHint=new ScopePanel.Hint(activity,accent);
@@ -177,7 +185,7 @@ final class StoreBlockerPage {
     private TextView label(String value,int size,int color){TextView t=new TextView(activity);t.setText(I18n.cs(value));t.setTextSize(size);t.setTextColor(color);return t;}
     private void requestClose(){
         if(saving){AppToast.makeText(activity,I18n.cs("Wait for your changes to finish applying"),Toast.LENGTH_SHORT).show();return;}
-        if(!selected.equals(saved)){
+        if(!same()){
             if(discard!=null&&discard.isShowing())return;
             discard=new AlertDialog.Builder(activity).setTitle(I18n.cs("Discard changes?")).setMessage(I18n.cs("Your app selections haven't been applied.")).setNegativeButton(I18n.cs("Keep editing"),null).setPositiveButton(I18n.cs("Discard"),new DialogInterface.OnClickListener(){public void onClick(DialogInterface d,int which){selected.clear();selected.addAll(saved);if(!unlock)selected.addAll(core);closePanel();}}).create();
             discard.show();Rtl.dialog(discard);Window w=discard.getWindow();if(w!=null)w.setBackgroundDrawable(AppSurfaces.dialog(activity,28));
@@ -204,7 +212,7 @@ final class StoreBlockerPage {
         Collections.sort(blockedShown,(a,b)->{int n=collator.compare(a.name,b.name);return n==0?a.info.packageName.compareTo(b.info.packageName):n;});
         renderFolder(false);adapter.notifyDataSetChanged();
         status.setText(I18n.cs(protectedCount()+" apps protected from updates · "+(shown.size()+blockedShown.size())+" shown"));
-        if(pill!=null)pill.showApply(!selected.equals(saved));
+        if(pill!=null)pill.showApply(!same());
         updateBackupPill();
     }
     private boolean savedNow(Entry e){List<StoreBackup.Saved> l=backups.get(e.info.packageName);if(l!=null)for(StoreBackup.Saved x:l)if(x.code==e.code)return true;return false;}
@@ -212,11 +220,11 @@ final class StoreBlockerPage {
         wasHeld.addAll(saved);if(!unlock)wasHeld.addAll(core);
         ArrayList<Entry> out=new ArrayList<Entry>();
         for(Entry e:all){String p=e.info.packageName;if(!installedPackages.contains(p)||backedUp.contains(p)||savedNow(e))continue;
-            boolean pending=selected.contains(p)!=saved.contains(p),unheld=wasHeld.contains(p)&&!selected.contains(p)&&!kept.containsKey(p);
+            boolean pending=selected.contains(p)!=saved.contains(p)||released.contains(p)!=releasedSaved.contains(p),unheld=wasHeld.contains(p)&&!selected.contains(p)&&!heldByFeature(p);
             if(pending||unheld)out.add(e);}
         return out;
     }
-    private boolean pendingChange(){for(Entry e:all){String p=e.info.packageName;if(installedPackages.contains(p)&&selected.contains(p)!=saved.contains(p))return true;}return false;}
+    private boolean pendingChange(){for(Entry e:all){String p=e.info.packageName;if(installedPackages.contains(p)&&(selected.contains(p)!=saved.contains(p)||released.contains(p)!=releasedSaved.contains(p)))return true;}return false;}
     private void refreshBackups(){io.execute(new Runnable(){public void run(){final Map<String,List<StoreBackup.Saved>> m=StoreBackup.all();main.post(new Runnable(){public void run(){if(!live())return;backups.clear();backups.putAll(m);if(adapter!=null)adapter.notifyDataSetChanged();renderFolder(false);}});}});}
     private String pillLine;
     private void updateBackupPill(){
@@ -257,7 +265,7 @@ final class StoreBlockerPage {
     }
     private boolean inSelectedFolder(String pkg){return core.contains(pkg)||kept.containsKey(pkg);}
     private int selectedFolderCount(){Set<String> in=new HashSet<String>(core);in.addAll(kept.keySet());int count=0;for(String pkg:in)if(installedPackages.contains(pkg))count++;return count;}
-    private int protectedCount(){Set<String> on=new HashSet<String>(selected);on.addAll(kept.keySet());int count=0;for(String pkg:on)if(installedPackages.contains(pkg))count++;return count;}
+    private int protectedCount(){Set<String> on=new HashSet<String>(selected);for(String k:kept.keySet())if(heldByFeature(k))on.add(k);int count=0;for(String pkg:on)if(installedPackages.contains(pkg))count++;return count;}
     private void createFolder(){
         folder=new LinearLayout(activity);folder.setOrientation(1);folder.setBackground(new ThemeGlass(activity,22,ThemeGlass.RAISED));
         LinearLayout header=new LinearLayout(activity);header.setGravity(Gravity.CENTER_VERTICAL);header.setPadding(dp(10),dp(10),dp(4),dp(10));
@@ -322,12 +330,18 @@ final class StoreBlockerPage {
     }
     private Drawable icon(Entry e){Drawable value=icons.get(e.info.packageName);if(value==null)try{value=e.info.loadIcon(activity.getPackageManager());icons.put(e.info.packageName,value);}catch(Exception ignored){}return value;}
     private void apply(){
-        if(!loaded||saving||selected.equals(saved))return;
+        if(!loaded||saving||same())return;
         saving=true;search.setEnabled(false);unlockSwitch.setEnabled(false);adapter.notifyDataSetChanged();pill.applying();
         final Set<String> next=new TreeSet<String>(selected);final long start=SystemClock.uptimeMillis();
+        final Set<String> nextReleased=new TreeSet<String>(released);final boolean unlockNow=unlock;final Map<String,String> keptNow=new HashMap<String,String>(kept);
         io.execute(new Runnable(){public void run(){
-            final boolean ok=Root.run("settings put secure "+StoreBlocker.KEY+" '"+MiscOptions.join(next)+"' && am force-stop com.android.vending")!=null;
-            main.postDelayed(new Runnable(){public void run(){if(!live())return;saving=false;unlockSwitch.setEnabled(true);if(ok){saved=new TreeSet<String>(next);refresh(false);if(pill!=null)pill.applied();}else if(pill!=null)pill.applyFailed();if(search!=null)search.setEnabled(true);if(adapter!=null)adapter.notifyDataSetChanged();refreshCount();if(reload){reload=false;load();}}},Math.max(0,650-(SystemClock.uptimeMillis()-start)));
+            final boolean ok=Root.run("settings put secure "+StoreBlocker.KEY+" '"+MiscOptions.join(next)+"' && "+(nextReleased.isEmpty()?"settings delete secure "+StoreBlocker.RELEASED_KEY:"settings put secure "+StoreBlocker.RELEASED_KEY+" '"+MiscOptions.join(nextReleased)+"'")+" && am force-stop com.android.vending")!=null;
+            if(ok)try{
+                Set<String> held=StoreBlocker.blocked(activity.getContentResolver());
+                for(String pkg:nextReleased)if(unlockNow&&keptNow.containsKey(pkg)&&held.contains(pkg))Health.problem("StoreBlocker","app stayed locked after Unlock OEM apps",pkg+" was unticked with Unlock OEM apps on, but the Play Store blocker still holds it");
+                if(!nextReleased.isEmpty())Health.trace("StoreBlocker","store blocker: let update with Unlock OEM apps on: "+nextReleased);
+            }catch(Throwable error){Health.caught(error);}
+            main.postDelayed(new Runnable(){public void run(){if(!live())return;saving=false;unlockSwitch.setEnabled(true);if(ok){saved=new TreeSet<String>(next);releasedSaved=new TreeSet<String>(nextReleased);refresh(false);if(pill!=null)pill.applied();}else if(pill!=null)pill.applyFailed();if(search!=null)search.setEnabled(true);if(adapter!=null)adapter.notifyDataSetChanged();refreshCount();if(reload){reload=false;load();}}},Math.max(0,650-(SystemClock.uptimeMillis()-start)));
         }});
     }
     private void refreshCount(){int held=0;for(String pkg:selected)if(installedPackages.contains(pkg))held++;count.setText(I18n.cs(held+" apps protected from updates"));}
@@ -343,21 +357,25 @@ final class StoreBlockerPage {
             }else{row=(LinearLayout)reuse;h=(Holder)row.getTag();}
             row.animate().cancel();row.setTranslationY(0);
             h.packageName=e.info.packageName;boolean guarded=locked(e.info.packageName);boolean enabled=!saving&&!guarded;
-            h.name.setText(I18n.cs(e.name));h.pkg.setText(I18n.cs(versionLine(e)));bindSafe(e,h.pkg); h.check.setChecked(selected.contains(e.info.packageName)||kept.containsKey(e.info.packageName));h.check.jumpDrawablesToCurrentState(); h.check.setEnabled(!saving);h.check.setAlpha(guarded?.55f:1f);
+            h.name.setText(I18n.cs(e.name));h.pkg.setText(I18n.cs(versionLine(e)));bindSafe(e,h.pkg); h.check.setChecked(selected.contains(e.info.packageName)||heldByFeature(e.info.packageName));h.check.jumpDrawablesToCurrentState(); h.check.setEnabled(!saving);h.check.setAlpha(guarded?.55f:1f);
             Drawable icon=icons.get(e.info.packageName);if(icon==null)try{icon=e.info.loadIcon(activity.getPackageManager());icons.put(e.info.packageName,icon);}catch(Exception ignored){}if(icon!=null&&icon.getConstantState()!=null)icon=icon.getConstantState().newDrawable(activity.getResources()).mutate();h.icon.setImageDrawable(icon);
             row.setEnabled(!saving);row.setAlpha(1);h.name.setAlpha(enabled?1f:.55f);h.pkg.setAlpha(enabled?1f:.65f);h.icon.setAlpha(enabled?1f:.55f);h.info.setEnabled(!saving);
             bindRestore(e,h);
-            h.info.setContentDescription(I18n.cs((saved.contains(e.info.packageName)||locked(e.info.packageName)?"Update, back up or restore ":"Installed version of ")+e.name));h.info.setOnClickListener(v->actions(e)); row.setContentDescription(I18n.cs(e.name+", "+e.info.packageName+(h.check.isChecked()?", updates blocked":"")+(guarded?", core app locked. Tap to learn why":"")));
+            h.info.setContentDescription(I18n.cs((heldApplied(e.info.packageName)?"Update, back up or restore ":"Installed version of ")+e.name));h.info.setOnClickListener(v->actions(e)); row.setContentDescription(I18n.cs(e.name+", "+e.info.packageName+(h.check.isChecked()?", updates blocked":"")+(guarded?", core app locked. Tap to learn why":"")));
             final Holder holder=h;h.check.setClickable(true);h.check.setOnClickListener(v->row.performClick());row.setOnClickListener(new View.OnClickListener(){public void onClick(View v){
                 hideKeyboard();
                 if(saving)return;
-                if(kept.containsKey(e.info.packageName)){holder.check.setChecked(true);showCoreWarning("Kept from updates while "+kept.get(e.info.packageName)+" is on, so an update can't break it. Turn that off to let it update.");return;}
+                if(kept.containsKey(e.info.packageName)){
+                    if(!unlock){holder.check.setChecked(true);showCoreWarning("Kept from updates while "+kept.get(e.info.packageName)+" is on, so an update can't break it. Turn that off, or turn on Unlock OEM apps, to let it update.");return;}
+                    if(!released.remove(e.info.packageName)){released.add(e.info.packageName);if(selected.remove(e.info.packageName))checkedOrder.remove(e.info.packageName);showCoreWarning("Updating it may break "+kept.get(e.info.packageName)+".");}
+                    refresh(true);return;
+                }
                 if(!unlock&&core.contains(e.info.packageName)){holder.check.setChecked(selected.contains(e.info.packageName));showCoreWarning("Turn on Unlock OEM apps to uncheck this app. Updating it may break Pixel Suite support.");return;}
                 if(core.contains(e.info.packageName)&&selected.contains(e.info.packageName))showCoreWarning("Updating this core app may break Pixel Suite support.");
                 if(selected.add(e.info.packageName))checkedOrder.put(e.info.packageName,++order);else{selected.remove(e.info.packageName);checkedOrder.remove(e.info.packageName);}refresh(true);
             }});return row;
     }
-    private StoreUpdates.Available newer(Entry e){StoreUpdates.Available a=updates.get(e.info.packageName);return a!=null&&a.code>e.code&&(saved.contains(e.info.packageName)||locked(e.info.packageName))?a:null;}
+    private StoreUpdates.Available newer(Entry e){StoreUpdates.Available a=updates.get(e.info.packageName);return a!=null&&a.code>e.code&&(heldApplied(e.info.packageName))?a:null;}
     private int safeFrom,safeTo;
     private CharSequence versionLine(Entry e){
         String base=e.info.packageName+"  ·  ";StoreUpdates.Available a=newer(e);safeFrom=safeTo=0;if(a==null)return base+e.version;
@@ -410,7 +428,7 @@ final class StoreBlockerPage {
     }
     private void actions(final Entry e){
         final String pkg=e.info.packageName;
-        boolean held=saved.contains(pkg)||locked(pkg);
+        boolean held=heldApplied(pkg);
         if(!held){if(versionHint!=null&&panel!=null)versionHint.show("**"+e.name+"**\nVersion "+e.version+"\nBuild "+e.code+"\n"+pkg+"\n\nTick it and apply to hold it back.",panel.getWindow().getDecorView());return;}
         io.execute(new Runnable(){public void run(){
             final List<StoreBackup.Saved> saved=StoreBackup.list(pkg);

@@ -2268,3 +2268,7 @@ Hold an app on the home screen once, then come back: Pixel launcher's shortcuts 
 Hold and drag a shortcut to move it. Turn its switch off to hide it.	برای جابه‌جایی، میان‌بر را نگه دارید و بکشید. برای پنهان کردن، کلیدش را خاموش کنید.
 Reorder and hide shortcuts	چیدن و پنهان کردن میان‌برها
 Syncing dialer notes	در حال همگام‌سازی یادداشت‌های شماره‌گیر
+Kept from updates while {0} is on, so an update can't break it. Turn that off, or turn on Unlock OEM apps, to let it update.	تا وقتی {0} روشن است به‌روزرسانی نمی‌شود تا به‌روزرسانی آن را خراب نکند. برای اجازهٔ به‌روزرسانی آن را خاموش کنید یا «باز کردن قفل برنامه‌های OEM» را روشن کنید.
+Updating it may break {0}.	به‌روزرسانی آن ممکن است {0} را خراب کند.
+Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	گزینه‌هایی که درون یک برنامه کار می‌کنند، مثل «مسدود کردن تماس‌های WhatsApp»، تا وقتی روشن‌اند نمی‌گذارند آن برنامه به‌روز شود. برای برداشتن تیک آن، «باز کردن قفل برنامه‌های OEM» را روشن کنید.
+Grouped in a section you open and close with its arrows. Off: listed in the menu.	در بخشی جمع شده‌اند که با فلش‌هایش باز و بسته می‌شود. خاموش: در فهرست منو نشان داده می‌شوند.

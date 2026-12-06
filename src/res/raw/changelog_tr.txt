@@ -1,3 +1,14 @@
+## v3.2.6
+🔄 Basılı tutma menüsü değişiklikleri
+• **İkisini birden aç** ve **Tek panel** kaldırıldı: bunları 3.2.5'te kaldırmayı planlamıştım ama o sürümden çıkarmayı unuttum. Artık her basılı tutma menüsü, seçtiğiniz görünümde Pixel Başlatıcı'nın ayrı kartlarını kullanıyor. (Pixel Başlatıcı › Basılı tutma menüsü içindeydiler)
+• **Pixel Suite bölümü**: anahtarı artık sayfanın üstünde **Pixel Suite kısayolları**'nın yanında ve herkes için açık. Kapatırsanız Pixel Suite kısayolları menüde liste halinde görünür. (Pixel Başlatıcı › Basılı tutma menüsü)
+
+🐞 Pixel Suite düzeltmeleri
+• **Play Store engelleyici**: **OEM uygulamalarının kilidini aç** açıkken WhatsApp'ın işaretini kaldırıp güncellenmesine izin verebilirsiniz. **WhatsApp aramalarını engelle** açıkken kilitli kalıyor ve işareti kaldırılamıyordu. (OTA ve Store engelleyici › Play Store engelleyici › Uygulama seçin)
+• **Farsça, Arapça, İbranice**: Pixel Suite sayfalarında her seçeneğin metni yeniden simgesinin yanında duruyor, altına kaymıyor.
+
+Mevcut sürümün üzerine kurun ve yeniden başlatın.
+
 ## v3.2.5
 Sağlık kontrolü, kendi düzenlediğiniz bir basılı tutma menüsü, istediğiniz gibi Keep eşitlemesi ve Pixel çeviricide en üstte kalan bir arama kartı, güç düğmesinde Google Wallet ve birçok düzeltme.
 

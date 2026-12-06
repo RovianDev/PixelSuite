@@ -1,3 +1,14 @@
+## v3.2.6
+🔄 Mudanças no menu ao tocar e segurar
+• **Abrir as duas ao mesmo tempo** e **Um painel** saíram: eu queria removê-las na 3.2.5, mas esqueci de tirá-las daquela versão. Agora todo menu ao tocar e segurar usa os cartões separados do Inicializador Pixel, no seu visual. (Ficavam em Inicializador Pixel › Menu ao tocar e segurar)
+• **Seção do Pixel Suite**: a chave agora fica ao lado de **Atalhos do Pixel Suite**, no topo da página, e está ativada para todos. Desative e os atalhos do Pixel Suite aparecem simplesmente na lista do menu. (Inicializador Pixel › Menu ao tocar e segurar)
+
+🐞 Correções do Pixel Suite
+• **Bloqueador da Play Store**: com **Desbloquear apps OEM** ativado, você pode desmarcar o WhatsApp e deixá-lo atualizar. Ele ficava bloqueado e não dava para desmarcar enquanto **Bloquear chamadas do WhatsApp** estava ativado. (Bloqueador de OTA e Store › Bloqueador da Play Store › Selecionar apps)
+• **Persa, árabe, hebraico**: nas páginas do Pixel Suite, o texto de cada opção volta a ficar ao lado do ícone em vez de passar por baixo dele.
+
+Instale por cima da sua versão atual e reinicie.
+
 ## v3.2.5
 Verificação de saúde, um menu ao tocar e segurar que você organiza, a sincronização com o Keep do seu jeito e um cartão de chamada que fica no topo no Discador Pixel, o Google Wallet no botão liga/desliga e muitas correções.
 

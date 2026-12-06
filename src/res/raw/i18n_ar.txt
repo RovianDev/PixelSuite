@@ -2268,3 +2268,7 @@ Hold an app on the home screen once, then come back: Pixel launcher's shortcuts 
 Hold and drag a shortcut to move it. Turn its switch off to hide it.	اضغط مطولًا واسحب الاختصار لتحريكه. أوقف مفتاحه لإخفائه.
 Reorder and hide shortcuts	إعادة ترتيب الاختصارات وإخفاؤها
 Syncing dialer notes	جارٍ مزامنة ملاحظات الهاتف
+Kept from updates while {0} is on, so an update can't break it. Turn that off, or turn on Unlock OEM apps, to let it update.	تبقى بلا تحديثات ما دام {0} مفعّلًا، حتى لا يعطّله تحديث. أوقفه، أو فعّل فتح قفل تطبيقات الشركة المصنّعة، للسماح بالتحديث.
+Updating it may break {0}.	قد يؤدي تحديثه إلى تعطّل {0}.
+Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	الخيارات التي تعمل داخل تطبيق، مثل «حظر مكالمات WhatsApp»، تمنع تحديث ذلك التطبيق ما دامت مفعّلة. فعّل فتح قفل تطبيقات الشركة المصنّعة لإلغاء تحديده.
+Grouped in a section you open and close with its arrows. Off: listed in the menu.	مجمّعة في قسم تفتحه وتغلقه بأسهمه. عند الإيقاف: تظهر ضمن القائمة.

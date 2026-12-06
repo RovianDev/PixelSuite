@@ -56,7 +56,7 @@ final class ComposeMenu {
                 }
                 @Override protected void afterHookedMethod(Xp.Param p) {
                     if (Boolean.TRUE.equals(Xp.getAdditionalInstanceField(p.thisObject, "pixelsuite_home_folder"))) { try { homeFolder(p.thisObject); } catch (Throwable error) { Health.caught(error); } return; }
-                    try { onePanel(p.thisObject); } catch (Throwable error) { Health.caught(error); }
+                    try { menuStyle(p.thisObject); } catch (Throwable error) { Health.caught(error); }
 
                     try {
                         View pv = (View) p.thisObject;
@@ -271,7 +271,7 @@ final class ComposeMenu {
         } });
     }
 
-    private static volatile boolean styled, carded;
+    private static volatile boolean carded;
     private static volatile int cardFill;
     private static volatile Boolean cardBlur;
     private static final ThreadLocal<int[]> inCard = new ThreadLocal<int[]>();
@@ -308,8 +308,7 @@ final class ComposeMenu {
     private static final Map<Class<?>, Field> stateFields = new java.util.HashMap<Class<?>, Field>();
 
     static boolean splitReady() { return positions; }
-    static boolean paintsCards() { return styled || carded; }
-    static boolean onePanel() { return styled; }
+    static boolean paintsCards() { return carded; }
     static void refreshCards() { try { place(); } catch (Throwable ignored) { } }
 
     static void cardHost(final ViewGroup popup, final BackdropSurface surface) {
@@ -403,29 +402,12 @@ final class ComposeMenu {
     private static void look(Object popup) throws Exception {
         Object info = LauncherFeatures.get(popup, "itemInfo");
         boolean mine = !LauncherFeatures.privateItem(info);
-        styled = mine && LauncherFeatures.on(LauncherFeatures.ONE_PANEL_MENU);
-        if (mine && !styled) cardLook(((View) popup).getContext()); else carded = false;
+        if (mine) cardLook(((View) popup).getContext()); else carded = false;
     }
 
-    private static void onePanel(Object popup) throws Exception {
+    private static void menuStyle(Object popup) throws Exception {
         look(popup);
-        if (!styled) {
-            if (!LauncherFeatures.privateItem(LauncherFeatures.get(popup, "itemInfo"))) try { stockLook(popup); } catch (Throwable t) { }
-            return;
-        }
-        Object vm = LauncherFeatures.get(popup, "viewModel");
-        Object state = LauncherFeatures.get(vm, "state$delegate");
-        Object ui = state.getClass().getMethod("getValue").invoke(state);
-        if (ui == null) return;
-        Object style = field(ui, "mainSegmentsStyle");
-        if (!(style instanceof Enum) || !"ACCORDION".equals(((Enum<?>) style).name())) return;
-        Object list = null;
-        for (Object c : style.getClass().getEnumConstants()) if (((Enum<?>) c).name().equals("LIST")) list = c;
-        if (list == null) return;
-        Constructor<?> make = ui.getClass().getDeclaredConstructor(List.class, List.class, List.class, style.getClass());
-        make.setAccessible(true);
-        Object one = make.newInstance(field(ui, "compactSystemShortcuts"), field(ui, "standardSystemShortcuts"), field(ui, "deepShortcuts"), list);
-        for (Method m : state.getClass().getMethods()) if (m.getName().equals("setValue") && m.getParameterTypes().length == 1) { m.invoke(state, one); break; }
+        if (!LauncherFeatures.privateItem(LauncherFeatures.get(popup, "itemInfo"))) try { stockLook(popup); } catch (Throwable t) { Health.trace("ComposeMenu", "menu: Pixel launcher's shortcut order not applied: " + t); }
     }
 
     private static void stockLook(Object popup) throws Exception {
@@ -540,13 +522,13 @@ final class ComposeMenu {
         Xp.hookMethod(Resources.class.getMethod("getColor", int.class, Resources.Theme.class), new Xp.Callback() {
             @Override protected void beforeHookedMethod(Xp.Param p) {
                 int[] d = inCard.get();
-                if (d == null || d[0] <= 0 || !(styled || carded) || Boolean.TRUE.equals(rawColor.get())) return;
+                if (d == null || d[0] <= 0 || !carded || Boolean.TRUE.equals(rawColor.get())) return;
                 if (cardColor == -1) {
                     Resources r = (Resources) p.thisObject;
                     cardColor = r.getIdentifier("materialColorSurfaceContainer", "color", "com.google.android.apps.nexuslauncher");
                     if (cardColor == 0) cardColor = r.getIdentifier("materialColorSurfaceContainer", "color", "android");
                 }
-                if (cardColor != 0 && ((Integer) p.args[0]) == cardColor) p.setResult(styled ? 0 : cardFill);
+                if (cardColor != 0 && ((Integer) p.args[0]) == cardColor) p.setResult(cardFill);
             }
         });
         try {
@@ -569,8 +551,7 @@ final class ComposeMenu {
             Xp.hookAllMethods(Class.forName("com.android.launcher3.util.QuickstepBackgroundBlurHelper", false, cl), "isBlurEnabled", new Xp.Callback() {
                 @Override protected void beforeHookedMethod(Xp.Param p) {
                     int[] d = inCard.get(); if (d == null || d[0] <= 0) return;
-                    if (styled) p.setResult(Boolean.FALSE);
-                    else if (carded && cardBlur != null) p.setResult(cardBlur);
+                    if (carded && cardBlur != null) p.setResult(cardBlur);
                 }
             });
         } catch (Throwable ignored) { }
