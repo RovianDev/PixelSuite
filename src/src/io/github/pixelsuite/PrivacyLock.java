@@ -91,7 +91,7 @@ final class PrivacyLock {
             Class<?> ams = Xp.findClass("com.android.server.am.ActivityManagerService", cl);
             Xp.hookAllMethods(ams, "systemReady", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
-                    try { start((Context) Xp.getObjectField(p.thisObject, "mContext")); } catch (Throwable error) { }
+                    try { start((Context) Xp.getObjectField(p.thisObject, "mContext")); } catch (Throwable error) { Health.caught(error); }
                 }
             });
             Xp.hookAllMethods(ams, "broadcastIntentWithFeature", new Xp.Callback() {
@@ -115,7 +115,7 @@ final class PrivacyLock {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Class<?> starter = Xp.findClass("com.android.server.wm.ActivityStarter", cl);
             Xp.hookAllMethods(starter, "executeRequest", new Xp.Callback() {
@@ -124,20 +124,20 @@ final class PrivacyLock {
                 }
                 @Override protected void afterHookedMethod(Xp.Param p) { starting.remove(); }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Class<?> interceptor = Xp.findClass("com.android.server.wm.ActivityStartInterceptor", cl);
             Xp.Callback gateway = new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
                     try { if (!Boolean.TRUE.equals(p.getResult()) && intercept(p.thisObject)) p.setResult(Boolean.TRUE); }
-                    catch (Throwable error) { }
+                    catch (Throwable error) { Health.caught(error); }
                 }
             };
             Xp.hookAllMethods(interceptor, "intercept", gateway);
             try { Xp.hookAllMethods(interceptor, "interceptInternal", gateway); } catch (Throwable ignored) { }
             try { Xp.deoptimizeAll(interceptor, "intercept"); } catch (Throwable ignored) { }
             try { Xp.deoptimizeAll(Xp.findClass("com.android.server.wm.ActivityStarter", cl), "executeRequest"); } catch (Throwable ignored) { }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Class<?> atms = Xp.findClass("com.android.server.wm.ActivityTaskManagerService", cl);
             Xp.hookAllMethods(atms, "setLastResumedActivityUncheckLocked", new Xp.Callback() {
@@ -163,7 +163,7 @@ final class PrivacyLock {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         installProtection(cl);
     }
 
@@ -190,7 +190,7 @@ final class PrivacyLock {
                         p.setResult(null);
                         final Object to = observer; final String name = pkg;
                         ask(pkg, why, replay(p, caller), new Runnable() { public void run() { deleted(to, name, -5 ); } });
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
             n += Xp.hookAllMethods(k, "setApplicationEnabledSetting", new Xp.Callback() {
@@ -204,7 +204,7 @@ final class PrivacyLock {
                         if (why == null) return;
                         p.setResult(null);
                         ask(pkg, why, replay(p));
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
             n += Xp.hookAllMethods(k, "setPackagesSuspendedAsUser", new Xp.Callback() {
@@ -218,7 +218,7 @@ final class PrivacyLock {
                         if (first == null) return;
                         p.setResult(pkgs.clone());
                         ask(first, REASON_PAUSE, replay(p));
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
         }
@@ -240,10 +240,10 @@ final class PrivacyLock {
                         p.setResult(null);
                         final String name = pkg; final IntentSender to = receiver;
                         ask(pkg, why, replay(p, caller), new Runnable() { public void run() { aborted(to, name); } });
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         return n;
     }
 
@@ -261,7 +261,7 @@ final class PrivacyLock {
             long id = android.os.Binder.clearCallingIdentity();
             if (caller != Long.MIN_VALUE) android.os.Binder.restoreCallingIdentity(caller);
             try { m.setAccessible(true); m.invoke(self, args); }
-            catch (Throwable error) { }
+            catch (Throwable error) { Health.caught(error); }
             finally { android.os.Binder.restoreCallingIdentity(id); replaying.remove(); }
         } };
     }
@@ -273,7 +273,7 @@ final class PrivacyLock {
         try {
             for (java.lang.reflect.Method m : observer.getClass().getMethods())
                 if (m.getName().equals("onPackageDeleted") && m.getParameterTypes().length == 3) { m.invoke(observer, pkg, code, I18n.t("Cancelled: the app is locked by Pixel Suite")); return; }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void aborted(IntentSender to, String pkg) {
@@ -284,7 +284,7 @@ final class PrivacyLock {
             fill.putExtra("android.content.pm.extra.STATUS", 3);
             fill.putExtra("android.content.pm.extra.STATUS_MESSAGE", I18n.t("Cancelled: the app is locked by Pixel Suite"));
             to.sendIntent(system, 0, fill, null, null);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void ask(final String pkg, final String reason, Runnable action, Runnable cancel) {
@@ -303,7 +303,7 @@ final class PrivacyLock {
                 i.putExtra(EXTRA_MODE, MODE_CONFIRM); i.putExtra(EXTRA_PACKAGE, pkg); i.putExtra(EXTRA_REASON, reason); i.putExtra(EXTRA_TOKEN, token);
                 i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_NO_ANIMATION | Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS);
                 c.startActivity(i);
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         } });
     }
     private static void confirmed(String token, boolean ok) {
@@ -338,7 +338,7 @@ final class PrivacyLock {
             try {
                 boolean on = enabledValue(Settings.Secure.getString(c.getContentResolver(), ENABLED_KEY));
                 locked = on ? Collections.unmodifiableSet(parse(Settings.Secure.getString(c.getContentResolver(), KEY))) : Collections.<String>emptySet();
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
             try { protect = onValue(Settings.Secure.getString(c.getContentResolver(), PROTECT_KEY)); } catch (Throwable ignored) { }
             try { guarded = StoreBlocker.guarded(c.getContentResolver()); } catch (Throwable ignored) { }
             for (String installer : new String[] { "com.google.android.packageinstaller", "com.android.packageinstaller" }) {
@@ -358,12 +358,12 @@ final class PrivacyLock {
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(ENABLED_KEY), false, reload);
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(PROTECT_KEY), false, reload);
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(StoreBlocker.UNLOCK_KEY), false, reload);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             c.registerReceiver(new BroadcastReceiver() {
                 @Override public void onReceive(Context x, Intent i) { open.clear(); arriving.clear(); front = null; guest = null; }
             }, new IntentFilter(Intent.ACTION_SCREEN_OFF), null, h);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             IntentFilter f = new IntentFilter(); f.addAction(Intent.ACTION_PACKAGE_ADDED); f.addAction(Intent.ACTION_PACKAGE_REPLACED); f.addDataScheme("package");
             c.registerReceiver(new BroadcastReceiver() {
@@ -379,7 +379,7 @@ final class PrivacyLock {
                     if (pkg != null) forget(c, pkg);
                 }
             }, f, null, h);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static volatile int launcherUid = -1;
@@ -392,7 +392,7 @@ final class PrivacyLock {
             try {
                 Set<String> list = parse(Settings.Secure.getString(c.getContentResolver(), PrivacyFolders.KEY));
                 if (list.add(key)) Settings.Secure.putString(c.getContentResolver(), PrivacyFolders.KEY, join(list));
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
             finally { android.os.Binder.restoreCallingIdentity(id); }
         } });
     }
@@ -405,7 +405,7 @@ final class PrivacyLock {
             String value = join(list);
             if (value.isEmpty()) Settings.Secure.putString(c.getContentResolver(), KEY, null); else Settings.Secure.putString(c.getContentResolver(), KEY, value);
             open.remove(pkg); leftAt.remove(pkg); arriving.remove(pkg);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         finally { android.os.Binder.restoreCallingIdentity(id); }
     }
 
@@ -436,7 +436,7 @@ final class PrivacyLock {
                 cover.putExtra(EXTRA_PACKAGE, pkg);
                 cover.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_NO_ANIMATION | Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS);
                 c.startActivity(cover);
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         } });
     }
 
@@ -602,7 +602,7 @@ final class PrivacyLock {
                         android.app.ActivityOptions.class.getMethod("setShareIdentityEnabled", boolean.class).invoke(o, true);
                         options = o.toBundle();
                     } catch (Throwable ignored) { }
-                    try { a.startActivity(i, options); changed(); } catch (Throwable error) { }
+                    try { a.startActivity(i, options); changed(); } catch (Throwable error) { Health.caught(error); }
                 }
             }, false);
             View row = rows.findViewWithTag("pixelsuite_privacy");
@@ -613,6 +613,6 @@ final class PrivacyLock {
                 int color = ((TextView) LauncherFeatures.get(row, "mBubbleText")).getCurrentTextColor();
                 icon.setBackground(new RecentsLock.Lock(color, isLocked ? 1f : 0f));
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 }

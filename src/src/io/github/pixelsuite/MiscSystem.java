@@ -39,10 +39,10 @@ final class MiscSystem {
         try {
             Xp.hookAllMethods(Xp.findClass("com.android.server.am.ActivityManagerService", cl), "systemReady", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
-                    try { start((Context) Xp.getObjectField(p.thisObject, "mContext")); } catch (Throwable error) { }
+                    try { start((Context) Xp.getObjectField(p.thisObject, "mContext")); } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         installSecure(cl);
         installAccessibility(cl);
         installSettingsBridge();
@@ -80,7 +80,7 @@ final class MiscSystem {
                 a11yOn = "1".equals(Settings.Secure.getString(c.getContentResolver(), A11Y_KEY));
                 devOn = "1".equals(Settings.Secure.getString(c.getContentResolver(), DEV_KEY));
                 a11yApps = Collections.unmodifiableSet(PrivacyLock.parse(Settings.Secure.getString(c.getContentResolver(), A11Y_APPS_KEY)));
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         } };
         h.post(load);
         h.post(new Runnable() { public void run() { findProvider(h); } });
@@ -90,7 +90,7 @@ final class MiscSystem {
                 c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(k), false, o);
             IntentFilter f = new IntentFilter(); f.addAction(Intent.ACTION_PACKAGE_ADDED); f.addAction(Intent.ACTION_PACKAGE_REMOVED); f.addDataScheme("package");
             c.registerReceiver(new BroadcastReceiver() { @Override public void onReceive(Context x, Intent i) { uidPackages.clear(); regularApp.clear(); } }, f, null, h);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static final int FLAG_SECURE = 0x2000;
@@ -116,7 +116,7 @@ final class MiscSystem {
             n += Xp.hookAllMethods(wms, "notifyScreenshotListeners", new Xp.Callback() {
                 @Override protected void beforeHookedMethod(Xp.Param p) { if (secureOn) p.setResult(new java.util.ArrayList<Object>()); }
             }).size();
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Class<?> rec = Xp.findClass("com.android.server.wm.ScreenRecordingCallbackController", cl);
             n += Xp.hookAllMethods(rec, "uidHasRecordedActivity", new Xp.Callback() {
@@ -125,7 +125,7 @@ final class MiscSystem {
             n += Xp.hookAllMethods(rec, "dispatchCallbacks", new Xp.Callback() {
                 @Override protected void beforeHookedMethod(Xp.Param p) { if (secureOn) p.setResult(null); }
             }).size();
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         return n;
     }
 
@@ -180,7 +180,7 @@ final class MiscSystem {
                     try { p.setResult(p.getResult().getClass().getConstructor(java.util.List.class).newInstance(new java.util.ArrayList<Object>())); } catch (Throwable ignored) { }
                 }
             }).size();
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         return n;
     }
 
@@ -231,7 +231,7 @@ final class MiscSystem {
                     if (uri != null) queryAfter(p, uri);
                 }
             }).size();
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         return n;
     }
     private static String[] methodArg(Object[] args) {
@@ -255,7 +255,7 @@ final class MiscSystem {
                 }
                 if (found != null) break;
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         if (found == null) {
             if (++providerTries < 10) h.postDelayed(new Runnable() { public void run() { findProvider(h); } }, 3000);
             return;

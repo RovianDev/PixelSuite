@@ -50,12 +50,30 @@ final class ComposeMenu {
             });
             Xp.hookMethod(show, new Xp.Callback() {
                 @Override protected void beforeHookedMethod(Xp.Param p) {
-                    try { add(p); } catch (Throwable error) { }
-                    if (!Boolean.TRUE.equals(Xp.getAdditionalInstanceField(p.thisObject, "pixelsuite_home_folder"))) { try { look(p.thisObject); } catch (Throwable error) { } }
+                    inCard.remove();
+                    try { add(p); } catch (Throwable error) { Health.caught(error); }
+                    if (!Boolean.TRUE.equals(Xp.getAdditionalInstanceField(p.thisObject, "pixelsuite_home_folder"))) { try { look(p.thisObject); } catch (Throwable error) { Health.caught(error); } }
                 }
                 @Override protected void afterHookedMethod(Xp.Param p) {
-                    if (Boolean.TRUE.equals(Xp.getAdditionalInstanceField(p.thisObject, "pixelsuite_home_folder"))) { try { homeFolder(p.thisObject); } catch (Throwable error) { } return; }
-                    try { onePanel(p.thisObject); } catch (Throwable error) { }
+                    if (Boolean.TRUE.equals(Xp.getAdditionalInstanceField(p.thisObject, "pixelsuite_home_folder"))) { try { homeFolder(p.thisObject); } catch (Throwable error) { Health.caught(error); } return; }
+                    try { onePanel(p.thisObject); } catch (Throwable error) { Health.caught(error); }
+
+                    try {
+                        View pv = (View) p.thisObject;
+                        android.view.inputmethod.InputMethodManager imm = (android.view.inputmethod.InputMethodManager) pv.getContext().getSystemService(Context.INPUT_METHOD_SERVICE);
+
+                        boolean up = false;
+                        try {
+                            android.view.WindowInsets in = pv.getRootWindowInsets();
+                            int ime = (Integer) Class.forName("android.view.WindowInsets$Type").getMethod("ime").invoke(null);
+                            up = in != null && Boolean.TRUE.equals(android.view.WindowInsets.class.getMethod("isVisible", int.class).invoke(in, ime));
+                        } catch (Throwable ignored) { up = true; }
+                        if (up && imm != null && imm.hideSoftInputFromWindow(pv.getWindowToken(), 0)) Health.trace("ComposeMenu", "menu: opened with the keyboard up, keyboard hidden");
+                    } catch (Throwable ignored) { }
+                    try {
+                        Object mine = Xp.getAdditionalInstanceField(p.thisObject, "pixelsuite_section_rows");
+                        if (mine instanceof List) MenuSection.attach(p.thisObject, (List<View>) mine);
+                    } catch (Throwable error) { Health.caught(error); }
                     HeldIcon.lift(p.thisObject);
                 }
             });
@@ -66,13 +84,22 @@ final class ComposeMenu {
                         HeldIcon.closed(p.thisObject);
                     }
                 });
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
             try {
                 Xp.hookAllMethods(LauncherFeatures.type("DropTargetBar"), "onDragStart", new Xp.Callback() {
                     @Override protected void afterHookedMethod(Xp.Param p) { DrawerFolderMenu.dragStarted(); }
                 });
-            } catch (Throwable error) { }
-            try { cards(); } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
+            try { cards(); } catch (Throwable error) { Health.caught(error); }
+            try {
+                Xp.hookAllMethods(LauncherFeatures.type("popup.ArrowPopup"), "positionAndShow", new Xp.Callback() {
+                    @Override protected void beforeHookedMethod(Xp.Param p) { try { MenuSection.addHeight(p.thisObject, p.args); } catch (Throwable ignored) { } }
+                });
+                ClassLoader cl = container.getClassLoader();
+                Xp.hookAllMethods(Class.forName("com.android.launcher3.popup.ui.ComposePopupKt$ComposePopupContent$2$1", false, cl), "invoke", new Xp.Callback() {
+                    @Override protected void afterHookedMethod(Xp.Param p) { try { MenuSection.stockOpened(); } catch (Throwable ignored) { } }
+                });
+            } catch (Throwable error) { Health.caught(error); }
             try {
                 Class<?> arrow = LauncherFeatures.type("popup.PopupContainerWithArrow");
                 for (Method m : arrow.getDeclaredMethods()) {
@@ -83,9 +110,9 @@ final class ComposeMenu {
                         }
                     });
                 }
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
             active = true;
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void add(Xp.Param p) throws Exception {
@@ -102,6 +129,33 @@ final class ComposeMenu {
             return;
         }
         Context context = ((View) popup).getContext();
+        boolean plainApp = !LauncherFeatures.searchWidget(popup) && !LauncherFeatures.widgetItem(info) && LauncherFeatures.identity(info) != null && !LauncherFeatures.privateItem(info);
+        if (plainApp && p.args[1] instanceof List) {
+            List<?> stockItems = (List<?>) p.args[1];
+            MenuOrder.remember(context, stockItems);
+            java.util.Set<String> off = MenuOrder.hidden(context);
+            List<String> want = MenuOrder.read(context);
+            List<Object> kept = new ArrayList<Object>();
+            Map<String, Object> byToken = new java.util.LinkedHashMap<String, Object>();
+            for (Object it : stockItems) {
+                String t = MenuOrder.token(it, context.getResources());
+                if (t != null && off.contains(t)) continue;
+                kept.add(it);
+                if (t != null) byToken.put(t, it);
+            }
+            if (want != null) {
+                List<Object> sorted = new ArrayList<Object>();
+                for (String t : want) {
+                    if (MenuOrder.STOCK.equals(t)) { for (Object it : kept) if (!byToken.containsValue(it) && !sorted.contains(it)) sorted.add(it); continue; }
+                    Object it = byToken.remove(t);
+                    if (it != null) sorted.add(it);
+                }
+                for (Object it : kept) if (!sorted.contains(it)) sorted.add(it);
+                kept = sorted;
+            }
+            p.args[1] = kept;
+            Xp.setAdditionalInstanceField(popup, "pixelsuite_menu_stock", new ArrayList<Object>(kept));
+        }
         LinearLayout rows = new LinearLayout(context);
         rows.setOrientation(LinearLayout.VERTICAL);
         if (LauncherFeatures.searchWidget(popup)) {
@@ -117,6 +171,15 @@ final class ComposeMenu {
             });
         } else {
             if (LauncherFeatures.identity(info) == null || LauncherFeatures.privateItem(info)) return;
+
+            try {
+                ViewGroup legacy = (ViewGroup) LauncherFeatures.get(popup, "systemShortcutContainer");
+                if (legacy != null && (legacy.findViewWithTag("pixelsuite_create") != null || legacy.findViewWithTag("pixelsuite_rename") != null || legacy.findViewWithTag("pixelsuite_icon") != null || legacy.findViewWithTag("pixelsuite_force_stop") != null || legacy.findViewWithTag("pixelsuite_lock") != null)) {
+                    Health.trace("ComposeMenu", "menu: rows already added by the old menu path, not adding them again");
+                    return;
+                }
+            } catch (Throwable ignored) { }
+            Xp.setAdditionalInstanceField(popup, "pixelsuite_rows_added", Boolean.TRUE);
             LauncherFeatures.appRows(popup, info, rows);
         }
         if (rows.getChildCount() == 0) return;
@@ -126,12 +189,37 @@ final class ComposeMenu {
         for (Object it : items) try { used.add((Integer) field(it, "iconResId")); } catch (Throwable ignored) { }
         int front = 0;
         List<Object> ahead = new ArrayList<Object>(), after = new ArrayList<Object>();
+        final boolean appMenu = !LauncherFeatures.searchWidget(popup) && !LauncherFeatures.widgetItem(info);
+        List<String> order = appMenu ? MenuOrder.read(context) : null;
+        Map<String, Object> byTag = new java.util.LinkedHashMap<String, Object>();
+        if (appMenu && MenuSection.on(context) && MenuSection.fits(popup)) {
+            List<View> mine = new ArrayList<View>();
+            List<String> want = order != null ? order : MenuOrder.normalize(null);
+            for (String t : want) { View row = rows.findViewWithTag(t); if (row != null) mine.add(row); }
+            for (int i = 0; i < rows.getChildCount(); i++) { View row = rows.getChildAt(i); if (!mine.contains(row) && row.getTag() instanceof String && ((String) row.getTag()).startsWith("pixelsuite_")) mine.add(row); }
+            if (!mine.isEmpty()) {
+                MenuSection.pending(context);
+                Xp.setAdditionalInstanceField(popup, "pixelsuite_section_rows", mine);
+                Xp.setAdditionalInstanceField(popup, "pixelsuite_menu_ahead", ahead);
+                Xp.setAdditionalInstanceField(popup, "pixelsuite_menu_after", after);
+                return;
+            }
+        }
+        Xp.setAdditionalInstanceField(popup, "pixelsuite_section_rows", null);
+        MenuSection.noPending();
+
+        java.util.Set<String> listed = new java.util.HashSet<String>();
+
+        for (Object it : items) { String had = ourTitle(it); if (had != null) listed.add(had); }
+        if (!listed.isEmpty()) Health.trace("ComposeMenu", "menu: the launcher's list already had " + listed.size() + " of Pixel Suite's rows, not adding those again");
+        Xp.setAdditionalInstanceField(popup, "pixelsuite_compose_labels", listed);
         for (int i = 0; i < rows.getChildCount(); i++) {
             final View row = rows.getChildAt(i);
             Object tag = row.getTag();
             if (!(tag instanceof String) || !((String) tag).startsWith("pixelsuite_")) continue;
             String title = text(row);
             if (title == null) continue;
+            if (!listed.add("tag:" + tag) || !listed.add(title)) { Health.trace("ComposeMenu", "menu: " + tag + " came twice, listed once"); continue; }
             int id = BASE_ID + labelIndex(title);
             int icon = icon(context, (String) tag, fallbackIcon);
             if ("pixelsuite_force_stop".equals(tag) && used.contains(icon)) icon = icon(context, "pixelsuite_force_stop_alt", icon);
@@ -143,12 +231,28 @@ final class ComposeMenu {
                         if (m.getName().equals("hashCode")) return System.identityHashCode(proxy);
                         return "PixelSuiteMenuAction";
                     }
-                    try { row.performClick(); } catch (Throwable error) { }
+                    try { row.performClick(); } catch (Throwable error) { Health.caught(error); }
                     return unit();
                 }
             });
             Object made = newItem.newInstance(icon, newString.newInstance(id), action, fixedCategory);
+            if (order != null) { byTag.put((String) tag, made); continue; }
             if ("pixelsuite_badge".equals(tag) || "pixelsuite_customize".equals(tag) || "pixelsuite_force_stop".equals(tag)) { items.add(front++, made); ahead.add(made); } else { items.add(made); after.add(made); }
+        }
+        if (order != null) {
+            List<Object> stockNow = new ArrayList<Object>(items);
+            Map<String, Object> stockBy = new java.util.HashMap<String, Object>();
+            for (Object it : stockNow) { String t = MenuOrder.token(it, context.getResources()); if (t != null) stockBy.put(t, it); }
+            List<Object> all = new ArrayList<Object>();
+            for (String t : order) {
+                if (MenuOrder.STOCK.equals(t)) { for (Object it : stockNow) if (!stockBy.containsValue(it) && !all.contains(it)) all.add(it); continue; }
+                Object it = t.startsWith(MenuOrder.PREFIX) ? stockBy.remove(t) : byTag.remove(t);
+                if (it != null && !all.contains(it)) all.add(it);
+            }
+            for (Object it : stockNow) if (!all.contains(it)) all.add(it);
+            for (Object made : byTag.values()) all.add(made);
+            items = all;
+            Xp.setAdditionalInstanceField(popup, "pixelsuite_menu_stock", new ArrayList<Object>(all));
         }
         p.args[1] = items;
         Xp.setAdditionalInstanceField(popup, "pixelsuite_menu_ahead", ahead);
@@ -175,8 +279,26 @@ final class ComposeMenu {
 
     private static void cardLook(Context c) {
         carded = false; cardBlur = null;
-        if (!positions || SurfaceStyle.get(c) == SurfaceStyle.STOCK) return;
+        if (!positions) return;
+
+        if (SurfaceStyle.get(c) == SurfaceStyle.STOCK && !SuperDark.inEffect(c)) return;
         cardFill = 0; cardBlur = Boolean.FALSE; carded = true;
+    }
+
+    private static final ThreadLocal<Boolean> rawColor = new ThreadLocal<Boolean>();
+
+    static int stockCard(Context c) {
+        Boolean was = rawColor.get();
+        rawColor.set(Boolean.TRUE);
+        try {
+            Resources r = c.getResources();
+            int id = r.getIdentifier("materialColorSurfaceContainer", "color", "com.google.android.apps.nexuslauncher");
+            if (id == 0) id = r.getIdentifier("materialColorSurfaceContainer", "color", c.getPackageName());
+            if (id == 0) id = r.getIdentifier(FrostedSurface.dark(c) ? "system_surface_container_dark" : "system_surface_container_light", "color", "android");
+            if (id != 0) return r.getColor(id, c.getTheme()) | 0xFF000000;
+        } catch (Throwable t) { Health.caught(t); }
+        finally { rawColor.set(was); }
+        return FrostedSurface.dark(c) ? 0xFF211F26 : 0xFFF3EDF7;
     }
 
     private static volatile boolean positions;
@@ -186,6 +308,9 @@ final class ComposeMenu {
     private static final Map<Class<?>, Field> stateFields = new java.util.HashMap<Class<?>, Field>();
 
     static boolean splitReady() { return positions; }
+    static boolean paintsCards() { return styled || carded; }
+    static boolean onePanel() { return styled; }
+    static void refreshCards() { try { place(); } catch (Throwable ignored) { } }
 
     static void cardHost(final ViewGroup popup, final BackdropSurface surface) {
 
@@ -225,6 +350,8 @@ final class ComposeMenu {
     private static void place() {
         ViewGroup popup = host.get(); BackdropSurface surface = hostSurface.get();
         if (popup == null || surface == null || popup.getBackground() != surface || !popup.isAttachedToWindow()) return;
+
+        try { if (MenuSection.holds(popup)) MenuSection.hold(popup); } catch (Throwable ignored) { }
         ArrayList<android.graphics.RectF> rects = new ArrayList<android.graphics.RectF>();
         android.graphics.Matrix toLocal = new android.graphics.Matrix();
         try { LauncherFeatures.call(popup, "transformMatrixToLocal", toLocal); }
@@ -242,10 +369,35 @@ final class ComposeMenu {
                 } catch (Throwable ignored) { }
             }
         }
+
+        if (!rects.isEmpty() && MenuSection.holds(popup) && !inside(popup, rects)) {
+            sStale++;
+            if (sStale == 1 || sStale % 20 == 0) Health.trace("ComposeMenu", "menu: the launcher's card places were out of date (outside the view that draws them), kept the last ones and read them again (" + sStale + ")");
+            if (sStale >= 30) Health.problem("ComposeMenu", "menu cards out of place", "the launcher's card places kept disagreeing with where its cards are drawn (" + sStale + " times in a row)");
+            if (!sRetry) { sRetry = true; final ViewGroup again = popup; popup.postOnAnimation(new Runnable() { public void run() { sRetry = false; try { if (host.get() == again) place(); } catch (Throwable ignored) { } } }); }
+            return;
+        }
+        sStale = 0;
+        try { MenuSection.rect(popup, rects); } catch (Throwable ignored) { }
         if (rects.isEmpty() && surface.cardRects == null) return;
         if (surface.cardRects != null && rects.equals(surface.cardRects)) return;
         surface.cards(rects, FrostedSurface.dp(popup.getContext(), 24));
         popup.invalidate();
+    }
+
+    private static int sStale; private static boolean sRetry;
+
+    private static boolean inside(ViewGroup popup, java.util.List<android.graphics.RectF> rects) {
+        float top = Float.MAX_VALUE, bottom = -Float.MAX_VALUE;
+        for (int i = 0; i < popup.getChildCount(); i++) {
+            View k = popup.getChildAt(i);
+            if (k.getVisibility() != View.VISIBLE || k.getHeight() <= 0 || !k.getClass().getName().contains("ComposeView")) continue;
+            top = Math.min(top, k.getTop() + k.getTranslationY()); bottom = Math.max(bottom, k.getBottom() + k.getTranslationY());
+        }
+        if (top > bottom) return true;
+        float slack = 2 * popup.getResources().getDisplayMetrics().density;
+        for (android.graphics.RectF r : rects) if (r.top < top - slack || r.bottom > bottom + slack) return false;
+        return true;
     }
 
     private static void look(Object popup) throws Exception {
@@ -349,9 +501,38 @@ final class ComposeMenu {
         return null;
     }
 
+    private static final ThreadLocal<Boolean> skipActions = new ThreadLocal<Boolean>();
+    private static String lastHybrid;
+
     private static void cards() throws Exception {
         ClassLoader cl = LauncherFeatures.type("popup.PopupContainer").getClassLoader();
         Class<?> kt = Class.forName("com.android.launcher3.popup.ui.ComposePopupKt", false, cl);
+        try {
+            Xp.hookAllMethods(kt, "ExpandableHybridPopup", new Xp.Callback() {
+                @Override protected void beforeHookedMethod(Xp.Param p) {
+                    skipActions.set(Boolean.FALSE);
+                    try {
+                        if (p.args.length < 6 || !(p.args[1] instanceof List) || !(p.args[2] instanceof List)) return;
+                        if (((List<?>) p.args[1]).isEmpty() && ((List<?>) p.args[2]).isEmpty()) skipActions.set(Boolean.TRUE);
+
+                        try {
+                            StringBuilder sig = new StringBuilder();
+                            for (int i = 0; i < p.args.length; i++) { Object a = p.args[i]; sig.append(i).append('=').append(a == null ? "null" : a instanceof Boolean || a instanceof Integer || a instanceof Enum ? String.valueOf(a) : a instanceof List ? "List[" + ((List<?>) a).size() + "]" : a.getClass().getName().replace("com.android.launcher3.popup.ui.", "")).append(' '); }
+                            String now = sig.toString();
+                            if (!now.equals(lastHybrid)) { lastHybrid = now; Health.trace("ComposeMenu", "menu hybrid: " + now); }
+                        } catch (Throwable ignored) { }
+                        if (p.args[4] instanceof Boolean && p.args[5] instanceof Boolean && MenuSection.keepStockClosed((Boolean) p.args[4] || (Boolean) p.args[5])) { p.args[4] = Boolean.FALSE; p.args[5] = Boolean.FALSE; }
+                        else if (p.args[4] instanceof Boolean && p.args[5] instanceof Boolean && MenuSection.listOpen()) { p.args[4] = Boolean.TRUE; p.args[5] = Boolean.TRUE; }
+                    } catch (Throwable ignored) { }
+                }
+                @Override protected void afterHookedMethod(Xp.Param p) { skipActions.set(Boolean.FALSE); }
+            });
+            Xp.hookAllMethods(kt, "ExpandableContainer", new Xp.Callback() {
+                @Override protected void beforeHookedMethod(Xp.Param p) {
+                    if (Boolean.TRUE.equals(skipActions.get())) { skipActions.set(Boolean.FALSE); p.setResult(null); }
+                }
+            });
+        } catch (Throwable ignored) { }
         Xp.hookAllMethods(kt, "ExpandableContainer", new Xp.Callback() {
             @Override protected void beforeHookedMethod(Xp.Param p) { int[] d = inCard.get(); if (d == null) inCard.set(d = new int[1]); d[0]++; }
             @Override protected void afterHookedMethod(Xp.Param p) { int[] d = inCard.get(); if (d != null && d[0] > 0) d[0]--; }
@@ -359,7 +540,7 @@ final class ComposeMenu {
         Xp.hookMethod(Resources.class.getMethod("getColor", int.class, Resources.Theme.class), new Xp.Callback() {
             @Override protected void beforeHookedMethod(Xp.Param p) {
                 int[] d = inCard.get();
-                if (d == null || d[0] <= 0 || !(styled || carded)) return;
+                if (d == null || d[0] <= 0 || !(styled || carded) || Boolean.TRUE.equals(rawColor.get())) return;
                 if (cardColor == -1) {
                     Resources r = (Resources) p.thisObject;
                     cardColor = r.getIdentifier("materialColorSurfaceContainer", "color", "com.google.android.apps.nexuslauncher");
@@ -393,6 +574,25 @@ final class ComposeMenu {
                 }
             });
         } catch (Throwable ignored) { }
+    }
+
+    static String ourTitle(Object item) {
+        try {
+            if (item == null || newString == null) return null;
+            for (Field f : item.getClass().getDeclaredFields()) {
+                if (java.lang.reflect.Modifier.isStatic(f.getModifiers())) continue;
+                f.setAccessible(true);
+                Object v = f.get(item);
+                if (v == null || v.getClass() != newString.getDeclaringClass()) continue;
+                for (Field g : v.getClass().getDeclaredFields()) {
+                    if (java.lang.reflect.Modifier.isStatic(g.getModifiers()) || g.getType() != int.class) continue;
+                    g.setAccessible(true);
+                    String t = labels.get(g.getInt(v));
+                    if (t != null) return t;
+                }
+            }
+        } catch (Throwable ignored) { }
+        return null;
     }
 
     private static int labelIndex(String title) {

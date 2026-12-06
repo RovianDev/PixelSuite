@@ -74,7 +74,7 @@ final class LauncherIcon {
                         ((java.util.Queue<?>)get(call(provider,"getIconPool"),"pool")).clear();
                         LauncherFeatures.refresh();
                         AppPicker.refreshIcons();
-                    }catch(Throwable error){}
+                    }catch (Throwable error) { Health.caught(error); }
                 }});
             }
         });
@@ -122,7 +122,7 @@ final class LauncherIcon {
         final Uri uri=result.getData();
         IO.execute(new Runnable(){public void run(){
             Bitmap picture=null;
-            try{picture=load(receiver,uri);}catch(Throwable error){}
+            try{picture=load(receiver,uri);}catch (Throwable error) { Health.caught(error); }
             final Bitmap loaded=picture;
             receiver.runOnUiThread(new Runnable(){public void run(){
                 Activity host=proxy?LauncherFeatures.activity.get():receiver;
@@ -136,7 +136,7 @@ final class LauncherIcon {
                         boolean success=false;
                         try{int side=Math.min(loaded.getWidth(),loaded.getHeight());RectF middle=new RectF((loaded.getWidth()-side)/2f,(loaded.getHeight()-side)/2f,(loaded.getWidth()+side)/2f,(loaded.getHeight()+side)/2f);
                             Bitmap icon=IconEditor.render(loaded,middle,512);try{store(app,key,icon);success=true;}finally{icon.recycle();}}
-                        catch(Throwable error){}
+                        catch (Throwable error) { Health.caught(error); }
                         finally{loaded.recycle();}
                         final boolean ok=success;
                         main.post(new Runnable(){public void run(){
@@ -156,7 +156,7 @@ final class LauncherIcon {
                         IO.execute(new Runnable(){public void run(){
                             boolean success=false;
                             try{Bitmap icon=IconEditor.render(picture,area,512);try{store(c,key,icon);success=true;}finally{icon.recycle();}}
-                            catch(Throwable error){}
+                            catch (Throwable error) { Health.caught(error); }
                             final boolean ok=success;
                             main.post(new Runnable(){public void run(){
                                 if(ok){synchronized(cache){retire(key);}LauncherFeatures.refresh();}
@@ -277,7 +277,7 @@ final class LauncherIcon {
             Canvas canvas=picture.beginRecording(size,size);
             try{d.draw(canvas);}finally{picture.endRecording();}
             return picture;
-        }catch(Throwable error){}
+        }catch (Throwable error) { Health.caught(error); }
         try{
             Object image=get(bitmapInfo,"icon");if(!(image instanceof Bitmap))return null;
             picture=new android.graphics.Picture();
@@ -310,7 +310,7 @@ final class LauncherIcon {
     }
     static final Runnable reloadAll=new Runnable(){public void run(){
         try{Activity a=LauncherFeatures.activity.get();if(a==null)return;Object model=get(a,"mModel");call(model,"forceReload","pixelsuite icon reset");}
-        catch(Throwable error){}
+        catch (Throwable error) { Health.caught(error); }
     }};
     static void badge(Object info){
         try{

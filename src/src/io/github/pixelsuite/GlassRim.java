@@ -13,6 +13,8 @@ import android.graphics.drawable.Drawable;
 
 final class GlassRim extends Drawable {
     final float radius, width; final boolean dark;Context context;final SuperDarkPalette.Rim exactRim=new SuperDarkPalette.Rim();final Rect exactBounds=new Rect();
+
+    private final SuperDarkPalette.Rim[] exactRims=new SuperDarkPalette.Rim[8];boolean sliced;
     final Paint edge = new Paint(Paint.ANTI_ALIAS_FLAG), shine = new Paint(Paint.ANTI_ALIAS_FLAG);
     private int shaderH = -1, alpha = 255;
 
@@ -60,31 +62,60 @@ final class GlassRim extends Drawable {
         draw(canvas, b.left, b.top, b.right, b.bottom, Math.min(radius, Math.min(b.width(), b.height()) / 2f), alpha);
     }
 
-    void draw(Canvas canvas, float l, float t, float r, float bt, float rad, int a) {
-        if(context!=null&&SuperDark.inEffect(context)){exactBounds.set(Math.round(l),Math.round(t),Math.round(r),Math.round(bt));exactRim.paint.setAlpha(a);exactRim.draw(canvas,exactBounds,rad,context.getResources().getDisplayMetrics().density);return;}
+    void draw(Canvas canvas, float l, float t, float r, float bt, float rad, int a) { draw(canvas, l, t, r, bt, rad, a, 0); }
+    void draw(Canvas canvas, float l, float t, float r, float bt, float rad, int a, int slot) {
+        if(context!=null&&SuperDark.inEffect(context)){
+            SuperDarkPalette.Rim rim=exactRim;
+            if(slot>0){slot=Math.min(slot,exactRims.length-1);rim=exactRims[slot];if(rim==null)rim=exactRims[slot]=new SuperDarkPalette.Rim();}
+            exactBounds.set(Math.round(l),Math.round(t),Math.round(r),Math.round(bt));rim.paint.setAlpha(a);rim.draw(canvas,exactBounds,rad,context.getResources().getDisplayMetrics().density);
+            sliced|=rim.sliced;return;
+        }
         if (dark) {
-            if (shaderH != Math.round(bt - t)) {
-                shaderH = Math.round(bt - t);
-                shine.setShader(new LinearGradient(0, t, 0, bt, new int[]{0x30ffffff, 0x12ffffff, 0x0cffffff, 0x16ffffff},
-                        new float[]{0f, 0.35f, 0.75f, 1f}, Shader.TileMode.CLAMP));
-            }
+            shade(t, bt);
             shine.setAlpha(a);
             float in = width * 0.5f;
             canvas.drawRoundRect(l + in, t + in, r - in, bt - in, Math.max(0, rad - in), Math.max(0, rad - in), shine);
             return;
         }
-        if (shaderH != Math.round(bt - t)) {
-            shaderH = Math.round(bt - t);
-            shine.setShader(new LinearGradient(0, t, 0, bt, new int[]{0xE6FFFFFF, 0x8CFFFFFF, 0x66FFFFFF, 0x80FFFFFF},
-                    new float[]{0f, 0.3f, 0.75f, 1f}, Shader.TileMode.CLAMP));
-            edge.setShader(new LinearGradient(0, t, 0, bt, new int[]{0x14000000, 0x1F000000, 0x29000000},
-                    new float[]{0f, 0.5f, 1f}, Shader.TileMode.CLAMP));
-        }
+        shade(t, bt);
         edge.setAlpha(a); shine.setAlpha(a);
         float in = width * 0.5f;
         canvas.drawRoundRect(l + in, t + in, r - in, bt - in, Math.max(0, rad - in), Math.max(0, rad - in), edge);
         float in2 = width * 1.4f;
         canvas.drawRoundRect(l + in2, t + in2, r - in2, bt - in2, Math.max(0, rad - in2), Math.max(0, rad - in2), shine);
+    }
+
+    private final android.graphics.Matrix at = new android.graphics.Matrix();
+    private static boolean sPlaceFailed, sMovedTraced;
+    private float lastT = Float.MIN_VALUE; private int lastH = -1;
+    private void shade(float t, float bt) {
+        int h = Math.max(1, Math.round(bt - t));
+        if (shaderH != h) {
+            shaderH = h;
+            if (dark) shine.setShader(new LinearGradient(0, 0, 0, h, new int[]{0x30ffffff, 0x12ffffff, 0x0cffffff, 0x16ffffff},
+                    new float[]{0f, 0.35f, 0.75f, 1f}, Shader.TileMode.CLAMP));
+            else {
+                shine.setShader(new LinearGradient(0, 0, 0, h, new int[]{0xE6FFFFFF, 0x8CFFFFFF, 0x66FFFFFF, 0x80FFFFFF},
+                        new float[]{0f, 0.3f, 0.75f, 1f}, Shader.TileMode.CLAMP));
+                edge.setShader(new LinearGradient(0, 0, 0, h, new int[]{0x14000000, 0x1F000000, 0x29000000},
+                        new float[]{0f, 0.5f, 1f}, Shader.TileMode.CLAMP));
+            }
+        }
+        if (!sMovedTraced && lastT != Float.MIN_VALUE && lastT != t && lastH == h) { sMovedTraced = true; Health.trace("GlassRim", "rim: two cards of the same height at different places, each card's rim light drawn at its own card (" + h + " px, y " + Math.round(lastT) + " and " + Math.round(t) + ")"); }
+        lastT = t; lastH = h;
+        try {
+            at.setTranslate(0, t);
+            shine.getShader().setLocalMatrix(at);
+            if (!dark) edge.getShader().setLocalMatrix(at);
+        } catch (Throwable error) {
+            if (!sPlaceFailed) { sPlaceFailed = true; Health.problem("GlassRim", "rim shine out of place", "a card's rim light couldn't be moved to the card (" + error + "); each card's rim is made at its own place instead"); }
+            shaderH = -1;
+            if (dark) shine.setShader(new LinearGradient(0, t, 0, bt, new int[]{0x30ffffff, 0x12ffffff, 0x0cffffff, 0x16ffffff}, new float[]{0f, 0.35f, 0.75f, 1f}, Shader.TileMode.CLAMP));
+            else {
+                shine.setShader(new LinearGradient(0, t, 0, bt, new int[]{0xE6FFFFFF, 0x8CFFFFFF, 0x66FFFFFF, 0x80FFFFFF}, new float[]{0f, 0.3f, 0.75f, 1f}, Shader.TileMode.CLAMP));
+                edge.setShader(new LinearGradient(0, t, 0, bt, new int[]{0x14000000, 0x1F000000, 0x29000000}, new float[]{0f, 0.5f, 1f}, Shader.TileMode.CLAMP));
+            }
+        }
     }
 
     @Override public void setAlpha(int a) { alpha = a; invalidateSelf(); }

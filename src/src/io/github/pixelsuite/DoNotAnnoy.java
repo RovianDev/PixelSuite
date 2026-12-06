@@ -22,10 +22,6 @@ final class DoNotAnnoy {
     static final String KEY = "pixelsuite_dna";
     private static final String CHANNEL = "pixelsuite_dna";
 
-
-
-
-
     static void install(ClassLoader cl) {
         try {
             Xp.hookAllMethods(android.app.Application.class, "onCreate", new Xp.Callback() {

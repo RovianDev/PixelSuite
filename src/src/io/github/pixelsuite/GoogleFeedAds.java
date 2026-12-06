@@ -67,7 +67,7 @@ final class GoogleFeedAds {
             }
             Xp.hookAllMethods(sLithoView, "onMeasure", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
-                    try { measured((View) p.thisObject); } catch (Throwable error) { }
+                    try { measured((View) p.thisObject); } catch (Throwable error) { Health.caught(error); }
                 }
             });
         } catch (Throwable error) { return; }

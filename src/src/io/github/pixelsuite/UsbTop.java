@@ -14,6 +14,8 @@ final class UsbTop {
 
     private static final String SET_KEY = "pixelsuite_usb_top_set_mtp";
     private static final String MARK = "pixelsuite_usb_top";
+
+    static final String CALL_PIN = "pixelsuite.pin", DIALER = "io.github.roviandev.phone";
     private static final long FUNCTION_MTP = 4L;
     private static final int NOTE_ADB_ACTIVE = 26, NOTE_ADB_WIFI_ACTIVE = 62;
     private static volatile Context sContext;
@@ -79,7 +81,7 @@ final class UsbTop {
 
         Xp.hookAllMethods(cl.loadClass("com.android.server.notification.RankingHelper"), "sort", new Xp.Callback() {
             @Override protected void afterHookedMethod(Xp.Param p) {
-                try { if (p.args.length == 1 && p.args[0] instanceof java.util.List && on()) front((java.util.List<Object>) p.args[0]); }
+                try { if (p.args.length == 1 && p.args[0] instanceof java.util.List) front((java.util.List<Object>) p.args[0]); }
                 catch (Throwable t) { android.util.Log.w("PixelSuite", "usb top: sort", t); }
             }
         });
@@ -95,18 +97,18 @@ final class UsbTop {
     }
 
     private static void front(java.util.List<Object> list) {
-        java.util.ArrayList<Object> heads = new java.util.ArrayList<Object>(), usb = new java.util.ArrayList<Object>(), adb = new java.util.ArrayList<Object>();
+        java.util.ArrayList<Object> heads = new java.util.ArrayList<Object>(), calls = new java.util.ArrayList<Object>(), usb = new java.util.ArrayList<Object>(), adb = new java.util.ArrayList<Object>();
         java.util.HashSet<String> groups = new java.util.HashSet<String>();
         for (Object r : list) {
-            int k = kind(r); if (k == 0) continue;
-            (k == 1 ? usb : adb).add(r);
+            int k = rank(r); if (k >= 3) continue;
+            (k == 0 ? calls : k == 1 ? usb : adb).add(r);
             String g = groupKey(r); if (g != null) groups.add(g);
         }
-        if (usb.isEmpty() && adb.isEmpty()) return;
-        for (Object r : list) if (kind(r) == 0 && summary(r) && groups.contains(groupKey(r))) heads.add(r);
+        if (calls.isEmpty() && usb.isEmpty() && adb.isEmpty()) return;
+        for (Object r : list) if (rank(r) >= 3 && summary(r) && groups.contains(groupKey(r))) heads.add(r);
         java.util.ArrayList<Object> order = new java.util.ArrayList<Object>(list.size());
-        order.addAll(heads); order.addAll(usb); order.addAll(adb);
-        for (Object r : list) if (!heads.contains(r) && !usb.contains(r) && !adb.contains(r)) order.add(r);
+        order.addAll(heads); order.addAll(calls); order.addAll(usb); order.addAll(adb);
+        for (Object r : list) if (!heads.contains(r) && !calls.contains(r) && !usb.contains(r) && !adb.contains(r)) order.add(r);
         if (order.equals(list)) return;
         list.clear(); list.addAll(order);
     }
@@ -128,7 +130,7 @@ final class UsbTop {
         });
         Xp.hookAllMethods(slb, "findSection", new Xp.Callback() {
             @Override protected void afterHookedMethod(Xp.Param p) {
-                try { if (on() && shadeRank(p.args[0]) < 2) { Object top = topSection(p.thisObject); if (top != null) p.setResult(top); } }
+                try { if (shadeRank(p.args[0]) < 3) { Object top = topSection(p.thisObject); if (top != null) p.setResult(top); } }
                 catch (Throwable t) { android.util.Log.w("PixelSuite", "usb top: section", t); }
             }
         });
@@ -159,7 +161,7 @@ final class UsbTop {
                 if (!m.getName().equals("isInSection") || m.getParameterTypes().length != 1 || java.lang.reflect.Modifier.isAbstract(m.getModifiers())) continue;
                 Xp.hookMethod(m, new Xp.Callback() {
                     @Override protected void afterHookedMethod(Xp.Param p) {
-                        try { if (on() && !Boolean.TRUE.equals(p.getResult()) && shadeRank(p.args[0]) < 2) p.setResult(Boolean.TRUE); } catch (Throwable ignored) {}
+                        try { if (!Boolean.TRUE.equals(p.getResult()) && shadeRank(p.args[0]) < 3) p.setResult(Boolean.TRUE); } catch (Throwable ignored) {}
                     }
                 });
                 n++;
@@ -178,7 +180,6 @@ final class UsbTop {
                     Xp.hookMethod(m, new Xp.Callback() {
                         @Override protected void beforeHookedMethod(Xp.Param p) {
                             try {
-                                if (!on()) return;
                                 if (!sTopDone) topFromBuilder();
                                 int ra = shadeRank(p.args[0]), rb = shadeRank(p.args[1]);
                                 if (ra != rb && sectionIndex(p.args[0]) == sectionIndex(p.args[1])) p.setResult(ra < rb ? -1 : 1);
@@ -211,8 +212,8 @@ final class UsbTop {
     }
 
     private static int shadeRank(Object entry) {
-        if (entry == null) return 2;
-        int best = 2;
+        if (entry == null) return 3;
+        int best = 3;
         try { best = Math.min(best, entryRank(Xp.callMethod(entry, "getRepresentativeEntry"))); } catch (Throwable ignored) {}
 
         Object kids = null;
@@ -224,13 +225,22 @@ final class UsbTop {
 
     private static int entryRank(Object notificationEntry) {
         try {
-            Notification n = (Notification) Xp.callMethod(Xp.callMethod(notificationEntry, "getSbn"), "getNotification");
-            int k = n == null || n.extras == null ? 0 : n.extras.getInt(MARK, 0);
-            return k == 1 ? 0 : k == 2 ? 1 : 2;
-        } catch (Throwable t) { return 2; }
+            Object sbn = Xp.callMethod(notificationEntry, "getSbn");
+            Notification n = (Notification) Xp.callMethod(sbn, "getNotification");
+            if (n == null || n.extras == null) return 3;
+            if (n.extras.getBoolean(CALL_PIN, false) && DIALER.equals(Xp.callMethod(sbn, "getPackageName"))) return 0;
+            int k = n.extras.getInt(MARK, 0);
+            return !on() ? 3 : k == 1 ? 1 : k == 2 ? 2 : 3;
+        } catch (Throwable t) { return 3; }
     }
 
-    private static int rank(Object record) { int k = kind(record); return k == 1 ? 0 : k == 2 ? 1 : 2; }
+    private static int rank(Object record) {
+        try {
+            Object sbn = Xp.callMethod(record, "getSbn"); Notification n = (Notification) Xp.callMethod(sbn, "getNotification");
+            if (n != null && n.extras != null && n.extras.getBoolean(CALL_PIN, false) && DIALER.equals(Xp.callMethod(sbn, "getPackageName"))) return 0;
+        } catch (Throwable ignored) {}
+        int k = kind(record); return k == 1 ? 1 : k == 2 ? 2 : 3;
+    }
 
     private static int kind(Object record) {
         try {

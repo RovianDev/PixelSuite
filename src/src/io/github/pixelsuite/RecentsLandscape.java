@@ -76,10 +76,10 @@ final class RecentsLandscape {
                         } catch (Throwable ignored) { }
                     }
                 });
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
             Xp.hookAllMethods(recents, "setVisibility", watch);
             Xp.hookAllMethods(recents, "onConfigurationChanged", watch);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static boolean autoRotate(View v) {

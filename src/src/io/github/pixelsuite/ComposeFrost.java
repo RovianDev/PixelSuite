@@ -304,10 +304,19 @@ final class ComposeFrost {
         int fg = FrostedSurface.resourceColor(c, "blur_shade_panel_fg", darkCard ? 0x522c303d : 0x66dedee8);
         int bg = FrostedSurface.resourceColor(c, "blur_shade_panel_bg", darkCard ? 0x520e0e0f : 0x66f9f9fe);
         if (phoneDark() != darkCard) {
-            fg = darkCard ? 0x522c303d : 0x66dedee8; bg = darkCard ? 0x520e0e0f : 0x66f9f9fe;
+            fg = FrostedSurface.panel(c, true, darkCard, darkCard ? 0x522c303d : 0x66dedee8); bg = FrostedSurface.panel(c, false, darkCard, darkCard ? 0x520e0e0f : 0x66f9f9fe);
         }
         return (FrostedSurface.composite(fg, bg) & 0xffffff) | 0xcc000000;
     }
+
+    static int lightTone(Context c) {
+        if (!FrostedSurface.dark(c)) return tone(c, false);
+        int fg = FrostedSurface.panel(c, true, false, 0x66dedee8), bg = FrostedSurface.panel(c, false, false, 0x66f9f9fe);
+        return (FrostedSurface.composite(fg, bg) & 0xffffff) | 0xcc000000;
+    }
+
+    static final Map<Object, Boolean> unflipped = new WeakHashMap<Object, Boolean>();
+    static boolean unflipped(View v) { if (v == null) return false; synchronized (unflipped) { return unflipped.containsKey(v); } }
 
     static int preInvert(int target) {
         int r = Math.max(0, Math.min(255, Math.round((O - ((target >> 16) & 0xff)) / -K)));
@@ -489,8 +498,8 @@ final class ComposeFrost {
                     Xp.setAdditionalInstanceField(p, "pixelsuite_rim", new float[]{l, t, r, b, rx});
                     return;
                 }
-                boolean flip = invertDark && darkCard && !phoneDark() && !SuperDark.inEffect(ctx);
-                if (flip) invert(f.view);
+                boolean flip = invertDark && darkCard && !phoneDark() && !SuperDark.inEffect(ctx) && !unflipped(f.view);
+                if (flip) { invert(f.view); checkLight(f.view, "a dark card turned light"); }
                 if (!active(ctx)) return;
                 if (f.editor == 2 && !f.dialog) {
                     paint.setColor(tone(ctx, darkCard));
@@ -502,7 +511,7 @@ final class ComposeFrost {
                 d.setBounds(Math.round(l), Math.round(t), Math.round(r), Math.round(b));
                 try { Xp.callMethod(d, "setCornerRadius", rx); } catch (Throwable ignored) { }
                 d.draw((Canvas) p.thisObject);
-                int tint = flip ? preInvert(tone(ctx, false)) : tone(ctx, darkCard);
+                int tint = flip ? preInvert(lightTone(ctx)) : tone(ctx, darkCard);
                 if ("ScreenCaptureUi".equals(titleFilter)) young(d, f, tint);
                 paint.setColor(tint);
                 Xp.setAdditionalInstanceField(p, "pixelsuite_card", c);
@@ -609,16 +618,56 @@ final class ComposeFrost {
                 if (card == decor) dialog.getWindow().setBackgroundDrawable(sd); else card.setBackground(sd);
                 return;
             }
-            boolean flip = invertDark && darkCard && !phoneDark() && !SuperDark.inEffect(ctx);
+            boolean flip = invertDark && darkCard && !phoneDark() && !SuperDark.inEffect(ctx) && !unflipped(decor);
             if (flip) invert(decor);
-            if (!active(ctx)) return;
+            if (!active(ctx)) { if (flip) checkLight(decor, "a dark dialog turned light"); return; }
             float corner = FrostedSurface.dp(ctx, 28);
             try { Object inner = unwrap(card.getBackground()); if (inner instanceof android.graphics.drawable.GradientDrawable) { float r = (Float) Xp.callMethod(inner, "getCornerRadius"); if (r > 0) corner = r; } } catch (Throwable ignored) { }
             PillFrost d = PillFrost.frost(card, false, corner);
-            if (flip) d.fill.setColor(preInvert(tone(ctx, false)));
+            if (flip) d.retint(preInvert(lightTone(ctx)));
             if (card == decor) dialog.getWindow().setBackgroundDrawable(d);
-        } catch (Throwable error) { }
+            if (flip) { synchronized (frosts) { frosts.put(decor, new java.lang.ref.WeakReference<PillFrost>(d)); } checkLight(decor, "a dark dialog turned light"); }
+            if (flip) Health.trace("ComposeFrost", "dialog: turned a dark dialog light in Light (" + where(card) + ", its own theme " + (FrostedSurface.dark(ctx) ? "dark" : "light") + ", frost " + LookCheck.hex(lightTone(ctx)) + ")");
+        } catch (Throwable error) { Health.caught(error); }
     }
+    private static final Map<Object, java.lang.ref.WeakReference<PillFrost>> frosts = new WeakHashMap<Object, java.lang.ref.WeakReference<PillFrost>>();
+
+    private static int sDarkDialogs;
+    private static final Map<Object, Boolean> lightChecked = new WeakHashMap<Object, Boolean>();
+    static void checkLight(final View root, final String what) {
+        try {
+            if (root == null) return;
+            synchronized (lightChecked) { if (lightChecked.containsKey(root)) return; lightChecked.put(root, Boolean.TRUE); }
+            root.postDelayed(new Runnable() { public void run() {
+                try {
+                    if (!root.isAttachedToWindow() || root.getWidth() <= 0 || !root.isShown()) { synchronized (lightChecked) { lightChecked.remove(root); } return; }
+                    LookCheck.settledPanel(root, new LookCheck.Panel() { @Override public void got(int lum, int samples, int argb) {
+                        Health.trace("ComposeFrost", "dialog: " + what + " (" + where(root) + ") reads " + LookCheck.hex(argb) + " on screen (light " + lum + ", " + samples + " points)");
+                        if (lum >= 150) return;
+                        sDarkDialogs++;
+                        Health.problem("ComposeFrost", "dialog dark in Light", what + " in Light (" + where(root) + ") read " + LookCheck.hex(argb) + " on screen; left in its own dark colours, " + sDarkDialogs + " time(s)");
+                        unflip(root);
+                    } });
+                } catch (Throwable t) { Health.caught(t); }
+            } }, 450);
+        } catch (Throwable t) { Health.caught(t); }
+    }
+
+    static void unflip(View root) {
+        try {
+            synchronized (unflipped) { unflipped.put(root, Boolean.TRUE); }
+            root.setLayerType(View.LAYER_TYPE_NONE, null);
+            PillFrost d; synchronized (frosts) { java.lang.ref.WeakReference<PillFrost> w = frosts.get(root); d = w == null ? null : w.get(); }
+            if (d != null) d.retint(tone(root.getContext(), true));
+            root.invalidate();
+            if (root instanceof android.view.ViewGroup) invalidateAll((android.view.ViewGroup) root);
+        } catch (Throwable t) { Health.caught(t); }
+    }
+    private static void invalidateAll(android.view.ViewGroup g) {
+        for (int i = 0; i < g.getChildCount(); i++) { View c = g.getChildAt(i); c.invalidate(); if (c instanceof android.view.ViewGroup) invalidateAll((android.view.ViewGroup) c); }
+    }
+    private static String where(View v) { try { android.app.Activity a = activityOf(v.getContext()); return a == null ? "?" : a.getClass().getSimpleName(); } catch (Throwable t) { return "?"; } }
+
     static View backgrounded(View v) {
         if (fillOf(v.getBackground()) != null && v.getWidth() > 0) return v;
         if (v instanceof android.view.ViewGroup) { android.view.ViewGroup g = (android.view.ViewGroup) v; for (int i = 0; i < g.getChildCount(); i++) { View f = backgrounded(g.getChildAt(i)); if (f != null) return f; } }

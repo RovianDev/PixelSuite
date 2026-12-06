@@ -71,7 +71,7 @@ final class ScreenshotEditor {
             Xp.hookMethod(android.app.Activity.class.getDeclaredMethod("onResume"), new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) { if (SuperDark.inEffectNow()) DarkChips.on("Pixel Studio"); }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.hookMethod(android.app.Activity.class.getDeclaredMethod("onCreate", android.os.Bundle.class), new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
@@ -85,7 +85,7 @@ final class ScreenshotEditor {
                     }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         ComposeFrost.install("Pixel Studio", null, true);
     }
 
@@ -124,13 +124,12 @@ final class ScreenshotEditor {
                         undoFaded = !canUndo;
                         p.args[2] = wrapClick(function, p.args[2], true, unit, canUndo);
                         p.args[3] = wrapClick(function, p.args[3], false, unit, canRedo);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
             fadedIcons(cl);
             boldIcons(cl);
-        } catch (Throwable error) {
-        }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static volatile boolean undoFaded;
@@ -159,10 +158,10 @@ final class ScreenshotEditor {
                             fadedPainter = bitmapPainter.newInstance(imageBitmap.newInstance(b));
                         }
                         p.setResult(fadedPainter);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
     private static final Map<Integer, Integer> regularIcons = new java.util.HashMap<Integer, Integer>();
     private static void boldIcons(ClassLoader cl) {
@@ -185,10 +184,10 @@ final class ScreenshotEditor {
                             synchronized (regularIcons) { regularIcons.put(id, regular); }
                         }
                         if (regular != 0) p.args[0] = regular;
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static Bitmap faded(Context c, int id, int alpha) {
@@ -240,7 +239,7 @@ final class ScreenshotEditor {
             Object now = sStateGet.invoke(state);
             sStateSet.invoke(state, sHistoryMake.newInstance(
                     sCanUndo.getBoolean(now) || undo, sCanRedo.getBoolean(now) || redo, sModified.getBoolean(now) || any));
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static Field historyField(Object owner) {
@@ -261,7 +260,7 @@ final class ScreenshotEditor {
         try {
             Object owner = sHistoryOwner.get();
             if (owner != null && sHistoryRefresh != null) sHistoryRefresh.invoke(owner);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static Context app() {
@@ -354,8 +353,7 @@ final class ScreenshotEditor {
                 }
             });
             installCropHandles(cl, rect, state);
-        } catch (Throwable error) {
-        }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static volatile Object sCropBounds;
@@ -502,8 +500,7 @@ final class ScreenshotEditor {
                     if (forced >= 0) { pick = forced; sCropDragging = true; }
                     set.invoke(handleState, pick < 0 ? null : handle[pick]);
                     p.setResult(unit);
-                } catch (Throwable error) {
-                }
+                } catch (Throwable error) { Health.caught(error); }
             }
         });
     }
@@ -528,7 +525,7 @@ final class ScreenshotEditor {
             if (Math.abs(y - doodlesButtonY) > 30 * d || Math.abs(x - doodlesButtonX) < 28 * d) return;
             if (DoodleOverlay.onPanel(x, y)) return;
             main.post(new Runnable() { public void run() { if (DoodleOverlay.active()) DoodleOverlay.leave(false); } });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
     static final Handler main = new Handler(Looper.getMainLooper());
 
@@ -565,7 +562,7 @@ final class ScreenshotEditor {
                     try {
                         if (painter == null) painter = bitmapPainter.newInstance(imageBitmap.newInstance(DoodleOverlay.toolIcon(app())));
                         p.setResult(painter);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
                 @Override protected void afterHookedMethod(Xp.Param p) {
                     Object r = p.getResult();
@@ -586,7 +583,7 @@ final class ScreenshotEditor {
                         boolean selected = Boolean.TRUE.equals(readState.invoke(selectedState));
                         if (spacer != null && width != null) spacer.invoke(null, width.invoke(null, emptyModifier, 4f), composer);
                         toolButton.invoke(null, ICON_ID, click(), selected, emptyModifier, composer, 0);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
             Xp.hookMethod(toolButton, new Xp.Callback() {
@@ -621,8 +618,7 @@ final class ScreenshotEditor {
                     else if (e.getActionMasked() == MotionEvent.ACTION_UP) toolbarTap(e);
                 }
             });
-        } catch (Throwable error) {
-        }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static String uiClass; static Class<?> painterClass;
@@ -726,7 +722,7 @@ final class ScreenshotEditor {
     }
 
     static void setSelected(boolean on) {
-        try { writeState.invoke(selectedState, on); } catch (Throwable error) { }
+        try { writeState.invoke(selectedState, on); } catch (Throwable error) { Health.caught(error); }
     }
 
     static Object click() {
@@ -755,7 +751,7 @@ final class ScreenshotEditor {
         if (done == null || (page != null ? !toolPage : (!anyNativeToolOn() || doneSeen < toolOnAt))) { doneClick = null; return; }
         doneClick = null;
         for (Map.Entry<String, Boolean> e : nativeSelected.entrySet()) e.setValue(Boolean.FALSE);
-        try { sam(svfType).invoke(done); } catch (Throwable error) { }
+        try { sam(svfType).invoke(done); } catch (Throwable error) { Health.caught(error); }
     }
 
     static Field rendererCanvas;
@@ -791,7 +787,7 @@ final class ScreenshotEditor {
                     out.endRecording();
                     p.setResult(out);
                     CropLook.picture(out);
-                } catch (Throwable error) { }
+                } catch (Throwable error) { Health.caught(error); }
             }
         });
         Xp.hookAllConstructors(view, new Xp.Callback() {

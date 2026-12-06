@@ -88,7 +88,7 @@ final class ForceStop {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static int launcher() {

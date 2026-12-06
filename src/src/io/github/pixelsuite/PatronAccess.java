@@ -239,6 +239,11 @@ final class PatronAccess {
     static void logout(final Context context){final Context c=context.getApplicationContext();final String pass=prefs(c).getString("pass","");
         prefs(c).edit().remove("pass").remove("name").remove("logged_in").remove("nonce").remove("membership").remove("refresh_error").putBoolean("signed_out",true).commit();
         NET.execute(new Runnable(){public void run(){
+
+        try{if(prefs(c).getBoolean("entitled_seen",false)&&!prefs(c).getBoolean("lapse_saved",false)){
+            List<String> st=Root.run("settings get secure "+CallRecording.KEY+"; settings get secure "+GoogleFeedAds.KEY);
+            if(st!=null&&st.size()>=2)prefs(c).edit().putBoolean("lapse_saved",true).putString("lapse_call",st.get(0).trim()).putString("lapse_feed",st.get(1).trim()).commit();
+        }}catch(Throwable ignored){}
         Root.run("settings delete secure "+KEY+"; settings put secure "+CallRecording.KEY+" 0; settings put secure "+GoogleFeedAds.KEY+" 0");
         c.deleteFile("patron-photo.png");profileAttempt=0;
         try{AdBlock.setEnabled(c,false);}catch(Throwable ignored){}

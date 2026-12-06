@@ -264,6 +264,13 @@ final class LanguagePill extends FrameLayout implements Choreographer.FrameCallb
 
     boolean back() { if (open) { collapse(); return true; } return false; }
     boolean isOpen() { return open; }
+
+    boolean pillInWindow(RectF out) {
+        if (open || p > .001f || offset != 0 || pill.isEmpty()) return false;
+        int[] at = new int[2]; getLocationInWindow(at);
+        out.set(pill); out.offset(at[0], at[1]);
+        return true;
+    }
     boolean owns(MotionEvent e) { int[] at = new int[2]; getLocationOnScreen(at); return now.contains(e.getRawX() - at[0], e.getRawY() - at[1]); }
     void close() { collapse(); }
 

@@ -958,7 +958,6 @@ final class PixelSearchPage implements Choreographer.FrameCallback {
         tick();
     }
 
-
     void picked(int result, Intent data) {
         if (result != Activity.RESULT_OK || data == null || data.getData() == null) return;
         String id = null, name = null, number = null;
@@ -1609,12 +1608,13 @@ final class PixelSearchPage implements Choreographer.FrameCallback {
             rows.addView(row, new LinearLayout.LayoutParams(-1, rowHeight));
             final int start = i;
             grip.setOnTouchListener(new View.OnTouchListener() {
-                float downY; int now;
+                float downY; int now; boolean held;
                 public boolean onTouch(View v, MotionEvent e) {
                     int act = e.getActionMasked();
+                    if (act != MotionEvent.ACTION_DOWN && !held) return true;
                     if (act == MotionEvent.ACTION_DOWN) {
                         if (host.blocked(PixelSearch.SCOPES_KEY)) return false;
-                        ordering = true;
+                        ordering = true; held = true;
                         downY = e.getRawY(); now = start;
                         v.getParent().requestDisallowInterceptTouchEvent(true);
                         row.setElevation(dp(6)); row.setScaleX(1.02f); row.setScaleY(1.02f);
@@ -1633,12 +1633,19 @@ final class PixelSearchPage implements Choreographer.FrameCallback {
                             }
                         }
                     } else if (act == MotionEvent.ACTION_UP || act == MotionEvent.ACTION_CANCEL) {
-                        ordering = false;
-                        if (act == MotionEvent.ACTION_UP && now != start) {
-                            ArrayList<String> next = new ArrayList<String>(list);
-                            next.add(now, next.remove(start));
-                            if (!apply(PixelSearch.SCOPES_KEY, PixelSearch.encodeScopes(next))) fillScopes();
-                        } else fillScopes();
+                        held = false;
+                        final boolean moved = act == MotionEvent.ACTION_UP && now != start;
+                        final int to = now;
+                        for (int j = 0; j < rows.getChildCount(); j++) rows.getChildAt(j).animate().cancel();
+                        main.post(() -> {
+                            ordering = false;
+                            if (scopeBox == null || !scopeBox.isAttachedToWindow()) return;
+                            if (moved) {
+                                ArrayList<String> next = new ArrayList<String>(list);
+                                next.add(to, next.remove(start));
+                                if (!apply(PixelSearch.SCOPES_KEY, PixelSearch.encodeScopes(next))) fillScopes();
+                            } else fillScopes();
+                        });
                     }
                     return true;
                 }

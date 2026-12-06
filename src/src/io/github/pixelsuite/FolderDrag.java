@@ -35,7 +35,7 @@ final class FolderDrag {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.hookAllMethods(type("folder.Folder"), "onDragExit", new Xp.Callback() {
                 protected void beforeHookedMethod(Xp.Param p) {
@@ -51,19 +51,19 @@ final class FolderDrag {
                                 if (((Number) q.args[0]).longValue() < EXIT_MS) q.args[0] = Long.valueOf(EXIT_MS);
                             }
                         });
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
                 protected void afterHookedMethod(Xp.Param p) { exiting.remove(); }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.Callback callback = new Xp.Callback() {
-                protected void beforeHookedMethod(Xp.Param p) { try { touch(p); } catch (Throwable error) { } }
+                protected void beforeHookedMethod(Xp.Param p) { try { touch(p); } catch (Throwable error) { Health.caught(error); } }
             };
             if (Xp.hookAllMethods(type("Launcher"), "dispatchTouchEvent", callback).isEmpty()) {
                 Xp.hookMethod(Activity.class.getMethod("dispatchTouchEvent", MotionEvent.class), callback);
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static boolean dragging(Activity a) {
@@ -148,7 +148,7 @@ final class FolderDrag {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         finally { tracker.recycle(); }
     }
 
@@ -169,7 +169,7 @@ final class FolderDrag {
                 Object list = call(call(a, "getAppsView"), "getActiveRecyclerView");
                 int move = Math.round(-dy);
                 if (move != 0) { call(list, "scrollBy", 0, move); anchorX = x; anchorY = y; DrawerDrag.listScrolled(); DrawerDrag.refreshHover(); }
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
             return;
         }
         if (Math.abs(dx) > step && Math.abs(dx) > Math.abs(dy)) { page(get(a, "mWorkspace"), dx < 0 ? 1 : -1); anchorX = x; anchorY = y; }

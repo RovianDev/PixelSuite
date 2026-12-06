@@ -48,10 +48,10 @@ final class ScopePanel {
  }
  private static String purpose(String id,String title,String name){
   if(NavButtons.KEY.equals(id)&&"Gboard".equals(name))return "Moves the keyboard dismiss button to the far right while Navigation buttons is enabled. Restart your keyboard after adding this scope.";
-  if(NavButtons.KEY.equals(id)&&"Pixel Launcher".equals(name))return "Adds navigation buttons beside the gesture bar. After the module update, restart Pixel Launcher once; button choices then apply live.";
+  if(NavButtons.KEY.equals(id)&&"Pixel launcher".equals(name))return "Adds navigation buttons beside the gesture bar. After the module update, restart Pixel launcher once; button choices then apply live.";
   if("themes".equals(id)||SuperDark.KEY.equals(id)){
    if("Settings".equals(name)||"Settings Services".equals(name)||"Wallpaper & style".equals(name)||"Permission Controller".equals(name)||"Digital Wellbeing".equals(name)||"Pixel Troubleshooting".equals(name)||"Personal Safety".equals(name))return "Frosted Glass soft scrolling edges on screens opened from Android Settings, including their supported sub-pages. Follows light, dark and Super Dark. Enable this scope in LSPosed and restart the app or reboot.";
-   if("Pixel Launcher".equals(name))return "Applies launcher icons, folders and menus, plus the frosted soft edge behind the app drawer search area. The drawer effect is active only with Frosted Glass.";
+   if("Pixel launcher".equals(name))return "Applies launcher icons, folders and menus, plus the frosted soft edge behind the app drawer search area. The drawer effect is active only with Frosted Glass.";
   }
   if("IMS Stack".equals(name))return "Keeps incoming calls quiet through the Pixel calling stack while Do Not Annoy is on.";
   if("Phone Services".equals(name))return "Declines incoming calls for Do Not Annoy when the Pixel calling-stack path is unavailable.";
@@ -61,7 +61,7 @@ final class ScopePanel {
   if("Pixel watch".equals(name))return "Enables QR-code eSIM setup in the Pixel Watch phone app.";
   if("Share sheet".equals(name))return "Reorders pinned sharing apps and adds hidden-app and contact folders to Android's share sheet.";
   if("Play Store".equals(name))return "Keeps selected apps on their current version by blocking their Play Store updates.";
-  if("Pixel Launcher".equals(name))return "privacy".equals(id)?"Locks apps and folders, shows padlock badges, and protects locked apps in recents.":"Enables "+(I18n.on()?title:title.toLowerCase(java.util.Locale.ROOT))+" in Pixel Launcher.";
+  if("Pixel launcher".equals(name))return "privacy".equals(id)?"Locks apps and folders, shows padlock badges, and protects locked apps in recents.":"Enables "+(I18n.on()?title:title.toLowerCase(java.util.Locale.ROOT))+" in Pixel launcher.";
   if("Pixel Studio".equals(name))return "themes".equals(id)||SuperDark.KEY.equals(id)?"Matches screenshot-editor menus and controls to your chosen theme and surface style.":"Adds Doodles and cropping tools to the screenshot editor.";
   if("Google Photos".equals(name))return "themes".equals(id)||SuperDark.KEY.equals(id)?"Matches photo-editor menus and controls to your chosen theme and surface style.":"share_menu".equals(id)?"Matches Photos' share-page colors to the share sheet.":"Adds editable Doodles to the photo editor.";
   if("Settings Services".equals(name))return "Applies Super Dark to Settings search.";

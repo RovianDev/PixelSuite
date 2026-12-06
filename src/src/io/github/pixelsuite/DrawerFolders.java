@@ -65,6 +65,32 @@ final class DrawerFolders {
             }
         };
         for(String closing:new String[]{"handleClose","animateClosed"})Xp.hookAllMethods(type("folder.Folder"),closing,closeFromBack);
+
+        try{
+            Xp.hookAllMethods(type("folder.Folder"),"onControllerInterceptTouchEvent",new Xp.Callback(){
+                protected void beforeHookedMethod(Xp.Param p){
+                    try{
+                        if(p.args.length==0||!(p.args[0] instanceof android.view.MotionEvent))return;
+                        android.view.MotionEvent e=(android.view.MotionEvent)p.args[0];
+                        if(e.getActionMasked()!=android.view.MotionEvent.ACTION_DOWN)return;
+                        if(!isFolder(get(p.thisObject,"mInfo"))||Boolean.TRUE.equals(get(p.thisObject,"mIsEditingName")))return;
+                        View v=(View)p.thisObject;android.view.WindowInsets in=v.getRootWindowInsets();if(in==null)return;
+                        Object g=android.view.WindowInsets.class.getMethod("getSystemGestureInsets").invoke(in);
+                        int gl=g.getClass().getField("left").getInt(g),gr=g.getClass().getField("right").getInt(g);
+                        int w=v.getRootView().getWidth();float x=e.getRawX();
+                        if((gl>0&&x<=gl)||(gr>0&&w>0&&x>=w-gr)){
+                            p.setResult(false);
+                            android.util.Log.w("PixelSuite","drawer back: touch at x="+Math.round(x)+" is in the back strip ("+gl+"/"+gr+" px), left to the back gesture");
+                        }
+                    }catch(Throwable ignored){}
+                }
+            });
+        }catch(Throwable missing){}
+        try{
+            Xp.hookAllMethods(type("folder.Folder"),"canInterceptEventsInSystemGestureRegion",new Xp.Callback(){
+                protected void beforeHookedMethod(Xp.Param p){try{if(isFolder(get(p.thisObject,"mInfo"))&&!Boolean.TRUE.equals(get(p.thisObject,"mIsEditingName")))p.setResult(false);}catch(Throwable ignored){}}
+            });
+        }catch(Throwable missing){}
         for(String back:new String[]{"onBackInvoked","onBackPressed","onBackStarted"}){
             Xp.hookAllMethods(type("AbstractFloatingView"),back,backClose);
             Xp.hookAllMethods(type("folder.Folder"),back,backClose);
@@ -99,7 +125,7 @@ final class DrawerFolders {
                                 String n=m.getName();
                                 if(n.equals("onBackInvoked")){
                                     if(menu){closeMenuFirst();return null;}
-                                    try{folderClosedAt=android.os.SystemClock.uptimeMillis();call(folder,"close",true);}catch(Throwable error){}return null;
+                                    try{folderClosedAt=android.os.SystemClock.uptimeMillis();call(folder,"close",true);}catch (Throwable error) { Health.caught(error); }return null;
                                 }
                                 if(n.equals("equals"))return proxy==(args==null?null:args[0]);
                                 if(n.equals("hashCode"))return System.identityHashCode(proxy);
@@ -144,7 +170,7 @@ final class DrawerFolders {
                     android.app.KeyguardManager keyguard=(android.app.KeyguardManager)a.getSystemService(Context.KEYGUARD_SERVICE);
                     boolean locking=(power!=null&&!power.isInteractive())||(keyguard!=null&&keyguard.isKeyguardLocked());
                     if(locking){FrostedSurface.dismissOpenDialogs();closeAnyFolder(a);}
-                }catch(Throwable error){}
+                }catch (Throwable error) { Health.caught(error); }
             }
         });
         Xp.hookAllMethods(type("Launcher"),"onResume",new Xp.Callback(){
@@ -304,7 +330,7 @@ final class DrawerFolders {
                     if(t.length>=1&&View.class.isAssignableFrom(t[0])&&m.getReturnType()==boolean.class){Xp.hookMethod(m,drawerLongPress);n++;}
                 }
             }
-        }catch(Throwable error){ }
+        }catch (Throwable error) { Health.caught(error); }
         try{Xp.hookAllMethods(type("touch.AllAppsItemCustomActionsListener"),"onStartDrag",new Xp.Callback(){
             protected void beforeHookedMethod(Xp.Param p){
                 View v=(View)p.args[1];if(v==null||!dragEnabled()||LauncherFeatures.privateItem(v.getTag()))return;
@@ -408,6 +434,7 @@ final class DrawerFolders {
                 if(n.equals("equals"))return proxy==(args==null?null:args[0]);
                 if(n.equals("hashCode"))return System.identityHashCode(proxy);
                 if(n.equals("toString"))return "PixelSuiteBack("+original+")";
+                if(!n.equals("onBackProgressed")&&(mine[0]||openDrawerFolder()!=null)){backSeenAt=android.os.SystemClock.uptimeMillis();android.util.Log.w("PixelSuite","drawer back: "+n+" on "+original.getClass().getName()+", folder open "+(openDrawerFolder()!=null)+", ours "+mine[0]);}
                 if(n.equals("onBackStarted")){menu[0]=menuOverFolder();}
                 if(menu[0]){
                     if(n.equals("onBackInvoked")){menu[0]=false;closeMenuFirst();}
@@ -422,7 +449,7 @@ final class DrawerFolders {
                     else if(!mine[0])folderClosedAt=0;
                 }
                 if(mine[0]||(n.equals("onBackInvoked")&&openDrawerFolder()!=null)){
-                    if(n.equals("onBackInvoked")){mine[0]=false;View folder=openDrawerFolder();if(folder!=null)try{folderClosedAt=android.os.SystemClock.uptimeMillis();call(folder,"close",true);}catch(Throwable error){}}
+                    if(n.equals("onBackInvoked")){mine[0]=false;View folder=openDrawerFolder();if(folder!=null)try{folderClosedAt=android.os.SystemClock.uptimeMillis();call(folder,"close",true);}catch (Throwable error) { Health.caught(error); }}
                     if(n.equals("onBackCancelled"))mine[0]=false;
                     return null;
                 }
@@ -433,7 +460,7 @@ final class DrawerFolders {
     }
 
     private static java.lang.ref.WeakReference<View> openFolder=new java.lang.ref.WeakReference<View>(null);
-    static volatile long folderOpenedAt, folderShutAt;
+    static volatile long folderOpenedAt, folderShutAt, backSeenAt;
 
     static void markOpen(View f,String how){
         if(f==null)return;
@@ -484,7 +511,7 @@ final class DrawerFolders {
                 if(m.equals("close"))try{Xp.hookAllMethods(type("AbstractFloatingView"),m,shut);}catch(Throwable ignored){}
             }
             installClickGuard();
-        }catch(Throwable error){}
+        }catch (Throwable error) { Health.caught(error); }
     }
 
     private static void installClickGuard(){
@@ -505,7 +532,7 @@ final class DrawerFolders {
                     p.setResult(null);
                 }
             });
-        }catch(Throwable error){}
+        }catch (Throwable error) { Health.caught(error); }
     }
     private static boolean isInside(View v,View folder){
         for(android.view.ViewParent q=v.getParent();q!=null;q=q.getParent())if(q==folder)return true;
@@ -526,7 +553,7 @@ final class DrawerFolders {
                 if(record!=null){if(record&&child.isShown())return child;continue;}
                 if(folderShown(child))return child;
             }
-        }catch(Throwable error){}
+        }catch (Throwable error) { Health.caught(error); }
         try{return findShownFolder(a.getWindow().getDecorView());}catch(Throwable ignored){}
         return null;
     }
@@ -556,7 +583,7 @@ final class DrawerFolders {
                     if(r instanceof List&&((List<?>)r).size()==1)p.setResult(new OneApp((List<?>)r));
                 }
             });
-        }catch(Throwable error){}
+        }catch (Throwable error) { Health.caught(error); }
     }
     static final class OneApp extends ArrayList<Object>{
         private boolean asked;
@@ -586,7 +613,7 @@ final class DrawerFolders {
                 if(animator instanceof android.animation.Animator&&((android.animation.Animator)animator).isRunning())((android.animation.Animator)animator).end();
                 else if(child.getParent()==layer&&!open){child.setAlpha(0f);Xp.setAdditionalInstanceField(child,"pixelsuite_hidden_close",true);}
             }
-        }catch(Throwable error){}
+        }catch (Throwable error) { Health.caught(error); }
     }
     static void closeAnyFolder(Activity a){
         Object top=Xp.callStaticMethod(type("AbstractFloatingView"),"getTopOpenView",a);
@@ -680,7 +707,7 @@ final class DrawerFolders {
         dots(icon);
         DrawerFolderAlignment.seed(icon,frame);
         frame.addView(icon,new FrameLayout.LayoutParams(-1,-1));frame.setTag(info);
-        try{styleLabel(icon,frame);}catch(Throwable error){}
+        try{styleLabel(icon,frame);}catch (Throwable error) { Health.caught(error); }
         DrawerFolderAlignment.schedule(icon);
         attachDrop(frame);cells.put("folder:"+id,frame);
         if(reopenId==id){reopenId=0;icon.post(new Runnable(){public void run(){call(get(icon,"mFolder"),"animateOpen",0,new ArrayList<Object>((List<?>)get(info,"contents")));}});}
@@ -690,7 +717,7 @@ final class DrawerFolders {
                     Runnable settle=new Runnable(){public void run(){try{call(icon,"updatePreviewItems",false);((View)icon).invalidate();}catch(Throwable ignored){}}};
                     Object animation=Xp.newInstance(type("folder.FolderPreviewItemAnim"),manager,params.get(0),-1,-1,0,Math.min(4,params.size()),350,settle);call(get(animation,"mAnimator"),"start");
                 }
-            }catch(Throwable error){}
+            }catch (Throwable error) { Health.caught(error); }
         }});}
     }
     private static boolean warming;
@@ -708,7 +735,7 @@ final class DrawerFolders {
                         Object[] built=build(new FrameLayout(context),context,f);iconCache.put(f.id,new Object[]{sig,built[0],built[1]});
                         return true;
                     }
-                }catch(Throwable error){}
+                }catch (Throwable error) { Health.caught(error); }
                 warming=false;return false;
             }
         });
@@ -802,10 +829,10 @@ final class DrawerFolders {
         android.os.Handler main=new android.os.Handler(android.os.Looper.getMainLooper());
         Runnable pass=new Runnable(){public void run(){
             rebindPending=false;
-            try{rebindStale();}catch(Throwable error){}
+            try{rebindStale();}catch (Throwable error) { Health.caught(error); }
         }};
         main.post(pass);
-        main.postDelayed(new Runnable(){public void run(){try{rebindStale();}catch(Throwable error){}}},350);
+        main.postDelayed(new Runnable(){public void run(){try{rebindStale();}catch (Throwable error) { Health.caught(error); }}},350);
     }
     private static int busyWaits;
     private static android.graphics.Bitmap snapshot(View icon){
@@ -841,13 +868,13 @@ final class DrawerFolders {
             }});
             fade.addListener(new android.animation.AnimatorListenerAdapter(){@Override public void onAnimationEnd(android.animation.Animator a){try{cell.getOverlay().remove(ghost);}catch(Throwable ignored){}}});
             fade.start();
-        }catch(Throwable error){}
+        }catch (Throwable error) { Health.caught(error); }
     }
     static void rebindStale(){
         if(LauncherFeatures.data==null||DrawerDrag.active())return;
         if(folderBusy()&&busyWaits++<125){
             new android.os.Handler(android.os.Looper.getMainLooper()).postDelayed(new Runnable(){public void run(){
-                try{rebindStale();}catch(Throwable error){}
+                try{rebindStale();}catch (Throwable error) { Health.caught(error); }
             }},40);
             return;
         }
@@ -1006,7 +1033,7 @@ final class DrawerFolders {
     }
     static void removeFolder(Object info,final String lockKey){
         final LauncherData.Folder f=record(info);if(f==null)return;List<LauncherData.Folder> list=LauncherFeatures.data.folders();
-        try{ScatterEffect.play(shownCell(f.id));}catch(Throwable error){}
+        try{ScatterEffect.play(shownCell(f.id));}catch (Throwable error) { Health.caught(error); }
         int at=-1;for(int i=list.size()-1;i>=0;i--)if(list.get(i).id==f.id){list.remove(i);at=i;}
         final int place=at;
         if(LauncherFeatures.data.save(list)){try{Object icon=cells.get("folder:"+f.id);if(icon instanceof FrameLayout){View child=((FrameLayout)icon).getChildAt(0);call(get(child,"mFolder"),"close",true);}}catch(Throwable ignored){}LauncherFeatures.refresh();
@@ -1029,7 +1056,7 @@ final class DrawerFolders {
                     if(lockKey!=null)PrivacyGuard.relock(lockKey);
                     LauncherFeatures.refresh();
                     growIn(f.id,0);
-                }catch(Throwable error){}
+                }catch (Throwable error) { Health.caught(error); }
             }};
             Class<?> snackbar=type("views.Snackbar");
             for(Method m:snackbar.getDeclaredMethods()){
@@ -1037,7 +1064,7 @@ final class DrawerFolders {
                 if(!m.getName().equals("show")||t.length!=5||t[1]!=CharSequence.class||t[2]!=int.class)continue;
                 m.setAccessible(true);m.invoke(null,a,res.getText(text),undo,gone,back);return;
             }
-        }catch(Throwable error){}
+        }catch (Throwable error) { Health.caught(error); }
     }
     private static void growIn(final int id,final int tries){
         View cell=shownCell(id);

@@ -177,7 +177,7 @@ final class PowerHold {
             return true;
         } catch (Throwable t) {
             Throwable cause = t instanceof java.lang.reflect.InvocationTargetException && t.getCause() != null ? t.getCause() : t;
-            android.util.Log.w("PixelSuitePower", "Circle to Search in system_server failed, asking Pixel Launcher", cause);
+            android.util.Log.w("PixelSuitePower", "Circle to Search in system_server failed, asking Pixel launcher", cause);
         }
         try {
             android.content.Intent i = new android.content.Intent(CIRCLE_ACTION).setPackage("com.google.android.apps.nexuslauncher")
@@ -186,7 +186,7 @@ final class PowerHold {
             send.invoke(c, i, android.os.UserHandle.class.getField("CURRENT").get(null), null);
             return true;
         } catch (Throwable t) {
-            android.util.Log.w("PixelSuitePower", "Circle to Search: couldn't reach Pixel Launcher", t);
+            android.util.Log.w("PixelSuitePower", "Circle to Search: couldn't reach Pixel launcher", t);
             return false;
         }
     }
@@ -205,7 +205,7 @@ final class PowerHold {
                                 Object m = app.getSystemService("contextual_search");
                                 m.getClass().getMethod("startContextualSearch", int.class).invoke(m, entry(m));
                             } catch (Throwable t) {
-                                android.util.Log.w("PixelSuitePower", "Circle to Search in Pixel Launcher failed", t);
+                                android.util.Log.w("PixelSuitePower", "Circle to Search in Pixel launcher failed", t);
                             }
                         }
                     };

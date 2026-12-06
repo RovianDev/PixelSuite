@@ -47,7 +47,7 @@ final class PhotosDarkPanel {
                     panel.post(new Runnable() { public void run() { darken(panel); } });
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void resolve(Context c) {

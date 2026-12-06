@@ -1,3 +1,61 @@
+## v3.2.5
+Pemeriksaan kesehatan, menu tahan yang Anda atur sendiri, sinkronisasi Keep sesuai keinginan Anda dan kartu panggilan yang tetap di atas di Dialer Pixel, Google Wallet di tombol daya, dan banyak perbaikan.
+
+✨ Baru
+• **Pemeriksaan kesehatan** (di bagian bawah halaman utama Pixel Suite): setiap fitur kini memeriksa dirinya sendiri, jadi Anda langsung melihat apa yang berfungsi di ponsel Anda (hijau), apa yang tidak (merah), apa yang tidak didukung versi aplikasi Anda (kuning), dan fitur Patreon Anda (biru). Ketuk fitur untuk melihat di mana fitur itu berjalan. Sudah Anda coba sendiri dan baik-baik saja? Ketuk **!** di sebelahnya lalu pilih **Tandai normal**. Masalah yang sudah diperbaiki oleh pembaruan hilang dengan sendirinya begitu Anda memasangnya. Ini juga memberi tahu saat LSPosed dalam mode aman.
+• **Bagikan laporan**: ada yang tidak berfungsi? Cukup ketuk **Bagikan laporan** lalu kirim. Ini satu file berisi semua yang diperlukan untuk memperbaikinya, termasuk log LSPosed dan log sistem lengkap, jadi tidak ada yang perlu dibagikan dari LSPosed, dan Anda melihat apa yang sedang dilakukannya saat menyiapkan file (Mengumpulkan log sistem…, Mengekstrak APK…).
+• **Menemukan bug? Beri tahu saya di Telegram**: selalu bagikan masalah dan bug, bersama laporan Anda, di **[Bug reports](https://t.me/RovianDev/5)**, dan tanyakan apa saja di **[Help](https://t.me/RovianDev/7)**.
+• **Hanya yang diperlukan**: laporan hanya berisi log yang berkaitan dengan perbaikan, dan tidak ada data atau informasi pribadi yang dikumpulkan. Saat sebuah fitur rusak dengan versi aplikasi Anda, APK aplikasi itu ikut dikirim agar bisa diperbaiki; sakelar **Bagikan APK aplikasi saat diperlukan** yang menentukan, dan tetap aktif untuk laporan pertama Anda.
+• **Atur menu tahan Anda**: dua daftar, Pintasan Pixel Suite dan Pintasan Pixel launcher (Info aplikasi, Jeda aplikasi, Widget, Hapus, Balon). Setiap pintasan punya sakelar untuk menyembunyikannya dan pegangan untuk menyeretnya ke tempatnya. (Peluncur Pixel › Menu tahan)
+• **Bagian Pixel Suite**: simpan pintasan Pixel Suite di bagian tersendiri dalam menu tahan; ketuk untuk membuka atau menutupnya, dan pilih apakah bagian itu boleh tetap terbuka bersama Pintasan. (Peluncur Pixel › Menu tahan)
+• **Buka Google Wallet dengan menekan dua kali tombol daya**: cukup pilih **Wallet (bawaan)**. (Tombol › Tekan dua kali tombol daya)
+
+💎 Patreon
+• **Dialer Pixel: sinkronisasi Keep sesuai keinginan Anda**: satu sakelar: aktif, catatan masuk ke Keep dengan sendirinya; nonaktif, hanya saat Anda mengetuk ikon sinkronisasi di catatan. Setiap catatan punya ikon sinkronisasi dan tempat sampah, dan tempat sampah bertanya "Delete from Keep note?", jadi Anda yang menentukan apakah Keep menyimpan salinannya. Catatan Anda selalu tetap di Dialer Pixel, dan sinkronisasi butuh kurang dari 2 detik. (Dialer Pixel › Settings › Sync to Keep automatically / manually)
+• **Keep menunjukkan saat sedang menyinkronkan**: ikon Keep mendapat tanda jeda dan "Menyinkronkan catatan dialer" selama Dialer Pixel menulis catatan, lalu bisa dibuka lagi begitu selesai.
+• **Dialer Pixel: panggilan Anda tetap di atas**: panggilan masuk atau yang sedang berlangsung tampil di panel notifikasi sebagai kartu yang sama dengan tombol-tombolnya (jawab dengan speaker, tolak, jawab, suara, tutup), di atas semua notifikasi lain.
+• **Dialer Pixel: pilih di mana Anda mendengar panggilan**: tahan tombol suara dan Telepon, Speaker, serta jam tangan atau headphone Anda muncul dari tombol itu; ketuk salah satunya atau geser ke sana. Atau beri jam tangan Anda tombolnya sendiri sebagai pengganti Tahan. (Dialer Pixel › Settings › Sound during calls)
+• **Dialer Pixel: jawab dengan speaker**: kartu panggilan punya tombol speaker di sebelah Jawab. Ketuk untuk menjawab dengan speaker, atau tahan untuk memilih jam tangan Anda.
+• **Dialer Pixel: atur tombol panggilan**: pindahkan Bisukan, Tombol angka, Catatan, Tahan, Suara, dan Rekam ke tempat yang Anda mau. (Dialer Pixel › Settings › In-call buttons)
+• **Feed widget**: menarik ke bawah untuk Pencarian Pixel terasa lebih rapi: tombol menu mengikuti jari Anda, dan pencarian terbuka dari tombol itu dalam satu gerakan mulus saat Anda melepas. Bisa dari mana saja di feed, bahkan dari tanggal atau cuaca.
+• **Dialer Pixel**: menggeser tombol pencarian dan tombol angka untuk menyembunyikannya (dan memunculkannya lagi) terasa lebih mulus: keduanya mengikuti jari Anda tanpa gepeng, dan tersimpan dalam satu gerakan rapi saat Anda melepas.
+• **Dialer Pixel**: mulus di layar 120 Hz, tanpa patah-patah kecil saat sesuatu terbuka dan tertutup.
+• **Dialer Pixel**: tombol suara berubah tepat saat Anda mengetuknya, secepat apa pun Anda mengetuk.
+
+🪄 Penyempurnaan
+• **Gaya permukaan bawaan**: menu folder, Satu panel, dan menu tahan layar utama memakai warna kartu yang sama dengan menu milik Peluncur Pixel.
+• **Menu layar utama**: tepi Kaca Buram, seperti menu lainnya.
+• **Setelan Pixel Suite di menu tahan layar utama**: aktifkan atau nonaktifkan dengan sakelar baru di bagian atas halaman Peluncur Pixel, di sebelah judul. (Peluncur Pixel)
+• **Halaman Menu tahan** dirapikan: opsinya dikelompokkan menurut apa yang Anda tahan (aplikasi, pintasan aplikasi, folder, layar utama). (Peluncur Pixel › Menu tahan)
+• **Pesan singkat**: pesan yang terbagi menjadi dua baris kini rata tengah.
+
+🛠️ Perbaikan Patreon
+• **Feed Google** (bug Google sendiri, diperbaiki sebagai bagian dari dukungan Patreon): menggeser kembali ke layar utama tepat setelah membuka feed selalu berhasil, mulus dan tanpa feed memuat ulang, dan pada bahasa kanan-ke-kiri usapan kembali berjalan ke arah yang benar. Menggeser ke feed tidak lagi menggelapkan layar utama atau menampilkan panel putih sebelum kartu muncul, dan feed bergerak seperti Feed widget: mengikuti jari Anda, dengan animasi yang sama saat Anda melepas. Semua perubahan Pixel Suite pada feed Google kini menjadi bagian dari Patreon; tanpa Patreon, feed bekerja persis seperti buatan Google.
+• **Feed Google dalam tampilan gelap**: membukanya tepat setelah aplikasi Google dimulai tidak lagi memunculkan halaman hitam kosong sesaat; kartu-kartu muncul perlahan dengan mulus.
+• **Chrome+**: ambil screenshot di Chrome dan opsi **screenshot bergulir** selalu ada, bahkan setelah Chrome berada di latar belakang (bug Chrome sendiri, diperbaiki sebagai bagian dari dukungan Patreon).
+• **Gboard+**: pintasan di bawah toolbar tidak lagi hilang setelah Anda menyalin sesuatu atau mengganti bahasa dengan tombol bola dunia, dan ikon papan klip membuka papan klip meski teks yang disalin, sandi, atau saran lain sedang tampil di atas keyboard.
+• **Feed widget di layar kunci**: membuka kunci dengan pola berfungsi lagi saat feed aktif.
+• **Pencarian Pixel**: kalkulator bisa mengurangi (1318-896), memindahkan tab di Yang dicari tidak lagi menutup Pixel Suite, ikon bilah status berganti ke warna layar utama begitu pencarian tertutup, dan panel Edit bilah pencarian tidak lagi terbuka dengan baris yang terpotong setengah.
+• **Dialer Pixel**: berpindah antara Telepon, Speaker, dan jam tangan atau earbud Anda selalu sampai ke yang Anda ketuk, tombol angka menutup tanpa tepinya menyembul, setelah memindahkan panggilan ke jam tangan Anda bisa kembali ke ponsel, bilah pencarian dan kedua tombol berwarna hitam di tema Hitam dan Super Gelap, dan mencari nama Arab tidak lagi memisahkan hurufnya.
+• **Pixel PDF**: Smart Scan tidak pernah menyimpan atau membagikan PDF kosong, dan daftar PDF tidak lagi bergulir ke ruang kosong yang besar.
+• **Pemblokir iklan**: "Blokir iklan di semua aplikasi" tetap aktif saat Anda mengaktifkannya.
+• **Patreon**: setelah keluar dan masuk lagi, Perekaman panggilan dan Sembunyikan iklan di feed Google kembali seperti yang Anda atur.
+
+🐞 Perbaikan Pixel Suite
+• **Kaca Buram mengikuti warna tema Anda**: setiap permukaan buram (pesan singkat, bilah pencarian, pil, folder, menu, panel, strip di atas laci aplikasi, dan gradasi lembut di atas dan bawah halaman) memakai warna tema Anda, bukan nada biru tetap. Super Gelap tetap hitam pekat.
+• **Bilah status**: jam dan ikon tidak lagi berkedip putih sesaat saat Anda berpindah dari halaman ke halaman, di aplikasi mana pun.
+• **Pemblokir Play Store**: aplikasi dengan pembaruan tertunda menampilkannya lagi (versi terpasang Aman berwarna hijau, yang baru Tidak aman berwarna merah).
+• **Tekan dua kali volume turun**: kamera tidak lagi sesekali tersembunyi di balik layar kunci. (Tombol › Tekan dua kali volume turun)
+• **Folder laci aplikasi**: folder yang diseret ke layar utama tetap menyimpan aplikasinya setelah dimulai ulang, dan usapan kembali yang dibatalkan tidak lagi menutup folder yang terbuka.
+• **Menu tahan**: dengan Satu panel, menu aplikasi yang letaknya tinggi di layar utama terbuka di bawah aplikasi, bukan di bawah bilah status; menu yang dibuka pada hasil pencarian tidak lagi tersembunyi di balik keyboard; semua menu tahan punya warna yang sama di setiap tampilan, hitam pekat di Super Gelap. Dengan Satu panel nonaktif, tidak ada lagi bayangan gelap di atas ikon di balik celah antar kartu, dan tepi kartu tidak lagi berkedip saat satu kartu membuka atau menutup.
+• **Perekam layar**: pesan "Video disimpan" kembali terbaca dalam mode terang dan serasi dengan tampilan Anda.
+• **Google Foto**: dalam tema terang, pesan "Menyimpan video…" di editor terang dan mudah dibaca (sebelumnya gelap dengan teks hitam).
+• **Ganti bahasa**: nama aplikasi di layar utama dan laci aplikasi langsung mengikuti bahasa baru.
+• **Arab, Persia, Ibrani**: di menu tahan, Paksa berhenti, Ganti ikon, Ganti nama, Kunci aplikasi, dan Buat folder tidak lagi menimpa ikonnya, menu folder punya ikon di kanan, dan daftar pilihan disusun dari kanan ke kiri.
+• **Aplikasi Pixel Suite**: dalam tema terang, jam dan ikon bilah status tidak lagi menjadi putih dan tak terbaca saat panel pilihan terbuka.
+
+Pasang di atas versi Anda saat ini lalu mulai ulang.
+
 ## v3.2.2
 Pilih isi menu tahan, Satu panel, pintasan untuk Dialer Pixel dan Pixel PDF, menu yang lebih mulus di laci aplikasi, dan banyak perbaikan.
 

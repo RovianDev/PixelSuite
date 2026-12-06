@@ -75,7 +75,6 @@ final class TileAdd {
         } });
     }
 
-
     private static boolean resolve() throws Exception {
         if (sMake != null && sIts != null && sFactory != null) return true;
         Object listener = sChromeListener.get();

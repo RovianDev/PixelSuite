@@ -26,7 +26,7 @@ final class DrawerFolderAlignment {
             if(!Boolean.TRUE.equals(Xp.getAdditionalInstanceField(icon,"pixelsuite_align_pending")))return true;
             Xp.setAdditionalInstanceField(icon,"pixelsuite_align_pending",false);
             boolean changed=false;
-            try{changed=align(icon);}catch(Throwable error){}
+            try{changed=align(icon);}catch (Throwable error) { Health.caught(error); }
             Object skipped=Xp.getAdditionalInstanceField(icon,"pixelsuite_align_skipped");
             if(changed&&!Boolean.TRUE.equals(skipped)){Xp.setAdditionalInstanceField(icon,"pixelsuite_align_skipped",true);return false;}
             Xp.setAdditionalInstanceField(icon,"pixelsuite_align_skipped",false);
@@ -37,7 +37,7 @@ final class DrawerFolderAlignment {
             try{android.view.ViewTreeObserver o=icon.getViewTreeObserver();if(o.isAlive())o.removeOnPreDrawListener(hook[0]);}catch(Throwable ignored){}
             if(!Boolean.TRUE.equals(Xp.getAdditionalInstanceField(icon,"pixelsuite_align_pending")))return;
             Xp.setAdditionalInstanceField(icon,"pixelsuite_align_pending",false);
-            try{align(icon);}catch(Throwable error){}
+            try{align(icon);}catch (Throwable error) { Health.caught(error); }
         }});
     }
 

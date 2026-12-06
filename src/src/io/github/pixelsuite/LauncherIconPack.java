@@ -215,7 +215,6 @@ final class LauncherIconPack {
         } catch (Throwable ignored) { }
     }
 
-
     private static ComponentName component(String key) {
         int bar = key.indexOf('|');
         return ComponentName.unflattenFromString(bar >= 0 ? key.substring(bar + 1) : key);

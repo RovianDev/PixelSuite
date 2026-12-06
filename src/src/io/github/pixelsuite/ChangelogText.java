@@ -24,6 +24,32 @@ final class ChangelogText {
         return text;
     }
 
+    private static final java.util.regex.Pattern LINK = java.util.regex.Pattern.compile("\\[([^\\]]+)\\]\\((https?://[^)\\s]+)\\)");
+    static final class Link extends android.text.style.URLSpan {
+        Link(String url) { super(url); }
+        @Override public void updateDrawState(android.text.TextPaint ds) { super.updateDrawState(ds); ds.setUnderlineText(true); ds.setFakeBoldText(true); }
+        @Override public void onClick(android.view.View widget) {
+            try { widget.getContext().startActivity(new android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(getURL())).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)); }
+            catch (Throwable t) { Health.caught(t); }
+        }
+    }
+    private static CharSequence links(android.text.SpannableStringBuilder text) {
+        java.util.regex.Matcher m = LINK.matcher(text.toString());
+        java.util.ArrayList<int[]> at = new java.util.ArrayList<int[]>(); java.util.ArrayList<String[]> what = new java.util.ArrayList<String[]>();
+        while (m.find()) { at.add(new int[]{m.start(), m.end()}); what.add(new String[]{m.group(1), m.group(2)}); }
+        for (int i = at.size() - 1; i >= 0; i--) {
+            int start = at.get(i)[0], end = at.get(i)[1]; String label = what.get(i)[0], url = what.get(i)[1];
+            text.replace(start, end, label);
+            text.setSpan(new Link(url), start, start + label.length(), android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+        }
+        return text;
+    }
+
+    static void tappable(android.widget.TextView v) {
+        CharSequence t = v.getText();
+        if (t instanceof android.text.Spanned && ((android.text.Spanned) t).getSpans(0, t.length(), Link.class).length > 0) v.setMovementMethod(android.text.method.LinkMovementMethod.getInstance());
+    }
+
     static CharSequence format(String source) {
         android.text.SpannableStringBuilder text = new android.text.SpannableStringBuilder();
         int at = 0;
@@ -43,6 +69,6 @@ final class ChangelogText {
             }
             at = close + mark.length();
         }
-        return text;
+        return links(text);
     }
 }

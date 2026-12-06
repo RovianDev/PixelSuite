@@ -457,7 +457,19 @@ public class PdfApp extends Activity {
     }
 
     private ListView list(BaseAdapter a) {
-        ListView l = new ListView(this);
+
+        ListView l = new ListView(this) {
+            final android.graphics.Paint fill = new android.graphics.Paint();
+            @Override protected void dispatchDraw(android.graphics.Canvas c) {
+                int n = getChildCount();
+                if (n > 0 && getLastVisiblePosition() >= getCount() - 1) {
+                    View last = getChildAt(n - 1);
+                    fill.setColor(card);
+                    c.drawRect(0, last.getTop(), getWidth(), getHeight(), fill);
+                }
+                super.dispatchDraw(c);
+            }
+        };
         l.setDivider(null); l.setSelector(new android.graphics.drawable.ColorDrawable(0));
         l.setOverScrollMode(View.OVER_SCROLL_IF_CONTENT_SCROLLS);
         l.setVerticalScrollBarEnabled(false);
@@ -466,9 +478,14 @@ public class PdfApp extends Activity {
     }
 
     private View footer() {
-        View f = new View(this);
+        View f = new View(this) {
+            @Override protected void onMeasure(int w, int h) {
+                int bar = nav != null && nav.getLayoutParams() != null && nav.getLayoutParams().height > 0 ? nav.getLayoutParams().height : dp(76);
+                setMeasuredDimension(MeasureSpec.getSize(w), bar + dp(36));
+            }
+        };
         f.setBackgroundColor(card);
-        f.setLayoutParams(new ListView.LayoutParams(-1, getResources().getDisplayMetrics().heightPixels / 2 + dp(120)));
+        f.setLayoutParams(new ListView.LayoutParams(-1, -2));
         return f;
     }
 

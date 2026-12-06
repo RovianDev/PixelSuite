@@ -32,10 +32,10 @@ final class ScreenshotWarm {
         try {
             Xp.hookAllMethods(Xp.findClass("com.android.server.am.ActivityManagerService", cl), "systemReady", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
-                    try { start((Context) Xp.getObjectField(p.thisObject, "mContext")); } catch (Throwable error) { }
+                    try { start((Context) Xp.getObjectField(p.thisObject, "mContext")); } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.hookAllMethods(Class.forName("android.app.ContextImpl"), "bindServiceCommon", new Xp.Callback() {
                 @Override protected void beforeHookedMethod(Xp.Param p) {
@@ -56,7 +56,7 @@ final class ScreenshotWarm {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.hookAllMethods(Class.forName("android.app.ContextImpl"), "unbindService", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
@@ -67,7 +67,7 @@ final class ScreenshotWarm {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
     private static int shots;
     private static final java.util.WeakHashMap<ServiceConnection, Boolean> real = new java.util.WeakHashMap<ServiceConnection, Boolean>();
@@ -91,7 +91,7 @@ final class ScreenshotWarm {
                 }
             });
             try { Xp.deoptimizeAll(Class.forName("com.android.systemui.screenshot.ScreenshotSoundControllerImpl$playScreenshotSound$2", false, cl), "invokeSuspend"); } catch (Throwable ignored) { }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         if (!ownSounds) try {
             Class<?> sound = Class.forName("com.android.systemui.screenshot.ScreenshotSoundControllerImpl", false, cl);
             Object unit = null;
@@ -105,7 +105,7 @@ final class ScreenshotWarm {
                     @Override protected void beforeHookedMethod(Xp.Param p) { if (keptWarm()) p.setResult(type == void.class ? null : done); }
                 });
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Class<?> service = Class.forName("com.android.systemui.screenshot.TakeScreenshotService", false, cl);
             Xp.hookAllMethods(service, "onBind", new Xp.Callback() {
@@ -129,7 +129,7 @@ final class ScreenshotWarm {
                     if (p.args.length == 1 && p.args[0] instanceof Intent && KEEP.equals(((Intent) p.args[0]).getAction())) p.setResult(null);
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static boolean keptWarm() {
@@ -217,7 +217,7 @@ final class ScreenshotWarm {
                         .invoke(system, i, conn, Context.BIND_AUTO_CREATE, user);
             } catch (Throwable older) { ok = system.bindService(i, conn, Context.BIND_AUTO_CREATE); }
             if (ok) { connection = conn; }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void check(ServiceConnection conn, IBinder service) {

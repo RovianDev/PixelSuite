@@ -264,7 +264,6 @@ final class SuperDark {
         } catch (Throwable t) { return 0; }
     }
 
-
     private static final ThreadLocal<int[]> sBuilding = new ThreadLocal<int[]>();
     private static volatile Boolean sBuilt;
     private static volatile Object sStates;

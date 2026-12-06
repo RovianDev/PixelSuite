@@ -52,8 +52,8 @@ Search	খুঁজুন
 Search unavailable	সার্চ উপলভ্য নেই
 Search, button	খুঁজুন, বোতাম
 Searching…	খোঁজা হচ্ছে…
-\nYour current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	\nআপনার বর্তমান Pixel Suite সেটআপ বদলে যাবে। Pixel লঞ্চার একবার রিস্টার্ট হবে।
-• Pixel Launcher setup: drawer folders, sorting, renames and locks\n	• Pixel লঞ্চার সেটআপ: ড্রয়ার ফোল্ডার, সাজানো, নাম বদল ও লক\n
+\nYour current Pixel Suite setup will be replaced. Pixel launcher restarts once.	\nআপনার বর্তমান Pixel Suite সেটআপ বদলে যাবে। Pixel লঞ্চার একবার রিস্টার্ট হবে।
+• Pixel launcher setup: drawer folders, sorting, renames and locks\n	• Pixel লঞ্চার সেটআপ: ড্রয়ার ফোল্ডার, সাজানো, নাম বদল ও লক\n
 • Share menu: pinned order and hidden apps\n	• শেয়ার মেনু: পিন করা ক্রম ও লুকানো অ্যাপ\n
 App and data	অ্যাপ ও ডেটা
 App only	শুধু অ্যাপ
@@ -252,28 +252,28 @@ Yours to keep on this phone. Patreon is not required.	এই ফোনে চি
 • **IMS Stack** (com.android.imsstack)\n• **Phone Services** (com.android.phone)\n\nSelect both, then reboot. Later toggle changes apply instantly.	• **IMS Stack** (com.android.imsstack)\n• **ফোন পরিষেবা** (com.android.phone)\n\nদুটোই বেছে নিন, তারপর রিবুট করুন। পরে সুইচ বদলালে সাথে সাথে প্রয়োগ হয়।
 • **Phone Services** (com.android.phone)\n\nSelect it, then reboot. Later toggle changes apply instantly.	• **ফোন পরিষেবা** (com.android.phone)\n\nএটি বেছে নিন, তারপর রিবুট করুন। পরে সুইচ বদলালে সাথে সাথে প্রয়োগ হয়।
 • **Phone** (com.google.android.dialer)\n• **System Framework** (system) — recording support\n\nReopen Phone after adding its scope.	• **ফোন** (com.google.android.dialer)\n• **সিস্টেম ফ্রেমওয়ার্ক** (system) — রেকর্ডিং সাপোর্ট\n\nস্কোপ যোগ করার পর ফোন অ্যাপ আবার খুলুন।
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher)	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher)
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — আইকন, ফোল্ডার, মেনু ও ড্রয়ারের নরম কিনারা\n• **সিস্টেম UI** (com.android.systemui) — সিস্টেম মেনু ও মেসেজ\n• **Pixel স্টুডিও** (com.google.android.apps.pixel.creativeassistant)\n• **Google ফটো** (com.google.android.apps.photos) — এডিটরের মেনু\n\nসুপার ডার্ক তার অতিরিক্ত স্কোপ নিজের পেজে দেখায়।
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — লঞ্চারের ফিচার\n• **Google** (com.google.android.googlequicksearchbox) — Google সার্চে কাস্টমাইজ করা অ্যাপ\n• **সিস্টেম UI** (com.android.systemui) — টোস্টের অবস্থান
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — লঞ্চারের আইকন ও নাম\n• **Google** (com.google.android.googlequicksearchbox) — হোম স্ক্রিনের Google সার্চ
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — জেসচার বারের পাশে নেভিগেশন বোতাম\n• **সিস্টেম ফ্রেমওয়ার্ক** (system) — অ্যাপ নিচের মেনু বোতামের উপরে রাখে\n• **Gboard** (com.google.android.inputmethod.latin) — কীবোর্ড বন্ধ করার বোতাম
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — সাম্প্রতিক অ্যাপ\n• **সিস্টেম UI** (com.android.systemui) — ল্যান্ডস্কেপ স্ট্যাটাস বার
+• **Pixel launcher** (com.google.android.apps.nexuslauncher)	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher)
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — আইকন, ফোল্ডার, মেনু ও ড্রয়ারের নরম কিনারা\n• **সিস্টেম UI** (com.android.systemui) — সিস্টেম মেনু ও মেসেজ\n• **Pixel স্টুডিও** (com.google.android.apps.pixel.creativeassistant)\n• **Google ফটো** (com.google.android.apps.photos) — এডিটরের মেনু\n\nসুপার ডার্ক তার অতিরিক্ত স্কোপ নিজের পেজে দেখায়।
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — লঞ্চারের ফিচার\n• **Google** (com.google.android.googlequicksearchbox) — Google সার্চে কাস্টমাইজ করা অ্যাপ\n• **সিস্টেম UI** (com.android.systemui) — টোস্টের অবস্থান
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — লঞ্চারের আইকন ও নাম\n• **Google** (com.google.android.googlequicksearchbox) — হোম স্ক্রিনের Google সার্চ
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — জেসচার বারের পাশে নেভিগেশন বোতাম\n• **সিস্টেম ফ্রেমওয়ার্ক** (system) — অ্যাপ নিচের মেনু বোতামের উপরে রাখে\n• **Gboard** (com.google.android.inputmethod.latin) — কীবোর্ড বন্ধ করার বোতাম
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — সাম্প্রতিক অ্যাপ\n• **সিস্টেম UI** (com.android.systemui) — ল্যান্ডস্কেপ স্ট্যাটাস বার
 • **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshots\n• **Google Photos** (com.google.android.apps.photos) — photos	• **Pixel স্টুডিও** (com.google.android.apps.pixel.creativeassistant) — স্ক্রিনশট\n• **Google ফটো** (com.google.android.apps.photos) — ফটো
 • **Pixel watch** (com.google.android.apps.wear.companion)	• **Pixel Watch** (com.google.android.apps.wear.companion)
 • **Play Store** (com.android.vending) — app update blocking\n• **System Framework** (system)\n• **Settings** (com.android.settings) — OTA and factory-reset blocking	• **Play Store** (com.android.vending) — অ্যাপ আপডেট ব্লক\n• **সিস্টেম ফ্রেমওয়ার্ক** (system)\n• **সেটিংস** (com.android.settings) — OTA ও ফ্যাক্টরি রিসেট ব্লক
 • **Play Store** (com.android.vending)\n• **System Framework** (system), to restore a saved version	• **Play Store** (com.android.vending)\n• **সিস্টেম ফ্রেমওয়ার্ক** (system), সেভ করা ভার্সন ফিরিয়ে আনতে
 • **Share sheet** (com.android.intentresolver)\n• **Google Photos** (com.google.android.apps.photos) — matching Photos share-page colors	• **শেয়ার শিট** (com.android.intentresolver)\n• **Google ফটো** (com.google.android.apps.photos) — Photos-এর শেয়ার পেজের মিলিয়ে রং
 • **System Framework** (system)	• **সিস্টেম ফ্রেমওয়ার্ক** (system)
-• **System Framework** (system) — app protection\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **সিস্টেম ফ্রেমওয়ার্ক** (system) — অ্যাপ সুরক্ষা\n• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — অ্যাপ ও ফোল্ডার লক\n• **সিস্টেম UI** (com.android.systemui) — যাচাইয়ের অনুরোধ\n\nআপনার ফোনের স্ক্রিন লক সেট করুন, তারপর স্কোপ যোগ করার পর রিবুট করুন।
-• **System Framework** (system) — the power button\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **সিস্টেম ফ্রেমওয়ার্ক** (system) — পাওয়ার বোতাম\n• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — Circle to Search
+• **System Framework** (system) — app protection\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **সিস্টেম ফ্রেমওয়ার্ক** (system) — অ্যাপ সুরক্ষা\n• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — অ্যাপ ও ফোল্ডার লক\n• **সিস্টেম UI** (com.android.systemui) — যাচাইয়ের অনুরোধ\n\nআপনার ফোনের স্ক্রিন লক সেট করুন, তারপর স্কোপ যোগ করার পর রিবুট করুন।
+• **System Framework** (system) — the power button\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **সিস্টেম ফ্রেমওয়ার্ক** (system) — পাওয়ার বোতাম\n• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — Circle to Search
 • **System Framework** (system) — update blocking\n• **Settings** (com.android.settings) — update and reset controls	• **সিস্টেম ফ্রেমওয়ার্ক** (system) — আপডেট ব্লক\n• **সেটিংস** (com.android.settings) — আপডেট ও রিসেট কন্ট্রোল
-• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **সিস্টেম ফ্রেমওয়ার্ক** (system) — জাগানো, ঘুম ও স্ক্রিনশট\n• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — অ্যাপ টানা\n• **সিস্টেম UI** (com.android.systemui) — রেকর্ডিং কন্ট্রোল\n• **Pixel স্টুডিও** (com.google.android.apps.pixel.creativeassistant) — স্ক্রিনশট ক্রপ
+• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **সিস্টেম ফ্রেমওয়ার্ক** (system) — জাগানো, ঘুম ও স্ক্রিনশট\n• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — অ্যাপ টানা\n• **সিস্টেম UI** (com.android.systemui) — রেকর্ডিং কন্ট্রোল\n• **Pixel স্টুডিও** (com.google.android.apps.pixel.creativeassistant) — স্ক্রিনশট ক্রপ
 • **System Framework** (system), to restore a saved version (also an older one)	• **সিস্টেম ফ্রেমওয়ার্ক** (system), সেভ করা ভার্সন ফিরিয়ে আনতে (পুরনোটিও)
 • **System Framework** (system)\n• **System UI** (com.android.systemui)	• **সিস্টেম ফ্রেমওয়ার্ক** (system)\n• **সিস্টেম UI** (com.android.systemui)
 • **System UI** (com.android.systemui)	• **সিস্টেম UI** (com.android.systemui)
 • **System UI** (com.android.systemui) — always-on display\n• **System Framework** (system) — starts the always-on display even with the other lock screen display options off	• **সিস্টেম UI** (com.android.systemui) — সবসময় চালু থাকা ডিসপ্লে\n• **সিস্টেম ফ্রেমওয়ার্ক** (system) — লক স্ক্রিনের অন্য ডিসপ্লে অপশন বন্ধ থাকলেও সবসময় চালু থাকা ডিসপ্লে শুরু করে
 • **System UI** (com.android.systemui) — the lock screen PIN	• **সিস্টেম UI** (com.android.systemui) — লক স্ক্রিনের পিন
-• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **সিস্টেম UI** (com.android.systemui)\n• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **সেটিংস** (com.android.settings)\n• **সেটিংস পরিষেবা** (com.google.android.settings.intelligence)\n• **প্যাকেজ ইনস্টলার** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nএডিটরের স্টাইলের জন্য **Pixel স্টুডিও** (com.google.android.apps.pixel.creativeassistant) ও **Google ফটো** (com.google.android.apps.photos)-ও বেছে নিন। স্কোপ যোগ করার পর রিবুট করুন।
+• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **সিস্টেম UI** (com.android.systemui)\n• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **সেটিংস** (com.android.settings)\n• **সেটিংস পরিষেবা** (com.google.android.settings.intelligence)\n• **প্যাকেজ ইনস্টলার** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nএডিটরের স্টাইলের জন্য **Pixel স্টুডিও** (com.google.android.apps.pixel.creativeassistant) ও **Google ফটো** (com.google.android.apps.photos)-ও বেছে নিন। স্কোপ যোগ করার পর রিবুট করুন।
 Auto (A–Z)	অটো (A–Z)
 Custom	কাস্টম
 Sort	সাজান
@@ -379,7 +379,7 @@ Icon pack	আইকন প্যাক
 Loading icon packs…	আইকন প্যাক লোড হচ্ছে…
 Loading icons…	আইকন লোড হচ্ছে…
 No icon packs installed yet	এখনও কোনো আইকন প্যাক ইনস্টল করা নেই
-Pixel Launcher's own icons, including themed icons	Pixel লঞ্চার-এর নিজস্ব আইকন, থিমযুক্ত আইকনসহ
+Pixel launcher's own icons, including themed icons	Pixel লঞ্চার-এর নিজস্ব আইকন, থিমযুক্ত আইকনসহ
 System default	সিস্টেম ডিফল্ট
 Unavailable	উপলভ্য নেই
 Rename app	অ্যাপের নাম বদলান
@@ -812,7 +812,7 @@ Capture, sleep, wake and app dragging.	ক্যাপচার, ঘুম, জ�
 Changelog	পরিবর্তনের তালিকা
 Changes apply the next time the chosen apps open.	বেছে নেওয়া অ্যাপগুলো পরের বার খুললে পরিবর্তন প্রযোজ্য হবে।
 Changes only the text under icons.\nIcon size and shape stay the same.	শুধু আইকনের নিচের টেক্সট বদলায়।\nআইকনের আকার ও গড়ন একই থাকে।
-Changing this option restarts Pixel Launcher.	এই অপশন বদলালে Pixel লঞ্চার রিস্টার্ট হয়।
+Changing this option restarts Pixel launcher.	এই অপশন বদলালে Pixel লঞ্চার রিস্টার্ট হয়।
 Check for updates	আপডেট আছে কিনা দেখুন
 Check for updates automatically	অটোমেটিক আপডেট দেখুন
 Check for updates now	এখনই আপডেট দেখুন
@@ -1294,15 +1294,15 @@ Only Chrome uses this VPN. Other apps keep their own connection.	শুধু Ch
 All apps except Chrome	Chrome ছাড়া সব অ্যাপ
 • 1 setting	• ১টি সেটিং
 • 1 custom icon	• ১টি কাস্টম আইকন
-• Pixel Launcher setup: drawer folders, sorting, renames and locks	• Pixel লঞ্চার সেটআপ: ড্রয়ার ফোল্ডার, সাজানো, নাম ও লক
+• Pixel launcher setup: drawer folders, sorting, renames and locks	• Pixel লঞ্চার সেটআপ: ড্রয়ার ফোল্ডার, সাজানো, নাম ও লক
 • Share menu: pinned order and hidden apps	• শেয়ার মেনু: পিন করা ক্রম ও লুকানো অ্যাপ
-Your current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	আপনার বর্তমান Pixel Suite সেটআপ বদলে যাবে। Pixel লঞ্চার একবার রিস্টার্ট হবে।
+Your current Pixel Suite setup will be replaced. Pixel launcher restarts once.	আপনার বর্তমান Pixel Suite সেটআপ বদলে যাবে। Pixel লঞ্চার একবার রিস্টার্ট হবে।
 Two rows, shortcuts on top	দুই সারি, শর্টকাট উপরে
 Two rows	দুই সারি
 Side buttons hidden	পাশের বোতাম লুকানো
 Menu button hidden	মেনু বোতাম লুকানো
 Emoji/voice hidden	ইমোজি/ভয়েস লুকানো
-Adds navigation buttons beside the gesture bar. After the module update, restart Pixel Launcher once; button choices then apply live.	জেসচার বারের পাশে নেভিগেশন বোতাম যোগ করে। মডিউল আপডেটের পর Pixel লঞ্চার একবার রিস্টার্ট করুন; তারপর বোতামের পছন্দ সাথে সাথে চলবে।
+Adds navigation buttons beside the gesture bar. After the module update, restart Pixel launcher once; button choices then apply live.	জেসচার বারের পাশে নেভিগেশন বোতাম যোগ করে। মডিউল আপডেটের পর Pixel লঞ্চার একবার রিস্টার্ট করুন; তারপর বোতামের পছন্দ সাথে সাথে চলবে।
 Sign-in timed out	সাইন-ইনের সময় শেষ
 Address setup timed out	ঠিকানা সেটআপের সময় শেষ
 Server renewed its keys	সার্ভার কী নতুন করেছে
@@ -1376,7 +1376,7 @@ Digital Wellbeing	ডিজিটাল ভালো থাকা
 Enable these scopes in LSPosed and reboot. Only verified Settings-origin activities and safely identified scrolling regions are styled. Unsupported regions are skipped.	LSPosed-এ এই স্কোপগুলো চালু করে রিবুট করুন। শুধু যাচাই করা সেটিং থেকে খোলা স্ক্রিন আর নিরাপদে চেনা স্ক্রল অংশে স্টাইল লাগে। অসমর্থিত অংশ বাদ যায়।
 Telegram	টেলিগ্রাম
 Patreon	প্যাট্রিয়ন
-Pixel Launcher	Pixel লঞ্চার
+Pixel launcher	Pixel লঞ্চার
 Pixel Studio	Pixel স্টুডিও
 Hold power button when locked	লক থাকলে পাওয়ার বোতাম ধরে রাখুন
 While your phone is locked, a hold does what you pick in Hold power button when locked. Each choice works on its own.	ফোন লক থাকলে, পাওয়ার বোতাম ধরে রাখলে “লক থাকলে পাওয়ার বোতাম ধরে রাখুন”-এ আপনার বেছে নেওয়া কাজটি হয়। প্রতিটি বিকল্প আলাদাভাবে কাজ করে।
@@ -1407,8 +1407,8 @@ Couldn't share. Try again.	শেয়ার করা যায়নি। �
 Your name	আপনার নাম
 Optional	ঐচ্ছিক
 Game Over	খেলা শেষ
-{0}• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **সিস্টেম UI** (com.android.systemui)\n• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **সেটিংস** (com.android.settings)\n• **সেটিংস পরিষেবা** (com.google.android.settings.intelligence)\n• **প্যাকেজ ইনস্টলার** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nএডিটরের স্টাইলের জন্য **Pixel স্টুডিও** (com.google.android.apps.pixel.creativeassistant) ও **Google ফটো** (com.google.android.apps.photos)-ও বেছে নিন। স্কোপ যোগ করার পর রিবুট করুন।
-{0}• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — আইকন, ফোল্ডার, মেনু ও ড্রয়ারের নরম কিনারা\n• **সিস্টেম UI** (com.android.systemui) — সিস্টেম মেনু ও মেসেজ\n• **Pixel স্টুডিও** (com.google.android.apps.pixel.creativeassistant)\n• **Google ফটো** (com.google.android.apps.photos) — এডিটরের মেনু\n\nসুপার ডার্ক তার অতিরিক্ত স্কোপ নিজের পেজে দেখায়।
+{0}• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **সিস্টেম UI** (com.android.systemui)\n• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **সেটিংস** (com.android.settings)\n• **সেটিংস পরিষেবা** (com.google.android.settings.intelligence)\n• **প্যাকেজ ইনস্টলার** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nএডিটরের স্টাইলের জন্য **Pixel স্টুডিও** (com.google.android.apps.pixel.creativeassistant) ও **Google ফটো** (com.google.android.apps.photos)-ও বেছে নিন। স্কোপ যোগ করার পর রিবুট করুন।
+{0}• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — আইকন, ফোল্ডার, মেনু ও ড্রয়ারের নরম কিনারা\n• **সিস্টেম UI** (com.android.systemui) — সিস্টেম মেনু ও মেসেজ\n• **Pixel স্টুডিও** (com.google.android.apps.pixel.creativeassistant)\n• **Google ফটো** (com.google.android.apps.photos) — এডিটরের মেনু\n\nসুপার ডার্ক তার অতিরিক্ত স্কোপ নিজের পেজে দেখায়।
 {0} goes back to this version. Its data stays as it is now. If it doesn't open after, clear its storage in Settings.	{0} এই ভার্সনে ফিরে যায়। এর ডেটা এখন যেমন আছে তেমনই থাকে। এরপর না খুললে সেটিংসে এর স্টোরেজ মুছুন।
 There's no room on the speed dial for its {0} websites, so they'll be deleted with the folder.	স্পিড ডায়ালে এর {0}টি ওয়েবসাইটের জায়গা নেই, তাই ফোল্ডারের সাথে মুছে যাবে।
 Saved {0}. Tap Update in Play Store. {1} is held back again once it's updated.	{0} সেভ হয়েছে। Play Store-এ আপডেট ট্যাপ করুন। আপডেটের পর {1} আবার আটকে রাখা হবে।
@@ -2183,8 +2183,88 @@ Sort folders	ফোল্ডার সাজান
 Hold a folder on the home screen and choose Sort.	হোম স্ক্রিনে একটি ফোল্ডার ধরে রেখে সাজান বেছে নিন।
 Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	অ্যাপ, ফোল্ডার বা হোম স্ক্রিন ধরে রাখলে যা দেখতে চান তা চালু করুন। যা বন্ধ, তা দেখাবে না।
 Clear badge clears the notifications that can be dismissed, and the dot goes away.	ব্যাজ মুছুন সরানো যায় এমন বিজ্ঞপ্তি মুছে দেয়, আর বিন্দুটি চলে যায়।
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — ধরে রাখার মেনু\n• **সিস্টেম ফ্রেমওয়ার্ক** (system) — জোর করে থামান
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — ধরে রাখার মেনু\n• **সিস্টেম ফ্রেমওয়ার্ক** (system) — জোর করে থামান
 Hold the home screen and choose Pixel Suite settings.	হোম স্ক্রিন ধরে রেখে Pixel Suite সেটিংস বেছে নিন।
 One panel	একটি প্যানেল
-Show hold menus as one panel instead of Pixel Launcher's separate cards.	ধরে রাখার মেনুগুলো Pixel লঞ্চারের আলাদা কার্ডের বদলে একটি প্যানেলে দেখান।
+Show hold menus as one panel instead of Pixel launcher's separate cards.	ধরে রাখার মেনুগুলো Pixel লঞ্চারের আলাদা কার্ডের বদলে একটি প্যানেলে দেখান।
 With One panel off, an app's shortcuts get their own card when they aren't hidden.	একটি প্যানেল বন্ধ থাকলে, অ্যাপের শর্টকাটগুলো লুকানো না থাকলে নিজস্ব কার্ডে দেখা যায়।
+Shortcut order	শর্টকাটের ক্রম
+Pixel launcher's own shortcuts	Pixel লঞ্চারের নিজস্ব শর্টকাট
+Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	শর্টকাটের ক্রম ঠিক করে, কোনো অ্যাপ ধরে রাখলে Pixel Suite-এর শর্টকাট Pixel লঞ্চারের নিজস্ব শর্টকাটের উপরে না নিচে দেখাবে।
+Pixel Suite section	Pixel Suite বিভাগ
+Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Pixel Suite-এর শর্টকাটগুলো আলাদা একটি বিভাগে রাখুন। খুলতে বা বন্ধ করতে সেটিতে ট্যাপ করুন।
+Open both at once	দুটোই একসাথে খুলুন
+Keep the Pixel Suite section open when you open Shortcuts or Actions.	শর্টকাট বা অ্যাকশন খুললেও Pixel Suite বিভাগ খোলা থাকবে।
+Show Pixel Suite shortcuts	Pixel Suite-এর শর্টকাট দেখান
+Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Pixel লঞ্চারের যেকোনো নিজস্ব শর্টকাট লুকাতে সেটি বন্ধ করুন। সবগুলো বন্ধ থাকলে অ্যাকশন সরে যায়।
+Feature health	ফিচারের অবস্থা
+What an update broke, the moment it does	আপডেট যা ভাঙে, তা সঙ্গে সঙ্গে দেখা যায়
+Something stopped working	কিছু একটা কাজ করা বন্ধ করেছে
+Everything works	সবকিছু কাজ করছে
+Not marked as good yet	এখনও ঠিক হিসেবে চিহ্নিত নয়
+No checks yet	এখনও কোনো পরীক্ষা নেই
+Mark everything as good	সবকিছু ঠিক হিসেবে চিহ্নিত করুন
+Chrome	Chrome
+Pixel Suite	Pixel Suite
+Crash	ক্র্যাশ
+Every feature checks itself. Share the report so problems can be fixed.	প্রতিটি ফিচার নিজেকে যাচাই করে। রিপোর্ট শেয়ার করুন যাতে সমস্যাগুলো ঠিক করা যায়।
+The report holds only logs related to fixes, nothing else. No personal data or information is collected.	রিপোর্টে শুধু সমাধানের সঙ্গে সম্পর্কিত লগ থাকে, আর কিছু নয়। কোনো ব্যক্তিগত ডেটা বা তথ্য সংগ্রহ করা হয় না।
+Share the app APK when needed	প্রয়োজন হলে অ্যাপের APK শেয়ার করুন
+Needed with your first report, so it stays on.	আপনার প্রথম রিপোর্টের জন্য প্রয়োজন, তাই এটি চালু থাকে।
+Hooks placed	লাগানো হুক
+Incompatible	অসামঞ্জস্যপূর্ণ
+Issue	সমস্যা
+Check failed	পরীক্ষা ব্যর্থ
+Handled error	সামলানো ত্রুটি
+New since it last worked	শেষবার ঠিক চলার পর থেকে নতুন
+Not found	পাওয়া যায়নি
+Not working	কাজ করছে না
+Nothing reported yet. Open the apps Pixel Suite works in, then come back.	এখনও কোনো রিপোর্ট নেই। যে অ্যাপগুলোতে Pixel Suite কাজ করে সেগুলো খুলে আবার আসুন।
+Pixel Suite health report	Pixel Suite হেলথ রিপোর্ট
+Premium	প্রিমিয়াম
+Runs in	চলে
+Scope	স্কোপ
+Share report	রিপোর্ট শেয়ার করুন
+Working	কাজ করছে
+Errors	ত্রুটি
+Normal features	সাধারণ ফিচার
+Patreon features	Patreon ফিচার
+Collecting logs…	লগ সংগ্রহ করা হচ্ছে…
+Analyzes every feature and finds what needs fixing	প্রতিটি ফিচার বিশ্লেষণ করে খুঁজে বের করে কী ঠিক করতে হবে
+Health check	হেলথ চেক
+Pixel Suite health check	Pixel Suite হেলথ চেক
+Mark as normal	স্বাভাবিক হিসেবে চিহ্নিত করুন
+Did you test it?	আপনি কি এটা পরীক্ষা করেছেন?
+LSPosed is in safe mode	LSPosed নিরাপদ মোডে আছে
+Every feature is off until the phone restarts. Share the report so the cause can be found.	ফোন রিস্টার্ট না হওয়া পর্যন্ত সব ফিচার বন্ধ। কারণ খুঁজে পেতে রিপোর্ট শেয়ার করুন।
+Share the app too?	অ্যাপটিও শেয়ার করবেন?
+Some features aren't working with these apps. The report needs a copy of them so they can be fixed:	কিছু ফিচার এই অ্যাপগুলোর সাথে কাজ করছে না। ঠিক করার জন্য রিপোর্টে এগুলোর কপি দরকার:
+If you choose No, nothing is shared.	না বেছে নিলে কিছুই শেয়ার হবে না।
+Wallet (stock)	Wallet (স্টক)
+Wallet (stock) opens Google Wallet.	Wallet (স্টক) Google Wallet খোলে।
+Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	ফ্ল্যাশলাইট চালু বা বন্ধ করুন, ক্যামেরা বা Google Wallet (স্টক) খুলুন, অথবা কিছুই করবেন না।
+Share the app APK	অ্যাপের APK শেয়ার করুন
+No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	কোনো ব্যক্তিগত ডেটা বা তথ্য বের করা হয় না। শুধু অ্যাপের বেস APK শেয়ার হয়, সাথে আর কিছু নয়। এটি যেকোনো অসামঞ্জস্য খুঁজে ঠিক করতে সাহায্য করে।
+For Android system features, Android's own system file is shared instead.	Android সিস্টেম ফিচারের ক্ষেত্রে, এর বদলে Android-এর নিজস্ব সিস্টেম ফাইল শেয়ার হয়।
+Android (system)	Android (সিস্টেম)
+Share the Android system file	Android সিস্টেম ফাইল শেয়ার করুন
+No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	কোনো ব্যক্তিগত ডেটা বা তথ্য বের করা হয় না। শুধু Android-এর নিজস্ব সিস্টেম ফাইল (services.jar) শেয়ার হয়, সাথে আর কিছু নয়। এটি যেকোনো অসামঞ্জস্য খুঁজে ঠিক করতে সাহায্য করে।
+For Android system features, Android's own system file (services.jar) is shared instead.	Android সিস্টেম ফিচারের ক্ষেত্রে, এর বদলে Android-এর নিজস্ব সিস্টেম ফাইল (services.jar) শেয়ার হয়।
+Some features aren't working with this Android version. The report needs Android's system file so they can be fixed:	কিছু ফিচার এই Android সংস্করণের সাথে কাজ করছে না। ঠিক করার জন্য রিপোর্টে Android-এর সিস্টেম ফাইল দরকার:
+Preparing report	রিপোর্ট তৈরি হচ্ছে
+Reading the health check…	হেলথ চেক পড়া হচ্ছে…
+Collecting the system log…	সিস্টেম লগ সংগ্রহ করা হচ্ছে…
+Collecting LSPosed logs…	LSPosed লগ সংগ্রহ করা হচ্ছে…
+Collecting crash logs…	ক্র্যাশ লগ সংগ্রহ করা হচ্ছে…
+Collecting system info…	সিস্টেমের তথ্য সংগ্রহ করা হচ্ছে…
+Collecting Pixel Suite's log…	Pixel Suite-এর লগ সংগ্রহ করা হচ্ছে…
+Extracting APK…	APK বের করা হচ্ছে…
+Extracting the Android system file…	Android সিস্টেম ফাইল বের করা হচ্ছে…
+Packing the report…	রিপোর্ট প্যাক করা হচ্ছে…
+Opening share…	শেয়ার খোলা হচ্ছে…
+Pixel Suite shortcuts	Pixel Suite শর্টকাট
+Pixel launcher shortcuts	Pixel launcher শর্টকাট
+Hold an app on the home screen once, then come back: Pixel launcher's shortcuts show up here.	হোম স্ক্রিনে একবার কোনো অ্যাপ চেপে ধরুন, তারপর ফিরে আসুন: Pixel launcher-এর শর্টকাটগুলো এখানে দেখা যাবে।
+Hold and drag a shortcut to move it. Turn its switch off to hide it.	সরাতে শর্টকাট চেপে ধরে টানুন। লুকাতে এর সুইচ বন্ধ করুন।
+Reorder and hide shortcuts	শর্টকাট সাজান ও লুকান
+Syncing dialer notes	ডায়ালারের নোট সিঙ্ক হচ্ছে

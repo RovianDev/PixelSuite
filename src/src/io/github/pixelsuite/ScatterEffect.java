@@ -54,13 +54,13 @@ final class ScatterEffect {
                         if (args == null || ((Number) args[0]).intValue() != 0 || !decor.isAttachedToWindow()) { picture.recycle();  return null; }
                         if (keep != null) clip(picture, keep);
                         start(decor, picture, sx, sy, density);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                     return null;
                 }
             });
             copy.getMethod("request", android.view.Window.class, Rect.class, Bitmap.class, listener, android.os.Handler.class)
                     .invoke(null, a.getWindow(), source, picture, done, new android.os.Handler(android.os.Looper.getMainLooper()));
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void clip(Bitmap picture, float[] circle) {
@@ -164,10 +164,10 @@ final class ScatterEffect {
                         Activity a = LauncherFeatures.activity.get();
                         if (a != null && FolderDrag.dragging(a)) return;
                         play((View) p.args[0]);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.hookAllMethods(LauncherFeatures.type("dragndrop.ItemDeleteHandler"), "removeItem", new Xp.Callback() {
                 protected void beforeHookedMethod(Xp.Param p) {
@@ -181,10 +181,10 @@ final class ScatterEffect {
                         if (shown == null) return;
                         armedFolder = null;
                         play(shown);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static View viewFor(View v, Object info) {

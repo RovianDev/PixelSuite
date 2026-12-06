@@ -52,8 +52,8 @@ Search	Telusuri
 Search unavailable	Penelusuran tidak tersedia
 Search, button	Telusuri, tombol
 Searching…	Menelusuri…
-\nYour current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	\nPenyiapan Pixel Suite Anda saat ini akan diganti. Peluncur Pixel dimulai ulang sekali.
-• Pixel Launcher setup: drawer folders, sorting, renames and locks\n	• Penyiapan Peluncur Pixel: folder panel aplikasi, pengurutan, nama, dan kunci\n
+\nYour current Pixel Suite setup will be replaced. Pixel launcher restarts once.	\nPenyiapan Pixel Suite Anda saat ini akan diganti. Peluncur Pixel dimulai ulang sekali.
+• Pixel launcher setup: drawer folders, sorting, renames and locks\n	• Penyiapan Peluncur Pixel: folder panel aplikasi, pengurutan, nama, dan kunci\n
 • Share menu: pinned order and hidden apps\n	• Menu berbagi: urutan sematan dan aplikasi tersembunyi\n
 App and data	Aplikasi dan data
 App only	Hanya aplikasi
@@ -252,28 +252,28 @@ Yours to keep on this phone. Patreon is not required.	Milik Anda selamanya di po
 • **IMS Stack** (com.android.imsstack)\n• **Phone Services** (com.android.phone)\n\nSelect both, then reboot. Later toggle changes apply instantly.	• **IMS Stack** (com.android.imsstack)\n• **Layanan Telepon** (com.android.phone)\n\nPilih keduanya, lalu mulai ulang. Perubahan berikutnya langsung berlaku.
 • **Phone Services** (com.android.phone)\n\nSelect it, then reboot. Later toggle changes apply instantly.	• **Layanan Telepon** (com.android.phone)\n\nPilih, lalu mulai ulang. Perubahan berikutnya langsung berlaku.
 • **Phone** (com.google.android.dialer)\n• **System Framework** (system) — recording support\n\nReopen Phone after adding its scope.	• **Telepon** (com.google.android.dialer)\n• **Framework Sistem** (system) — dukungan perekaman\n\nBuka lagi Telepon setelah menambahkan cakupannya.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher)	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher)
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — ikon, folder, menu, dan tepi lembut panel aplikasi\n• **UI Sistem** (com.android.systemui) — menu dan pesan sistem\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **Google Foto** (com.google.android.apps.photos) — menu editor\n\nSuper Gelap mencantumkan cakupan tambahannya di halamannya sendiri.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — fitur launcher\n• **Google** (com.google.android.googlequicksearchbox) — aplikasi kustom di penelusuran Google\n• **UI Sistem** (com.android.systemui) — posisi toast
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — ikon dan nama launcher\n• **Google** (com.google.android.googlequicksearchbox) — penelusuran Google di layar utama
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — tombol navigasi di samping bilah gestur\n• **Framework Sistem** (system) — aplikasi menjaga menu bawahnya di atas tombol\n• **Gboard** (com.google.android.inputmethod.latin) — tombol tutup keyboard
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — aplikasi terbaru\n• **UI Sistem** (com.android.systemui) — status bar lanskap
+• **Pixel launcher** (com.google.android.apps.nexuslauncher)	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher)
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — ikon, folder, menu, dan tepi lembut panel aplikasi\n• **UI Sistem** (com.android.systemui) — menu dan pesan sistem\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **Google Foto** (com.google.android.apps.photos) — menu editor\n\nSuper Gelap mencantumkan cakupan tambahannya di halamannya sendiri.
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — fitur launcher\n• **Google** (com.google.android.googlequicksearchbox) — aplikasi kustom di penelusuran Google\n• **UI Sistem** (com.android.systemui) — posisi toast
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — ikon dan nama launcher\n• **Google** (com.google.android.googlequicksearchbox) — penelusuran Google di layar utama
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — tombol navigasi di samping bilah gestur\n• **Framework Sistem** (system) — aplikasi menjaga menu bawahnya di atas tombol\n• **Gboard** (com.google.android.inputmethod.latin) — tombol tutup keyboard
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — aplikasi terbaru\n• **UI Sistem** (com.android.systemui) — status bar lanskap
 • **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshots\n• **Google Photos** (com.google.android.apps.photos) — photos	• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) — screenshot\n• **Google Foto** (com.google.android.apps.photos) — foto
 • **Pixel watch** (com.google.android.apps.wear.companion)	• **Pixel Watch** (com.google.android.apps.wear.companion)
 • **Play Store** (com.android.vending) — app update blocking\n• **System Framework** (system)\n• **Settings** (com.android.settings) — OTA and factory-reset blocking	• **Play Store** (com.android.vending) — pemblokiran update aplikasi\n• **Framework Sistem** (system)\n• **Setelan** (com.android.settings) — pemblokiran OTA dan reset ke setelan pabrik
 • **Play Store** (com.android.vending)\n• **System Framework** (system), to restore a saved version	• **Play Store** (com.android.vending)\n• **Framework Sistem** (system), untuk memulihkan versi yang tersimpan
 • **Share sheet** (com.android.intentresolver)\n• **Google Photos** (com.google.android.apps.photos) — matching Photos share-page colors	• **Sheet berbagi** (com.android.intentresolver)\n• **Google Foto** (com.google.android.apps.photos) — warna halaman berbagi Foto yang serasi
 • **System Framework** (system)	• **Framework Sistem** (system)
-• **System Framework** (system) — app protection\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **Framework Sistem** (system) — perlindungan aplikasi\n• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — kunci aplikasi dan folder\n• **UI Sistem** (com.android.systemui) — permintaan autentikasi\n\nSiapkan kunci layar ponsel, lalu mulai ulang setelah menambahkan cakupan.
-• **System Framework** (system) — the power button\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **Framework Sistem** (system) — tombol daya\n• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — Circle to Search
+• **System Framework** (system) — app protection\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **Framework Sistem** (system) — perlindungan aplikasi\n• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — kunci aplikasi dan folder\n• **UI Sistem** (com.android.systemui) — permintaan autentikasi\n\nSiapkan kunci layar ponsel, lalu mulai ulang setelah menambahkan cakupan.
+• **System Framework** (system) — the power button\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **Framework Sistem** (system) — tombol daya\n• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — Circle to Search
 • **System Framework** (system) — update blocking\n• **Settings** (com.android.settings) — update and reset controls	• **Framework Sistem** (system) — pemblokiran update\n• **Setelan** (com.android.settings) — kontrol update dan reset
-• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **Framework Sistem** (system) — bangun, tidur, dan screenshot\n• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — penarikan aplikasi\n• **UI Sistem** (com.android.systemui) — kontrol perekaman\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) — pemangkasan screenshot
+• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **Framework Sistem** (system) — bangun, tidur, dan screenshot\n• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — penarikan aplikasi\n• **UI Sistem** (com.android.systemui) — kontrol perekaman\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) — pemangkasan screenshot
 • **System Framework** (system), to restore a saved version (also an older one)	• **Framework Sistem** (system), untuk memulihkan versi yang tersimpan (juga versi lama)
 • **System Framework** (system)\n• **System UI** (com.android.systemui)	• **Framework Sistem** (system)\n• **UI Sistem** (com.android.systemui)
 • **System UI** (com.android.systemui)	• **UI Sistem** (com.android.systemui)
 • **System UI** (com.android.systemui) — always-on display\n• **System Framework** (system) — starts the always-on display even with the other lock screen display options off	• **UI Sistem** (com.android.systemui) — Tampilan Selalu Aktif\n• **Framework Sistem** (system) — memulai Tampilan Selalu Aktif meski opsi tampilan layar kunci lainnya nonaktif
 • **System UI** (com.android.systemui) — the lock screen PIN	• **UI Sistem** (com.android.systemui) — PIN layar kunci
-• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **UI Sistem** (com.android.systemui)\n• **Peluncur Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Setelan** (com.android.settings)\n• **Layanan Setelan** (com.google.android.settings.intelligence)\n• **Penginstal paket** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nUntuk gaya editor, pilih juga **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) dan **Google Foto** (com.google.android.apps.photos). Mulai ulang setelah menambahkan cakupan.
+• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **UI Sistem** (com.android.systemui)\n• **Peluncur Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Setelan** (com.android.settings)\n• **Layanan Setelan** (com.google.android.settings.intelligence)\n• **Penginstal paket** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nUntuk gaya editor, pilih juga **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) dan **Google Foto** (com.google.android.apps.photos). Mulai ulang setelah menambahkan cakupan.
 Auto (A–Z)	Otomatis (A–Z)
 Custom	Kustom
 Sort	Urutkan
@@ -379,7 +379,7 @@ Icon pack	Paket ikon
 Loading icon packs…	Memuat paket ikon…
 Loading icons…	Memuat ikon…
 No icon packs installed yet	Belum ada paket ikon terpasang
-Pixel Launcher's own icons, including themed icons	Ikon Peluncur Pixel sendiri, termasuk ikon bertema
+Pixel launcher's own icons, including themed icons	Ikon Peluncur Pixel sendiri, termasuk ikon bertema
 System default	Default sistem
 Unavailable	Tidak tersedia
 Rename app	Ganti nama aplikasi
@@ -812,7 +812,7 @@ Capture, sleep, wake and app dragging.	Pengambilan, tidur, bangun, dan menarik a
 Changelog	Log perubahan
 Changes apply the next time the chosen apps open.	Perubahan berlaku saat aplikasi pilihan dibuka lagi.
 Changes only the text under icons.\nIcon size and shape stay the same.	Hanya mengubah teks di bawah ikon.\nUkuran dan bentuk ikon tetap sama.
-Changing this option restarts Pixel Launcher.	Mengubah opsi ini akan memulai ulang Peluncur Pixel.
+Changing this option restarts Pixel launcher.	Mengubah opsi ini akan memulai ulang Peluncur Pixel.
 Check for updates	Periksa update
 Check for updates automatically	Periksa update secara otomatis
 Check for updates now	Periksa update sekarang
@@ -1294,15 +1294,15 @@ Only Chrome uses this VPN. Other apps keep their own connection.	Hanya Chrome ya
 All apps except Chrome	Semua aplikasi kecuali Chrome
 • 1 setting	• 1 setelan
 • 1 custom icon	• 1 ikon khusus
-• Pixel Launcher setup: drawer folders, sorting, renames and locks	• Penyiapan Peluncur Pixel: folder laci, urutan, nama, dan kunci
+• Pixel launcher setup: drawer folders, sorting, renames and locks	• Penyiapan Peluncur Pixel: folder laci, urutan, nama, dan kunci
 • Share menu: pinned order and hidden apps	• Menu bagikan: urutan sematan dan aplikasi tersembunyi
-Your current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	Penyiapan Pixel Suite saat ini akan diganti. Peluncur Pixel dimulai ulang sekali.
+Your current Pixel Suite setup will be replaced. Pixel launcher restarts once.	Penyiapan Pixel Suite saat ini akan diganti. Peluncur Pixel dimulai ulang sekali.
 Two rows, shortcuts on top	Dua baris, pintasan di atas
 Two rows	Dua baris
 Side buttons hidden	Tombol samping disembunyikan
 Menu button hidden	Tombol menu disembunyikan
 Emoji/voice hidden	Emoji/suara disembunyikan
-Adds navigation buttons beside the gesture bar. After the module update, restart Pixel Launcher once; button choices then apply live.	Menambahkan tombol navigasi di samping bilah gestur. Setelah update modul, mulai ulang Peluncur Pixel sekali; lalu pilihan tombol langsung berlaku.
+Adds navigation buttons beside the gesture bar. After the module update, restart Pixel launcher once; button choices then apply live.	Menambahkan tombol navigasi di samping bilah gestur. Setelah update modul, mulai ulang Peluncur Pixel sekali; lalu pilihan tombol langsung berlaku.
 Sign-in timed out	Waktu masuk habis
 Address setup timed out	Waktu penyiapan alamat habis
 Server renewed its keys	Server memperbarui kuncinya
@@ -1376,7 +1376,7 @@ Digital Wellbeing	Digital Wellbeing
 Enable these scopes in LSPosed and reboot. Only verified Settings-origin activities and safely identified scrolling regions are styled. Unsupported regions are skipped.	Aktifkan cakupan ini di LSPosed lalu mulai ulang. Hanya layar dari Setelan yang terverifikasi dan area gulir yang dikenali dengan aman yang diberi gaya. Area yang tidak didukung dilewati.
 Telegram	Telegram
 Patreon	Patreon
-Pixel Launcher	Peluncur Pixel
+Pixel launcher	Peluncur Pixel
 Pixel Studio	Studio Pixel
 Hold power button when locked	Tahan tombol daya saat terkunci
 While your phone is locked, a hold does what you pick in Hold power button when locked. Each choice works on its own.	Saat ponsel terkunci, menahan tombol daya menjalankan pilihan Anda di "Tahan tombol daya saat terkunci". Setiap pilihan bekerja sendiri-sendiri.
@@ -1407,8 +1407,8 @@ Couldn't share. Try again.	Tidak bisa membagikan. Coba lagi.
 Your name	Nama Anda
 Optional	Opsional
 Game Over	Permainan selesai
-{0}• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **UI Sistem** (com.android.systemui)\n• **Peluncur Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Setelan** (com.android.settings)\n• **Layanan Setelan** (com.google.android.settings.intelligence)\n• **Penginstal paket** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nUntuk gaya editor, pilih juga **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) dan **Google Foto** (com.google.android.apps.photos). Mulai ulang setelah menambahkan cakupan.
-{0}• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — ikon, folder, menu, dan tepi lembut panel aplikasi\n• **UI Sistem** (com.android.systemui) — menu dan pesan sistem\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **Google Foto** (com.google.android.apps.photos) — menu editor\n\nSuper Gelap mencantumkan cakupan tambahannya di halamannya sendiri.
+{0}• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **UI Sistem** (com.android.systemui)\n• **Peluncur Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Setelan** (com.android.settings)\n• **Layanan Setelan** (com.google.android.settings.intelligence)\n• **Penginstal paket** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nUntuk gaya editor, pilih juga **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) dan **Google Foto** (com.google.android.apps.photos). Mulai ulang setelah menambahkan cakupan.
+{0}• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — ikon, folder, menu, dan tepi lembut panel aplikasi\n• **UI Sistem** (com.android.systemui) — menu dan pesan sistem\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **Google Foto** (com.google.android.apps.photos) — menu editor\n\nSuper Gelap mencantumkan cakupan tambahannya di halamannya sendiri.
 {0} goes back to this version. Its data stays as it is now. If it doesn't open after, clear its storage in Settings.	{0} kembali ke versi ini. Datanya tetap seperti sekarang. Jika tidak bisa dibuka setelahnya, hapus penyimpanannya di Setelan.
 There's no room on the speed dial for its {0} websites, so they'll be deleted with the folder.	Tidak ada ruang di panggilan cepat untuk {0} situsnya, jadi akan dihapus bersama folder.
 Saved {0}. Tap Update in Play Store. {1} is held back again once it's updated.	{0} disimpan. Ketuk Update di Play Store. {1} akan ditahan lagi setelah diperbarui.
@@ -2183,8 +2183,88 @@ Sort folders	Urutkan folder
 Hold a folder on the home screen and choose Sort.	Tahan folder di layar utama lalu pilih Urutkan.
 Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	Aktifkan yang ingin Anda lihat saat menahan aplikasi, folder, atau layar utama. Yang nonaktif tidak muncul.
 Clear badge clears the notifications that can be dismissed, and the dot goes away.	Hapus badge menghapus notifikasi yang bisa ditutup, dan titiknya hilang.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — menu tahan\n• **Framework Sistem** (system) — Paksa berhenti
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — menu tahan\n• **Framework Sistem** (system) — Paksa berhenti
 Hold the home screen and choose Pixel Suite settings.	Tahan layar utama lalu pilih Setelan Pixel Suite.
 One panel	Satu panel
-Show hold menus as one panel instead of Pixel Launcher's separate cards.	Tampilkan menu tahan dalam satu panel, bukan kartu terpisah dari Peluncur Pixel.
+Show hold menus as one panel instead of Pixel launcher's separate cards.	Tampilkan menu tahan dalam satu panel, bukan kartu terpisah dari Peluncur Pixel.
 With One panel off, an app's shortcuts get their own card when they aren't hidden.	Saat Satu panel nonaktif, pintasan aplikasi tampil di kartunya sendiri jika tidak disembunyikan.
+Shortcut order	Urutan pintasan
+Pixel launcher's own shortcuts	Pintasan bawaan Pixel launcher
+Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	Urutan pintasan menentukan letak pintasan Pixel Suite saat Anda menahan aplikasi: di atas atau di bawah pintasan bawaan Pixel launcher.
+Pixel Suite section	Bagian Pixel Suite
+Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Letakkan pintasan Pixel Suite di bagiannya sendiri. Ketuk untuk membuka atau menutupnya.
+Open both at once	Buka keduanya sekaligus
+Keep the Pixel Suite section open when you open Shortcuts or Actions.	Bagian Pixel Suite tetap terbuka saat Anda membuka Pintasan atau Tindakan.
+Show Pixel Suite shortcuts	Tampilkan pintasan Pixel Suite
+Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Nonaktifkan pintasan bawaan Pixel launcher mana pun untuk menyembunyikannya. Jika semuanya nonaktif, Tindakan hilang.
+Feature health	Kesehatan fitur
+What an update broke, the moment it does	Apa yang dirusak pembaruan, seketika
+Something stopped working	Ada yang berhenti berfungsi
+Everything works	Semuanya berfungsi
+Not marked as good yet	Belum ditandai baik
+No checks yet	Belum ada pemeriksaan
+Mark everything as good	Tandai semuanya baik
+Chrome	Chrome
+Pixel Suite	Pixel Suite
+Crash	Crash
+Every feature checks itself. Share the report so problems can be fixed.	Setiap fitur memeriksa dirinya sendiri. Bagikan laporan agar masalah bisa diperbaiki.
+The report holds only logs related to fixes, nothing else. No personal data or information is collected.	Laporan hanya berisi log yang terkait dengan perbaikan, tidak ada yang lain. Tidak ada data atau informasi pribadi yang dikumpulkan.
+Share the app APK when needed	Bagikan APK aplikasi saat diperlukan
+Needed with your first report, so it stays on.	Diperlukan untuk laporan pertama Anda, jadi tetap aktif.
+Hooks placed	Hook terpasang
+Incompatible	Tidak kompatibel
+Issue	Masalah
+Check failed	Pemeriksaan gagal
+Handled error	Kesalahan tertangani
+New since it last worked	Baru sejak terakhir berfungsi
+Not found	Tidak ditemukan
+Not working	Tidak berfungsi
+Nothing reported yet. Open the apps Pixel Suite works in, then come back.	Belum ada laporan. Buka aplikasi tempat Pixel Suite bekerja, lalu kembali.
+Pixel Suite health report	Laporan kesehatan Pixel Suite
+Premium	Premium
+Runs in	Berjalan di
+Scope	Cakupan
+Share report	Bagikan laporan
+Working	Berfungsi
+Errors	Kesalahan
+Normal features	Fitur biasa
+Patreon features	Fitur Patreon
+Collecting logs…	Mengumpulkan log…
+Analyzes every feature and finds what needs fixing	Menganalisis setiap fitur dan menemukan yang perlu diperbaiki
+Health check	Pemeriksaan kesehatan
+Pixel Suite health check	Pemeriksaan kesehatan Pixel Suite
+Mark as normal	Tandai normal
+Did you test it?	Sudah Anda uji?
+LSPosed is in safe mode	LSPosed dalam mode aman
+Every feature is off until the phone restarts. Share the report so the cause can be found.	Semua fitur mati sampai ponsel dimulai ulang. Bagikan laporan agar penyebabnya bisa ditemukan.
+Share the app too?	Bagikan aplikasinya juga?
+Some features aren't working with these apps. The report needs a copy of them so they can be fixed:	Beberapa fitur tidak berfungsi dengan aplikasi ini. Laporan memerlukan salinannya agar bisa diperbaiki:
+If you choose No, nothing is shared.	Jika memilih Tidak, tidak ada yang dibagikan.
+Wallet (stock)	Wallet (bawaan)
+Wallet (stock) opens Google Wallet.	Wallet (bawaan) membuka Google Wallet.
+Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	Nyalakan atau matikan senter, buka kamera atau Google Wallet (bawaan), atau tidak melakukan apa pun.
+Share the app APK	Bagikan APK aplikasi
+No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	Tidak ada data atau informasi pribadi yang diambil. Hanya APK dasar aplikasi yang dibagikan, tanpa yang lain. Ini membantu menemukan ketidakcocokan dan memperbaikinya.
+For Android system features, Android's own system file is shared instead.	Untuk fitur sistem Android, yang dibagikan adalah file sistem milik Android.
+Android (system)	Android (sistem)
+Share the Android system file	Bagikan file sistem Android
+No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	Tidak ada data atau informasi pribadi yang diambil. Hanya file sistem milik Android (services.jar) yang dibagikan, tanpa yang lain. Ini membantu menemukan ketidakcocokan dan memperbaikinya.
+For Android system features, Android's own system file (services.jar) is shared instead.	Untuk fitur sistem Android, yang dibagikan adalah file sistem milik Android (services.jar).
+Some features aren't working with this Android version. The report needs Android's system file so they can be fixed:	Beberapa fitur tidak berfungsi dengan versi Android ini. Laporan memerlukan file sistem Android agar bisa diperbaiki:
+Preparing report	Menyiapkan laporan
+Reading the health check…	Membaca pemeriksaan kesehatan…
+Collecting the system log…	Mengumpulkan log sistem…
+Collecting LSPosed logs…	Mengumpulkan log LSPosed…
+Collecting crash logs…	Mengumpulkan log kerusakan…
+Collecting system info…	Mengumpulkan info sistem…
+Collecting Pixel Suite's log…	Mengumpulkan log Pixel Suite…
+Extracting APK…	Mengekstrak APK…
+Extracting the Android system file…	Mengekstrak file sistem Android…
+Packing the report…	Mengemas laporan…
+Opening share…	Membuka berbagi…
+Pixel Suite shortcuts	Pintasan Pixel Suite
+Pixel launcher shortcuts	Pintasan Pixel launcher
+Hold an app on the home screen once, then come back: Pixel launcher's shortcuts show up here.	Tahan satu aplikasi di layar utama sekali, lalu kembali: pintasan Pixel launcher akan muncul di sini.
+Hold and drag a shortcut to move it. Turn its switch off to hide it.	Tahan dan seret pintasan untuk memindahkannya. Matikan tombolnya untuk menyembunyikannya.
+Reorder and hide shortcuts	Atur ulang dan sembunyikan pintasan
+Syncing dialer notes	Menyinkronkan catatan dialer

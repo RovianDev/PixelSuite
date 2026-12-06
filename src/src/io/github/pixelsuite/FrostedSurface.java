@@ -15,7 +15,17 @@ final class FrostedSurface {
     static boolean dark(Context c){return (c.getResources().getConfiguration().uiMode&Configuration.UI_MODE_NIGHT_MASK)==Configuration.UI_MODE_NIGHT_YES;}
     static int dp(Context c,float value){return Math.round(c.getResources().getDisplayMetrics().density*value);}
     static Context launcherContext(Context c){try{return c.getPackageName().equals("com.google.android.apps.nexuslauncher")?c:c.createPackageContext("com.google.android.apps.nexuslauncher",0);}catch(Throwable ignored){return c;}}
-    static int resourceColor(Context c,String name,int fallback){Context launcher=launcherContext(c);int id=launcher.getResources().getIdentifier(name,"color","com.google.android.apps.nexuslauncher");try{return id==0?fallback:launcher.getResources().getColor(id,launcher.getTheme());}catch(Throwable ignored){return fallback;}}
+
+    static int resourceColor(Context c,String name,int fallback){
+        if("blur_shade_panel_fg".equals(name)||"blur_shade_panel_bg".equals(name))return panel(c,name.endsWith("_fg"),dark(c),stockResourceColor(c,name,fallback));
+        return stockResourceColor(c,name,fallback);
+    }
+
+    static int panel(Context c,boolean fg,boolean dk,int stock){
+        int themed=LauncherFeatures.surface(c,fg?(dk?"system_neutral2_800":"system_neutral2_100"):(dk?"system_neutral1_900":"system_neutral2_10"),stock|0xff000000);
+        return (stock&0xff000000)|(themed&0xffffff);
+    }
+    static int stockResourceColor(Context c,String name,int fallback){Context launcher=launcherContext(c);int id=launcher.getResources().getIdentifier(name,"color","com.google.android.apps.nexuslauncher");try{return id==0?fallback:launcher.getResources().getColor(id,launcher.getTheme());}catch(Throwable ignored){return fallback;}}
     static boolean blurEnabled(Context c){
         if(!SurfaceStyle.blur(c))return false;
         Context launcher=launcherContext(c);int reduce=launcher.getResources().getIdentifier("reduce_workspace_blur_usage","bool","com.google.android.apps.nexuslauncher");
@@ -42,16 +52,26 @@ final class FrostedSurface {
         if(!dark(c)&&!SurfaceStyle.restyled(c))return 0xebffffff;
         return (blend(tone(c),dark(c)?44:8)&0xffffff)|0xeb000000;}
     static void popupWindow(View content,float radius){frost(content,radius,"Dropdown");}
+    static void holdMenuWindow(View content,float radius){frost(content,radius,"Hold menu");}
     static final int SUPER_DARK_MENU=SUPER_DARK_PANEL;
     static int menuColor(Context c){return SuperDark.inEffect(c)?SUPER_DARK_MENU:tone(c)|0xff000000;}
     static GradientDrawable solidMenu(Context c,float radius){GradientDrawable d=new GradientDrawable();d.setColor(menuColor(c));d.setCornerRadius(dp(c,radius));return d;}
+
+    static int holdMenuColor(Context c){
+        if(SuperDark.inEffect(c))return SUPER_DARK_MENU;
+        if(SurfaceStyle.get(c)==SurfaceStyle.STOCK&&c.getPackageName().equals("com.google.android.apps.nexuslauncher"))return ComposeMenu.stockCard(c);
+        return menuColor(c);
+    }
+    static GradientDrawable solidHoldMenu(Context c,float radius){GradientDrawable d=new GradientDrawable();d.setColor(holdMenuColor(c));d.setCornerRadius(dp(c,radius));return d;}
     static void frost(View content,float radius,final String what){
         if(!content.isAttachedToWindow()){
             final float corners=radius;
             content.addOnAttachStateChangeListener(new View.OnAttachStateChangeListener(){public void onViewDetachedFromWindow(View v){}public void onViewAttachedToWindow(final View v){v.removeOnAttachStateChangeListener(this);v.post(new Runnable(){public void run(){if(v.isAttachedToWindow())frost(v,corners,what);}});}});
             return;
         }
-        if(!blurEnabled(content.getContext())){content.setBackground(GlassRim.over(content.getContext(),solidMenu(content.getContext(),radius),dp(content.getContext(),radius)));return;}
+        looked(content,what);
+
+        if(!blurEnabled(content.getContext())){content.setBackground(GlassRim.over(content.getContext(),"Hold menu".equals(what)?solidHoldMenu(content.getContext(),radius):solidMenu(content.getContext(),radius),dp(content.getContext(),radius)));return;}
         try{
             Object root=LauncherFeatures.call(content,"getViewRootImpl");
             Drawable blur=(Drawable)LauncherFeatures.call(root,"createBackgroundBlurDrawable");
@@ -61,6 +81,29 @@ final class FrostedSurface {
             Drawable[] layers=GlassRim.wanted(content.getContext())?new Drawable[]{blur,windowDrawable(content.getContext(),radius),GlassRim.of(content.getContext(),dp(content.getContext(),radius))}:new Drawable[]{blur,windowDrawable(content.getContext(),radius)};
             content.setBackground(new android.graphics.drawable.LayerDrawable(layers));
         }catch(Throwable unavailable){GradientDrawable bg=windowDrawable(content.getContext(),radius);bg.setColor(tone(content.getContext())|0xff000000);content.setBackground(bg);}
+    }
+
+    static void looked(final View content,final String what){
+        try{
+            final Context c=content.getContext();
+            if(!"com.google.android.apps.nexuslauncher".equals(c.getPackageName()))return;
+            content.postDelayed(new Runnable(){public void run(){
+                try{
+                    if(!content.isAttachedToWindow()||content.getAlpha()<0.99f||content.getHeight()<dp(c,40))return;
+
+                    if(!content.isShown()||content.getWidth()<dp(c,40)){
+                        Xp.setAdditionalInstanceField(content,"pixelsuite_look_due",Boolean.TRUE);
+
+                        if(Boolean.TRUE.equals(Xp.getAdditionalInstanceField(content,"pixelsuite_look_said")))return;
+                        Xp.setAdditionalInstanceField(content,"pixelsuite_look_said",Boolean.TRUE);
+                        int[] at=new int[2];content.getLocationOnScreen(at);
+                        Health.trace("FrostedSurface","look: "+(what==null?"popup":what.toLowerCase(java.util.Locale.ROOT))+" surface not checked, it isn't shown ("+content.getWidth()+"x"+content.getHeight()+" px at "+at[0]+","+at[1]+", "+(content.getVisibility()==View.VISIBLE?"under something hidden":content.getVisibility()==View.GONE?"taken out by the launcher":"made invisible")+"); it is checked when it is next shown");
+                        return;
+                    }
+                    LookCheck.surface(content,dp(c,6),content.getHeight()/2f,SuperDark.inEffect(c)?SUPER_DARK_MENU:0,"FrostedSurface",(what==null?"popup":what.toLowerCase(java.util.Locale.ROOT))+" surface");
+                }catch(Throwable t){Health.caught(t);}
+            }},520);
+        }catch(Throwable t){Health.caught(t);}
     }
     static GradientDrawable drawable(Context c,float radius){
         return new BackdropSurface(c,radius);
@@ -130,7 +173,7 @@ final class FrostedSurface {
                 android.widget.Button b=dialog.getButton(which);if(b==null)continue;
                 b.setTextSize(14);b.setMinHeight(dp(c,40));b.setMinimumHeight(dp(c,40));b.setPadding(dp(c,14),0,dp(c,14),0);
             }
-        }catch(Throwable error){}
+        }catch (Throwable error) { Health.caught(error); }
     }
     private static View find(View root,String name){int id=root.getResources().getIdentifier(name,"id","android");return id==0?null:root.findViewById(id);}
     static void style(AlertDialog dialog){
@@ -152,7 +195,7 @@ final class FrostedSurface {
         return background;
     }
     static void popup(ViewGroup popup){
-        if(!blurEnabled(popup.getContext()))popup.setBackground(GlassRim.over(popup.getContext(),solidMenu(popup.getContext(),24),dp(popup.getContext(),24)));
+        if(!blurEnabled(popup.getContext()))popup.setBackground(GlassRim.over(popup.getContext(),solidHoldMenu(popup.getContext(),24),dp(popup.getContext(),24)));
         else{BackdropSurface background=new BackdropSurface(popup.getContext(),24);background.bind(popup);popup.setBackground(background);}
         clearRows(popup,LauncherFeatures.get(popup,"mIterateChildrenTag"));Xp.setAdditionalInstanceField(popup,"pixelsuite_panel",Boolean.TRUE);
         try{View arrow=(View)LauncherFeatures.get(popup,"mArrow");if(arrow.getBackground()!=null)arrow.getBackground().setColorFilter(colors(popup.getContext())[0],PorterDuff.Mode.SRC_IN);}catch(Throwable ignored){}

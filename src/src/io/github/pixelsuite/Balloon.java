@@ -82,10 +82,10 @@ final class Balloon {
             Xp.hookAllMethods(LauncherFeatures.type("DropTargetBar"), "animateToVisibility", new Xp.Callback() {
                 protected void beforeHookedMethod(Xp.Param p) {
                     try { if (p.args.length == 1 && p.args[0] instanceof Boolean) { bar((ViewGroup) p.thisObject, (Boolean) p.args[0]); p.setResult(null); } }
-                    catch (Throwable error) { }
+                    catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void bar(final ViewGroup bar, boolean show) {

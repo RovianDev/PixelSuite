@@ -59,8 +59,7 @@ final class PhotosNames {
                             if (c.moveToFirst()) PhotosEditor.storeIds(c.getString(0), storeIds);
                         } finally { c.close(); }
                     }
-                } catch (Throwable error) {
-                } finally { if (db != null) try { db.close(); } catch (Throwable ignored) { } }
+                } catch (Throwable error) { Health.caught(error); } finally { if (db != null) try { db.close(); } catch (Throwable ignored) { } }
             }
         } finally { android.os.StrictMode.setThreadPolicy(old); }
     }

@@ -171,7 +171,6 @@ final class OvpnClient extends VpnTunnel {
         try { sock.receive(r); lastRx = now(); return r; } catch (SocketTimeoutException t) { return null; }
     }
 
-
     private void packet(byte[] b, int n) throws IOException {
         if (n < 1) return;
         int op = (b[0] & 255) >> 3;

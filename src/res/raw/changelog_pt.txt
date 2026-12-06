@@ -1,3 +1,61 @@
+## v3.2.5
+Verificação de saúde, um menu ao tocar e segurar que você organiza, a sincronização com o Keep do seu jeito e um cartão de chamada que fica no topo no Discador Pixel, o Google Wallet no botão liga/desliga e muitas correções.
+
+✨ Novidades
+• **Verificação de saúde** (no fim da página principal do Pixel Suite): cada recurso agora se verifica sozinho, então você vê num relance o que funciona no seu telefone (verde), o que não funciona (vermelho), o que a sua versão do app não suporta (amarelo) e os seus recursos do Patreon (azul). Toque num recurso para ver onde ele é executado. Testou um e está tudo bem? Toque no **!** ao lado e escolha **Marcar como normal**. Problemas que uma atualização corrigiu somem sozinhos assim que você a instala. Ela também avisa quando o LSPosed está no modo de segurança.
+• **Compartilhar relatório**: algo não funciona? É só tocar em **Compartilhar relatório** e enviar. É um único arquivo com tudo o que é preciso para corrigir, incluindo os registros do LSPosed e o registro completo do sistema, então não há nada para compartilhar pelo LSPosed, e você vê o que ele está fazendo enquanto prepara o arquivo (A recolher o registo do sistema…, A extrair o APK…).
+• **Encontrou um bug? Me conte no Telegram**: compartilhe sempre os problemas e bugs, com o seu relatório, em **[Bug reports](https://t.me/RovianDev/5)**, e pergunte o que quiser em **[Help](https://t.me/RovianDev/7)**.
+• **Só o necessário**: o relatório tem apenas registros ligados às correções, e nenhum dado ou informação pessoal é coletado. Quando um recurso para de funcionar com a sua versão de um app, o APK desse app vai junto para que possa ser corrigido; quem decide é a chave **Compartilhar o APK do app quando necessário**, que fica ativada no seu primeiro relatório.
+• **Organize o seu menu ao tocar e segurar**: duas listas, Atalhos do Pixel Suite e Atalhos do Pixel launcher (Informações do app, Pausar app, Widgets, Remover, Balão). Cada atalho tem uma chave para ocultá-lo e uma alça para arrastá-lo até o lugar. (Inicializador Pixel › Menu ao tocar e segurar)
+• **Seção do Pixel Suite**: mantenha os atalhos do Pixel Suite numa seção própria do menu; toque nela para abrir ou fechar, e escolha se ela pode ficar aberta junto com Atalhos. (Inicializador Pixel › Menu ao tocar e segurar)
+• **Abra o Google Wallet pressionando duas vezes o botão liga/desliga**: é só escolher **Carteira (original)**. (Botões › Pressionar duas vezes o botão liga/desliga)
+
+💎 Patreon
+• **Discador Pixel: sincronização com o Keep do seu jeito**: uma única chave: ativada, a nota vai para o Keep sozinha; desativada, só quando você toca no ícone de sincronizar da nota. Cada nota tem um ícone de sincronizar e uma lixeira, e a lixeira pergunta "Delete from Keep note?", assim você decide se o Keep fica com a cópia dele. As suas notas ficam sempre no Discador Pixel, e uma sincronização leva menos de 2 segundos. (Discador Pixel › Settings › Sync to Keep automatically / manually)
+• **O Keep mostra quando está sincronizando**: o ícone do Keep ganha uma marca de pausa e "A sincronizar notas do telefone" enquanto o Discador Pixel grava uma nota, e volta a abrir assim que termina.
+• **Discador Pixel: a sua chamada fica no topo**: uma chamada recebida ou em andamento aparece no painel de notificações como o mesmo cartão com os seus botões (atender no viva-voz, recusar, atender, som, desligar), acima de todas as outras notificações.
+• **Discador Pixel: escolha onde ouvir a chamada**: toque e segure o botão de som e Telefone, Viva-voz e o seu relógio ou fones saem dele; toque num deles ou deslize até ele. Ou dê ao seu relógio um botão próprio no lugar de Em espera. (Discador Pixel › Settings › Sound during calls)
+• **Discador Pixel: atenda no viva-voz**: o cartão de chamada tem um botão de viva-voz ao lado de Atender. Toque nele para atender no viva-voz, ou segure para escolher o seu relógio.
+• **Discador Pixel: organize os botões da chamada**: mova Silenciar, Teclado, Notas, Em espera, Som e Gravar para onde quiser. (Discador Pixel › Settings › In-call buttons)
+• **Feed de widgets**: puxar para baixo para abrir a Pesquisa Pixel ficou mais limpo: o botão de menu segue o seu dedo, e a pesquisa se abre a partir dele num único movimento suave quando você solta. Funciona de qualquer ponto do feed, até da data ou do clima.
+• **Discador Pixel**: deslizar os botões de pesquisa e do teclado para fora (e de volta) ficou mais suave: eles seguem o seu dedo sem se achatar e se recolhem num movimento limpo quando você solta.
+• **Discador Pixel**: suave em telas de 120 Hz, sem pequenas travadas quando algo abre e fecha.
+• **Discador Pixel**: o botão de som muda no instante em que você toca, por mais rápido que toque.
+
+🪄 Refinamentos
+• **Estilo de superfície original**: os menus de pasta, Um painel e o menu da tela inicial usam a mesma cor de cartão dos menus do próprio Inicializador Pixel.
+• **Menu da tela inicial**: borda de Vidro fosco, como os outros menus.
+• **Configurações do Pixel Suite no menu da tela inicial**: ative ou desative com a nova chave no topo da página Inicializador Pixel, ao lado do título. (Inicializador Pixel)
+• **Página Menu ao tocar e segurar** organizada: as opções estão agrupadas pelo que você segura (apps, atalhos de apps, pastas, tela inicial). (Inicializador Pixel › Menu ao tocar e segurar)
+• **Avisos**: uma mensagem que ocupa duas linhas fica centralizada.
+
+🛠️ Correções do Patreon
+• **Feed do Google** (bugs do próprio Google, corrigidos como parte do apoio no Patreon): deslizar de volta para a tela inicial logo depois de abrir o feed sempre funciona, de forma suave e sem o feed recarregar, e nos idiomas da direita para a esquerda o gesto de voltar vai na direção certa. Deslizar para o feed não escurece mais a tela inicial nem mostra um painel branco antes dos cartões, e o feed se move como o Feed de widgets: segue o seu dedo, com a mesma animação quando você solta. Todas as mudanças do Pixel Suite no feed do Google agora fazem parte do Patreon; sem ele, o feed funciona exatamente como o Google o fez.
+• **Feed do Google nos visuais escuros**: abri-lo logo depois que o app Google inicia não mostra mais uma página preta vazia por um instante; os cartões aparecem suavemente.
+• **Chrome+**: faça uma captura de tela no Chrome e a opção de **captura com rolagem** está lá todas as vezes, mesmo depois de o Chrome ficar em segundo plano (um bug do próprio Chrome, corrigido como parte do apoio no Patreon).
+• **Gboard+**: os atalhos abaixo da barra de ferramentas não somem mais depois de copiar algo ou trocar de idioma com o globo, e o ícone da área de transferência abre a área de transferência mesmo enquanto um texto copiado, uma senha ou outra sugestão aparece acima do teclado.
+• **Feed de widgets na tela de bloqueio**: desbloquear com padrão volta a funcionar com o feed ativado.
+• **Pesquisa Pixel**: a calculadora faz subtração (1318-896), mover as abas em O que pesquisar não fecha mais o Pixel Suite, os ícones da barra de status passam para a cor da tela inicial assim que a pesquisa fecha, e o painel Editar barra de pesquisa não abre mais com uma linha cortada ao meio.
+• **Discador Pixel**: trocar entre Telefone, Viva-voz e o seu relógio ou fones sempre vai para onde você tocou, o botão do teclado fecha sem a borda aparecer, depois de passar uma chamada para o relógio dá para voltar ao telefone, a barra de pesquisa e os dois botões ficam pretos no tema Preto e no Super Escuro, e pesquisar um nome em árabe não separa mais as letras.
+• **Pixel PDF**: o Smart Scan nunca salva nem compartilha um PDF em branco, e a lista de PDFs não rola mais até um grande espaço vazio.
+• **Bloqueador de anúncios**: "Bloquear anúncios em todos os apps" continua ativado quando você o ativa.
+• **Patreon**: depois de sair e entrar de novo, Gravação de chamadas e Ocultar anúncios no feed do Google voltam como você tinha deixado.
+
+🐞 Correções do Pixel Suite
+• **Vidro fosco segue as cores do seu tema**: cada superfície fosca (avisos, barras de pesquisa, pílulas, pastas, menus, painéis, a faixa no topo da gaveta de apps e o degradê suave no topo e no fim das páginas) usa a cor do seu tema em vez de um tom azul fixo. O Super Escuro continua preto puro.
+• **Barra de status**: o relógio e os ícones não piscam mais em branco por um instante quando você passa de uma página para outra, em qualquer app.
+• **Bloqueador da Play Store**: apps com uma atualização pendente voltam a mostrá-la (a versão instalada como Segura em verde, a nova como Insegura em vermelho).
+• **Pressionar duas vezes diminuir volume**: a câmera não fica mais escondida atrás da tela de bloqueio de vez em quando. (Botões › Pressionar duas vezes diminuir volume)
+• **Pastas da gaveta de apps**: uma pasta arrastada para a tela inicial mantém os apps depois de reiniciar, e um gesto de voltar cancelado não fecha mais a pasta aberta.
+• **Menu ao tocar e segurar**: com Um painel, o menu de um app no alto da tela inicial abre abaixo do app e não abaixo da barra de status; um menu aberto num resultado de pesquisa não fica mais escondido atrás do teclado; todos os menus têm a mesma cor em cada visual, preto puro no Super Escuro. Com Um painel desativado, não aparece mais uma sombra escura sobre os ícones atrás dos espaços entre os cartões, e as bordas dos cartões não piscam mais quando um abre ou fecha.
+• **Gravador de tela**: a mensagem "Vídeo salvo" volta a ser legível no modo claro e combina com o seu visual.
+• **Google Fotos**: no tema claro, a mensagem "Salvando vídeo…" no editor é clara e legível (era escura com texto preto).
+• **Troca de idioma**: os nomes dos apps na tela inicial e na gaveta de apps seguem o novo idioma na hora.
+• **Árabe, persa, hebraico**: no menu ao tocar e segurar, Forçar parada, Mudar ícone, Renomear, Bloquear app e Criar pasta não escrevem mais por cima dos ícones, os menus de pasta têm os ícones à direita e as listas de opções ficam da direita para a esquerda.
+• **App Pixel Suite**: no tema claro, o relógio e os ícones da barra de status não ficam mais brancos e ilegíveis enquanto um painel de opções está aberto.
+
+Instale por cima da sua versão atual e reinicie.
+
 ## v3.2.2
 Escolha o que o menu ao tocar e segurar mostra, Um painel, atalhos para Discador Pixel e Pixel PDF, menus mais suaves na gaveta de apps e muitas correções.
 

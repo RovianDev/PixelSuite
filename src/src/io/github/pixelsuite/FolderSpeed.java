@@ -140,7 +140,7 @@ final class FolderSpeed {
     }
 
     static final class Ctx {
-        Xp.Param owner; int depth; int prio = Integer.MIN_VALUE;
+        Xp.Param owner; int depth; int prio = Integer.MIN_VALUE; long t0 = android.os.SystemClock.uptimeMillis();
         String key; File dir; long dirTime; boolean fromMemory; String order = "-";
         String parent; int checked; boolean first, mixed; Boolean shared; int reused; long firstRow;
 

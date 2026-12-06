@@ -29,7 +29,7 @@ final class StatusBarFade {
             Intent i = new Intent(ACTION).setPackage("com.android.systemui").putExtra("hide", hide);
             i.addFlags(Intent.FLAG_RECEIVER_FOREGROUND);
             c.sendBroadcast(i);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void installSystemUi(ClassLoader cl) {
@@ -44,7 +44,7 @@ final class StatusBarFade {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void register(Context c) {

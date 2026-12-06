@@ -95,10 +95,11 @@ final class FolderOptions {
         row(card,"Custom",14,!auto,onCustom);choices[1]=card.getChildAt(card.getChildCount()-1);
         for(View r:choices){
             r.getLayoutParams().height=0;r.setAlpha(0f);
-            ViewGroup g=(ViewGroup)r;for(int i=0;i<g.getChildCount();i++){View part=g.getChildAt(i);FrameLayout.LayoutParams lp=(FrameLayout.LayoutParams)part.getLayoutParams();if(lp.gravity!=(Gravity.RIGHT|Gravity.CENTER_VERTICAL))lp.leftMargin+=FrostedSurface.dp(c,14);}
+            ViewGroup g=(ViewGroup)r;for(int i=0;i<g.getChildCount();i++){View part=g.getChildAt(i);FrameLayout.LayoutParams lp=(FrameLayout.LayoutParams)part.getLayoutParams();boolean rtl=rtl(c);if(lp.gravity!=((rtl?Gravity.LEFT:Gravity.RIGHT)|Gravity.CENTER_VERTICAL)){if(rtl)lp.rightMargin+=FrostedSurface.dp(c,14);else lp.leftMargin+=FrostedSurface.dp(c,14);}}
         }
     }
 
+    static boolean rtl(Context c){try{return c.getResources().getConfiguration().getLayoutDirection()==View.LAYOUT_DIRECTION_RTL;}catch(Throwable t){return false;}}
     static int fitWidth(LinearLayout card,int min,int max){
         int need=min;
         for(int i=0;i<card.getChildCount();i++){
@@ -113,10 +114,12 @@ final class FolderOptions {
     }
     static void row(LinearLayout card,String label,int glyph,boolean checked,final Runnable action){
         Context c=card.getContext();FrameLayout row=new FrameLayout(c);
+
+        final boolean rtl=rtl(c);
         int color=LauncherFeatures.surface(c,FrostedSurface.dark(c)?"system_on_surface_dark":"system_on_surface_light",FrostedSurface.dark(c)?0xffeee9f1:0xff202027);
-        ImageView icon=new ImageView(c);LauncherGlyph drawn=new LauncherGlyph(c,glyph);drawn.setTintList(ColorStateList.valueOf(color));icon.setImageDrawable(drawn);FrameLayout.LayoutParams ip=new FrameLayout.LayoutParams(FrostedSurface.dp(c,20),FrostedSurface.dp(c,20),Gravity.LEFT|Gravity.CENTER_VERTICAL);ip.leftMargin=FrostedSurface.dp(c,12);row.addView(icon,ip);
-        TextView text=new TextView(c);text.setText(I18n.cs(label));boolean grid=glyph>=53&&glyph<=55;text.setTextSize(grid?15:14);text.setTextColor(color);MenuFont.apply(text);text.setSingleLine(true);I18n.fitLine(text);text.setGravity(Gravity.LEFT|Gravity.CENTER_VERTICAL);FrameLayout.LayoutParams tp=new FrameLayout.LayoutParams(-1,-1);tp.leftMargin=FrostedSurface.dp(c,42);tp.rightMargin=FrostedSurface.dp(c,42);row.addView(text,tp);
-        TextView mark=new TextView(c);mark.setText(I18n.cs(checked?"\u2713":""));mark.setTextSize(16);mark.setTextColor(color);mark.setGravity(Gravity.CENTER);FrameLayout.LayoutParams mp=new FrameLayout.LayoutParams(FrostedSurface.dp(c,18),-1,Gravity.RIGHT|Gravity.CENTER_VERTICAL);mp.rightMargin=FrostedSurface.dp(c,24);row.addView(mark,mp);
+        ImageView icon=new ImageView(c);LauncherGlyph drawn=new LauncherGlyph(c,glyph);drawn.setTintList(ColorStateList.valueOf(color));icon.setImageDrawable(drawn);FrameLayout.LayoutParams ip=new FrameLayout.LayoutParams(FrostedSurface.dp(c,20),FrostedSurface.dp(c,20),(rtl?Gravity.RIGHT:Gravity.LEFT)|Gravity.CENTER_VERTICAL);if(rtl)ip.rightMargin=FrostedSurface.dp(c,12);else ip.leftMargin=FrostedSurface.dp(c,12);row.addView(icon,ip);
+        TextView text=new TextView(c);text.setText(I18n.cs(label));boolean grid=glyph>=53&&glyph<=55;text.setTextSize(grid?15:14);text.setTextColor(color);MenuFont.apply(text);text.setSingleLine(true);I18n.fitLine(text);text.setGravity((rtl?Gravity.RIGHT:Gravity.LEFT)|Gravity.CENTER_VERTICAL);FrameLayout.LayoutParams tp=new FrameLayout.LayoutParams(-1,-1);tp.leftMargin=FrostedSurface.dp(c,42);tp.rightMargin=FrostedSurface.dp(c,42);row.addView(text,tp);
+        TextView mark=new TextView(c);mark.setText(I18n.cs(checked?"\u2713":""));mark.setTextSize(16);mark.setTextColor(color);mark.setGravity(Gravity.CENTER);FrameLayout.LayoutParams mp=new FrameLayout.LayoutParams(FrostedSurface.dp(c,18),-1,(rtl?Gravity.LEFT:Gravity.RIGHT)|Gravity.CENTER_VERTICAL);if(rtl)mp.leftMargin=FrostedSurface.dp(c,24);else mp.rightMargin=FrostedSurface.dp(c,24);row.addView(mark,mp);
         GradientDrawable mask=new GradientDrawable();mask.setColor(-1);row.setBackground(new RippleDrawable(ColorStateList.valueOf(FrostedSurface.dark(c)?0x22ffffff:0x14000000),null,mask));
         row.setClickable(true);row.setFocusable(true);row.setSelected(checked);row.setContentDescription(label+(checked?", selected":""));row.setOnClickListener(new View.OnClickListener(){public void onClick(View v){action.run();}});
         card.addView(row,new LinearLayout.LayoutParams(-1,FrostedSurface.dp(c,48)));

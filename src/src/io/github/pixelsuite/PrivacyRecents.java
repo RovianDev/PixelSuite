@@ -50,7 +50,7 @@ final class PrivacyRecents {
                         Xp.callMethod(rv, "switchToScreenshot", (Runnable) new Runnable() { public void run() {
                             try { Xp.callMethod(rv, "finishRecentsAnimation", true, false, (Runnable) null); } catch (Throwable ignored) { }
                         } });
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
             Xp.hookAllMethods(taskView, "onLayout", new Xp.Callback() {
@@ -68,7 +68,7 @@ final class PrivacyRecents {
                         if (passing.containsKey(tv)) return;
                         p.setResult(null);
                         ask(tv, pkg);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
             Xp.hookAllMethods(Xp.findClass("com.android.quickstep.TaskOverlayFactory", cl), "getEnabledShortcuts", new Xp.Callback() {
@@ -87,7 +87,7 @@ final class PrivacyRecents {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static String packageOf(Object container) {
@@ -151,7 +151,7 @@ final class PrivacyRecents {
             }
             View.class.getMethod("setRenderEffect", Class.forName("android.graphics.RenderEffect")).invoke(snapshot, effect);
             if (on) blurred.put(snapshot, Boolean.TRUE); else blurred.remove(snapshot);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void place(View tv) {
@@ -195,7 +195,7 @@ final class PrivacyRecents {
                     final View card = ref == null ? null : ref.get();
                     if (card == null) return;
                     passing.put(card, Boolean.TRUE);
-                    try { Xp.callMethod(card, "onClick"); } catch (Throwable error) { }
+                    try { Xp.callMethod(card, "onClick"); } catch (Throwable error) { Health.caught(error); }
                     card.postDelayed(new Runnable() { public void run() { passing.remove(card); } }, 2000);
                 }
             };
@@ -214,6 +214,6 @@ final class PrivacyRecents {
             android.app.ActivityOptions.class.getMethod("setShareIdentityEnabled", boolean.class).invoke(o, true);
             options = o.toBundle();
         } catch (Throwable ignored) { }
-        try { a.startActivity(i, options); } catch (Throwable error) { }
+        try { a.startActivity(i, options); } catch (Throwable error) { Health.caught(error); }
     }
 }

@@ -78,7 +78,7 @@ final class GboardAutoCorrectPage {
             Boolean sw = null;
             try {
                 String pkg = SuperDarkApps.GBOARD, f = pkg + "_preferences.xml";
-                List<String> out = Root.run("cat /data/user_de/0/" + pkg + "/shared_prefs/" + f + " /data/data/" + pkg + "/shared_prefs/" + f + " 2>/dev/null | grep -o 'name=\"" + GboardAutoCorrect.PREF + "\" value=\"[a-z]*\"'; true");
+                List<String> out = Root.global("cat /data/user_de/0/" + pkg + "/shared_prefs/" + f + " /data/data/" + pkg + "/shared_prefs/" + f + " 2>/dev/null | grep -o 'name=\"" + GboardAutoCorrect.PREF + "\" value=\"[a-z]*\"'; true");
                 if (out != null) { sw = Boolean.TRUE; for (String line : out) if (line.contains("value=\"false\"")) sw = Boolean.FALSE; }
             } catch (Throwable ignored) { }
             SharedPreferences.Editor e = KeyboardPreviewProvider.state(app).edit();

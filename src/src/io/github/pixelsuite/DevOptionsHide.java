@@ -54,7 +54,7 @@ final class DevOptionsHide {
             Xp.hookAllMethods(sp, "getInt", number);
             Xp.hookAllMethods(sp, "getLong", number);
             Xp.hookAllMethods(sp, "getBoolean", number);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.Callback usb = new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
@@ -72,7 +72,7 @@ final class DevOptionsHide {
                     p.setResult(b);
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.hookAllMethods(Runtime.class, "exec", new Xp.Callback() {
                 @Override protected void beforeHookedMethod(Xp.Param p) {
@@ -86,6 +86,6 @@ final class DevOptionsHide {
                     }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 }

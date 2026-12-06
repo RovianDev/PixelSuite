@@ -76,14 +76,28 @@ final class SystemToasts {
                         if (lp.gravity == g && lp.y == y) return;
                         lp.gravity = g; lp.y = y;
                         ((android.view.WindowManager) wm).updateViewLayout(v, lp);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void frost(View v) {
         if (!SurfaceStyle.restyled(v.getContext())) return;
+        android.widget.TextView msg = message(v);
+        if (msg != null && msg.getTag(0x7f5c0001) == null) {
+
+            final android.widget.TextView t = msg; t.setTag(0x7f5c0001, Boolean.TRUE);
+            t.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
+                @Override public boolean onPreDraw() {
+                    if (t.getLayout() == null) return true;
+                    t.getViewTreeObserver().removeOnPreDrawListener(this);
+                    if (t.getLineCount() < 2) return true;
+                    t.setGravity(android.view.Gravity.CENTER); t.setTextAlignment(View.TEXT_ALIGNMENT_CENTER);
+                    return false;
+                }
+            });
+        }
         View pill = pill(v);
         if (pill == null || pill.getBackground() instanceof PillFrost) return;
         pill.setPaddingRelative(dp(v, 16), dp(v, 10), dp(v, 16), dp(v, 10));

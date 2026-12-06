@@ -53,7 +53,7 @@ final class PhotosSave {
                 Xp.hookAllConstructors(holder, new Xp.Callback() {
                     protected void afterHookedMethod(Xp.Param p) { onHolder(p.thisObject); }
                 });
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         }}, "pixelsuite-photos-save").start();
     }
 
@@ -72,7 +72,7 @@ final class PhotosSave {
                 stateFlow = new WeakReference<Object>(v);
                 return;
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void reset() { dirty = false; }
@@ -95,7 +95,7 @@ final class PhotosSave {
                 String s = String.valueOf(v);
                 if (s.contains("canSave=true") && !s.contains("canRevertToOriginal=true")) return;
                 try { Object fixed = forced(v); if (fixed != null) p.args[p.args.length - 1] = fixed; }
-                catch (Throwable error) { }
+                catch (Throwable error) { Health.caught(error); }
             }
         };
         for (Class<?> k = flowType; k != null && k != Object.class; k = k.getSuperclass())
@@ -106,7 +106,7 @@ final class PhotosSave {
                 boolean cas = p.length == 2 && p[0] == Object.class && p[1] == Object.class && m.getReturnType() == boolean.class;
                 if (!set && !cas) continue;
                 try { Xp.hookMethod(m, fix); }
-                catch (Throwable error) { }
+                catch (Throwable error) { Health.caught(error); }
             }
     }
 
@@ -135,7 +135,7 @@ final class PhotosSave {
             if (forced == null) { return; }
             if (flowCas != null) { if (!Boolean.TRUE.equals(flowCas.invoke(flow, cur, forced))) return; }
             else flowSet.invoke(flow, forced);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static Method getParams, setParams;
@@ -165,13 +165,13 @@ final class PhotosSave {
             contrast.setFloat(copy, to);
             setParams.invoke(processor, handle, copy);
             before.set(cur);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void afterRender(Object processor, long handle) {
         Object cur = before.get(); if (cur == null) return;
         before.set(null);
-        try { setParams.invoke(processor, handle, cur); } catch (Throwable error) { }
+        try { setParams.invoke(processor, handle, cur); } catch (Throwable error) { Health.caught(error); }
     }
 
     static Object blank(Class<?> t) {

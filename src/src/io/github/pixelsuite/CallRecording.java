@@ -132,7 +132,7 @@ final class CallRecording {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
     private static void letGo(Object lock) {
         if (lock == null) return;
@@ -222,7 +222,7 @@ final class CallRecording {
                     for (int i = 0; i < 120 && !unlocked(); i++) Thread.sleep(5000);
                     save(cacheFile(ai), found);
                 }
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         } }, "pixelsuite-dialer-scan");
         t.setPriority(Thread.MIN_PRIORITY);
         t.start();
@@ -437,10 +437,10 @@ final class CallRecording {
                             try { Thread.sleep(30); l.onStart(id); l.onDone(id); } catch (Throwable ignored) { }
                         } }, "pixelsuite-silence").start();
                         p.setResult(TextToSpeech.SUCCESS);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Class<?> files = Class.forName("j$.nio.file.Files", false, cl);
             n += Xp.hookAllMethods(files, "copy", new Xp.Callback() {
@@ -451,7 +451,7 @@ final class CallRecording {
                     try {
                         p.setResult((long) writeSilence(new FileOutputStream(target)));
                         try { ((InputStream) p.args[0]).close(); } catch (Throwable ignored) { }
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
         } catch (Throwable missing) { }
@@ -519,7 +519,7 @@ final class CallRecording {
                 List<String> copied = readLines(new File(files, "pixelsuite-callrec-copied.txt"));
                 if (all != null) for (File f : all)
                     if (f.getName().startsWith("record-") && f.getName().endsWith(".wav") && f.length() > 44 && !copied.contains(f.getName() + ":" + f.length())) { later(f, 15000 + 2000L * waiting); waiting++; }
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         }
     }
 
@@ -529,7 +529,7 @@ final class CallRecording {
             if (was != null) sWorker.removeCallbacks(was); else hold(1);
             Runnable r = new Runnable() { public void run() {
                 synchronized (sPending) { sPending.remove(f.getName()); }
-                try { copy(f); } catch (Throwable error) { }
+                try { copy(f); } catch (Throwable error) { Health.caught(error); }
                 finally { hold(-1); }
             } };
             sPending.put(f.getName(), r);
@@ -550,7 +550,7 @@ final class CallRecording {
                 }
                 if (sBusy > 0 && !sWake.isHeld()) sWake.acquire(MAX_AWAKE);
                 else if (sBusy == 0 && sWake.isHeld()) sWake.release();
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         }
     }
 
@@ -569,7 +569,7 @@ final class CallRecording {
         Uri uri = null;
         if (raw != null && raw.startsWith("tree:")) {
             try { uri = saveThroughPixelSuite(c.getContentResolver(), wav, name); folder = "the picked folder"; }
-            catch (Throwable error) { }
+            catch (Throwable error) { Health.caught(error); }
         }
         if (uri == null) uri = saveM4a(c.getContentResolver(), wav, folder.equals("the picked folder") ? DEFAULT_FOLDER : folder, name);
         copied.add(id);
@@ -595,7 +595,7 @@ final class CallRecording {
                 who = nm != null && !nm.trim().isEmpty() ? nm.trim() : num;
                 if (start < 0) start = date;
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         finally { if (cur != null) cur.close(); }
         found[0] = who;
         String time = new SimpleDateFormat("yyyy-MM-dd HH-mm", Locale.US).format(new Date(start > 0 ? start : when));
@@ -755,7 +755,7 @@ final class CallRecording {
             try {
                 if (uri.startsWith("content://media/")) cr.delete(Uri.parse(uri), null, null);
                 else cr.call(Uri.parse("content://" + CallRecordingProvider.AUTHORITY), "delete", uri, null);
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         }
         if (changed) writeLines(f, keep);
     }

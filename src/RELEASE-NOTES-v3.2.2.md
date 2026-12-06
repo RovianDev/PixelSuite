@@ -35,5 +35,3 @@ Choose what your hold menu shows, One panel, shortcuts for Pixel dialer and Pixe
 ---
 
 Install over your current version and reboot.
-
-[GitHub releases](https://github.com/RovianDev/PixelSuite/releases) · [Xposed releases](https://github.com/Xposed-Modules-Repo/io.github.roviandev.pixelsuite/releases)

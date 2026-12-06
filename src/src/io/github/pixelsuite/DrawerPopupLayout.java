@@ -16,26 +16,32 @@ final class DrawerPopupLayout {
         View drawer=(View)LauncherFeatures.call(a,"getAppsView");
         return drawer.isShown()&&drawer.getAlpha()>0f&&drawer.getLocalVisibleRect(new Rect());
     }
+
     static int floor(ViewGroup layer){
-        View pill=DrawerHomeTarget.pill;
-        if(pill!=null&&pill.getParent()==layer){
-            int y=((Number)LauncherFeatures.get(pill.getLayoutParams(),"y")).intValue();
-            return y+pill.getLayoutParams().height+FrostedSurface.dp(layer.getContext(),12);
-        }
+        int best=-1;
         try{
             android.app.Activity a=LauncherFeatures.activity.get();
             View search=(View)LauncherFeatures.get(LauncherFeatures.call(a,"getAppsView"),"mSearchContainer");
             if(search.getHeight()>0){
                 int[] at=new int[2],origin=new int[2];search.getLocationOnScreen(at);layer.getLocationOnScreen(origin);
                 int height=FrostedSurface.dp(layer.getContext(),54);
-                return at[1]-origin[1]+(search.getHeight()-height)/2+height+FrostedSurface.dp(layer.getContext(),12);
+                best=at[1]-origin[1]+(search.getHeight()-height)/2+height+FrostedSurface.dp(layer.getContext(),12);
             }
         }catch(Throwable ignored){}
+        try{
+            View pill=DrawerHomeTarget.pill;
+            if(pill!=null&&pill.getParent()==layer){
+                int y=((Number)LauncherFeatures.get(pill.getLayoutParams(),"y")).intValue();
+                best=Math.max(best,y+pill.getLayoutParams().height+FrostedSurface.dp(layer.getContext(),12));
+            }
+        }catch(Throwable ignored){}
+        if(best>=0)return best;
         Rect insets=(Rect)LauncherFeatures.call(layer,"getInsets");
         return insets.top+FrostedSurface.dp(layer.getContext(),12);
     }
     static void compact(final ViewGroup popup){
         if(!eligible(popup)||Xp.getAdditionalInstanceField(popup,"pixelsuite_compact_menu")!=null)return;
+        MenuGlide.watch(popup);
         final ViewGroup layer=(ViewGroup)LauncherFeatures.call(LauncherFeatures.activity.get(),"getDragLayer");
         if(composed(popup)){
             Xp.setAdditionalInstanceField(popup,"pixelsuite_compact_menu",Boolean.TRUE);
@@ -177,9 +183,10 @@ final class DrawerPopupLayout {
     }
 
     static void place(ViewGroup popup){
-        try{placeNow(popup);}catch(Throwable error){}
+        try{placeNow(popup);}catch (Throwable error) { Health.caught(error); }
     }
     private static void placeNow(ViewGroup popup){
+        if(MenuSection.holds(popup))return;
         if(!eligible(popup)||!(popup.getParent() instanceof ViewGroup))return;
         ViewGroup layer=(ViewGroup)popup.getParent();Rect insets=(Rect)LauncherFeatures.call(layer,"getInsets");
         if(!LauncherFeatures.panelMenu(popup)){placeStock(popup,layer,insets);return;}
@@ -217,7 +224,7 @@ final class DrawerPopupLayout {
             int minimum=floor(layer)+(int)Math.ceil(h*.03f);
             y=Math.max(minimum,Math.min(natural,lowest-h));
         }
-        if(Math.abs(y-popup.getY())>.5f)popup.setY(y);
+        if(Math.abs(y-popup.getY())>.5f){popup.setY(y);}
         float moved=y-natural;
         Xp.setAdditionalInstanceField(popup,"pixelsuite_drawer_shift",Math.abs(moved)>.5f?Float.valueOf(moved):null);
         if(arrow!=null&&Math.abs(moved)>.5f&&arrow.getVisibility()==View.VISIBLE){arrow.setVisibility(View.INVISIBLE);Xp.setAdditionalInstanceField(popup,"pixelsuite_arrow_hidden",Boolean.TRUE);}

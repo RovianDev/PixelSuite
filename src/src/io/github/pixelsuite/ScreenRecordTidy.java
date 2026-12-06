@@ -8,7 +8,7 @@ final class ScreenRecordTidy {
     private ScreenRecordTidy() {}
 
     static void install(ClassLoader cl) {
-        try { composeHooks(cl); } catch (Throwable error) { }
+        try { composeHooks(cl); } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.hookAllMethods(android.content.res.Resources.class, "getText", new Xp.Callback() {
                 protected void afterHookedMethod(Xp.Param p) {
@@ -45,8 +45,8 @@ final class ScreenRecordTidy {
                     } catch (Throwable ignored) { }
                 }
             });
-            try {
-                Class<?> snack = Class.forName("com.android.systemui.screencapture.record.smallscreen.ui.SnackbarDialogDelegate", false, cl);
+            for (String name : new String[]{"com.android.systemui.screencapture.record.smallscreen.ui.SnackbarDialogDelegate", "com.android.systemui.screencapture.common.ui.ScreenCaptureSnackbarDialogDelegate"}) try {
+                Class<?> snack = Class.forName(name, false, cl);
                 Xp.hookAllMethods(snack, "onCreate", new Xp.Callback() {
                     protected void afterHookedMethod(Xp.Param p) {
                         try {
@@ -54,13 +54,13 @@ final class ScreenRecordTidy {
                         } catch (Throwable ignored) { }
                     }
                 });
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
             Xp.hookAllMethods(android.app.Activity.class, "onPause", new Xp.Callback() {
                 protected void afterHookedMethod(Xp.Param p) {
                     if (p.thisObject.getClass().getName().endsWith("PostRecordingActivity")) { recordingFront = false; DarkChips.off(); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static volatile boolean recordingFront;
@@ -147,9 +147,14 @@ final class ScreenRecordTidy {
         if (b != null && b.getParent() == root) root.removeView(b);
     }
 
+    private static final java.util.Map<android.view.View, Object[]> measured = new java.util.WeakHashMap<android.view.View, Object[]>();
+
     private static void measure(final android.view.View host, final android.view.ViewGroup root, final android.view.Window w, final int tries) {
         try {
             if (!host.isAttachedToWindow() || !(root instanceof android.widget.FrameLayout)) return;
+            Object[] known = measured.get(host);
+            if (known != null) { back(host, root, (android.graphics.Rect) known[0], (Integer) known[1]); return; }
+            final int pillTone = ownTone(host);
             final android.view.View decor = w.getDecorView();
             final int dw = decor.getWidth(), dh = decor.getHeight();
             if (dw <= 0 || dh <= 0) return;
@@ -167,14 +172,35 @@ final class ScreenRecordTidy {
                     }
                     if (r - l < 20 || b - t < 8) { if (tries < 3) host.postDelayed(() -> measure(host, root, w, tries + 1), 120); return; }
                     android.graphics.Rect box = new android.graphics.Rect(l * dw / sw, t * dh / sh, (r + 1) * dw / sw, (b + 1) * dh / sh);
-                    back(host, root, box);
+                    int bg = pillTone >= 0 ? pillTone : (SuperDark.inEffect(host.getContext()) || FrostedSurface.dark(host.getContext()) ? 230 : 40);
+                    measured.put(host, new Object[]{box, bg});
+                    back(host, root, box, bg);
                 } catch (Throwable ignored) {
                 } finally { bmp.recycle(); }
             }, new android.os.Handler(android.os.Looper.getMainLooper()));
         } catch (Throwable ignored) { }
     }
 
-    private static void back(android.view.View host, android.view.ViewGroup root, android.graphics.Rect box) {
+    private static int ownTone(android.view.View host) {
+        int w = host.getWidth(), h = host.getHeight(); if (w <= 0 || h <= 0) return -1;
+        int sw = Math.max(1, w / 3), sh = Math.max(1, h / 3);
+        android.graphics.Bitmap bmp = null;
+        try {
+            bmp = android.graphics.Bitmap.createBitmap(sw, sh, android.graphics.Bitmap.Config.ARGB_8888);
+            android.graphics.Canvas cv = new android.graphics.Canvas(bmp); cv.scale(sw / (float) w, sh / (float) h);
+            host.draw(cv);
+            int[] px = new int[sw * sh]; bmp.getPixels(px, 0, sw, 0, 0, sw, sh);
+            int[] hist = new int[256]; int n = 0;
+            for (int c : px) { if ((c >>> 24) < 230) continue; hist[lum(c)]++; n++; }
+            if (n < 40) return -1;
+            int seen = 0; for (int i = 0; i < 256; i++) { seen += hist[i]; if (seen * 2 >= n) return i; }
+            return -1;
+        } catch (Throwable t) { return -1; } finally { if (bmp != null) bmp.recycle(); }
+    }
+
+    private static int lum(int c) { return Math.min(255, Math.round(0.299f * ((c >> 16) & 0xff) + 0.587f * ((c >> 8) & 0xff) + 0.114f * (c & 0xff))); }
+
+    private static void back(android.view.View host, android.view.ViewGroup root, android.graphics.Rect box, int bg) {
         int[] at = new int[2]; root.getLocationInWindow(at);
         android.view.View b = backings.get(root);
         if (b == null || b.getParent() != root) { b = new android.view.View(root.getContext()); backings.put(root, b); root.addView(b, 0, new android.widget.FrameLayout.LayoutParams(box.width(), box.height())); }
@@ -184,10 +210,17 @@ final class ScreenRecordTidy {
         b.setLayoutParams(lp);
         PillFrost.frost(b, false, -1);
         int fg = ink(host.getContext());
-        float k = 255f / (LO - HI), s = (LO * k + 170f) / 255f;
         float[] m = new float[20];
         m[4] = android.graphics.Color.red(fg); m[9] = android.graphics.Color.green(fg); m[14] = android.graphics.Color.blue(fg);
-        m[15] = -k * 0.299f; m[16] = -k * 0.587f; m[17] = -k * 0.114f; m[18] = s; m[19] = -170f;
+        if (bg >= 128) {
+
+            float k = 255f / (LO - HI), s = (LO * k + 170f) / 255f;
+            m[15] = -k * 0.299f; m[16] = -k * 0.587f; m[17] = -k * 0.114f; m[18] = s; m[19] = -170f;
+        } else {
+
+            float lo = Math.min(200f, bg + 30f), hi = Math.max(lo + 60f, 200f), k = 255f / (hi - lo), s = (-lo * k + 170f) / 255f;
+            m[15] = k * 0.299f; m[16] = k * 0.587f; m[17] = k * 0.114f; m[18] = s; m[19] = -170f;
+        }
         android.graphics.Paint paint = new android.graphics.Paint();
         paint.setColorFilter(new android.graphics.ColorMatrixColorFilter(m));
         host.setLayerType(android.view.View.LAYER_TYPE_HARDWARE, paint);
@@ -330,7 +363,7 @@ final class ScreenRecordTidy {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         final boolean newLayout = content == null;
         java.lang.reflect.Method gapOf = null; Object arrangements = null;
         if (newLayout) try {
@@ -341,7 +374,7 @@ final class ScreenRecordTidy {
                 Class<?>[] t = m.getParameterTypes();
                 if (m.getName().startsWith("spacedBy") && t.length == 1 && t[0] == float.class && vertical.isAssignableFrom(m.getReturnType())) { gapOf = m; break; }
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         final java.lang.reflect.Method spaced = gapOf; final Object spacing = arrangements;
         toolbarLambda = content == null ? null : content.getName();
         Xp.hookAllMethods(columnKt, "columnMeasurePolicy", new Xp.Callback() {
@@ -356,7 +389,7 @@ final class ScreenRecordTidy {
                     if (!t[0].getName().endsWith("Arrangement$Vertical")) return;
                     Object gap = spaced.invoke(spacing, 5f);
                     if (t[0].isInstance(gap)) p.args[0] = gap;
-                } catch (Throwable error) { }
+                } catch (Throwable error) { Health.caught(error); }
             }
             protected void afterHookedMethod(Xp.Param p) {
                 try {
@@ -385,7 +418,7 @@ final class ScreenRecordTidy {
                         }
                     }
                     p.setResult(proxy);
-                } catch (Throwable error) { }
+                } catch (Throwable error) { Health.caught(error); }
             }
         });
         if (newLayout) try {
@@ -417,10 +450,10 @@ final class ScreenRecordTidy {
                             p.args[i] = made;
                             return;
                         }
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         final Class<?> settings = Xp.findClass(COMPOSE + "RecordDetailsSettingsKt", cl);
         Xp.hookAllMethods(settings, "SettingsRow", new Xp.Callback() {
             protected void beforeHookedMethod(Xp.Param p) {
@@ -445,18 +478,18 @@ final class ScreenRecordTidy {
                             return;
                         }
                     }
-                } catch (Throwable error) { }
-                try { if (enabled()) selfieRow(p); } catch (Throwable error) { }
+                } catch (Throwable error) { Health.caught(error); }
+                try { if (enabled()) selfieRow(p); } catch (Throwable error) { Health.caught(error); }
             }
         });
         try {
             Xp.hookAllMethods(settings, "RichSwitch", new Xp.Callback() {
                 protected void beforeHookedMethod(Xp.Param p) {
-                    try { if (enabled() && selfieMarks()) inSelfie.set(mentions(p.args, 1) ? Boolean.TRUE : null); } catch (Throwable error) { }
+                    try { if (enabled() && selfieMarks()) inSelfie.set(mentions(p.args, 1) ? Boolean.TRUE : null); } catch (Throwable error) { Health.caught(error); }
                 }
                 protected void afterHookedMethod(Xp.Param p) { inSelfie.set(null); }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static final String SELFIE_KEY = "pixelsuite_record_selfie_seen";

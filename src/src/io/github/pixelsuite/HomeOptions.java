@@ -60,13 +60,13 @@ final class HomeOptions {
                     }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             final Class<?> options = LauncherFeatures.type("views.OptionsPopupView");
             Xp.hookAllMethods(LauncherFeatures.type("popup.ArrowPopup"), "onLayout", new Xp.Callback() {
                 protected void afterHookedMethod(Xp.Param p) { if (options.isInstance(p.thisObject) && Xp.getAdditionalInstanceField(p.thisObject, "pixelsuite_follow") == null) follow((View) p.thisObject); }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         Class<?> popup;
         try { popup = LauncherFeatures.type("views.OptionsPopupView"); }
         catch (RuntimeException composeMenu) { installComposeOptions(); installNexusBuilder(); return; }
@@ -81,7 +81,7 @@ final class HomeOptions {
             Xp.hookMethod(m, new Xp.Callback() {
                 protected void beforeHookedMethod(Xp.Param p) {
                     try { p.args[at] = withSettings((List<?>) p.args[at]); }
-                    catch (Throwable error) { }
+                    catch (Throwable error) { Health.caught(error); }
                 }
             });
             hooks++;
@@ -96,6 +96,7 @@ final class HomeOptions {
             Xp.hookAllMethods(LauncherFeatures.type("popup.WorkspaceLongPressOptions"), "getAll", new Xp.Callback() {
                 protected void afterHookedMethod(Xp.Param p) {
                     try {
+                        OptionsLook.expected();
                         Object got = p.getResult();
                         if (!(got instanceof List)) return;
                         List<?> before = (List<?>) got, after = withSettings(before);
@@ -112,10 +113,10 @@ final class HomeOptions {
                         for (Object item : after) ((List<Object>) made).add(item);
                         try { Method build = made.getClass().getMethod("build"); made = build.invoke(made); } catch (NoSuchMethodException none) { }
                         if (got.getClass().isInstance(made)) p.setResult(made);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static boolean sStockNoted;
@@ -130,9 +131,9 @@ final class HomeOptions {
             if(popup==null||build.getReturnType()!=void.class)return;
             sPopupField=popup;
             Xp.hookMethod(build,new Xp.Callback(){protected void afterHookedMethod(Xp.Param p){
-                try{appendNativeRow(p.thisObject);}catch(Throwable error){}
+                try{appendNativeRow(p.thisObject);}catch (Throwable error) { Health.caught(error); }
             }});
-        }catch(Throwable error){}
+        }catch (Throwable error) { Health.caught(error); }
     }
     static void appendNativeRow(final Object builder) throws Exception {
         if(sPopupField==null)return;

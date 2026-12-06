@@ -103,7 +103,7 @@ final class IconEditor {
             Xp.callMethod(delegate, "addToPath", 0f, 0f, size / 2f, p);
             RectF b = new RectF(); p.computeBounds(b, true);
             if (b.width() > size * 0.8f && b.height() > size * 0.8f && b.width() < size * 1.2f) return p;
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         p.reset();
         p.addCircle(size / 2f, size / 2f, size / 2f, Path.Direction.CW);
         return p;

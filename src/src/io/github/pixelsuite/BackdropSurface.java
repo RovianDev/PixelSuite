@@ -46,6 +46,72 @@ final class BackdropSurface extends GradientDrawable {
         for(RectF r:cardRects){float rr=Math.max(0f,Math.min(radius,Math.min(r.width(),r.height())/2f));p.addRoundRect(r,rr,rr,Path.Direction.CW);}
         cardPath=p;invalidateSelf();
     }
+
+    float bridge;private float shownFor=-1f;private java.util.List<RectF> shownFrom,shownRects;private Path shownPath;private float[][] shownRadii;private boolean allBridged;
+    void bridge(float b){b=Math.max(0f,Math.min(1f,b));if(b==bridge)return;bridge=b;invalidateSelf();}
+    java.util.List<RectF> shownRects(){shown();return shownRects;}
+    Path shownPath(){shown();return shownPath;}
+    private void shown(){
+        if(cardRects==null||bridge<=0f){shownRects=cardRects;shownPath=cardPath;shownRadii=null;allBridged=false;shownFor=-1f;shownFrom=null;return;}
+        if(shownFor==bridge&&shownFrom==cardRects&&shownPath!=null)return;
+        int n=cardRects.size();
+        java.util.List<RectF> out=new ArrayList<RectF>(n);float[][] radii=new float[n][];
+        for(int i=0;i<n;i++){RectF r=cardRects.get(i);out.add(new RectF(r));float rr=Math.max(0f,Math.min(cardRadius,Math.min(r.width(),r.height())/2f));radii[i]=new float[]{rr,rr,rr,rr,rr,rr,rr,rr};}
+        Integer[] order=new Integer[n];for(int i=0;i<n;i++)order[i]=i;
+        final java.util.List<RectF> src=cardRects;
+        java.util.Arrays.sort(order,new java.util.Comparator<Integer>(){public int compare(Integer a,Integer b){return Float.compare(src.get(a).top,src.get(b).top);}});
+        float maxGap=24f*context.getResources().getDisplayMetrics().density;boolean all=n>1;
+        for(int k=0;k+1<n;k++){
+            int a=order[k],b=order[k+1];RectF ra=src.get(a),rb=src.get(b);
+            float gap=rb.top-ra.bottom;
+            if(ra.left>=rb.right||rb.left>=ra.right||gap>maxGap){all=false;continue;}
+            float half=Math.max(0f,gap)*bridge/2f+(bridge>=1f?0.5f:0f);
+            out.get(a).bottom=ra.bottom+half;out.get(b).top=rb.top-half;
+            float keep=1f-bridge;
+            radii[a][4]*=keep;radii[a][5]*=keep;radii[a][6]*=keep;radii[a][7]*=keep;
+            radii[b][0]*=keep;radii[b][1]*=keep;radii[b][2]*=keep;radii[b][3]*=keep;
+        }
+        Path p=new Path();for(int i=0;i<n;i++)p.addRoundRect(out.get(i),radii[i],Path.Direction.CW);
+        shownRects=out;shownPath=p;shownRadii=radii;allBridged=all;shownFor=bridge;shownFrom=cardRects;
+    }
+
+    @Override public void getOutline(Outline outline){
+        super.getOutline(outline);
+        if(cardPath!=null){
+            if(!sNoShadeTraced&&outline.getAlpha()>0f){sNoShadeTraced=true;Health.trace("ComposeMenu","menu: the menu with separate cards casts no shade of its own (its outline would have cast one at "+outline.getAlpha()+")");}
+            outline.setAlpha(0f);
+        }
+    }
+    private static boolean sNoShadeTraced;
+    private android.view.ViewOutlineProvider seenProvider;
+
+    static final class NoShade extends android.view.ViewOutlineProvider{
+        final android.view.ViewOutlineProvider inner;NoShade(android.view.ViewOutlineProvider inner){this.inner=inner;}
+        @Override public void getOutline(View v,Outline o){
+            inner.getOutline(v,o);
+            Drawable bg=v.getBackground();
+            if(bg instanceof BackdropSurface&&((BackdropSurface)bg).cardPath!=null)o.setAlpha(0f);
+        }
+    }
+    private static int sShade;
+
+    private void noShade(View view){
+        try{
+            android.view.ViewOutlineProvider p=view.getOutlineProvider();
+            if(p==seenProvider)return;
+            if(p!=null&&p!=android.view.ViewOutlineProvider.BACKGROUND&&!(p instanceof NoShade)){
+                Outline o=new Outline();p.getOutline(view,o);
+                if(o.getAlpha()>0f){p=new NoShade(p);view.setOutlineProvider(p);Health.trace("ComposeMenu","menu: the menu's own outline would cast a shade through the gaps between its cards; it casts none now");}
+            }
+            seenProvider=p;
+            view.invalidateOutline();
+            if(p!=null&&view.getZ()>0f){
+                Outline o=new Outline();p.getOutline(view,o);
+                if(o.getAlpha()>0f){sShade++;Health.problem("ComposeMenu","menu shade in the gaps","the hold menu still casts a shade through the gaps between its cards (outline "+o.getAlpha()+", raised "+view.getZ()+" px), "+sShade+" time(s)");}
+            }
+        }catch(Throwable error){Health.caught(error);}
+    }
+
     private Drawable cardRegion(View view,int i){
         try{
             Object root=LauncherFeatures.call(view,"getViewRootImpl");
@@ -140,14 +206,18 @@ final class BackdropSurface extends GradientDrawable {
             int color=mix(closedColor,openColor,shape);if(failed||!allowed)color|=0xff000000;
             if(!morphApplied||color!=morphColor){morphColor=color;morphApplied=true;super.setColor(color);}
         }else morphApplied=false;
+        boolean frost=false;
         if(view!=null&&allowed&&!failed&&canvas.isHardwareAccelerated()){
-            try{drawFrost(canvas,view);}
+            try{frost=drawFrost(canvas,view);}
             catch(Throwable unsupported){
                 failed=true;refresh();
             }
         }
-        java.util.List<RectF> split=cardPath==null?null:cardRects;
-        if(split!=null){int keep=canvas.save();try{canvas.clipPath(cardPath);super.draw(canvas);}finally{canvas.restoreToCount(keep);}}
+        java.util.List<RectF> split=cardPath==null?null:shownRects();
+        if(split!=null&&view!=null)noShade(view);
+        if(split!=null){
+            int keep=canvas.save();try{canvas.clipPath(shownPath());super.draw(canvas);}finally{canvas.restoreToCount(keep);}
+        }
         else super.draw(canvas);
         if(GlassRim.wanted(context)&&context.getPackageName().equals(LAUNCHER)){
             try{
@@ -155,35 +225,44 @@ final class BackdropSurface extends GradientDrawable {
                 if(rim==null||rimMode!=m){rim=GlassRim.of(context,radius());rimMode=m;}
                 float s=view==null?1f:Math.max(0f,Math.min(1f,rimStrength(view)));
                 android.graphics.Rect b=getBounds();
-                if(split!=null){if(s>0.01f)for(RectF c:split)rim.draw(canvas,c.left,c.top,c.right,c.bottom,Math.min(cardRadius,Math.min(c.width(),c.height())/2f),Math.round(255*s));}
+                rim.sliced=false;
+                if(split!=null&&s>0.01f){
+
+                    float own=allBridged?1f-bridge:1f;
+                    if(own>0.01f)for(RectF c:split){int slot=0;for(RectF o:split)if(o!=c&&(o.top<c.top||(o.top==c.top&&o.left<c.left)))slot++;rim.draw(canvas,c.left,c.top,c.right,c.bottom,Math.min(cardRadius,Math.min(c.width(),c.height())/2f),Math.round(255*s*own),slot);}
+                    if(allBridged&&bridge>0.01f&&!split.isEmpty()){RectF u=new RectF(split.get(0));for(RectF c:split)u.union(c);rim.draw(canvas,u.left,u.top,u.right,u.bottom,Math.min(cardRadius,Math.min(u.width(),u.height())/2f),Math.round(255*s*bridge),7);}
+                }
                 else if(s>0.01f&&!b.isEmpty())rim.draw(canvas,b.left,b.top,b.right,b.bottom,Math.min(radius(),Math.min(b.width(),b.height())/2f),Math.round(255*s));
+
+                if(rim.sliced&&view!=null)view.postInvalidateOnAnimation();
             }catch(Throwable ignored){}
         }
     }
     private GlassRim rim;private int rimMode;
 
-    private void drawFrost(Canvas canvas,View view)throws Exception{
+    private boolean drawFrost(Canvas canvas,View view)throws Exception{
         ViewGroup layer=dragLayerOf(view);
-        if(layer==null)return;
+        if(layer==null)return false;
         Path frame=frame(view,this);
-        if(frame==null)return;
+        if(frame==null)return false;
         RectF bounds=new RectF();frame.computeBounds(bounds,true);
-        if(bounds.isEmpty())return;
+        if(bounds.isEmpty())return false;
         Matrix toLayer=new Matrix();
         View top=mapToLayer(view,layer,toLayer);
-        if(top==null)return;
+        if(top==null)return false;
         float alpha=effectiveAlpha(view,layer);
         int blur=Math.round(radiusPx*strength(view));
         int save=canvas.save();
         try{
             canvas.clipPath(frame);
-            java.util.List<RectF> split=cardPath==null?null:cardRects;
+            java.util.List<RectF> split=cardPath==null?null:shownRects();
             if(split!=null){
                 for(int i=0;i<split.size();i++){
                     Drawable w=cardRegion(view,i);if(w==null)break;
                     RectF c=split.get(i);Rect r=new Rect();c.roundOut(r);
                     w.setBounds(r);
                     call(w,"setBlurRadius",blur);
+
                     call(w,"setCornerRadius",Math.max(0f,Math.min(cardRadius,Math.min(c.width(),c.height())/2f)));
                     w.setAlpha(Math.round(255*alpha));
                     w.draw(canvas);
@@ -206,6 +285,7 @@ final class BackdropSurface extends GradientDrawable {
             }
         }finally{canvas.restoreToCount(save);}
         lastFrame.set(frameInLayer(view,this,layer,null));lastAlpha=alpha;
+        return true;
     }
 
     private int recordUnder(ViewGroup layer,View top,RectF area,int blur)throws Exception{

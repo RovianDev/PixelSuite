@@ -356,6 +356,27 @@ final class SearchEditor extends Dialog implements Choreographer.FrameCallback {
             return true;
         }
 
+        private int fold(int shown, int most) {
+            try {
+                int full = rows.getMeasuredHeight() + scroll.getPaddingTop() + scroll.getPaddingBottom();
+                if (full <= shown) { scroll.setFadingEdgeLength(dp(30)); return shown; }
+                if (full <= most) { scroll.setFadingEdgeLength(dp(30)); return full; }
+                int peek = 0, best = -1, y = rows.getPaddingTop() + scroll.getPaddingTop();
+                for (int i = 0; i < rows.getChildCount(); i++) {
+                    View ch = rows.getChildAt(i);
+                    if (ch.getVisibility() == View.GONE) continue;
+                    int mt = 0, mb = 0;
+                    if (ch.getLayoutParams() instanceof ViewGroup.MarginLayoutParams) { mt = ((ViewGroup.MarginLayoutParams) ch.getLayoutParams()).topMargin; mb = ((ViewGroup.MarginLayoutParams) ch.getLayoutParams()).bottomMargin; }
+                    int top = y + mt;
+                    if (i > 0 && y - Math.min(mt, 0) + peek <= shown) best = y;
+                    y = top + ch.getMeasuredHeight() + mb;
+                }
+                if (best < dp(160)) return shown;
+                scroll.setFadingEdgeLength(dp(10));
+                return best;
+            } catch (Throwable t) { Health.caught(t); return shown; }
+        }
+
         boolean floating;
         @Override protected boolean drawChild(Canvas c, View child, long time) { return (child != pinCard || floating) && super.drawChild(c, child, time); }
 
@@ -365,6 +386,8 @@ final class SearchEditor extends Dialog implements Choreographer.FrameCallback {
             bar.set(on.left - at[0], on.top - at[1], on.right - at[0], on.bottom - at[1]);
             int width = Math.round(bar.width()), room = Math.round(Math.min(getHeight() * 0.62f, bar.top - dp(88)));
             scroll.measure(MeasureSpec.makeMeasureSpec(width, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(Math.max(dp(120), room), MeasureSpec.AT_MOST));
+            int fold = fold(scroll.getMeasuredHeight(), Math.round(Math.min(getHeight() * 0.74f, bar.top - dp(88))));
+            if (fold != scroll.getMeasuredHeight()) scroll.measure(MeasureSpec.makeMeasureSpec(width, MeasureSpec.EXACTLY), MeasureSpec.makeMeasureSpec(fold, MeasureSpec.EXACTLY));
             float bottom = bar.top - dp(36);
             target.set(bar.left, bottom - scroll.getMeasuredHeight(), bar.right, bottom);
             scroll.layout(Math.round(target.left), Math.round(target.top), Math.round(target.right), Math.round(target.bottom));

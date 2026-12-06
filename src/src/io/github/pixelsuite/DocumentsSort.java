@@ -25,8 +25,7 @@ final class DocumentsSort {
                     catch (Throwable error) { android.util.Log.w("PixelSuite", "files newest first", error); }
                 }
             });
-        } catch (Throwable error) {
-        }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static final java.util.Map<Object, Boolean> sDone = java.util.Collections.synchronizedMap(new java.util.WeakHashMap<Object, Boolean>());

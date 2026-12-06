@@ -1503,7 +1503,6 @@ final class PixelBlast extends GameKit.Game {
         if (!born.isEmpty()) { glitches.addAll(born); born.clear(); }
     }
 
-
     void step(float dt) {
         long now = SystemClock.uptimeMillis();
         if (state == DYING && since() > 1600) { gameOver(); return; }

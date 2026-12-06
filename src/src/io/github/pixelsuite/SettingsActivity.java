@@ -169,6 +169,7 @@ public class SettingsActivity extends Activity {
     @Override
 
     protected void onCreate(Bundle savedInstanceState) {
+        try{Health.watchCrashes();}catch(Throwable ignored){}
         I18n.refresh(this);
         IO.execute(new Runnable(){public void run(){Defaults.decide();HoldMenu.keep(getApplicationContext(),false);}});
         if(savedInstanceState==null&&getIntent().getStringExtra("page")==null){final android.content.Context app=getApplicationContext();IO.execute(new Runnable(){public void run(){SuiteApps.freshen(app);}});}
@@ -261,6 +262,33 @@ public class SettingsActivity extends Activity {
             titleLine.addView(title,new LinearLayout.LayoutParams(-2,-2));
             ImageView badge=new DollarBadgeView(this);badge.setTag("patron.header");badge.setContentDescription(I18n.cs("Patreon feature"));
             LinearLayout.LayoutParams bp=new LinearLayout.LayoutParams(dp(30),dp(38));bp.leftMargin=dp(2);titleLine.addView(badge,bp);
+            heading.addView(titleLine,new LinearLayout.LayoutParams(-1,-2));
+        }else if("launcher".equals(pageId)){
+
+            LinearLayout titleLine=new LinearLayout(this);titleLine.setGravity(Gravity.BOTTOM);
+            titleLine.addView(title,new LinearLayout.LayoutParams(0,-2,1f));
+            LinearLayout side=new LinearLayout(this);side.setOrientation(LinearLayout.VERTICAL);side.setGravity(Gravity.CENTER_HORIZONTAL);
+            final String key=HomeOptions.SETTINGS_KEY;
+            final Switch sw=new Switch(this);
+            sw.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mAccent,mTextSecondary}));
+            tintSwitchTrack(key,sw);
+            sw.setContentDescription(I18n.cs("Pixel Suite settings"));
+            Boolean known=sSwitchValues.get(key);
+            if(known!=null){sw.setChecked(known);sw.jumpDrawablesToCurrentState();}else sw.setVisibility(View.INVISIBLE);
+            sw.setEnabled(known!=null);
+            sw.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener(){@Override public void onCheckedChanged(CompoundButton b,boolean on){
+                if(!mUpdating){sSwitchValues.put(key,on);save(key,on,sw);}
+            }});
+            side.addView(sw,new LinearLayout.LayoutParams(-2,-2));
+
+            TextView name=text("Pixel Suite settings",13,mText,true);name.setTypeface(android.graphics.Typeface.create("sans-serif",android.graphics.Typeface.BOLD));name.setGravity(Gravity.CENTER_HORIZONTAL);name.setMaxLines(2);name.setMaxWidth(dp(128));name.setPadding(0,dp(3),0,0);
+            side.addView(name,new LinearLayout.LayoutParams(-2,-2));
+            side.setTag("search.anchor:"+key);side.setClickable(true);side.setFocusable(true);
+            side.setContentDescription(I18n.cs("Pixel Suite settings"));
+            side.setOnClickListener(new View.OnClickListener(){@Override public void onClick(View v){if(sw.isEnabled())sw.toggle();}});
+            LinearLayout.LayoutParams sp=new LinearLayout.LayoutParams(-2,-2);sp.setMarginEnd(dp(8));sp.bottomMargin=dp(8);
+            titleLine.addView(side,sp);
+            mSwitches.put(key,sw);
             heading.addView(titleLine,new LinearLayout.LayoutParams(-1,-2));
         }else heading.addView(title);
 
@@ -565,7 +593,7 @@ public class SettingsActivity extends Activity {
     }
 
     private static final FeaturePage[] PAGES={
-        new FeaturePage("buttons",Feature.FLASHLIGHT,"ic_ps_power_double","Double-press power button","Turn the flashlight on or off, open the camera (stock), or do nothing."),
+        new FeaturePage("buttons",Feature.FLASHLIGHT,"ic_ps_power_double","Double-press power button","Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing."),
 
         new FeaturePage("buttons",Feature.VOLDOWN_CAMERA,"ic_ps_volume_double","Double-press volume down","With the screen off, open the camera or turn the flashlight on or off."),
 
@@ -655,7 +683,7 @@ public class SettingsActivity extends Activity {
         if("doodles".equals(id))return "Doodles";
         if("aod".equals(id))return "Always-on display";
 
-        if("drawer".equals(id))return "App drawer";if("launcher".equals(id))return "Pixel Launcher";if("files".equals(id))return "Files";if("themes".equals(id))return "Themes";
+        if("drawer".equals(id))return "App drawer";if("launcher".equals(id))return "Pixel launcher";if("files".equals(id))return "Files";if("themes".equals(id))return "Themes";
 
         if("privacy".equals(id))return "Privacy & Security";
 
@@ -692,6 +720,7 @@ public class SettingsActivity extends Activity {
         if("otp".equals(id))return "Autofill OTP";
         if("miscellaneous".equals(id))return "Miscellaneous";
 
+        if("health".equals(id))return "Health check";
         if("changelog".equals(id))return "Changelog";
 
         if("updates".equals(id))return "Updates";if("about".equals(id))return "About and support";return "Pixel Suite";
@@ -746,6 +775,7 @@ public class SettingsActivity extends Activity {
         if("otp".equals(id))return "One-time codes, filled in for you.";
         if("miscellaneous".equals(id))return "Small fixes, simple controls.";
 
+        if("health".equals(id))return "Analyzes every feature and finds what needs fixing";
         if("changelog".equals(id))return "What's new";
 
         if("updates".equals(id))return "";if("about".equals(id))return "Made by RovianDev";return HomeLayout.TAGLINE;
@@ -833,11 +863,13 @@ public class SettingsActivity extends Activity {
         if(Feature.FLASHLIGHT.equals(id)){
             LinearLayout choices=group(page);
             int pressValue=1;try{pressValue=android.provider.Settings.Secure.getInt(getContentResolver(),Feature.FLASHLIGHT,Feature.defaultFor(Feature.FLASHLIGHT));}catch(Throwable ignored){}
-            mNavSaved.put(Feature.FLASHLIGHT,pressValue==2?"2":pressValue==1?"1":"0");
-            navChoice(choices,Feature.FLASHLIGHT,"Double-press power button",new String[]{"Off","Flashlight","Camera (stock)"},new String[]{"2","1","0"},"0");
+            mNavSaved.put(Feature.FLASHLIGHT,pressValue==3?"3":pressValue==2?"2":pressValue==1?"1":"0");
+
+            navChoice(choices,Feature.FLASHLIGHT,"Double-press power button",new String[]{"Off","Flashlight","Camera (stock)","Wallet (stock)"},new String[]{"2","1","0","3"},"0");
             finishGroup(choices);
             section(page,"How it works");
             explanation(page,"Flashlight: double-press power to turn it on or off, also when locked. Camera (stock) opens the camera.");
+            explanation(page,"Wallet (stock) opens Google Wallet.");
             featurePreview(page,f);
             return;
         }
@@ -882,32 +914,44 @@ public class SettingsActivity extends Activity {
                 return;
             }
             if("hold_menu".equals(f.key)){
-                LinearLayout controls=group(page);
-                row(controls,LauncherFeatures.CLEAR_BADGE_MENU,"ic_ps_clear_badge",mAccent,"Clear badge","Hold an app or folder with a notification dot and choose Clear badge.");
-                row(controls,LauncherFeatures.FORCE_STOP_MENU,"ic_ps_force_stop",mAccent,"Force stop","Hold an app and choose Force stop to close it completely.");
-                row(controls,LauncherFeatures.FOLDER_RENAME_MENU,"ic_ps_rename_folder",mAccent,"Rename folders","Hold a folder on the home screen and choose Rename.");
-                row(controls,LauncherFeatures.FOLDER_SORT_MENU,"ic_ps_folder_sort",mAccent,"Sort folders","Hold a folder on the home screen and choose Sort.");
-                row(controls,HomeOptions.SETTINGS_KEY,"ic_ps_home_settings",mAccent,"Pixel Suite settings","Hold the home screen and choose Pixel Suite settings.");
-                finishGroup(controls);
+
+                final MenuOrderList orderLists=new MenuOrderList(this,IO,mText,mTextSecondary,new MenuOrderList.Switches(){
+                    public Switch make(String key,String title,Runnable changed){return menuSwitch(key,title,changed);}
+                    public void style(Switch sw){sw.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mAccent,mTextSecondary}));tintSwitchTrack("",sw);}});
+                section(page,"Pixel Suite shortcuts");
+                LinearLayout oursGroup=group(page);
+                oursGroup.addView(orderLists.oursView(),new LinearLayout.LayoutParams(-1,-2));
+                finishGroup(oursGroup);
+                section(page,"Pixel launcher shortcuts");
+                LinearLayout stockGroup=group(page);
+                stockGroup.addView(orderLists.stockView(),new LinearLayout.LayoutParams(-1,-2));
+                finishGroup(stockGroup);
                 section(page,"App shortcuts");
                 LinearLayout shortcuts=group(page);
                 row(shortcuts,LauncherFeatures.HIDE_HOME_SHORTCUTS,"ic_ps_shortcuts",mAccent,"Hide on the home screen","Home screen, dock and folders.");
                 row(shortcuts,LauncherFeatures.HIDE_SHORTCUTS,"ic_ps_shortcuts_drawer",mAccent,"Hide in the app drawer","App drawer and its folders.");
                 finishGroup(shortcuts);
+                section(page,"Folders");
+                LinearLayout folders=group(page);
+                row(folders,LauncherFeatures.FOLDER_RENAME_MENU,"ic_ps_rename_folder",mAccent,"Rename folders","Hold a folder on the home screen and choose Rename.");
+                row(folders,LauncherFeatures.FOLDER_SORT_MENU,"ic_ps_folder_sort",mAccent,"Sort folders","Hold a folder on the home screen and choose Sort.");
+                finishGroup(folders);
                 section(page,"Home screen");
                 LinearLayout home=group(page);
                 row(home,HomeOptions.HIDE_APPS_KEY,"ic_ps_apps_list_hide",mAccent,"Hide Apps list","Removes Apps list from the menu you see when you hold the home screen.");
                 finishGroup(home);
                 section(page,"Look");
                 LinearLayout look=group(page);
-                row(look,LauncherFeatures.ONE_PANEL_MENU,"ic_ps_one_panel",mAccent,"One panel","Show hold menus as one panel instead of Pixel Launcher's separate cards.");
+                row(look,MenuSection.KEY,"ic_ps_menu_section",mAccent,"Pixel Suite section","Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.");
+                row(look,MenuSection.BOTH,"ic_ps_menu_both",mAccent,"Open both at once","Keep the Pixel Suite section open when you open Shortcuts or Actions.");
+                row(look,LauncherFeatures.ONE_PANEL_MENU,"ic_ps_one_panel",mAccent,"One panel","Show hold menus as one panel instead of Pixel launcher's separate cards.");
                 finishGroup(look);
                 section(page,"How it works");
                 explanation(page,"Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.");
-                explanation(page,"Hide the shortcuts you see when you hold an app, like View orders.");
-                explanation(page,"With One panel off, an app's shortcuts get their own card when they aren't hidden.");
+                explanation(page,"Hold and drag a shortcut to move it. Turn its switch off to hide it.");
+                explanation(page,"Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.");
                 explanation(page,"Clear badge clears the notifications that can be dismissed, and the dot goes away.");
-                explanation(page,"Hold an empty spot on the home screen to see the menu. Swipe up to open your apps.");
+                extraPreview(page,"menu_order","Reorder and hide shortcuts");
                 extraPreview(page,LauncherFeatures.HIDE_HOME_SHORTCUTS,"App shortcuts");
                 extraPreview(page,"clear_badge","Clear badge");
                 return;
@@ -968,14 +1012,13 @@ public class SettingsActivity extends Activity {
                 explanation(page,"Applies right away. Open folders and search keep the usual size.");
             }
 
-
             if(LauncherFeatures.GRID.equals(f.key))explanation(page,"Pick 3×3, 4×4 or 5×5 from a folder's three-dot menu. Bigger grids appear as the folder fills up.");
 
             if(LauncherFeatures.RENAME.equals(f.key))explanation(page,"Reset brings back the original name.");
 
             if(LauncherFeatures.RENAME.equals(f.key))explanation(page,"Shows right away everywhere. Work profile and Private Space apps keep their names.");
 
-            if(Feature.CLEAR_ALL.equals(f.key))explanation(page,"Changing this option restarts Pixel Launcher.");
+            if(Feature.CLEAR_ALL.equals(f.key))explanation(page,"Changing this option restarts Pixel launcher.");
 
             if(RecentsLock.KEY.equals(f.key))explanation(page,"Locks stay after a restart.");
 
@@ -1506,6 +1549,11 @@ public class SettingsActivity extends Activity {
             return;
         }
 
+        if("health".equals(id)){
+            try{Class.forName("io.github.pixelsuite.HealthPage").getDeclaredMethod("fill",android.app.Activity.class,LinearLayout.class,int.class,int.class).invoke(null,this,page,mAccent,mText);}catch(Throwable ignored){}
+            return;
+        }
+
         if("changelog".equals(id)){
             LinearLayout history=group(page);navigation(history,"Full changelog on GitHub","Every feature, fix and release","ic_ps_changelog_full",new Runnable(){public void run(){startActivity(new Intent(Intent.ACTION_VIEW,android.net.Uri.parse("https://github.com/RovianDev/PixelSuite/releases")));}});finishGroup(history);
 
@@ -1569,7 +1617,7 @@ public class SettingsActivity extends Activity {
 
         categories=homeSection(page,"Personalize");
 
-        navigation(categories,"Pixel Launcher","Folders, drawer, names, search bar and recents","ic_ps_launcher",new Runnable(){public void run(){openPage("launcher");}});
+        navigation(categories,"Pixel launcher","Folders, drawer, names, search bar and recents","ic_ps_launcher",new Runnable(){public void run(){openPage("launcher");}});
 
         navigation(categories,"Themes","Icons, Super Dark-Mode and blur","ic_ps_themes",new Runnable(){public void run(){openPage("themes");}});
 
@@ -1620,7 +1668,7 @@ public class SettingsActivity extends Activity {
 
         finishGroup(categories);
 
-        section(page,"Pixel Suite");LinearLayout about=group(page);navigation(about,"Changelog","What's new","ic_ps_changelog",new Runnable(){public void run(){openPage("changelog");}});navigation(about,"Updates","Check for updates","ic_ps_update",new Runnable(){public void run(){openPage("updates");}});navigation(about,"About and support","Setup, community and support","ic_ps_info",new Runnable(){public void run(){openPage("about");}});finishGroup(about);
+        section(page,"Pixel Suite");LinearLayout about=group(page);navigation(about,"Changelog","What's new","ic_ps_changelog",new Runnable(){public void run(){openPage("changelog");}});navigation(about,"Updates","Check for updates","ic_ps_update",new Runnable(){public void run(){openPage("updates");}});navigation(about,"About and support","Setup, community and support","ic_ps_info",new Runnable(){public void run(){openPage("about");}});finishGroup(about);LinearLayout health=group(page);healthRow(health);finishGroup(health);
     }
 
     private ImageView brandIcon(int index){
@@ -1838,6 +1886,27 @@ public class SettingsActivity extends Activity {
 
     private android.animation.ValueAnimator mFeedGoogleAnim;
 
+    void styleSwitch(Switch sw){
+        sw.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mAccent,mTextSecondary}));
+        tintSwitchTrack("",sw);
+    }
+    private Switch menuSwitch(final String key,String title,final Runnable changed){
+        final Switch sw=new Switch(this);
+        sw.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mAccent,mTextSecondary}));
+        tintSwitchTrack(key,sw);
+        sw.setContentDescription(I18n.cs(title));
+        Boolean known=sSwitchValues.get(key);
+        if(known!=null){sw.setChecked(known);sw.jumpDrawablesToCurrentState();}else sw.setVisibility(View.INVISIBLE);
+        sw.setEnabled(known!=null);
+        sw.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener(){@Override public void onCheckedChanged(CompoundButton b,boolean on){
+            if(!mUpdating){sSwitchValues.put(key,on);save(key,on,sw);updateMiscPicker();FeedPreview.live(key,on?1:0);}
+            if(changed!=null)changed.run();
+        }});
+        mSwitches.put(key,sw);
+        if(changed!=null)sw.addOnLayoutChangeListener(new View.OnLayoutChangeListener(){public void onLayoutChange(View v,int l,int t,int r,int b,int ol,int ot,int or,int ob){changed.run();}});
+        return sw;
+    }
+
     private void extraPreview(LinearLayout page,String key,String title){featurePreview(page,new FeaturePage("launcher",key,"ic_ps_folder_grid",title,""));}
 
     private TextView mUpdateStatus;
@@ -1912,7 +1981,7 @@ public class SettingsActivity extends Activity {
 
     private final java.util.List<AlertDialog> mSettingsDialogs=new java.util.ArrayList<AlertDialog>();
 
-    private void showSettingsDialog(final AlertDialog dialog){
+    void showSettingsDialog(final AlertDialog dialog){
         dialog.setCancelable(true);dialog.setCanceledOnTouchOutside(true);
         if(dialog.getWindow()!=null&&AppMotion.enabled(this)){int bloom=getResources().getIdentifier("PsBloomDialog","style",getPackageName());if(bloom!=0)dialog.getWindow().setWindowAnimations(bloom);}
         dialog.show();Rtl.dialog(dialog);mSettingsDialogs.add(dialog);dialog.setOnDismissListener(new DialogInterface.OnDismissListener(){public void onDismiss(DialogInterface d){mSettingsDialogs.remove(dialog);}});
@@ -1928,7 +1997,9 @@ public class SettingsActivity extends Activity {
 
         ToastMotion.watchScroll(window.getDecorView());colorSettingsDialog(window.getDecorView());
 
-        if(dialog.getListView()!=null)dialog.getListView().setOnHierarchyChangeListener(new ViewGroup.OnHierarchyChangeListener(){public void onChildViewAdded(View parent,View child){colorSettingsDialog(child);}public void onChildViewRemoved(View parent,View child){}});
+        final boolean rtlList=Rtl.on()&&dialog.getListView()!=null;
+        if(rtlList)for(View p=dialog.getListView();p!=null&&p!=window.getDecorView();p=p.getParent() instanceof View?(View)p.getParent():null)p.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
+        if(dialog.getListView()!=null)dialog.getListView().setOnHierarchyChangeListener(new ViewGroup.OnHierarchyChangeListener(){public void onChildViewAdded(View parent,View child){colorSettingsDialog(child);if(rtlList){child.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);if(child instanceof TextView){((TextView)child).setTextDirection(View.TEXT_DIRECTION_RTL);((TextView)child).setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START);}}}public void onChildViewRemoved(View parent,View child){}});
 
         for(int which:new int[]{AlertDialog.BUTTON_POSITIVE,AlertDialog.BUTTON_NEGATIVE,AlertDialog.BUTTON_NEUTRAL})if(dialog.getButton(which)!=null)dialog.getButton(which).setTextColor(mAccent);
     }
@@ -1936,11 +2007,31 @@ public class SettingsActivity extends Activity {
     private void styleSettingsWindow(Window window){
         if(window==null)return;TapFeedback.watch(window.getDecorView());
 
+        try{
+            final View panel=window.getDecorView();
+            final int want=mDark?0:(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR|0x10);
+            panel.setSystemUiVisibility((panel.getSystemUiVisibility()&~(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR|0x10))|want);
+            try{Object controller=View.class.getMethod("getWindowInsetsController").invoke(panel);
+                if(controller!=null)controller.getClass().getMethod("setSystemBarsAppearance",int.class,int.class).invoke(controller,mDark?0:(8|16),8|16);}catch(Throwable older){}
+            panel.post(new Runnable(){public void run(){try{
+                if((panel.getSystemUiVisibility()&View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR)!=(want&View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR))Health.problem("SettingsActivity","panel status bar icons","a panel is open with "+(mDark?"dark":"light")+" status bar icons asked for the wrong theme");
+            }catch(Throwable error){Health.caught(error);}}});
+        }catch(Throwable error){Health.caught(error);}
+
         if(AppSurfaces.active(this)){window.setBackgroundDrawable(AppSurfaces.dialog(this,28));AppSurfaces.dim(window,.0f);}
 
         else if(FrostedDialog.wanted(this)){window.setBackgroundDrawable(new FrostedDialog(this,dp(28)));window.setDimAmount(0f);}
 
         else{GradientDrawable fill=new GradientDrawable();fill.setColor(mBg);fill.setCornerRadius(dp(28));window.setBackgroundDrawable(fill);window.setDimAmount(0f);}
+
+        try{
+            final Window w=window;
+            if(w.getAttributes().dimAmount<=0f)w.clearFlags(android.view.WindowManager.LayoutParams.FLAG_DIM_BEHIND);else w.addFlags(android.view.WindowManager.LayoutParams.FLAG_DIM_BEHIND);
+            w.getDecorView().post(new Runnable(){public void run(){try{
+                android.view.WindowManager.LayoutParams lp=w.getAttributes();
+                if(!mDark&&(lp.flags&android.view.WindowManager.LayoutParams.FLAG_DIM_BEHIND)!=0)Health.problem("SettingsActivity","panel status bar icons","a panel in the light theme still dims the page (dim "+lp.dimAmount+"), so the status bar icons turn white while it is open");
+            }catch(Throwable error){Health.caught(error);}}});
+        }catch(Throwable error){Health.caught(error);}
 
         AppSurfaces.invalidateTree(window.getDecorView());
     }
@@ -2013,6 +2104,50 @@ public class SettingsActivity extends Activity {
         }
     }
 
+    private void healthRow(LinearLayout group){
+        try{
+            Class<?> k=Class.forName("io.github.pixelsuite.HealthPage");
+            java.lang.reflect.Method sm=k.getDeclaredMethod("summary",android.content.Context.class),am=k.getDeclaredMethod("alert",android.content.Context.class);sm.setAccessible(true);am.setAccessible(true);
+            navigation(group,"Health check","Analyzes every feature and finds what needs fixing","ic_ps_heartbeat",new Runnable(){public void run(){openPage("health");}});
+            heartbeat(group);
+            if((Boolean)am.invoke(null,this)){java.util.ArrayList<TextView> found=new java.util.ArrayList<TextView>();healthTexts(group.getChildAt(group.getChildCount()-1),found);if(found.size()>1)found.get(found.size()-1).setTextColor(0xFFE5484D);}
+        }catch(Throwable ignored){}
+    }
+
+    private void heartbeat(LinearLayout group){
+        try{
+            final ImageView icon=(ImageView)((LinearLayout)group.getChildAt(group.getChildCount()-1)).getChildAt(0);
+            Drawable base=drawable("ic_ps_heartbeat_heart");final HeartbeatDrawable heart=base==null?null:new HeartbeatDrawable(base.mutate());
+            if(heart!=null){
+
+                icon.setImageDrawable(heart);icon.setBackground(null);icon.setPadding(0,0,0,0);icon.setElevation(0);icon.setScaleType(ImageView.ScaleType.FIT_XY);
+                LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(dp(56),dp(56));lp.leftMargin=-dp(6);lp.rightMargin=dp(10);lp.topMargin=-dp(6);lp.bottomMargin=-dp(6);icon.setLayoutParams(lp);
+
+                for(android.view.ViewParent p=icon.getParent();p instanceof ViewGroup&&p!=group.getParent();p=p.getParent()){((ViewGroup)p).setClipToPadding(false);((ViewGroup)p).setClipChildren(false);}
+            }else{Drawable d=drawable("ic_ps_heartbeat");if(d!=null)icon.setImageDrawable(d.mutate());}
+            if(!AppMotion.enabled(this))return;
+            final android.animation.ValueAnimator beat=android.animation.ValueAnimator.ofFloat(0f,1f);
+            beat.setDuration(1100);beat.setRepeatCount(android.animation.ValueAnimator.INFINITE);beat.setInterpolator(new android.view.animation.LinearInterpolator());
+            beat.addUpdateListener(new android.animation.ValueAnimator.AnimatorUpdateListener(){public void onAnimationUpdate(android.animation.ValueAnimator a){
+                float t=(Float)a.getAnimatedValue();
+
+                float s=t<0.14f?bump(t/0.14f,0.16f):t>=0.2f&&t<0.36f?bump((t-0.2f)/0.16f,0.10f):0f;
+                if(heart!=null){heart.pulse(s);heart.phase(t);}
+            }});
+            icon.addOnAttachStateChangeListener(new View.OnAttachStateChangeListener(){
+                public void onViewAttachedToWindow(View v){if(!beat.isStarted())beat.start();}
+                public void onViewDetachedFromWindow(View v){beat.cancel();if(heart!=null){heart.pulse(0f);heart.phase(-1f);}}
+            });
+            if(icon.isAttachedToWindow())beat.start();
+        }catch(Throwable ignored){}
+    }
+    private static float bump(float x,float peak){return (float)(Math.sin(Math.PI*x)*peak);}
+
+    private static void healthTexts(View v,java.util.ArrayList<TextView> out){
+        if(v instanceof TextView)out.add((TextView)v);
+        else if(v instanceof ViewGroup)for(int i=0;i<((ViewGroup)v).getChildCount();i++)healthTexts(((ViewGroup)v).getChildAt(i),out);
+    }
+
     private void changelogEntry(LinearLayout page,String heading,String body){
         section(page,heading);
 
@@ -2024,11 +2159,11 @@ public class SettingsActivity extends Activity {
             if(lines.length==0||lines[0].trim().isEmpty())continue;
             boolean list=lines.length>1;
             if(!list&&b>0&&b==blocks.length-1){
-                TextView foot=text(lines[0].trim(),14,mTextSecondary,false);foot.setText(I18n.cs(ChangelogText.format(lines[0].trim())));foot.setLineSpacing(dp(3),1);foot.setTextIsSelectable(true);
+                TextView foot=text(lines[0].trim(),14,mTextSecondary,false);foot.setText(I18n.cs(ChangelogText.format(lines[0].trim())));foot.setLineSpacing(dp(3),1);foot.setTextIsSelectable(true);ChangelogText.tappable(foot);
                 LinearLayout.LayoutParams fp=new LinearLayout.LayoutParams(-1,-2);fp.topMargin=any?dp(26):0;card.addView(foot,fp);any=true;continue;
             }
             if(!list){
-                TextView intro=text(lines[0].trim(),16,mText,false);intro.setText(I18n.cs(ChangelogText.format(lines[0].trim())));intro.setLineSpacing(dp(4),1);intro.setTextIsSelectable(true);
+                TextView intro=text(lines[0].trim(),16,mText,false);intro.setText(I18n.cs(ChangelogText.format(lines[0].trim())));intro.setLineSpacing(dp(4),1);intro.setTextIsSelectable(true);ChangelogText.tappable(intro);
                 LinearLayout.LayoutParams ip=new LinearLayout.LayoutParams(-1,-2);ip.topMargin=any?dp(26):0;card.addView(intro,ip);any=true;
             }else{
                 TextView title=text(lines[0].trim(),17,mText,true);
@@ -2038,7 +2173,7 @@ public class SettingsActivity extends Activity {
                     String[] item=ChangelogText.split(line);
                     LinearLayout row=new LinearLayout(this);row.setOrientation(LinearLayout.HORIZONTAL);
                     TextView mark=text(item[0],"\u2022".equals(item[0])?16:15,mTextSecondary,false);mark.setGravity(Gravity.CENTER_HORIZONTAL);mark.setIncludeFontPadding(true);
-                    TextView words=text(item[1],15,mText,false);words.setText(I18n.cs(ChangelogText.item(item[1])));words.setLineSpacing(dp(3),1);words.setTextIsSelectable(true);
+                    TextView words=text(item[1],15,mText,false);words.setText(I18n.cs(ChangelogText.item(item[1])));words.setLineSpacing(dp(3),1);words.setTextIsSelectable(true);ChangelogText.tappable(words);
                     row.addView(mark,new LinearLayout.LayoutParams(dp(30),-2));row.addView(words,new LinearLayout.LayoutParams(0,-2,1));
                     LinearLayout.LayoutParams rp=new LinearLayout.LayoutParams(-1,-2);rp.topMargin=dp(i==1?14:24);card.addView(row,rp);
                 }
@@ -2106,7 +2241,7 @@ public class SettingsActivity extends Activity {
     private void gboardBarEditor(){
         if(!PatronAccess.unlocked()){PatronPaper.open(this,0,null);return;}
 
-        IO.execute(new Runnable(){public void run(){java.util.List<String> lines=Root.run("cat /data/data/"+SuperDarkApps.GBOARD+"/cache/pixelsuite_gboard_ids 2>/dev/null");final String list=lines==null?null:android.text.TextUtils.join("\n",lines);mMain.post(new Runnable(){public void run(){if(isFinishing()||isDestroyed())return;GboardBarEditor.gboardList(list);gboardBarEditorOpen();}});}});
+        IO.execute(new Runnable(){public void run(){java.util.List<String> lines=Root.global("cat /data/data/"+SuperDarkApps.GBOARD+"/cache/pixelsuite_gboard_ids 2>/dev/null");final String list=lines==null?null:android.text.TextUtils.join("\n",lines);mMain.post(new Runnable(){public void run(){if(isFinishing()||isDestroyed())return;GboardBarEditor.gboardList(list);gboardBarEditorOpen();}});}});
     }
     private void gboardBarEditorOpen(){
         GboardBarEditor.open(this,gboardBarChoice(),gboardSecure(GboardPlus.KEY_HIDE_MENU),gboardSecure(GboardPlus.KEY_HIDE_RIGHT),gboardSecure(GboardPlus.KEY_ROWS),gboardSecure(GboardPlus.KEY_ROWS_TOP),mDark,mBg,mCard,mText,mTextSecondary,mAccent,new GboardBarEditor.Saver(){public void save(java.util.List<String> order,boolean hideMenu,boolean hideRight,boolean rows,boolean rowsTop){
@@ -2359,7 +2494,7 @@ public class SettingsActivity extends Activity {
     private static String navCommand(String key,String value){
         String put="settings put secure "+key+" "+value;
 
-        if(Feature.FLASHLIGHT.equals(key))return put+"; settings put secure "+Flashlight.KEY_TARGET+" 0; settings put secure "+Flashlight.KEY_ENABLED+" "+("2".equals(value)?0:1)+"; settings put secure camera_double_tap_power_gesture_disabled "+("2".equals(value)?1:0);
+        if(Feature.FLASHLIGHT.equals(key))return put+"; settings put secure "+Flashlight.KEY_TARGET+" "+("3".equals(value)?1:0)+"; settings put secure "+Flashlight.KEY_ENABLED+" "+("2".equals(value)?0:1)+"; settings put secure camera_double_tap_power_gesture_disabled "+("2".equals(value)?1:0);
         if(VolumeCamera.KEY_ACTION.equals(key))return put+"; settings put secure "+Feature.VOLDOWN_CAMERA+" "+("off".equals(value)?0:1);
         return put;
     }

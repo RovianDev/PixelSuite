@@ -174,7 +174,6 @@ final class PhotosShareColors {
 
     private static final int TAG = 0x7f7ffd31;
 
-
     static void apply(final Activity a) {
         final int target = sheetColor(a);
         final Set<Integer> whites = new HashSet<>();

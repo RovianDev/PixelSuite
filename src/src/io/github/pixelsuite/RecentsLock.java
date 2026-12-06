@@ -74,10 +74,10 @@ final class RecentsLock {
             prefs = c.getApplicationContext().getSharedPreferences(PREFS, 0);
             Set<String> saved = prefs.getStringSet(PREF_KEY, null);
             if (saved != null) locked.addAll(saved);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
     private static void save() {
-        try { if (prefs != null) prefs.edit().putStringSet(PREF_KEY, new HashSet<String>(locked)).apply(); } catch (Throwable error) { }
+        try { if (prefs != null) prefs.edit().putStringSet(PREF_KEY, new HashSet<String>(locked)).apply(); } catch (Throwable error) { Health.caught(error); }
     }
 
     static String identity(Object container) {
@@ -166,7 +166,7 @@ final class RecentsLock {
                         } catch (Throwable ignored) { }
                     }
                 }).size();
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
             return n;
         } catch (Throwable error) { return 0; }
     }
@@ -409,7 +409,7 @@ final class RecentsLock {
                 blend.startTransition(220);
                 main.postDelayed(new Runnable() { public void run() { Xp.setAdditionalInstanceField(iv, "pixelsuite_launching", null); } }, 1500);
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void unband(android.widget.ImageView image) {
@@ -554,7 +554,7 @@ final class RecentsLock {
                         Xp.setAdditionalInstanceField(p.thisObject, "pixelsuite_glyph", glyph);
                         Xp.setAdditionalInstanceField(p.thisObject, "pixelsuite_text", text);
                         p.setResult(null);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
             n += Xp.hookAllMethods(cRemove, "onClick", new Xp.Callback() {
@@ -577,10 +577,10 @@ final class RecentsLock {
                             try { Xp.callMethod(item, "dismissTaskMenuView"); } catch (Throwable ignored) { }
                             toggle(taskView, container);
                         } }, close);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         return n;
     }
 
@@ -594,7 +594,7 @@ final class RecentsLock {
                         if (!(p.args[0] instanceof MotionEvent) || ((MotionEvent) p.args[0]).getAction() != MotionEvent.ACTION_DOWN) return;
                         Object tv = Xp.getObjectField(p.thisObject, "taskBeingDragged");
                         if (tv != null && active(tv)) Xp.setObjectField(p.thisObject, "allowDetach", Boolean.FALSE);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
             n += Xp.hookAllMethods(touch, "onDrag", new Xp.Callback() {
@@ -616,7 +616,7 @@ final class RecentsLock {
                         try { upTravel = (Boolean) Xp.callMethod(handler, "isGoingUp", travel, rtl) && Math.abs(travel) > length * 0.2f; } catch (Throwable ignored) { }
                         boolean tried = upFling || upTravel;
                         Xp.setAdditionalInstanceField(p.thisObject, "pixelsuite_tried", tried ? tv : null);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
                 @Override protected void afterHookedMethod(Xp.Param p) {
                     Object tv = Xp.getAdditionalInstanceField(p.thisObject, "pixelsuite_tried");
@@ -630,7 +630,7 @@ final class RecentsLock {
                         p.args[1] = Boolean.FALSE; p.args[3] = Boolean.FALSE;
                         Object d = p.args[2];
                         if (d != null && cTaskData.isInstance(d)) p.args[2] = Xp.newInstance(cTaskData, ((Number) Xp.getObjectField(d, "startVelocity")).floatValue(), ((Number) Xp.getObjectField(d, "dismissLength")).intValue(), 0f, ((Number) Xp.getObjectField(d, "dismissThreshold")).intValue());
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
             n += Xp.hookAllMethods(cRecents, "dismissTaskView", new Xp.Callback() {
@@ -639,7 +639,7 @@ final class RecentsLock {
                         if (p.args.length < 2 || !Boolean.TRUE.equals(p.args[1]) || !active(p.args[0])) return;
                         p.setResult(null);
                         refused((View) p.args[0]);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
             n += Xp.hookAllMethods(cRecents, "dismissTask", new Xp.Callback() {
@@ -661,10 +661,10 @@ final class RecentsLock {
                         if (!any) return;
                         p.setResult(null);
                         clearUnlocked(recents, all);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         return n;
     }
 
@@ -703,7 +703,7 @@ final class RecentsLock {
                     .translationXBy(cx - (keepView.getX() + keepView.getWidth() / 2f))
                     .translationYBy(cy - (keepView.getY() + keepView.getHeight() / 2f))
                     .setStartDelay(60).setDuration(320).setInterpolator(ease).start();
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         final Object rv = recentsOf(taskView);
         final Runnable remove = new Runnable() { public void run() { removeTasks(rv, java.util.Collections.singletonList(goId), true); } };
         boolean running = false;
@@ -727,7 +727,7 @@ final class RecentsLock {
             try {
                 Object wrapper = Xp.callStaticMethod(Xp.findClass("com.android.systemui.shared.system.ActivityManagerWrapper", cl), "getInstance");
                 for (int id : ids) Xp.callMethod(wrapper, "removeTask", id);
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         } });
         if (recents != null) {
             Runnable reload = new Runnable() { public void run() { try { Xp.callMethod(recents, "reloadIfNeeded"); } catch (Throwable ignored) { } } };
@@ -795,7 +795,7 @@ final class RecentsLock {
             boolean closed = false;
             try { Xp.callMethod(recents, "finishRecentsAnimation", true, false, (Runnable) new Runnable() { public void run() { try { Xp.callMethod(recents, "startHome"); } catch (Throwable ignored) { } } }); closed = true; }
             catch (Throwable ignored) { }
-            if (!closed) try { Xp.callMethod(recents, "startHome"); } catch (Throwable error) { }
+            if (!closed) try { Xp.callMethod(recents, "startHome"); } catch (Throwable error) { Health.caught(error); }
             main.postDelayed(after, 150);
             main.postDelayed(new Runnable() { public void run() {
                 try { View rv = (View) recents; if (rv.isShown() && rv.getAlpha() > 0.5f) Xp.callMethod(recents, "startHome"); } catch (Throwable ignored) { }
@@ -873,13 +873,13 @@ final class RecentsLock {
                         if (p.thisObject instanceof Activity) { try { base = ((Activity) p.thisObject).getWindow().getDecorView(); } catch (Throwable ignored) { } }
                         else if (p.thisObject instanceof View) base = (View) p.thisObject;
                         if (tap((MotionEvent) p.args[0], base)) p.setResult(Boolean.TRUE);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             };
             int t = Xp.hookAllMethods(Xp.findClass("com.android.launcher3.Launcher", cl), "dispatchTouchEvent", taps).size();
             if (t == 0) t = Xp.hookAllMethods(Xp.findClass("com.android.launcher3.views.BaseDragLayer", cl), "dispatchTouchEvent", taps).size();
             n += t;
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         return n;
     }
 
@@ -909,7 +909,7 @@ final class RecentsLock {
                 if (b != null) b.owner = id;
             }
             for (int i = list.size(); i < 3; i++) { Badge b = badgeFor(tv, i); if (b != null) b.remove(); }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
     private static Badge badgeFor(View tv, int slot) {
         ViewGroup g = (ViewGroup) tv;
@@ -1241,6 +1241,6 @@ final class RecentsLock {
                 } }).start();
                 for (View v : hidden) if (v.getParent() != null && !((Badge) v).leaving) v.animate().alpha(1f).setDuration(160).start();
             } }, 2500);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 }

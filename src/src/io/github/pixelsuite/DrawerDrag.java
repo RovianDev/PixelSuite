@@ -16,7 +16,43 @@ final class DrawerDrag {
     private static Object call(Object o,String n,Object...v){return LauncherFeatures.call(o,n,v);}
     private static Class<?> type(String n){return LauncherFeatures.type(n);}
     private static Object constant(String name)throws Exception{return type("LauncherState").getField(name).get(null);}
+
+    private static java.lang.ref.WeakReference<Object> homeCopy;
+    private static long homeCopyAt;
+    private static int homeCopyTries;
+    private static void saveHomeCopy(Object writer,Object saved){
+        try{
+            java.lang.ref.WeakReference<Object> ref=homeCopy;Object copy=ref==null?null:ref.get();
+            if(copy==null||saved!=copy)return;
+            if(android.os.SystemClock.uptimeMillis()-homeCopyAt>120000){homeCopy=null;return;}
+            int folder=((Number)get(copy,"id")).intValue();
+            if(folder<0){
+
+                if(homeCopyTries++<6){final Object w=writer,c2=copy;new android.os.Handler(android.os.Looper.getMainLooper()).postDelayed(new Runnable(){public void run(){saveHomeCopy(w,c2);}},250);}
+                else{homeCopy=null;Health.problem("DrawerDrag","folder on Home not saved","a drawer folder dropped on Home never got an ID from the launcher, so its apps could not be saved");}
+                return;
+            }
+            homeCopy=null;
+            List<Object> content=new java.util.ArrayList<Object>((List<Object>)get(copy,"contents"));
+            int done=0,failed=0;
+            for(Object app:content){
+                try{
+                    set(app,"id",-1);set(app,"container",folder);set(app,"rank",done);
+                    call(writer,"addItemToDatabase",app,folder,0,done%4,done/4);
+                    done++;
+                }catch(Throwable t){failed++;Health.caught(t);}
+            }
+            Health.trace("DrawerDrag","drawer folder on Home: folder "+folder+" saved with "+done+" of "+content.size()+" apps");
+            if(content.isEmpty())Health.problem("DrawerDrag","folder on Home without apps","a drawer folder was dropped on Home with no apps inside; it would be gone after the launcher restarts");
+            else if(failed>0||done==0)Health.problem("DrawerDrag","folder on Home not saved",done+" of "+content.size()+" apps of a drawer folder dropped on Home were saved; the rest would be gone after the launcher restarts");
+        }catch(Throwable t){Health.caught(t);Health.problem("DrawerDrag","folder on Home not saved","the apps of a drawer folder dropped on Home could not be saved: "+t);}
+    }
     static void install(){
+        try{
+            Xp.Callback saved=new Xp.Callback(){protected void afterHookedMethod(Xp.Param p){if(homeCopy!=null&&p.args.length>0)saveHomeCopy(p.thisObject,p.args[0]);}};
+            Xp.hookAllMethods(type("model.ModelWriter"),"addItemToDatabase",saved);
+            Xp.hookAllMethods(type("model.ModelWriter"),"addOrMoveItemInDatabase",saved);
+        }catch(Throwable t){Health.fail(t);}
         Xp.hookAllMethods(type("statemanager.StateManager"),"goToState",new Xp.Callback(){
             protected void beforeHookedMethod(Xp.Param p)throws Throwable{
                 if(session==null||session.exited||p.args.length==0)return;
@@ -47,7 +83,7 @@ final class DrawerDrag {
                     Object[] h=hidden.get();hidden.remove();if(h!=null)try{set(h[0],"id",h[1]);}catch(Throwable ignored){}
                 }
             });
-        }catch(Throwable error){}
+        }catch (Throwable error) { Health.caught(error); }
         Xp.hookAllMethods(type("DropTargetBar"),"onDragStart",new Xp.Callback(){
             protected void afterHookedMethod(Xp.Param p){
                 Session s=session;if(s!=null&&!s.exited)return;
@@ -91,7 +127,7 @@ final class DrawerDrag {
     }
     static void cancel(){
         Session s=session;if(s==null)return;
-        try{call(s.controller,"cancelDrag");}catch(Throwable error){}
+        try{call(s.controller,"cancelDrag");}catch (Throwable error) { Health.caught(error); }
         if(session!=null)finish();
     }
     static void move(float rawX,float rawY){
@@ -155,7 +191,7 @@ final class DrawerDrag {
                 if(candidate!=hovered){clearHover();hovered=candidate;}
                 if(hovered!=null){int[] location=new int[2],base=new int[2];hovered.getLocationOnScreen(location);layer.getLocationOnScreen(base);localX=x-(location[0]-base[0]);localY=y-(location[1]-base[1]);}
                 boolean folderDrop=hovered!=null&&LauncherFeatures.on(LauncherFeatures.DRAWER)&&intoFolder(hovered);
-                if(folderDrop!=indicating){indicating=folderDrop;try{if(folderDrop)DropIndicator.show(hovered);else DropIndicator.hide(hovered);}catch(Throwable error){}}
+                if(folderDrop!=indicating){indicating=folderDrop;try{if(folderDrop)DropIndicator.show(hovered);else DropIndicator.hide(hovered);}catch (Throwable error) { Health.caught(error); }}
                 boolean lift=hovered!=null&&key.startsWith("folder:")&&DrawerFolders.isFolder(hovered.getTag());
                 if(lift!=lifted&&hovered!=null){lifted=lift;hovered.animate().scaleX(lift?1.06f:1f).scaleY(lift?1.06f:1f).setDuration(150).start();}
                 return null;
@@ -222,7 +258,7 @@ final class DrawerDrag {
                 String targetKey=LauncherFeatures.identity(target.getTag());if(targetKey==null)return;
                 int to=f.apps.indexOf(targetKey);if(to<0)return;
                 if(FolderSort.drawerMove(id,key,to)){DrawerFolders.reopenId=id;try{call(stay.folder,"close",false);}catch(Throwable ignored){}}
-            }catch(Throwable error){}
+            }catch (Throwable error) { Health.caught(error); }
         }
         void takeOut(){
             try{
@@ -230,7 +266,7 @@ final class DrawerDrag {
                 DrawerFolders.closeDrawerFolder(false);
                 MultiDrag.takeOut(key);
                 DropThud.later(key,260);
-            }catch(Throwable error){}
+            }catch (Throwable error) { Health.caught(error); }
         }
         void clearHover(){
             if(hovered!=null){
@@ -261,6 +297,8 @@ final class DrawerDrag {
                 List<Object> content=(List<Object>)get(copy,"contents");
                 if(f!=null)for(String appKey:f.apps){Object app=DrawerFolders.known.get(appKey);if(app!=null)content.add(LauncherFeatures.workspaceItem(app,activity));}
                 set(drag,"dragInfo",copy);set(drag,"originalDragInfo",call(copy,"makeShallowCopy"));
+                homeCopy=new java.lang.ref.WeakReference<Object>(copy);homeCopyAt=android.os.SystemClock.uptimeMillis();homeCopyTries=0;
+                Health.trace("DrawerDrag","drawer folder dragged out to Home with "+content.size()+" apps");
                 PrivacyFolders.draggedToHome(activity,info,copy);
             }
             Object workspace=get(activity,"mWorkspace");set(workspace,"mDragSourceInternal",null);

@@ -20,12 +20,12 @@ final class SnackbarPlace {
                         View bar = null;
                         for (int i = layer.getChildCount() - 1; i >= 0; i--) if (snackbar.isInstance(layer.getChildAt(i))) { bar = layer.getChildAt(i); break; }
                         if (bar == null) return;
-                        if (SuperDark.inEffect(a)) try { PillFrost.apply(bar, bar, true); } catch (Throwable error) { }
+                        if (SuperDark.inEffect(a)) try { PillFrost.apply(bar, bar, true); } catch (Throwable error) { Health.caught(error); }
                         place(a, layer, bar);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void place(Activity a, ViewGroup layer, View bar) throws Exception {

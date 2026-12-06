@@ -26,6 +26,15 @@ final class Root {
         }
     }
 
+    private static Boolean initView;
+
+    static List<String> global(String command) {
+        if (initView == null) initView = run("nsenter -t 1 -m -- /system/bin/true") != null;
+        if (!initView) return run(command);
+        return run("nsenter -t 1 -m -- /system/bin/sh -c '" + command.replace("'", "'\\''") + "'");
+    }
+    static boolean globalView() { if (initView == null) global("true"); return Boolean.TRUE.equals(initView); }
+
     static int[] readSecure(String[] keys) {
         StringBuilder cmd = new StringBuilder();
         for (String k : keys) cmd.append("settings get secure ").append(k).append(';');

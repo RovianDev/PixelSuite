@@ -60,7 +60,7 @@ final class PhotosEditor {
             Xp.hookAllMethods(nr, "computeResultImage", new Xp.Callback() {
                 protected void afterHookedMethod(Xp.Param p) {
                     try { if (p.getResult() instanceof Bitmap) { Bitmap out = paint((Bitmap) p.getResult(), false); if (out != p.getResult()) p.setResult(out); } }
-                    catch (Throwable error) { }
+                    catch (Throwable error) { Health.caught(error); }
                 }
             });
             Xp.hookAllMethods(nr, "computeResultImageAndGainMap", new Xp.Callback() {
@@ -73,7 +73,7 @@ final class PhotosEditor {
                         if (out != image) sdr.set(r, out);
                         Bitmap map = (Bitmap) gain.get(r);
                         if (map != null) { Bitmap m2 = paint(map, true); if (m2 != map) gain.set(r, m2); }
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
         }
@@ -106,13 +106,13 @@ final class PhotosEditor {
                             Xp.hookMethod(Activity.class.getDeclaredMethod("onDestroy"), new Xp.Callback() {
                                 protected void afterHookedMethod(Xp.Param q) { closed((Activity) q.thisObject); }
                             });
-                        } catch (Throwable error) { }
+                        } catch (Throwable error) { Health.caught(error); }
                     }
                     if (tabsReady) return; tabsReady = true;
                     if (enabled(a)) { PhotosTabs.install(a.getClassLoader(), a.getApplicationContext()); PhotosSave.install(a.getClassLoader(), a.getApplicationContext()); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static volatile RectF v2Rect;
@@ -178,7 +178,7 @@ final class PhotosEditor {
                 else if (v instanceof android.os.Parcelable || v instanceof android.os.Bundle || v instanceof android.os.Parcelable[] || v instanceof List) storeIds(parcelText(v), ids);
             }
         } catch (Throwable ignored) { }
-        try { PhotosNames.fromDatabase(a.getApplicationContext(), i, ids, keys); } catch (Throwable error) { }
+        try { PhotosNames.fromDatabase(a.getApplicationContext(), i, ids, keys); } catch (Throwable error) { Health.caught(error); }
         for (String id : ids) keys.add("store:" + id);
         try { String mk = i.getStringExtra(MEDIA_KEY); if (mk != null && mk.length() > 0) keys.add("media:" + mk); } catch (Throwable ignored) { }
         try {
@@ -268,7 +268,7 @@ final class PhotosEditor {
             imageSpace.put(a, Boolean.TRUE);
             restored.put(a, Boolean.TRUE);
             Kept.store(keys, kept);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static boolean editing() {
@@ -378,7 +378,7 @@ final class PhotosEditor {
                         if (was != null && was.equals(r) && (m == null ? wasM == null : m.equals(wasM))) return;
                         v2Rect = new RectF(r); v2ToImage = m == null ? null : new android.graphics.Matrix(m); keep();
                         main.post(movedOnScreen);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
         } catch (Throwable missing) { }
@@ -400,7 +400,7 @@ final class PhotosEditor {
                         if (out != image) img.set(r, out);
                         Bitmap map = (Bitmap) gain.get(r);
                         if (map != null) { Bitmap m2 = paint(map, true); if (m2 != map) gain.set(r, m2); }
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             }).size();
         } catch (Throwable missing) { }
@@ -409,7 +409,7 @@ final class PhotosEditor {
 
     static void redraw() {
         Activity a = editor.get();
-        if (a != null && !a.isFinishing() && DoodleOverlay.hasShapes(a)) try { preview(a); } catch (Throwable error) { }
+        if (a != null && !a.isFinishing() && DoodleOverlay.hasShapes(a)) try { preview(a); } catch (Throwable error) { Health.caught(error); }
         for (Preview p : previews.values()) if (p != null) p.invalidate();
         DoodleOverlay.redraw();
     }
@@ -471,7 +471,7 @@ final class PhotosEditor {
             ViewGroup.LayoutParams lp = cropTab.getLayoutParams();
             list.addView(tab, list.indexOfChild(cropTab) + 1, lp instanceof LinearLayout.LayoutParams ? new LinearLayout.LayoutParams((LinearLayout.LayoutParams) lp) : new LinearLayout.LayoutParams(-2, -2));
             preview(a);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static String text(Context c, String name) {

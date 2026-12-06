@@ -22,7 +22,7 @@ import java.util.ArrayList;
 
 final class PillFrost extends Drawable {
     final View host; final boolean superDark, sameWindow, blur;
-    final int tint;
+    int tint;
     final Paint fill = new Paint(Paint.ANTI_ALIAS_FLAG);
     final Path clip = new Path();
     Drawable region;
@@ -302,6 +302,12 @@ final class PillFrost extends Drawable {
             } finally { BackdropSurface.END.invoke(node); }
             return true;
         } catch (Throwable unavailable) { solid("recording the views under it", unavailable); return false; }
+    }
+
+    void retint(int color) {
+        tint = blur ? (color & 0xffffff) | 0xcc000000 : color | 0xff000000;
+        fill.setColor(off ? tint | 0xff000000 : tint);
+        invalidateSelf();
     }
 
     void solid(String what, Throwable why) {

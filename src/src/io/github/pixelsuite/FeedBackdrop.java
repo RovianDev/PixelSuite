@@ -10,10 +10,43 @@ final class FeedBackdrop {
     private static volatile boolean watching;
     private static volatile boolean stale;
 
+    private static volatile long sOpeningAt; private static int sOpenLooks; private static final java.util.HashSet<String> sSeen = new java.util.HashSet<String>();
+    static void install(ClassLoader cl) {
+        try {
+            Class<?> ws = Xp.findClass("com.android.launcher3.Workspace", cl);
+            if (ws != null) Xp.hookAllMethods(ws, "onOverlayScrollChanged", new Xp.Callback() {
+                @Override protected void beforeHookedMethod(Xp.Param p) {
+                    try { if (p.args.length == 1 && p.args[0] instanceof Float && (Float) p.args[0] > 0f) { if (android.os.SystemClock.uptimeMillis() - sOpeningAt > 3000) sOpenLooks = 0; sOpeningAt = android.os.SystemClock.uptimeMillis(); } } catch (Throwable ignored) { }
+                }
+            });
+        } catch (Throwable ignored) { }
+
+        try {
+            Class<?> layer = Xp.findClass("com.android.launcher3.dragndrop.DragLayer", cl);
+            if (layer != null) Xp.hookAllMethods(layer, "onOverlayScrollChanged", new Xp.Callback() {
+                @Override protected void afterHookedMethod(Xp.Param p) {
+                    try {
+                        if (WidgetPanel.panelShowing() || !GoogleFeedGate.on()) return;
+
+                        float progress = p.args.length > 0 && p.args[0] instanceof Float ? Math.abs((Float) p.args[0]) : 0f;
+                        if (progress <= 0f || progress >= 0.999f) return;
+                        Object alpha = Xp.callMethod(p.thisObject, "getAlphaProperty", 0);
+                        Xp.callMethod(alpha, "setValue", 1f);
+                    } catch (Throwable ignored) { }
+                }
+            });
+        } catch (Throwable ignored) { }
+        install();
+    }
+
+
+    private static boolean opening() { return android.os.SystemClock.uptimeMillis() - sOpeningAt < 2500; }
+
     static void install() {
         Xp.Callback black = new Xp.Callback() {
             @Override protected void beforeHookedMethod(Xp.Param p) {
                 if (!watching) watchGoogleUpdates();
+                if (p.args.length != 1 || !GoogleFeedGate.on()) return;
                 try { if (panel(p)) return; } catch (Throwable ignored) { }
                 try {
                     if (p.args.length != 1 || !SuperDark.inEffectNow()) return;
@@ -76,6 +109,7 @@ final class FeedBackdrop {
     private static int sDepth, sLooks;
     private static boolean panel(Xp.Param p) throws Throwable {
         if (p.args.length != 1) return false;
+        
         int c;
         if (p.args[0] instanceof Integer) c = (Integer) p.args[0];
         else if (p.args[0] instanceof Long) c = (Integer) android.graphics.Color.class.getMethod("toArgb", long.class).invoke(null, p.args[0]);
@@ -85,7 +119,8 @@ final class FeedBackdrop {
             if (sDepth <= 0) return false;
         } else {
             if (c != 0xffffffff && !panelGrey(c)) return false;
-            if (++sLooks > 3000) return false;
+
+            if (!opening() || ++sOpenLooks > 600) return false;
             String k = drawingClass();
             if (k == null) return false;
             synchronized (FeedBackdrop.class) {
@@ -108,8 +143,12 @@ final class FeedBackdrop {
         for (int i = 1; i < s.length && i < 14; i++) {
             if (!"onDraw".equals(s[i].getMethodName())) continue;
             String k = s[i].getClassName();
-            if (k.startsWith("android.") || k.startsWith("com.android.") || k.startsWith("androidx.") || k.startsWith("io.github.pixelsuite")
-                    || k.startsWith("com.google.android.material.") || k.startsWith("java.")) return null;
+
+            boolean framework = k.startsWith("android.") || (k.startsWith("com.android.") && !k.startsWith("com.android.launcher3.")) || k.startsWith("androidx.") || k.startsWith("io.github.pixelsuite")
+                    || k.startsWith("com.google.android.material.") || k.startsWith("java.");
+            if (framework || k.contains("Scrim") || k.contains("AllApps") || k.contains("Folder") || k.contains("Recents") || k.contains("Taskbar")) {
+                return null;
+            }
             return k;
         }
         return null;

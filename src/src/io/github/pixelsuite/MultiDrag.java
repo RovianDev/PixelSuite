@@ -63,10 +63,10 @@ final class MultiDrag {
             });
             try {
             Xp.hookAllMethods(type("ButtonDropTarget"), "onDragStart", new Xp.Callback() {
-                protected void afterHookedMethod(Xp.Param p) { try { frost((View) p.thisObject); } catch (Throwable error) { } }
+                protected void afterHookedMethod(Xp.Param p) { try { frost((View) p.thisObject); } catch (Throwable error) { Health.caught(error); } }
             });
             Xp.hookAllMethods(type("ButtonDropTarget"), "onDragEnter", new Xp.Callback() {
-                protected void afterHookedMethod(Xp.Param p) { try { hover((View) p.thisObject, true); } catch (Throwable error) { } }
+                protected void afterHookedMethod(Xp.Param p) { try { hover((View) p.thisObject, true); } catch (Throwable error) { Health.caught(error); } }
             });
             Xp.hookAllMethods(type("ButtonDropTarget"), "onDragExit", new Xp.Callback() {
                 protected void afterHookedMethod(Xp.Param p) { try { hover((View) p.thisObject, false); } catch (Throwable ignored) { } }
@@ -83,7 +83,7 @@ final class MultiDrag {
             };
             Xp.hookAllMethods(type("ButtonDropTarget"), "isDropEnabled", noUninstall);
             Xp.hookAllMethods(type("ButtonDropTarget"), "acceptDrop", noUninstall);
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
             try {
                 Xp.hookAllMethods(type("dragndrop.DragController"), "checkTouchMove", new Xp.Callback() {
                     protected void afterHookedMethod(Xp.Param p) {
@@ -97,11 +97,11 @@ final class MultiDrag {
                         } catch (Throwable ignored) { }
                     }
                 });
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
             Xp.hookAllMethods(type("dragndrop.DragController"), "callOnDragEnd", new Xp.Callback() {
                 protected void afterHookedMethod(Xp.Param p) { try { restoreStarters(); ended(); } catch (Throwable error) { reset(); } }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void tap(Activity a, float x, float y) {
@@ -140,7 +140,7 @@ final class MultiDrag {
             shiftBar(a, true);
             Haptics.tick(a);
             loop();
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void rebound(View v) {
@@ -369,7 +369,7 @@ final class MultiDrag {
             if (target != null) { int at = target.apps.indexOf(primaryKey) + 1; target.apps.addAll(Math.max(0, Math.min(at, target.apps.size())), keys); }
             for (int i = folders.size() - 1; i >= 0; i--) if (folders.get(i).apps.isEmpty()) folders.remove(i);
             if (LauncherFeatures.data.save(folders)) { drawerHandled = true; LauncherFeatures.refresh(); }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void ended() {
@@ -388,7 +388,7 @@ final class MultiDrag {
         if (success && !drawerHandled && !removing && a != null) {
             stack.postDelayed(new Runnable() { public void run() {
                 if (session != generation) return;
-                try { placeOnHome(a); } catch (Throwable error) { }
+                try { placeOnHome(a); } catch (Throwable error) { Health.caught(error); }
                 restoreViews(); reset();
             }}, 320);
         } else {
@@ -505,7 +505,7 @@ final class MultiDrag {
                     handler.postDelayed(this, 120); return;
                 }
             }
-            try { removeNow(a, todo); } catch (Throwable error) { }
+            try { removeNow(a, todo); } catch (Throwable error) { Health.caught(error); }
         } });
     }
 
@@ -597,7 +597,14 @@ final class MultiDrag {
     }
 
     static void frost(final View button) {
-        if (Boolean.TRUE.equals(Xp.getAdditionalInstanceField(button, "pixelsuite_frosted"))) return;
+        if (Boolean.TRUE.equals(Xp.getAdditionalInstanceField(button, "pixelsuite_frosted"))) {
+
+            if (Boolean.TRUE.equals(Xp.getAdditionalInstanceField(button, "pixelsuite_look_due"))) {
+                Xp.setAdditionalInstanceField(button, "pixelsuite_look_due", null);
+                FrostedSurface.looked(button, "Drop target");
+            }
+            return;
+        }
         Xp.setAdditionalInstanceField(button, "pixelsuite_frosted", Boolean.TRUE);
         Context c = button.getContext();
         float height = button.getHeight() > 0 ? button.getHeight() : FrostedSurface.dp(c, 48);
@@ -715,7 +722,7 @@ final class MultiDrag {
                 }
                 uninstallButton = null; removeButton = null;
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void flyInto(View button, Object drag) {

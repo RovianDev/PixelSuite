@@ -126,6 +126,7 @@ final class ChromeSpeedDial {
         try { ChromeDialBookmarks.install(l); } catch (Throwable ignored) { }
         try { ChromeTabGrid.install(l); } catch (Throwable ignored) { }
         try { ChromeCutout.install(); } catch (Throwable ignored) { }
+        try { ChromeScrollCapture.install(); } catch (Throwable ignored) { }
         try {
             Class<?> bridge = l.loadClass("org.chromium.chrome.browser.suggestions.mostvisited.MostVisitedSitesBridge");
             Xp.hookAllMethods(bridge, "onURLsAvailable", new Xp.Callback() {

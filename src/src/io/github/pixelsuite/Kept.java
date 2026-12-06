@@ -38,7 +38,7 @@ final class Kept {
                     .append(' ').append(d.color).append(' ').append(d.width).append(' ').append(d.fill ? 1 : 0).append('\n');
             FileOutputStream out = new FileOutputStream(f);
             try { out.write(b.toString().getBytes("UTF-8")); } finally { out.close(); }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static List<Doodle> load(Context c, String keys) {

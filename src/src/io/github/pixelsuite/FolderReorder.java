@@ -108,7 +108,7 @@ final class FolderReorder {
     void restore() {
         if (done) return;
         done = true; cancelPending();
-        if (arranged) try { layout(original); } catch (Throwable error) { }
+        if (arranged) try { layout(original); } catch (Throwable error) { Health.caught(error); }
     }
 
     void leave() {
@@ -178,7 +178,7 @@ final class FolderReorder {
         List<View> order = new ArrayList<View>(rest);
         for (int i = 0; i < gap; i++) order.add(rank, null);
         try { layout(order); arranged = true; shownRank = rank; }
-        catch (Throwable error) { }
+        catch (Throwable error) { Health.caught(error); }
     }
 
     private void layout(List<View> order) {
@@ -260,7 +260,7 @@ final class FolderReorder {
                 public void onAnimationCancel(android.animation.Animator an) { overlay.remove(d); }
             });
             a.start();
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private int page() { try { return ((Number) LauncherFeatures.call(paged, "getNextPage")).intValue(); } catch (Throwable t) { return 0; } }

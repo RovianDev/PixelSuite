@@ -57,7 +57,7 @@ final class PhotosTabs {
         };
         for (String m : new String[]{"getText", "getString"})
             try { for (Method x : Resources.class.getDeclaredMethods()) if (x.getName().equals(m) && x.getParameterTypes().length == 1 && x.getParameterTypes()[0] == int.class) { Xp.hookMethod(x, label); } }
-            catch (Throwable error) { }
+            catch (Throwable error) { Health.caught(error); }
         for (String key : load(app)) hook(key);
     }
 
@@ -77,7 +77,7 @@ final class PhotosTabs {
                 if (hook(key)) save(key);
                 return;
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static boolean takesList(Class<?> type, String name) {
@@ -106,7 +106,7 @@ final class PhotosTabs {
                                 if (with != null) p.args[i] = with;
                                 if (has || with != null) { asked = false; bodyRan = false; Xp.setAdditionalInstanceField(p, "pixelsuite_tabs", Boolean.TRUE); }
                             }
-                        } catch (Throwable error) { }
+                        } catch (Throwable error) { Health.caught(error); }
                     }
                     protected void afterHookedMethod(Xp.Param p) {
                         if (!Boolean.TRUE.equals(Xp.getAdditionalInstanceField(p, "pixelsuite_tabs"))) return;
@@ -257,6 +257,6 @@ final class PhotosTabs {
             List<String> keys = load(app); if (!keys.contains(key)) keys.add(key);
             StringBuilder b = new StringBuilder(); for (String k : keys) b.append(k).append('\n');
             FileOutputStream out = new FileOutputStream(f); try { out.write(b.toString().getBytes("UTF-8")); } finally { out.close(); }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 }

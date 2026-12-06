@@ -52,8 +52,8 @@ Search	جستجو
 Search unavailable	جستجو دردسترس نیست
 Search, button	جستجو، دکمه
 Searching…	درحال جستجو…
-\nYour current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	\nتنظیمات فعلی Pixel Suite شما جایگزین می‌شود. لانچر Pixel یک بار راه‌اندازی مجدد می‌شود.
-• Pixel Launcher setup: drawer folders, sorting, renames and locks\n	• تنظیمات لانچر Pixel: پوشه‌های کشو، مرتب‌سازی، تغییر نام‌ها و قفل‌ها\n
+\nYour current Pixel Suite setup will be replaced. Pixel launcher restarts once.	\nتنظیمات فعلی Pixel Suite شما جایگزین می‌شود. لانچر Pixel یک بار راه‌اندازی مجدد می‌شود.
+• Pixel launcher setup: drawer folders, sorting, renames and locks\n	• تنظیمات لانچر Pixel: پوشه‌های کشو، مرتب‌سازی، تغییر نام‌ها و قفل‌ها\n
 • Share menu: pinned order and hidden apps\n	• منوی اشتراک‌گذاری: ترتیب سنجاق‌شده و برنامه‌های پنهان\n
 App and data	برنامه و داده
 App only	فقط برنامه
@@ -252,28 +252,28 @@ Yours to keep on this phone. Patreon is not required.	برای همیشه روی
 • **IMS Stack** (com.android.imsstack)\n• **Phone Services** (com.android.phone)\n\nSelect both, then reboot. Later toggle changes apply instantly.	• **IMS Stack** (com.android.imsstack)\n• **سرویس‌های تلفن** (com.android.phone)\n\nهر دو را انتخاب کنید، سپس راه‌اندازی مجدد کنید. تغییرات بعدی کلید فوراً اعمال می‌شود.
 • **Phone Services** (com.android.phone)\n\nSelect it, then reboot. Later toggle changes apply instantly.	• **سرویس‌های تلفن** (com.android.phone)\n\nآن را انتخاب کنید، سپس راه‌اندازی مجدد کنید. تغییرات بعدی کلید فوراً اعمال می‌شود.
 • **Phone** (com.google.android.dialer)\n• **System Framework** (system) — recording support\n\nReopen Phone after adding its scope.	• **تلفن** (com.google.android.dialer)\n• **چارچوب سیستم** (system) — پشتیبانی ضبط\n\nپس از افزودن دامنه، تلفن را دوباره باز کنید.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher)	• **لانچر Pixel** (com.google.android.apps.nexuslauncher)
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — نمادها، پوشه‌ها، منوها و لبه نرم کشو\n• **رابط کاربری سیستم** (com.android.systemui) — منوها و پیام‌های سیستم\n• **استودیو Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **عکس‌های Google** (com.google.android.apps.photos) — منوهای ویرایشگر\n\nفوق‌تیره دامنه‌های اضافی‌اش را در صفحه خودش فهرست می‌کند.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — ویژگی‌های راه‌انداز\n• **Google** (com.google.android.googlequicksearchbox) — برنامه‌های سفارشی در جستجوی Google\n• **رابط کاربری سیستم** (com.android.systemui) — جای پیام‌های کوتاه
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — نمادها و نام‌های راه‌انداز\n• **Google** (com.google.android.googlequicksearchbox) — جستجوی Google صفحه اصلی
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — دکمه‌های پیمایش کنار نوار حرکتی\n• **چارچوب سیستم** (system) — برنامه‌ها منوهای پایینشان را بالای دکمه‌ها نگه می‌دارند\n• **Gboard** (com.google.android.inputmethod.latin) — دکمه بستن صفحه‌کلید
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — برنامه‌های اخیر\n• **رابط کاربری سیستم** (com.android.systemui) — نوار وضعیت افقی
+• **Pixel launcher** (com.google.android.apps.nexuslauncher)	• **لانچر Pixel** (com.google.android.apps.nexuslauncher)
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — نمادها، پوشه‌ها، منوها و لبه نرم کشو\n• **رابط کاربری سیستم** (com.android.systemui) — منوها و پیام‌های سیستم\n• **استودیو Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **عکس‌های Google** (com.google.android.apps.photos) — منوهای ویرایشگر\n\nفوق‌تیره دامنه‌های اضافی‌اش را در صفحه خودش فهرست می‌کند.
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — ویژگی‌های راه‌انداز\n• **Google** (com.google.android.googlequicksearchbox) — برنامه‌های سفارشی در جستجوی Google\n• **رابط کاربری سیستم** (com.android.systemui) — جای پیام‌های کوتاه
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — نمادها و نام‌های راه‌انداز\n• **Google** (com.google.android.googlequicksearchbox) — جستجوی Google صفحه اصلی
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — دکمه‌های پیمایش کنار نوار حرکتی\n• **چارچوب سیستم** (system) — برنامه‌ها منوهای پایینشان را بالای دکمه‌ها نگه می‌دارند\n• **Gboard** (com.google.android.inputmethod.latin) — دکمه بستن صفحه‌کلید
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — برنامه‌های اخیر\n• **رابط کاربری سیستم** (com.android.systemui) — نوار وضعیت افقی
 • **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshots\n• **Google Photos** (com.google.android.apps.photos) — photos	• **استودیو Pixel** (com.google.android.apps.pixel.creativeassistant) — اسکرین‌شات‌ها\n• **عکس‌های Google** (com.google.android.apps.photos) — عکس‌ها
 • **Pixel watch** (com.google.android.apps.wear.companion)	• **Pixel Watch** (com.google.android.apps.wear.companion)
 • **Play Store** (com.android.vending) — app update blocking\n• **System Framework** (system)\n• **Settings** (com.android.settings) — OTA and factory-reset blocking	• **Play Store** (com.android.vending) — مسدود کردن به‌روزرسانی برنامه\n• **چارچوب سیستم** (system)\n• **تنظیمات** (com.android.settings) — مسدود کردن OTA و بازنشانی کارخانه
 • **Play Store** (com.android.vending)\n• **System Framework** (system), to restore a saved version	• **Play Store** (com.android.vending)\n• **چارچوب سیستم** (system), برای بازیابی نسخه ذخیره‌شده
 • **Share sheet** (com.android.intentresolver)\n• **Google Photos** (com.google.android.apps.photos) — matching Photos share-page colors	• **پنل اشتراک‌گذاری** (com.android.intentresolver)\n• **عکس‌های Google** (com.google.android.apps.photos) — رنگ‌های هماهنگ صفحه اشتراک‌گذاری Photos
 • **System Framework** (system)	• **چارچوب سیستم** (system)
-• **System Framework** (system) — app protection\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **چارچوب سیستم** (system) — محافظت از برنامه\n• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — قفل برنامه و پوشه\n• **رابط کاربری سیستم** (com.android.systemui) — درخواست‌های احراز هویت\n\nقفل صفحه گوشی را تنظیم کنید، سپس پس از افزودن دامنه‌ها راه‌اندازی مجدد کنید.
-• **System Framework** (system) — the power button\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **چارچوب سیستم** (system) — دکمه روشن/خاموش\n• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — Circle to Search
+• **System Framework** (system) — app protection\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **چارچوب سیستم** (system) — محافظت از برنامه\n• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — قفل برنامه و پوشه\n• **رابط کاربری سیستم** (com.android.systemui) — درخواست‌های احراز هویت\n\nقفل صفحه گوشی را تنظیم کنید، سپس پس از افزودن دامنه‌ها راه‌اندازی مجدد کنید.
+• **System Framework** (system) — the power button\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **چارچوب سیستم** (system) — دکمه روشن/خاموش\n• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — Circle to Search
 • **System Framework** (system) — update blocking\n• **Settings** (com.android.settings) — update and reset controls	• **چارچوب سیستم** (system) — مسدود کردن به‌روزرسانی\n• **تنظیمات** (com.android.settings) — کنترل‌های به‌روزرسانی و بازنشانی
-• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **چارچوب سیستم** (system) — روشن و خاموش کردن صفحه و اسکرین‌شات\n• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — کشیدن برنامه‌ها\n• **رابط کاربری سیستم** (com.android.systemui) — کنترل‌های ضبط\n• **استودیو Pixel** (com.google.android.apps.pixel.creativeassistant) — برش اسکرین‌شات
+• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **چارچوب سیستم** (system) — روشن و خاموش کردن صفحه و اسکرین‌شات\n• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — کشیدن برنامه‌ها\n• **رابط کاربری سیستم** (com.android.systemui) — کنترل‌های ضبط\n• **استودیو Pixel** (com.google.android.apps.pixel.creativeassistant) — برش اسکرین‌شات
 • **System Framework** (system), to restore a saved version (also an older one)	• **چارچوب سیستم** (system), برای بازیابی نسخه ذخیره‌شده (حتی نسخه قدیمی‌تر)
 • **System Framework** (system)\n• **System UI** (com.android.systemui)	• **چارچوب سیستم** (system)\n• **رابط کاربری سیستم** (com.android.systemui)
 • **System UI** (com.android.systemui)	• **رابط کاربری سیستم** (com.android.systemui)
 • **System UI** (com.android.systemui) — always-on display\n• **System Framework** (system) — starts the always-on display even with the other lock screen display options off	• **رابط کاربری سیستم** (com.android.systemui) — نمایشگر همیشه روشن\n• **چارچوب سیستم** (system) — نمایشگر همیشه روشن را حتی با خاموش بودن دیگر گزینه‌های نمایش صفحه قفل شروع می‌کند
 • **System UI** (com.android.systemui) — the lock screen PIN	• **رابط کاربری سیستم** (com.android.systemui) — پین صفحه قفل
-• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **رابط کاربری سیستم** (com.android.systemui)\n• **لانچر Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **تنظیمات** (com.android.settings)\n• **سرویس‌های تنظیمات** (com.google.android.settings.intelligence)\n• **نصب‌کننده بسته** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nبرای سبک ویرایشگر، **استودیو Pixel** (com.google.android.apps.pixel.creativeassistant) و **عکس‌های Google** (com.google.android.apps.photos) را هم انتخاب کنید. پس از افزودن دامنه‌ها راه‌اندازی مجدد کنید.
+• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **رابط کاربری سیستم** (com.android.systemui)\n• **لانچر Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **تنظیمات** (com.android.settings)\n• **سرویس‌های تنظیمات** (com.google.android.settings.intelligence)\n• **نصب‌کننده بسته** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nبرای سبک ویرایشگر، **استودیو Pixel** (com.google.android.apps.pixel.creativeassistant) و **عکس‌های Google** (com.google.android.apps.photos) را هم انتخاب کنید. پس از افزودن دامنه‌ها راه‌اندازی مجدد کنید.
 Auto (A–Z)	خودکار (A–Z)
 Custom	سفارشی
 Sort	مرتب‌سازی
@@ -379,7 +379,7 @@ Icon pack	بسته نماد
 Loading icon packs…	درحال بار کردن بسته‌های نماد…
 Loading icons…	درحال بار کردن نمادها…
 No icon packs installed yet	هنوز بسته نمادی نصب نشده است
-Pixel Launcher's own icons, including themed icons	نمادهای خود لانچر Pixel، همراه با نمادهای زمینه‌دار
+Pixel launcher's own icons, including themed icons	نمادهای خود لانچر Pixel، همراه با نمادهای زمینه‌دار
 System default	پیش‌فرض سیستم
 Unavailable	دردسترس نیست
 Rename app	تغییر نام برنامه
@@ -812,7 +812,7 @@ Capture, sleep, wake and app dragging.	گرفتن اسکرین‌شات، خام
 Changelog	گزارش تغییرات
 Changes apply the next time the chosen apps open.	تغییرات دفعه بعد که برنامه‌های انتخاب‌شده باز شوند اعمال می‌شوند.
 Changes only the text under icons.\nIcon size and shape stay the same.	فقط متن زیر نمادها را تغییر می‌دهد.\nاندازه و شکل نمادها همان می‌ماند.
-Changing this option restarts Pixel Launcher.	تغییر این گزینه لانچر Pixel را راه‌اندازی مجدد می‌کند.
+Changing this option restarts Pixel launcher.	تغییر این گزینه لانچر Pixel را راه‌اندازی مجدد می‌کند.
 Check for updates	بررسی به‌روزرسانی
 Check for updates automatically	بررسی خودکار به‌روزرسانی
 Check for updates now	بررسی به‌روزرسانی اکنون
@@ -1294,15 +1294,15 @@ Only Chrome uses this VPN. Other apps keep their own connection.	فقط Chrome �
 All apps except Chrome	همه برنامه‌ها به‌جز Chrome
 • 1 setting	• ۱ تنظیم
 • 1 custom icon	• ۱ آیکون سفارشی
-• Pixel Launcher setup: drawer folders, sorting, renames and locks	• تنظیم لانچر Pixel: پوشه‌های کشو، مرتب‌سازی، نام‌ها و قفل‌ها
+• Pixel launcher setup: drawer folders, sorting, renames and locks	• تنظیم لانچر Pixel: پوشه‌های کشو، مرتب‌سازی، نام‌ها و قفل‌ها
 • Share menu: pinned order and hidden apps	• منوی اشتراک‌گذاری: ترتیب سنجاق‌شده و برنامه‌های پنهان
-Your current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	تنظیمات فعلی Pixel Suite جایگزین می‌شود. لانچر Pixel یک بار ری‌استارت می‌شود.
+Your current Pixel Suite setup will be replaced. Pixel launcher restarts once.	تنظیمات فعلی Pixel Suite جایگزین می‌شود. لانچر Pixel یک بار ری‌استارت می‌شود.
 Two rows, shortcuts on top	دو ردیف، میان‌برها بالا
 Two rows	دو ردیف
 Side buttons hidden	دکمه‌های کناری پنهان
 Menu button hidden	دکمه منو پنهان
 Emoji/voice hidden	ایموجی/صدا پنهان
-Adds navigation buttons beside the gesture bar. After the module update, restart Pixel Launcher once; button choices then apply live.	دکمه‌های پیمایش را کنار نوار حرکتی اضافه می‌کند. پس از به‌روزرسانی ماژول، لانچر Pixel را یک بار ری‌استارت کنید؛ بعد انتخاب دکمه‌ها فوری اعمال می‌شود.
+Adds navigation buttons beside the gesture bar. After the module update, restart Pixel launcher once; button choices then apply live.	دکمه‌های پیمایش را کنار نوار حرکتی اضافه می‌کند. پس از به‌روزرسانی ماژول، لانچر Pixel را یک بار ری‌استارت کنید؛ بعد انتخاب دکمه‌ها فوری اعمال می‌شود.
 Sign-in timed out	زمان ورود تمام شد
 Address setup timed out	زمان تنظیم نشانی تمام شد
 Server renewed its keys	سرور کلیدهایش را تازه کرد
@@ -1376,7 +1376,7 @@ Digital Wellbeing	سلامت دیجیتال
 Enable these scopes in LSPosed and reboot. Only verified Settings-origin activities and safely identified scrolling regions are styled. Unsupported regions are skipped.	این محدوده‌ها را در LSPosed فعال کنید و ری‌استارت کنید. فقط صفحه‌های تأییدشده‌ای که از تنظیمات باز می‌شوند و ناحیه‌های پیمایشی که با اطمینان شناخته شده‌اند سبک می‌گیرند. ناحیه‌های پشتیبانی‌نشده رد می‌شوند.
 Telegram	تلگرام
 Patreon	پاتریون
-Pixel Launcher	لانچر Pixel
+Pixel launcher	لانچر Pixel
 Pixel Studio	استودیو Pixel
 Hold power button when locked	نگه داشتن دکمه روشن/خاموش در حالت قفل
 While your phone is locked, a hold does what you pick in Hold power button when locked. Each choice works on its own.	وقتی گوشی قفل است، نگه داشتن دکمه همان کاری را می‌کند که در «نگه داشتن دکمه روشن/خاموش در حالت قفل» انتخاب کرده‌اید. هر انتخاب جداگانه کار می‌کند.
@@ -1407,8 +1407,8 @@ Couldn't share. Try again.	اشتراک ممکن نشد. دوباره امتحا
 Your name	نام شما
 Optional	اختیاری
 Game Over	بازی تمام شد
-{0}• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **رابط کاربری سیستم** (com.android.systemui)\n• **لانچر Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **تنظیمات** (com.android.settings)\n• **سرویس‌های تنظیمات** (com.google.android.settings.intelligence)\n• **نصب‌کننده بسته** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nبرای سبک ویرایشگر، **استودیو Pixel** (com.google.android.apps.pixel.creativeassistant) و **عکس‌های Google** (com.google.android.apps.photos) را هم انتخاب کنید. پس از افزودن دامنه‌ها راه‌اندازی مجدد کنید.
-{0}• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — نمادها، پوشه‌ها، منوها و لبه نرم کشو\n• **رابط کاربری سیستم** (com.android.systemui) — منوها و پیام‌های سیستم\n• **استودیو Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **عکس‌های Google** (com.google.android.apps.photos) — منوهای ویرایشگر\n\nفوق‌تیره دامنه‌های اضافی‌اش را در صفحه خودش فهرست می‌کند.
+{0}• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **رابط کاربری سیستم** (com.android.systemui)\n• **لانچر Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **تنظیمات** (com.android.settings)\n• **سرویس‌های تنظیمات** (com.google.android.settings.intelligence)\n• **نصب‌کننده بسته** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nبرای سبک ویرایشگر، **استودیو Pixel** (com.google.android.apps.pixel.creativeassistant) و **عکس‌های Google** (com.google.android.apps.photos) را هم انتخاب کنید. پس از افزودن دامنه‌ها راه‌اندازی مجدد کنید.
+{0}• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — نمادها، پوشه‌ها، منوها و لبه نرم کشو\n• **رابط کاربری سیستم** (com.android.systemui) — منوها و پیام‌های سیستم\n• **استودیو Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **عکس‌های Google** (com.google.android.apps.photos) — منوهای ویرایشگر\n\nفوق‌تیره دامنه‌های اضافی‌اش را در صفحه خودش فهرست می‌کند.
 {0} goes back to this version. Its data stays as it is now. If it doesn't open after, clear its storage in Settings.	{0} به این نسخه برمی‌گردد. داده‌هایش همان‌طور که هست می‌ماند. اگر بعد باز نشد، فضای ذخیره‌سازی آن را در تنظیمات پاک کنید.
 There's no room on the speed dial for its {0} websites, so they'll be deleted with the folder.	در شماره‌گیری سریع جایی برای {0} وب‌سایت آن نیست، پس همراه پوشه حذف می‌شوند.
 Saved {0}. Tap Update in Play Store. {1} is held back again once it's updated.	{0} ذخیره شد. در Play Store روی «به‌روزرسانی» بزنید. {1} پس از به‌روزرسانی دوباره نگه داشته می‌شود.
@@ -2183,8 +2183,88 @@ Sort folders	مرتب‌سازی پوشه‌ها
 Hold a folder on the home screen and choose Sort.	پوشه‌ای را در صفحه اصلی نگه دارید و «مرتب‌سازی» را انتخاب کنید.
 Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	آنچه می‌خواهید هنگام نگه‌داشتن برنامه، پوشه یا صفحه اصلی ببینید روشن کنید. موارد خاموش نشان داده نمی‌شوند.
 Clear badge clears the notifications that can be dismissed, and the dot goes away.	«پاک کردن نشان» اعلان‌های قابل رد کردن را پاک می‌کند و نقطه از بین می‌رود.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — منوی نگه‌داشتن\n• **چارچوب سیستم** (system) — توقف اجباری
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — منوی نگه‌داشتن\n• **چارچوب سیستم** (system) — توقف اجباری
 Hold the home screen and choose Pixel Suite settings.	صفحه اصلی را نگه دارید و «تنظیمات Pixel Suite» را انتخاب کنید.
 One panel	یک پنل
-Show hold menus as one panel instead of Pixel Launcher's separate cards.	منوهای نگه‌داشتن را به‌جای کارت‌های جداگانه لانچر Pixel در یک پنل نشان دهید.
+Show hold menus as one panel instead of Pixel launcher's separate cards.	منوهای نگه‌داشتن را به‌جای کارت‌های جداگانه لانچر Pixel در یک پنل نشان دهید.
 With One panel off, an app's shortcuts get their own card when they aren't hidden.	وقتی «یک پنل» خاموش است، میان‌برهای برنامه اگر پنهان نباشند در کارت جداگانه‌ای نشان داده می‌شوند.
+Shortcut order	ترتیب میان‌برها
+Pixel launcher's own shortcuts	میان‌برهای خود Pixel launcher
+Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	ترتیب میان‌برها تعیین می‌کند که وقتی برنامه‌ای را نگه می‌دارید، میان‌برهای Pixel Suite بالای میان‌برهای خود Pixel launcher باشند یا پایین آن‌ها.
+Pixel Suite section	بخش Pixel Suite
+Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	میان‌برهای Pixel Suite را در بخشی جداگانه قرار دهید. برای باز یا بسته کردن، روی آن ضربه بزنید.
+Open both at once	باز کردن هر دو با هم
+Keep the Pixel Suite section open when you open Shortcuts or Actions.	وقتی میان‌برها یا کنش‌ها را باز می‌کنید، بخش Pixel Suite باز می‌ماند.
+Show Pixel Suite shortcuts	نمایش میان‌برهای Pixel Suite
+Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	هر یک از میان‌برهای خود Pixel launcher را خاموش کنید تا پنهان شود. اگر همه خاموش باشند، کنش‌ها ناپدید می‌شود.
+Feature health	سلامت قابلیت‌ها
+What an update broke, the moment it does	هرچه به‌روزرسانی خراب کند، همان لحظه
+Something stopped working	چیزی از کار افتاده است
+Everything works	همه‌چیز کار می‌کند
+Not marked as good yet	هنوز به‌عنوان سالم علامت نخورده
+No checks yet	هنوز بررسی‌ای نیست
+Mark everything as good	علامت‌گذاری همه به‌عنوان سالم
+Chrome	Chrome
+Pixel Suite	Pixel Suite
+Crash	از کار افتادن
+Every feature checks itself. Share the report so problems can be fixed.	هر قابلیت خودش را بررسی می‌کند. گزارش را هم‌رسانی کنید تا مشکلات رفع شوند.
+The report holds only logs related to fixes, nothing else. No personal data or information is collected.	گزارش فقط شامل لاگ‌های مربوط به رفع مشکلات است و هیچ چیز دیگری ندارد. هیچ داده یا اطلاعات شخصی جمع‌آوری نمی‌شود.
+Share the app APK when needed	اشتراک‌گذاری APK برنامه در صورت نیاز
+Needed with your first report, so it stays on.	برای اولین گزارش شما لازم است، بنابراین روشن می‌ماند.
+Hooks placed	هوک‌های نصب‌شده
+Incompatible	ناسازگار
+Issue	مشکل
+Check failed	بررسی ناموفق
+Handled error	خطای مهارشده
+New since it last worked	جدید از آخرین باری که کار می‌کرد
+Not found	پیدا نشد
+Not working	کار نمی‌کند
+Nothing reported yet. Open the apps Pixel Suite works in, then come back.	هنوز گزارشی نیست. برنامه‌هایی را که Pixel Suite در آن‌ها کار می‌کند باز کنید و برگردید.
+Pixel Suite health report	گزارش سلامت Pixel Suite
+Premium	ویژه
+Runs in	اجرا در
+Scope	دامنه
+Share report	هم‌رسانی گزارش
+Working	کار می‌کند
+Errors	خطاها
+Normal features	قابلیت‌های عادی
+Patreon features	قابلیت‌های Patreon
+Collecting logs…	در حال جمع‌آوری گزارش‌ها…
+Analyzes every feature and finds what needs fixing	همه قابلیت‌ها را بررسی می‌کند و آنچه نیاز به رفع دارد را پیدا می‌کند
+Health check	بررسی سلامت
+Pixel Suite health check	بررسی سلامت Pixel Suite
+Mark as normal	علامت‌گذاری به‌عنوان عادی
+Did you test it?	آزمایشش کردید؟
+LSPosed is in safe mode	LSPosed در حالت امن است
+Every feature is off until the phone restarts. Share the report so the cause can be found.	تا راه‌اندازی مجدد گوشی همه قابلیت‌ها خاموش هستند. گزارش را به اشتراک بگذارید تا علت پیدا شود.
+Share the app too?	برنامه هم به اشتراک گذاشته شود؟
+Some features aren't working with these apps. The report needs a copy of them so they can be fixed:	برخی قابلیت‌ها با این برنامه‌ها کار نمی‌کنند. برای رفع مشکل، گزارش به یک نسخه از آن‌ها نیاز دارد:
+If you choose No, nothing is shared.	اگر «نه» را انتخاب کنید، چیزی به اشتراک گذاشته نمی‌شود.
+Wallet (stock)	Wallet (پیش‌فرض)
+Wallet (stock) opens Google Wallet.	Wallet (پیش‌فرض) Google Wallet را باز می‌کند.
+Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	چراغ‌قوه را روشن یا خاموش کنید، دوربین یا Google Wallet (پیش‌فرض) را باز کنید، یا کاری انجام ندهید.
+Share the app APK	اشتراک‌گذاری APK برنامه
+No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	هیچ داده یا اطلاعات شخصی استخراج نمی‌شود. فقط APK پایه برنامه به اشتراک گذاشته می‌شود و هیچ چیز دیگری همراه آن نیست. این کار به پیدا کردن و رفع ناسازگاری‌ها کمک می‌کند.
+For Android system features, Android's own system file is shared instead.	برای قابلیت‌های سیستمی Android، به‌جای آن فایل سیستمی خود Android به اشتراک گذاشته می‌شود.
+Android (system)	Android (سیستم)
+Share the Android system file	اشتراک‌گذاری فایل سیستمی Android
+No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	هیچ داده یا اطلاعات شخصی استخراج نمی‌شود. فقط فایل سیستمی خود Android (services.jar) به اشتراک گذاشته می‌شود و هیچ چیز دیگری همراه آن نیست. این کار به پیدا کردن و رفع ناسازگاری‌ها کمک می‌کند.
+For Android system features, Android's own system file (services.jar) is shared instead.	برای قابلیت‌های سیستمی Android، به‌جای آن فایل سیستمی خود Android (services.jar) به اشتراک گذاشته می‌شود.
+Some features aren't working with this Android version. The report needs Android's system file so they can be fixed:	برخی قابلیت‌ها با این نسخه Android کار نمی‌کنند. برای رفع مشکل، گزارش به فایل سیستمی Android نیاز دارد:
+Preparing report	در حال آماده‌سازی گزارش
+Reading the health check…	در حال خواندن بررسی سلامت…
+Collecting the system log…	در حال جمع‌آوری گزارش سیستم…
+Collecting LSPosed logs…	در حال جمع‌آوری گزارش‌های LSPosed…
+Collecting crash logs…	در حال جمع‌آوری گزارش‌های خرابی…
+Collecting system info…	در حال جمع‌آوری اطلاعات سیستم…
+Collecting Pixel Suite's log…	در حال جمع‌آوری گزارش Pixel Suite…
+Extracting APK…	در حال استخراج APK…
+Extracting the Android system file…	در حال استخراج فایل سیستم Android…
+Packing the report…	در حال بسته‌بندی گزارش…
+Opening share…	در حال باز کردن اشتراک‌گذاری…
+Pixel Suite shortcuts	میان‌برهای Pixel Suite
+Pixel launcher shortcuts	میان‌برهای Pixel launcher
+Hold an app on the home screen once, then come back: Pixel launcher's shortcuts show up here.	یک بار برنامه‌ای را در صفحه اصلی نگه دارید و برگردید: میان‌برهای Pixel launcher اینجا نشان داده می‌شوند.
+Hold and drag a shortcut to move it. Turn its switch off to hide it.	برای جابه‌جایی، میان‌بر را نگه دارید و بکشید. برای پنهان کردن، کلیدش را خاموش کنید.
+Reorder and hide shortcuts	چیدن و پنهان کردن میان‌برها
+Syncing dialer notes	در حال همگام‌سازی یادداشت‌های شماره‌گیر

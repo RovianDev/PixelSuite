@@ -54,6 +54,9 @@ public class Module extends XposedModule {
     @Override
     public void onPackageReady(PackageReadyParam param) {
         if (!param.isFirstPackage()) return;
+
+        android.util.Log.w("PixelSuite", "Module: " + BuildStamp.NAME + " loaded in " + param.getPackageName());
+        Safe.run(() -> Health.watchCrashes());
         ClassLoader cl = param.getClassLoader();
         String pkg = param.getPackageName();
         if (GMS.equals(pkg)) return;
@@ -70,6 +73,7 @@ public class Module extends XposedModule {
             Safe.run(() -> WidgetPanel.installLock(cl));
             Safe.run(() -> SuperDark.installSystemUi(cl));
             Safe.run(() -> StatusBarFade.installSystemUi(cl));
+            Safe.run(() -> StatusBarRegions.install(cl));
             Safe.run(() -> LockChipTap.installSystemUi(cl));
             Safe.run(() -> LockTapHistory.install(cl));
             Safe.run(() -> SystemToasts.install(cl));
@@ -87,7 +91,7 @@ public class Module extends XposedModule {
             Safe.run(() -> PrivacyFolders.install(cl));
             Safe.run(() -> PrivacyBadges.install(cl));
             Safe.run(() -> PrivacyGuard.install(cl));
-            Safe.run(() -> FeedBackdrop.install());
+            Safe.run(() -> FeedBackdrop.install(cl));
             Safe.run(() -> OneAppFolders.install(cl));
             Safe.run(() -> LauncherFeatures.install(cl));
             Safe.run(() -> DrawerScrollEdges.install());
@@ -134,6 +138,8 @@ public class Module extends XposedModule {
             if (SETTINGS.equals(pkg)) Safe.run(() -> SettingsSearchTone.install());
             Safe.run(() -> GoogleFeedAds.install(cl));
             Safe.run(() -> GoogleFeedTap.install(cl));
+            Safe.run(() -> GoogleFeedReturn.install());
+            Safe.run(() -> GoogleFeedFirstFrame.install());
         } else if (SuperDarkApps.GBOARD.equals(pkg) || SETTINGS.equals(pkg) || SuperDarkApps.SETTINGS_SEARCH.equals(pkg)
                 || "com.google.android.packageinstaller".equals(pkg) || "com.android.packageinstaller".equals(pkg)) {
             Safe.run(() -> SuperDarkApps.install(cl, pkg));
@@ -157,4 +163,5 @@ public class Module extends XposedModule {
         try { String name = (String) android.app.Application.class.getMethod("getProcessName").invoke(null); return name != null && name.endsWith(":screenshot"); }
         catch (Throwable t) { return false; }
     }
+
 }

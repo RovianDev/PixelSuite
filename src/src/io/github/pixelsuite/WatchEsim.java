@@ -34,7 +34,7 @@ final class WatchEsim {
                 Map<String, String> found = scan(ai.sourceDir);
                 if (found == null) { return; }
                 if (hook(cl, found)) save(cacheFile(ai), found);
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         } }, "pixelsuite-watch-scan");
         t.setPriority(Thread.MIN_PRIORITY);
         t.start();
@@ -83,7 +83,7 @@ final class WatchEsim {
                         more.add(qr);
                         more.addAll((Collection<?>) p.args[0]);
                         p.args[0] = more;
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
             Class<?> page = Class.forName(names.get("page"), false, cl);

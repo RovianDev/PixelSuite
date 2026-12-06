@@ -22,6 +22,9 @@ final class LauncherHideSearch {
     private static boolean legacy;
     private static int qsbHeightId, qsbShadowId;
     private static boolean drawerWarned;
+    private static volatile String state="no grid built yet";
+
+    static String state(){return state;}
     private LauncherHideSearch() {}
     private static Object get(Object o,String name)throws Exception {
         return field(o.getClass(),name).get(o);
@@ -87,6 +90,7 @@ final class LauncherHideSearch {
             if(Xp.hookAllMethods(builder,"build",new Xp.Callback(){
                 protected void beforeHookedMethod(Xp.Param p){Build b=new Build();b.previous=builds.get();b.builder=p.thisObject;builds.set(b);}
                 protected void afterHookedMethod(Xp.Param p){Build b=builds.get();if(b!=null){restoreSpace(b);if(b.previous==null)builds.remove();else builds.set(b.previous);}
+                    if(b!=null){String now=(enabled?"on":"off")+(ready?"":" (not ready)")+", last grid built "+(b.hidden?"without":"with")+" the search bar's space";if(!now.equals(state)){state=now;Health.trace("LauncherHideSearch","grid: hide search bar "+now);}}
                     if(b!=null&&b.hidden&&p.getResult()!=null&&!Boolean.TRUE.equals(stock.get()))keepDrawer(p.thisObject,p.getResult());}
             }).isEmpty())throw new IllegalStateException("profile builder unavailable");
             int propertyHooks=Xp.hookAllConstructors(properties,new Xp.Callback(){protected void afterHookedMethod(Xp.Param p)throws Throwable{seen(p.thisObject);}}).size();

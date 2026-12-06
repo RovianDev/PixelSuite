@@ -40,7 +40,6 @@ final class GboardSelectMenu {
         } catch (Throwable ignored) { }
     }
 
-
     private static boolean marked(CursorAnchorInfo info) {
         CharSequence c = info.getComposingText();
         return info.getComposingTextStart() == sMarkFrom && c != null && c.length() == sMarkTo - sMarkFrom;

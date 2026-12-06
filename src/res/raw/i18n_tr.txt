@@ -52,8 +52,8 @@ Search	Ara
 Search unavailable	Arama kullanılamıyor
 Search, button	Ara, düğme
 Searching…	Aranıyor…
-\nYour current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	\nMevcut Pixel Suite kurulumunuz değiştirilecek. Pixel Başlatıcı bir kez yeniden başlar.
-• Pixel Launcher setup: drawer folders, sorting, renames and locks\n	• Pixel Başlatıcı kurulumu: çekmece klasörleri, sıralama, yeniden adlandırmalar ve kilitler\n
+\nYour current Pixel Suite setup will be replaced. Pixel launcher restarts once.	\nMevcut Pixel Suite kurulumunuz değiştirilecek. Pixel Başlatıcı bir kez yeniden başlar.
+• Pixel launcher setup: drawer folders, sorting, renames and locks\n	• Pixel Başlatıcı kurulumu: çekmece klasörleri, sıralama, yeniden adlandırmalar ve kilitler\n
 • Share menu: pinned order and hidden apps\n	• Paylaşım menüsü: sabitlenmiş sıra ve gizli uygulamalar\n
 App and data	Uygulama ve veriler
 App only	Yalnızca uygulama
@@ -252,28 +252,28 @@ Yours to keep on this phone. Patreon is not required.	Bu telefonda sizin. Patreo
 • **IMS Stack** (com.android.imsstack)\n• **Phone Services** (com.android.phone)\n\nSelect both, then reboot. Later toggle changes apply instantly.	• **IMS Stack** (com.android.imsstack)\n• **Telefon Hizmetleri** (com.android.phone)\n\nİkisini de seçin, sonra yeniden başlatın. Sonraki anahtar değişiklikleri hemen uygulanır.
 • **Phone Services** (com.android.phone)\n\nSelect it, then reboot. Later toggle changes apply instantly.	• **Telefon Hizmetleri** (com.android.phone)\n\nSeçin, sonra yeniden başlatın. Sonraki anahtar değişiklikleri hemen uygulanır.
 • **Phone** (com.google.android.dialer)\n• **System Framework** (system) — recording support\n\nReopen Phone after adding its scope.	• **Telefon** (com.google.android.dialer)\n• **Sistem Çerçevesi** (system) — kayıt desteği\n\nKapsamını ekledikten sonra Telefon'u yeniden açın.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher)	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher)
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — simgeler, klasörler, menüler ve çekmecenin yumuşak kenarı\n• **Sistem Arayüzü** (com.android.systemui) — sistem menüleri ve mesajları\n• **Pixel Stüdyo** (com.google.android.apps.pixel.creativeassistant)\n• **Google Fotoğraflar** (com.google.android.apps.photos) — düzenleyici menüleri\n\nSüper Karanlık ek kapsamlarını kendi sayfasında listeler.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — başlatıcı özellikleri\n• **Google** (com.google.android.googlequicksearchbox) — Google aramasında özelleştirilmiş uygulamalar\n• **Sistem Arayüzü** (com.android.systemui) — bildirim mesajı konumu
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — başlatıcı simgeleri ve adları\n• **Google** (com.google.android.googlequicksearchbox) — ana ekran Google araması
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — hareket çubuğunun yanındaki gezinme düğmeleri\n• **Sistem Çerçevesi** (system) — uygulamalar alt menülerini düğmelerin üstünde tutar\n• **Gboard** (com.google.android.inputmethod.latin) — klavye kapatma düğmesi
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — son kullanılan uygulamalar\n• **Sistem Arayüzü** (com.android.systemui) — yatay durum çubuğu
+• **Pixel launcher** (com.google.android.apps.nexuslauncher)	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher)
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — simgeler, klasörler, menüler ve çekmecenin yumuşak kenarı\n• **Sistem Arayüzü** (com.android.systemui) — sistem menüleri ve mesajları\n• **Pixel Stüdyo** (com.google.android.apps.pixel.creativeassistant)\n• **Google Fotoğraflar** (com.google.android.apps.photos) — düzenleyici menüleri\n\nSüper Karanlık ek kapsamlarını kendi sayfasında listeler.
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — başlatıcı özellikleri\n• **Google** (com.google.android.googlequicksearchbox) — Google aramasında özelleştirilmiş uygulamalar\n• **Sistem Arayüzü** (com.android.systemui) — bildirim mesajı konumu
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — başlatıcı simgeleri ve adları\n• **Google** (com.google.android.googlequicksearchbox) — ana ekran Google araması
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — hareket çubuğunun yanındaki gezinme düğmeleri\n• **Sistem Çerçevesi** (system) — uygulamalar alt menülerini düğmelerin üstünde tutar\n• **Gboard** (com.google.android.inputmethod.latin) — klavye kapatma düğmesi
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — son kullanılan uygulamalar\n• **Sistem Arayüzü** (com.android.systemui) — yatay durum çubuğu
 • **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshots\n• **Google Photos** (com.google.android.apps.photos) — photos	• **Pixel Stüdyo** (com.google.android.apps.pixel.creativeassistant) — ekran görüntüleri\n• **Google Fotoğraflar** (com.google.android.apps.photos) — fotoğraflar
 • **Pixel watch** (com.google.android.apps.wear.companion)	• **Pixel Watch** (com.google.android.apps.wear.companion)
 • **Play Store** (com.android.vending) — app update blocking\n• **System Framework** (system)\n• **Settings** (com.android.settings) — OTA and factory-reset blocking	• **Play Store** (com.android.vending) — uygulama güncelleme engelleme\n• **Sistem Çerçevesi** (system)\n• **Ayarlar** (com.android.settings) — OTA ve fabrika ayarlarına sıfırlama engelleme
 • **Play Store** (com.android.vending)\n• **System Framework** (system), to restore a saved version	• **Play Store** (com.android.vending)\n• **Sistem Çerçevesi** (system), kayıtlı bir sürümü geri yüklemek için
 • **Share sheet** (com.android.intentresolver)\n• **Google Photos** (com.google.android.apps.photos) — matching Photos share-page colors	• **Paylaşım sayfası** (com.android.intentresolver)\n• **Google Fotoğraflar** (com.google.android.apps.photos) — Fotoğraflar paylaşım sayfasının uyumlu renkleri
 • **System Framework** (system)	• **Sistem Çerçevesi** (system)
-• **System Framework** (system) — app protection\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **Sistem Çerçevesi** (system) — uygulama koruması\n• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — uygulama ve klasör kilitleri\n• **Sistem Arayüzü** (com.android.systemui) — kimlik doğrulama istemleri\n\nTelefonunuzun ekran kilidini ayarlayın, sonra kapsamları ekledikten sonra yeniden başlatın.
-• **System Framework** (system) — the power button\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **Sistem Çerçevesi** (system) — güç düğmesi\n• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — Circle to Search
+• **System Framework** (system) — app protection\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **Sistem Çerçevesi** (system) — uygulama koruması\n• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — uygulama ve klasör kilitleri\n• **Sistem Arayüzü** (com.android.systemui) — kimlik doğrulama istemleri\n\nTelefonunuzun ekran kilidini ayarlayın, sonra kapsamları ekledikten sonra yeniden başlatın.
+• **System Framework** (system) — the power button\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **Sistem Çerçevesi** (system) — güç düğmesi\n• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — Circle to Search
 • **System Framework** (system) — update blocking\n• **Settings** (com.android.settings) — update and reset controls	• **Sistem Çerçevesi** (system) — güncelleme engelleme\n• **Ayarlar** (com.android.settings) — güncelleme ve sıfırlama kontrolleri
-• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **Sistem Çerçevesi** (system) — uyandırma, uyku ve ekran görüntüleri\n• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — uygulama sürükleme\n• **Sistem Arayüzü** (com.android.systemui) — kayıt kontrolleri\n• **Pixel Stüdyo** (com.google.android.apps.pixel.creativeassistant) — ekran görüntüsü kırpma
+• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **Sistem Çerçevesi** (system) — uyandırma, uyku ve ekran görüntüleri\n• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — uygulama sürükleme\n• **Sistem Arayüzü** (com.android.systemui) — kayıt kontrolleri\n• **Pixel Stüdyo** (com.google.android.apps.pixel.creativeassistant) — ekran görüntüsü kırpma
 • **System Framework** (system), to restore a saved version (also an older one)	• **Sistem Çerçevesi** (system), kayıtlı bir sürümü geri yüklemek için (eski bir sürüm de olabilir)
 • **System Framework** (system)\n• **System UI** (com.android.systemui)	• **Sistem Çerçevesi** (system)\n• **Sistem Arayüzü** (com.android.systemui)
 • **System UI** (com.android.systemui)	• **Sistem Arayüzü** (com.android.systemui)
 • **System UI** (com.android.systemui) — always-on display\n• **System Framework** (system) — starts the always-on display even with the other lock screen display options off	• **Sistem Arayüzü** (com.android.systemui) — her zaman açık ekran\n• **Sistem Çerçevesi** (system) — diğer kilit ekranı gösterim seçenekleri kapalıyken bile her zaman açık ekranı başlatır
 • **System UI** (com.android.systemui) — the lock screen PIN	• **Sistem Arayüzü** (com.android.systemui) — kilit ekranı PIN'i
-• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **Sistem Arayüzü** (com.android.systemui)\n• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Ayarlar** (com.android.settings)\n• **Ayarlar Hizmetleri** (com.google.android.settings.intelligence)\n• **Paket yükleyici** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nDüzenleyici stili için **Pixel Stüdyo** (com.google.android.apps.pixel.creativeassistant) ve **Google Fotoğraflar** (com.google.android.apps.photos) öğelerini de seçin. Kapsamları ekledikten sonra yeniden başlatın.
+• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **Sistem Arayüzü** (com.android.systemui)\n• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Ayarlar** (com.android.settings)\n• **Ayarlar Hizmetleri** (com.google.android.settings.intelligence)\n• **Paket yükleyici** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nDüzenleyici stili için **Pixel Stüdyo** (com.google.android.apps.pixel.creativeassistant) ve **Google Fotoğraflar** (com.google.android.apps.photos) öğelerini de seçin. Kapsamları ekledikten sonra yeniden başlatın.
 Auto (A–Z)	Otomatik (A–Z)
 Custom	Özel
 Sort	Sırala
@@ -379,7 +379,7 @@ Icon pack	Simge paketi
 Loading icon packs…	Simge paketleri yükleniyor…
 Loading icons…	Simgeler yükleniyor…
 No icon packs installed yet	Henüz yüklü simge paketi yok
-Pixel Launcher's own icons, including themed icons	Pixel Başlatıcı'ın kendi simgeleri, temalı simgeler dahil
+Pixel launcher's own icons, including themed icons	Pixel Başlatıcı'ın kendi simgeleri, temalı simgeler dahil
 System default	Sistem varsayılanı
 Unavailable	Kullanılamıyor
 Rename app	Uygulamayı yeniden adlandır
@@ -812,7 +812,7 @@ Capture, sleep, wake and app dragging.	Yakalama, uyku, uyandırma ve uygulama s�
 Changelog	Değişiklik günlüğü
 Changes apply the next time the chosen apps open.	Değişiklikler, seçilen uygulamalar bir sonraki açılışta geçerli olur.
 Changes only the text under icons.\nIcon size and shape stay the same.	Yalnızca simgelerin altındaki metni değiştirir.\nSimge boyutu ve şekli aynı kalır.
-Changing this option restarts Pixel Launcher.	Bu seçeneği değiştirmek Pixel Başlatıcı'ı yeniden başlatır.
+Changing this option restarts Pixel launcher.	Bu seçeneği değiştirmek Pixel Başlatıcı'ı yeniden başlatır.
 Check for updates	Güncellemeleri kontrol et
 Check for updates automatically	Güncellemeleri otomatik kontrol et
 Check for updates now	Güncellemeleri şimdi kontrol et
@@ -1294,15 +1294,15 @@ Only Chrome uses this VPN. Other apps keep their own connection.	Bu VPN'i yalnı
 All apps except Chrome	Chrome hariç tüm uygulamalar
 • 1 setting	• 1 ayar
 • 1 custom icon	• 1 özel simge
-• Pixel Launcher setup: drawer folders, sorting, renames and locks	• Pixel Başlatıcı kurulumu: çekmece klasörleri, sıralama, adlar ve kilitler
+• Pixel launcher setup: drawer folders, sorting, renames and locks	• Pixel Başlatıcı kurulumu: çekmece klasörleri, sıralama, adlar ve kilitler
 • Share menu: pinned order and hidden apps	• Paylaşım menüsü: sabit sıra ve gizli uygulamalar
-Your current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	Mevcut Pixel Suite kurulumunuz değiştirilecek. Pixel Başlatıcı bir kez yeniden başlar.
+Your current Pixel Suite setup will be replaced. Pixel launcher restarts once.	Mevcut Pixel Suite kurulumunuz değiştirilecek. Pixel Başlatıcı bir kez yeniden başlar.
 Two rows, shortcuts on top	İki sıra, kısayollar üstte
 Two rows	İki sıra
 Side buttons hidden	Yan düğmeler gizli
 Menu button hidden	Menü düğmesi gizli
 Emoji/voice hidden	Emoji/ses gizli
-Adds navigation buttons beside the gesture bar. After the module update, restart Pixel Launcher once; button choices then apply live.	Hareket çubuğunun yanına gezinme düğmeleri ekler. Modül güncellemesinden sonra Pixel Başlatıcı'ı bir kez yeniden başlatın; sonra düğme seçimleri anında uygulanır.
+Adds navigation buttons beside the gesture bar. After the module update, restart Pixel launcher once; button choices then apply live.	Hareket çubuğunun yanına gezinme düğmeleri ekler. Modül güncellemesinden sonra Pixel Başlatıcı'ı bir kez yeniden başlatın; sonra düğme seçimleri anında uygulanır.
 Sign-in timed out	Oturum açma zaman aşımına uğradı
 Address setup timed out	Adres kurulumu zaman aşımına uğradı
 Server renewed its keys	Sunucu anahtarlarını yeniledi
@@ -1376,7 +1376,7 @@ Digital Wellbeing	Dijital Denge
 Enable these scopes in LSPosed and reboot. Only verified Settings-origin activities and safely identified scrolling regions are styled. Unsupported regions are skipped.	Bu kapsamları LSPosed'da açın ve yeniden başlatın. Yalnızca doğrulanmış, Ayarlar'dan açılan ekranlar ve güvenle tanınan kaydırma alanları biçimlenir. Desteklenmeyen alanlar atlanır.
 Telegram	Telegram
 Patreon	Patreon
-Pixel Launcher	Pixel Başlatıcı
+Pixel launcher	Pixel Başlatıcı
 Pixel Studio	Pixel Stüdyo
 Hold power button when locked	Kilitliyken güç düğmesini basılı tutma
 While your phone is locked, a hold does what you pick in Hold power button when locked. Each choice works on its own.	Telefonunuz kilitliyken basılı tutmak, "Kilitliyken güç düğmesini basılı tutma" bölümünde seçtiğiniz işlemi yapar. Her seçim kendi başına çalışır.
@@ -1407,8 +1407,8 @@ Couldn't share. Try again.	Paylaşılamadı. Tekrar deneyin.
 Your name	Adınız
 Optional	İsteğe bağlı
 Game Over	Oyun bitti
-{0}• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **Sistem Arayüzü** (com.android.systemui)\n• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Ayarlar** (com.android.settings)\n• **Ayarlar Hizmetleri** (com.google.android.settings.intelligence)\n• **Paket yükleyici** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nDüzenleyici stili için **Pixel Stüdyo** (com.google.android.apps.pixel.creativeassistant) ve **Google Fotoğraflar** (com.google.android.apps.photos) öğelerini de seçin. Kapsamları ekledikten sonra yeniden başlatın.
-{0}• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — simgeler, klasörler, menüler ve çekmecenin yumuşak kenarı\n• **Sistem Arayüzü** (com.android.systemui) — sistem menüleri ve mesajları\n• **Pixel Stüdyo** (com.google.android.apps.pixel.creativeassistant)\n• **Google Fotoğraflar** (com.google.android.apps.photos) — düzenleyici menüleri\n\nSüper Karanlık ek kapsamlarını kendi sayfasında listeler.
+{0}• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **Sistem Arayüzü** (com.android.systemui)\n• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Ayarlar** (com.android.settings)\n• **Ayarlar Hizmetleri** (com.google.android.settings.intelligence)\n• **Paket yükleyici** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nDüzenleyici stili için **Pixel Stüdyo** (com.google.android.apps.pixel.creativeassistant) ve **Google Fotoğraflar** (com.google.android.apps.photos) öğelerini de seçin. Kapsamları ekledikten sonra yeniden başlatın.
+{0}• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — simgeler, klasörler, menüler ve çekmecenin yumuşak kenarı\n• **Sistem Arayüzü** (com.android.systemui) — sistem menüleri ve mesajları\n• **Pixel Stüdyo** (com.google.android.apps.pixel.creativeassistant)\n• **Google Fotoğraflar** (com.google.android.apps.photos) — düzenleyici menüleri\n\nSüper Karanlık ek kapsamlarını kendi sayfasında listeler.
 {0} goes back to this version. Its data stays as it is now. If it doesn't open after, clear its storage in Settings.	{0} bu sürüme döner. Verileri şu anki gibi kalır. Sonrasında açılmazsa Ayarlar'dan depolama alanını temizleyin.
 There's no room on the speed dial for its {0} websites, so they'll be deleted with the folder.	Hızlı aramada {0} web sitesi için yer yok, bu yüzden klasörle birlikte silinecek.
 Saved {0}. Tap Update in Play Store. {1} is held back again once it's updated.	{0} kaydedildi. Play Store'da Güncelle'ye dokunun. {1} güncellendikten sonra yeniden bekletilir.
@@ -2183,8 +2183,88 @@ Sort folders	Klasörleri sırala
 Hold a folder on the home screen and choose Sort.	Ana ekrandaki bir klasörü basılı tutup Sırala'yı seçin.
 Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	Bir uygulamayı, klasörü veya ana ekranı basılı tuttuğunuzda görmek istediklerinizi açın. Kapalı olanlar gösterilmez.
 Clear badge clears the notifications that can be dismissed, and the dot goes away.	Rozeti temizle, kapatılabilen bildirimleri temizler ve nokta kaybolur.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — basılı tutma menüsü\n• **Sistem Çerçevesi** (system) — Durmaya zorla
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — basılı tutma menüsü\n• **Sistem Çerçevesi** (system) — Durmaya zorla
 Hold the home screen and choose Pixel Suite settings.	Ana ekranı basılı tutup Pixel Suite ayarları'nı seçin.
 One panel	Tek panel
-Show hold menus as one panel instead of Pixel Launcher's separate cards.	Basılı tutma menülerini Pixel Başlatıcı'nın ayrı kartları yerine tek panelde gösterin.
+Show hold menus as one panel instead of Pixel launcher's separate cards.	Basılı tutma menülerini Pixel Başlatıcı'nın ayrı kartları yerine tek panelde gösterin.
 With One panel off, an app's shortcuts get their own card when they aren't hidden.	Tek panel kapalıyken, bir uygulamanın kısayolları gizli değilse kendi kartında görünür.
+Shortcut order	Kısayol sırası
+Pixel launcher's own shortcuts	Pixel launcher'ın kendi kısayolları
+Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	Kısayol sırası, bir uygulamayı basılı tuttuğunuzda Pixel Suite kısayollarının Pixel launcher'ın kendi kısayollarının üstünde mi altında mı görüneceğini belirler.
+Pixel Suite section	Pixel Suite bölümü
+Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Pixel Suite kısayollarını kendi bölümlerine koyun. Açmak veya kapatmak için dokunun.
+Open both at once	İkisini birden aç
+Keep the Pixel Suite section open when you open Shortcuts or Actions.	Kısayollar veya İşlemler'i açtığınızda Pixel Suite bölümü açık kalır.
+Show Pixel Suite shortcuts	Pixel Suite kısayollarını göster
+Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Pixel launcher'ın kendi kısayollarından birini gizlemek için kapatın. Hepsi kapalıyken İşlemler kaybolur.
+Feature health	Özellik sağlığı
+What an update broke, the moment it does	Bir güncellemenin bozduğu şey, anında
+Something stopped working	Bir şey çalışmayı bıraktı
+Everything works	Her şey çalışıyor
+Not marked as good yet	Henüz iyi olarak işaretlenmedi
+No checks yet	Henüz denetim yok
+Mark everything as good	Tümünü iyi olarak işaretle
+Chrome	Chrome
+Pixel Suite	Pixel Suite
+Crash	Çökme
+Every feature checks itself. Share the report so problems can be fixed.	Her özellik kendini denetler. Sorunların düzeltilebilmesi için raporu paylaşın.
+The report holds only logs related to fixes, nothing else. No personal data or information is collected.	Rapor yalnızca düzeltmelerle ilgili günlükleri içerir, başka hiçbir şey içermez. Hiçbir kişisel veri veya bilgi toplanmaz.
+Share the app APK when needed	Gerektiğinde uygulamanın APK'sını paylaş
+Needed with your first report, so it stays on.	İlk raporunuz için gerekli, bu yüzden açık kalır.
+Hooks placed	Yerleştirilen hook
+Incompatible	Uyumsuz
+Issue	Sorun
+Check failed	Denetim başarısız
+Handled error	Ele alınan hata
+New since it last worked	En son çalıştığından beri yeni
+Not found	Bulunamadı
+Not working	Çalışmıyor
+Nothing reported yet. Open the apps Pixel Suite works in, then come back.	Henüz rapor yok. Pixel Suite'in çalıştığı uygulamaları açıp geri gelin.
+Pixel Suite health report	Pixel Suite sağlık raporu
+Premium	Premium
+Runs in	Çalıştığı yer
+Scope	Kapsam
+Share report	Raporu paylaş
+Working	Çalışıyor
+Errors	Hatalar
+Normal features	Normal özellikler
+Patreon features	Patreon özellikleri
+Collecting logs…	Günlükler toplanıyor…
+Analyzes every feature and finds what needs fixing	Her özelliği analiz eder ve düzeltilmesi gerekenleri bulur
+Health check	Sağlık kontrolü
+Pixel Suite health check	Pixel Suite sağlık kontrolü
+Mark as normal	Normal olarak işaretle
+Did you test it?	Test ettiniz mi?
+LSPosed is in safe mode	LSPosed güvenli modda
+Every feature is off until the phone restarts. Share the report so the cause can be found.	Telefon yeniden başlayana kadar tüm özellikler kapalı. Nedenin bulunması için raporu paylaşın.
+Share the app too?	Uygulama da paylaşılsın mı?
+Some features aren't working with these apps. The report needs a copy of them so they can be fixed:	Bazı özellikler bu uygulamalarla çalışmıyor. Düzeltilebilmeleri için raporda bunların bir kopyası gerekiyor:
+If you choose No, nothing is shared.	Hayır'ı seçerseniz hiçbir şey paylaşılmaz.
+Wallet (stock)	Cüzdan (stok)
+Wallet (stock) opens Google Wallet.	Cüzdan (stok) Google Cüzdan'ı açar.
+Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	El fenerini açın veya kapatın, kamerayı ya da Google Cüzdan'ı (stok) açın veya hiçbir şey yapmayın.
+Share the app APK	Uygulamanın APK'sını paylaş
+No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	Hiçbir kişisel veri veya bilgi alınmaz. Yalnızca uygulamanın temel APK'sı paylaşılır, başka hiçbir şey paylaşılmaz. Uyumsuzlukları bulup düzeltmeye yardımcı olur.
+For Android system features, Android's own system file is shared instead.	Android sistem özellikleri için bunun yerine Android'in kendi sistem dosyası paylaşılır.
+Android (system)	Android (sistem)
+Share the Android system file	Android sistem dosyasını paylaş
+No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	Hiçbir kişisel veri veya bilgi alınmaz. Yalnızca Android'in kendi sistem dosyası (services.jar) paylaşılır, başka hiçbir şey paylaşılmaz. Uyumsuzlukları bulup düzeltmeye yardımcı olur.
+For Android system features, Android's own system file (services.jar) is shared instead.	Android sistem özellikleri için bunun yerine Android'in kendi sistem dosyası (services.jar) paylaşılır.
+Some features aren't working with this Android version. The report needs Android's system file so they can be fixed:	Bazı özellikler bu Android sürümüyle çalışmıyor. Düzeltilebilmeleri için raporda Android'in sistem dosyası gerekiyor:
+Preparing report	Rapor hazırlanıyor
+Reading the health check…	Sağlık kontrolü okunuyor…
+Collecting the system log…	Sistem günlüğü toplanıyor…
+Collecting LSPosed logs…	LSPosed günlükleri toplanıyor…
+Collecting crash logs…	Çökme günlükleri toplanıyor…
+Collecting system info…	Sistem bilgileri toplanıyor…
+Collecting Pixel Suite's log…	Pixel Suite günlüğü toplanıyor…
+Extracting APK…	APK çıkarılıyor…
+Extracting the Android system file…	Android sistem dosyası çıkarılıyor…
+Packing the report…	Rapor paketleniyor…
+Opening share…	Paylaşım açılıyor…
+Pixel Suite shortcuts	Pixel Suite kısayolları
+Pixel launcher shortcuts	Pixel launcher kısayolları
+Hold an app on the home screen once, then come back: Pixel launcher's shortcuts show up here.	Ana ekranda bir uygulamayı bir kez basılı tutup geri gelin: Pixel launcher kısayolları burada görünür.
+Hold and drag a shortcut to move it. Turn its switch off to hide it.	Taşımak için kısayolu basılı tutup sürükleyin. Gizlemek için anahtarını kapatın.
+Reorder and hide shortcuts	Kısayolları sırala ve gizle
+Syncing dialer notes	Çevirici notları eşitleniyor

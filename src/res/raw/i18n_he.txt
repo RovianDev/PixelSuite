@@ -52,8 +52,8 @@ Search	חיפוש
 Search unavailable	החיפוש לא זמין
 Search, button	חיפוש, לחצן
 Searching…	מחפשים…
-\nYour current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	\nההגדרה הנוכחית של Pixel Suite תוחלף. משגר Pixel יופעל מחדש פעם אחת.
-• Pixel Launcher setup: drawer folders, sorting, renames and locks\n	• הגדרת משגר Pixel: תיקיות במגירה, מיון, שינויי שם ונעילות\n
+\nYour current Pixel Suite setup will be replaced. Pixel launcher restarts once.	\nההגדרה הנוכחית של Pixel Suite תוחלף. משגר Pixel יופעל מחדש פעם אחת.
+• Pixel launcher setup: drawer folders, sorting, renames and locks\n	• הגדרת משגר Pixel: תיקיות במגירה, מיון, שינויי שם ונעילות\n
 • Share menu: pinned order and hidden apps\n	• תפריט השיתוף: סדר מוצמד ואפליקציות מוסתרות\n
 App and data	אפליקציה ונתונים
 App only	אפליקציה בלבד
@@ -252,28 +252,28 @@ Yours to keep on this phone. Patreon is not required.	שלך לתמיד בטלפ
 • **IMS Stack** (com.android.imsstack)\n• **Phone Services** (com.android.phone)\n\nSelect both, then reboot. Later toggle changes apply instantly.	• **IMS Stack** (com.android.imsstack)\n• **שירותי הטלפון** (com.android.phone)\n\nבוחרים את שניהם ואז מפעילים מחדש. שינויים בהמשך חלים מיד.
 • **Phone Services** (com.android.phone)\n\nSelect it, then reboot. Later toggle changes apply instantly.	• **שירותי הטלפון** (com.android.phone)\n\nבוחרים אותו ואז מפעילים מחדש. שינויים בהמשך חלים מיד.
 • **Phone** (com.google.android.dialer)\n• **System Framework** (system) — recording support\n\nReopen Phone after adding its scope.	• **טלפון** (com.google.android.dialer)\n• **מסגרת המערכת** (system) — תמיכה בהקלטה\n\nאחרי הוספת ההיקף שלה פותחים שוב את הטלפון.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher)	• **משגר Pixel** (com.google.android.apps.nexuslauncher)
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — סמלים, תיקיות, תפריטים והשוליים הרכים של המגירה\n• **ממשק המשתמש של המערכת** (com.android.systemui) — תפריטים והודעות של המערכת\n• **סטודיו Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **תמונות Google** (com.google.android.apps.photos) — תפריטי העורך\n\nכהה במיוחד מפרט את ההיקפים הנוספים שלו בדף משלו.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — תכונות של מרכז האפליקציות\n• **Google** (com.google.android.googlequicksearchbox) — אפליקציות מותאמות בחיפוש Google\n• **ממשק המשתמש של המערכת** (com.android.systemui) — מיקום ההודעות הקופצות
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — סמלים ושמות במרכז האפליקציות\n• **Google** (com.google.android.googlequicksearchbox) — חיפוש Google במסך הבית
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — לחצני ניווט ליד סרגל התנועות\n• **מסגרת המערכת** (system) — האפליקציות שומרות את התפריטים התחתונים מעל הלחצנים\n• **Gboard** (com.google.android.inputmethod.latin) — לחצן סגירת המקלדת
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — אפליקציות אחרונות\n• **ממשק המשתמש של המערכת** (com.android.systemui) — שורת הסטטוס לרוחב
+• **Pixel launcher** (com.google.android.apps.nexuslauncher)	• **משגר Pixel** (com.google.android.apps.nexuslauncher)
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — סמלים, תיקיות, תפריטים והשוליים הרכים של המגירה\n• **ממשק המשתמש של המערכת** (com.android.systemui) — תפריטים והודעות של המערכת\n• **סטודיו Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **תמונות Google** (com.google.android.apps.photos) — תפריטי העורך\n\nכהה במיוחד מפרט את ההיקפים הנוספים שלו בדף משלו.
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — תכונות של מרכז האפליקציות\n• **Google** (com.google.android.googlequicksearchbox) — אפליקציות מותאמות בחיפוש Google\n• **ממשק המשתמש של המערכת** (com.android.systemui) — מיקום ההודעות הקופצות
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — סמלים ושמות במרכז האפליקציות\n• **Google** (com.google.android.googlequicksearchbox) — חיפוש Google במסך הבית
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — לחצני ניווט ליד סרגל התנועות\n• **מסגרת המערכת** (system) — האפליקציות שומרות את התפריטים התחתונים מעל הלחצנים\n• **Gboard** (com.google.android.inputmethod.latin) — לחצן סגירת המקלדת
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — אפליקציות אחרונות\n• **ממשק המשתמש של המערכת** (com.android.systemui) — שורת הסטטוס לרוחב
 • **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshots\n• **Google Photos** (com.google.android.apps.photos) — photos	• **סטודיו Pixel** (com.google.android.apps.pixel.creativeassistant) — צילומי מסך\n• **תמונות Google** (com.google.android.apps.photos) — תמונות
 • **Pixel watch** (com.google.android.apps.wear.companion)	• **Pixel Watch** (com.google.android.apps.wear.companion)
 • **Play Store** (com.android.vending) — app update blocking\n• **System Framework** (system)\n• **Settings** (com.android.settings) — OTA and factory-reset blocking	• **חנות Play** (com.android.vending) — חסימת עדכוני אפליקציות\n• **מסגרת המערכת** (system)\n• **הגדרות** (com.android.settings) — חסימת OTA ואיפוס להגדרות היצרן
 • **Play Store** (com.android.vending)\n• **System Framework** (system), to restore a saved version	• **חנות Play** (com.android.vending)\n• **מסגרת המערכת** (system), כדי לשחזר גרסה שמורה
 • **Share sheet** (com.android.intentresolver)\n• **Google Photos** (com.google.android.apps.photos) — matching Photos share-page colors	• **גיליון השיתוף** (com.android.intentresolver)\n• **תמונות Google** (com.google.android.apps.photos) — צבעים תואמים בדף השיתוף של תמונות
 • **System Framework** (system)	• **מסגרת המערכת** (system)
-• **System Framework** (system) — app protection\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **מסגרת המערכת** (system) — הגנה על אפליקציות\n• **משגר Pixel** (com.google.android.apps.nexuslauncher) — נעילת אפליקציות ותיקיות\n• **ממשק המשתמש של המערכת** (com.android.systemui) — בקשות אימות\n\nמגדירים נעילת מסך בטלפון, ואז מפעילים מחדש אחרי הוספת ההיקפים.
-• **System Framework** (system) — the power button\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **מסגרת המערכת** (system) — לחצן ההפעלה\n• **משגר Pixel** (com.google.android.apps.nexuslauncher) — מקיפים ומחפשים
+• **System Framework** (system) — app protection\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **מסגרת המערכת** (system) — הגנה על אפליקציות\n• **משגר Pixel** (com.google.android.apps.nexuslauncher) — נעילת אפליקציות ותיקיות\n• **ממשק המשתמש של המערכת** (com.android.systemui) — בקשות אימות\n\nמגדירים נעילת מסך בטלפון, ואז מפעילים מחדש אחרי הוספת ההיקפים.
+• **System Framework** (system) — the power button\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **מסגרת המערכת** (system) — לחצן ההפעלה\n• **משגר Pixel** (com.google.android.apps.nexuslauncher) — מקיפים ומחפשים
 • **System Framework** (system) — update blocking\n• **Settings** (com.android.settings) — update and reset controls	• **מסגרת המערכת** (system) — חסימת עדכונים\n• **הגדרות** (com.android.settings) — פקדי עדכון ואיפוס
-• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **מסגרת המערכת** (system) — התעוררות, שינה וצילומי מסך\n• **משגר Pixel** (com.google.android.apps.nexuslauncher) — גרירת אפליקציות\n• **ממשק המשתמש של המערכת** (com.android.systemui) — פקדי הקלטה\n• **סטודיו Pixel** (com.google.android.apps.pixel.creativeassistant) — חיתוך צילומי מסך
+• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **מסגרת המערכת** (system) — התעוררות, שינה וצילומי מסך\n• **משגר Pixel** (com.google.android.apps.nexuslauncher) — גרירת אפליקציות\n• **ממשק המשתמש של המערכת** (com.android.systemui) — פקדי הקלטה\n• **סטודיו Pixel** (com.google.android.apps.pixel.creativeassistant) — חיתוך צילומי מסך
 • **System Framework** (system), to restore a saved version (also an older one)	• **מסגרת המערכת** (system), כדי לשחזר גרסה שמורה (גם ישנה יותר)
 • **System Framework** (system)\n• **System UI** (com.android.systemui)	• **מסגרת המערכת** (system)\n• **ממשק המשתמש של המערכת** (com.android.systemui)
 • **System UI** (com.android.systemui)	• **ממשק המשתמש של המערכת** (com.android.systemui)
 • **System UI** (com.android.systemui) — always-on display\n• **System Framework** (system) — starts the always-on display even with the other lock screen display options off	• **ממשק המשתמש של המערכת** (com.android.systemui) — תצוגה פעילה תמידית\n• **מסגרת המערכת** (system) — מפעיל את התצוגה הפעילה תמידית גם כשאפשרויות התצוגה האחרות של מסך הנעילה כבויות
 • **System UI** (com.android.systemui) — the lock screen PIN	• **ממשק המשתמש של המערכת** (com.android.systemui) — קוד האימות של מסך הנעילה
-• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **ממשק המשתמש של המערכת** (com.android.systemui)\n• **משגר Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **הגדרות** (com.android.settings)\n• **שירותי ההגדרות** (com.google.android.settings.intelligence)\n• **מנהל התקנת החבילות** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nלעיצוב העורך צריך לבחור גם את **סטודיו Pixel** (com.google.android.apps.pixel.creativeassistant) ואת **תמונות Google** (com.google.android.apps.photos). אחרי הוספת ההיקפים מפעילים מחדש.
+• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **ממשק המשתמש של המערכת** (com.android.systemui)\n• **משגר Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **הגדרות** (com.android.settings)\n• **שירותי ההגדרות** (com.google.android.settings.intelligence)\n• **מנהל התקנת החבילות** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nלעיצוב העורך צריך לבחור גם את **סטודיו Pixel** (com.google.android.apps.pixel.creativeassistant) ואת **תמונות Google** (com.google.android.apps.photos). אחרי הוספת ההיקפים מפעילים מחדש.
 Auto (A–Z)	אוטומטי (A–Z)
 Custom	מותאם אישית
 Sort	מיון
@@ -379,7 +379,7 @@ Icon pack	חבילת סמלים
 Loading icon packs…	חבילות הסמלים נטענות…
 Loading icons…	הסמלים נטענים…
 No icon packs installed yet	עדיין לא הותקנו חבילות סמלים
-Pixel Launcher's own icons, including themed icons	הסמלים של משגר Pixel, כולל סמלים בעיצוב אישי
+Pixel launcher's own icons, including themed icons	הסמלים של משגר Pixel, כולל סמלים בעיצוב אישי
 System default	ברירת המחדל של המערכת
 Unavailable	לא זמין
 Rename app	שינוי שם האפליקציה
@@ -812,7 +812,7 @@ Capture, sleep, wake and app dragging.	צילום, שינה, התעוררות ו
 Changelog	יומן שינויים
 Changes apply the next time the chosen apps open.	השינויים יחולו בפעם הבאה שהאפליקציות שנבחרו ייפתחו.
 Changes only the text under icons.\nIcon size and shape stay the same.	משנה רק את הטקסט שמתחת לסמלים.\nהגודל והצורה של הסמלים לא משתנים.
-Changing this option restarts Pixel Launcher.	שינוי האפשרות הזו מפעיל מחדש את משגר Pixel.
+Changing this option restarts Pixel launcher.	שינוי האפשרות הזו מפעיל מחדש את משגר Pixel.
 Check for updates	בדיקת עדכונים
 Check for updates automatically	בדיקת עדכונים אוטומטית
 Check for updates now	בדיקת עדכונים עכשיו
@@ -1294,15 +1294,15 @@ Only Chrome uses this VPN. Other apps keep their own connection.	רק Chrome מ�
 All apps except Chrome	כל האפליקציות חוץ מ-Chrome
 • 1 setting	• הגדרה אחת
 • 1 custom icon	• סמל מותאם אחד
-• Pixel Launcher setup: drawer folders, sorting, renames and locks	• הגדרת משגר Pixel: תיקיות מגירה, מיון, שמות ונעילות
+• Pixel launcher setup: drawer folders, sorting, renames and locks	• הגדרת משגר Pixel: תיקיות מגירה, מיון, שמות ונעילות
 • Share menu: pinned order and hidden apps	• תפריט השיתוף: סדר מוצמד ואפליקציות מוסתרות
-Your current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	ההגדרות הנוכחיות של Pixel Suite יוחלפו. משגר Pixel יופעל מחדש פעם אחת.
+Your current Pixel Suite setup will be replaced. Pixel launcher restarts once.	ההגדרות הנוכחיות של Pixel Suite יוחלפו. משגר Pixel יופעל מחדש פעם אחת.
 Two rows, shortcuts on top	שתי שורות, קיצורים למעלה
 Two rows	שתי שורות
 Side buttons hidden	הכפתורים בצדדים מוסתרים
 Menu button hidden	כפתור התפריט מוסתר
 Emoji/voice hidden	אימוג'י/קול מוסתרים
-Adds navigation buttons beside the gesture bar. After the module update, restart Pixel Launcher once; button choices then apply live.	מוסיף כפתורי ניווט ליד סרגל המחוות. אחרי עדכון המודול, הפעילו מחדש את משגר Pixel פעם אחת; אחר כך בחירת הכפתורים חלה מיד.
+Adds navigation buttons beside the gesture bar. After the module update, restart Pixel launcher once; button choices then apply live.	מוסיף כפתורי ניווט ליד סרגל המחוות. אחרי עדכון המודול, הפעילו מחדש את משגר Pixel פעם אחת; אחר כך בחירת הכפתורים חלה מיד.
 Sign-in timed out	תם הזמן להתחברות
 Address setup timed out	תם הזמן להגדרת הכתובת
 Server renewed its keys	השרת חידש את המפתחות שלו
@@ -1376,7 +1376,7 @@ Digital Wellbeing	איזון דיגיטלי
 Enable these scopes in LSPosed and reboot. Only verified Settings-origin activities and safely identified scrolling regions are styled. Unsupported regions are skipped.	הפעילו את הטווחים האלה ב-LSPosed והפעילו מחדש. רק מסכים מאומתים שנפתחו מההגדרות ואזורי גלילה שזוהו בבטחה מעוצבים. אזורים שאינם נתמכים מדולגים.
 Telegram	טלגרם
 Patreon	פטריאון
-Pixel Launcher	משגר Pixel
+Pixel launcher	משגר Pixel
 Pixel Studio	סטודיו Pixel
 Hold power button when locked	לחיצה ארוכה על לחצן ההפעלה כשהטלפון נעול
 While your phone is locked, a hold does what you pick in Hold power button when locked. Each choice works on its own.	כשהטלפון נעול, לחיצה ארוכה עושה את מה שבחרת ב„לחיצה ארוכה על לחצן ההפעלה כשהטלפון נעול”. כל בחירה פועלת בנפרד.
@@ -1407,8 +1407,8 @@ Couldn't share. Try again.	לא ניתן היה לשתף. נסו שוב.
 Your name	השם שלך
 Optional	לא חובה
 Game Over	המשחק נגמר
-{0}• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **ממשק המשתמש של המערכת** (com.android.systemui)\n• **משגר Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **הגדרות** (com.android.settings)\n• **שירותי ההגדרות** (com.google.android.settings.intelligence)\n• **מנהל התקנת החבילות** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nלעיצוב העורך צריך לבחור גם את **סטודיו Pixel** (com.google.android.apps.pixel.creativeassistant) ואת **תמונות Google** (com.google.android.apps.photos). אחרי הוספת ההיקפים מפעילים מחדש.
-{0}• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **משגר Pixel** (com.google.android.apps.nexuslauncher) — סמלים, תיקיות, תפריטים והשוליים הרכים של המגירה\n• **ממשק המשתמש של המערכת** (com.android.systemui) — תפריטים והודעות של המערכת\n• **סטודיו Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **תמונות Google** (com.google.android.apps.photos) — תפריטי העורך\n\nכהה במיוחד מפרט את ההיקפים הנוספים שלו בדף משלו.
+{0}• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **ממשק המשתמש של המערכת** (com.android.systemui)\n• **משגר Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **הגדרות** (com.android.settings)\n• **שירותי ההגדרות** (com.google.android.settings.intelligence)\n• **מנהל התקנת החבילות** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nלעיצוב העורך צריך לבחור גם את **סטודיו Pixel** (com.google.android.apps.pixel.creativeassistant) ואת **תמונות Google** (com.google.android.apps.photos). אחרי הוספת ההיקפים מפעילים מחדש.
+{0}• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **משגר Pixel** (com.google.android.apps.nexuslauncher) — סמלים, תיקיות, תפריטים והשוליים הרכים של המגירה\n• **ממשק המשתמש של המערכת** (com.android.systemui) — תפריטים והודעות של המערכת\n• **סטודיו Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **תמונות Google** (com.google.android.apps.photos) — תפריטי העורך\n\nכהה במיוחד מפרט את ההיקפים הנוספים שלו בדף משלו.
 {0} goes back to this version. Its data stays as it is now. If it doesn't open after, clear its storage in Settings.	{0} חוזרת לגרסה הזו. הנתונים שלה נשארים כמו שהם עכשיו. אם היא לא נפתחת אחר כך, מנקים את האחסון שלה בהגדרות.
 There's no room on the speed dial for its {0} websites, so they'll be deleted with the folder.	אין מקום בחיוג המהיר ל-{0} האתרים שלה, ולכן הם יימחקו עם התיקייה.
 Saved {0}. Tap Update in Play Store. {1} is held back again once it's updated.	{0} נשמרה. הקישו על 'עדכון' ב-Play Store. {1} תעוכב שוב אחרי העדכון.
@@ -2183,8 +2183,88 @@ Sort folders	מיון תיקיות
 Hold a folder on the home screen and choose Sort.	לוחצים לחיצה ארוכה על תיקייה במסך הבית ובוחרים ״מיון״.
 Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	מפעילים את מה שרוצים לראות בלחיצה ארוכה על אפליקציה, תיקייה או מסך הבית. מה שכבוי לא מופיע.
 Clear badge clears the notifications that can be dismissed, and the dot goes away.	״ניקוי התג״ מנקה את ההתראות שאפשר לסגור, והנקודה נעלמת.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — תפריט הלחיצה הארוכה\n• **מסגרת המערכת** (system) — אילוץ עצירה
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — תפריט הלחיצה הארוכה\n• **מסגרת המערכת** (system) — אילוץ עצירה
 Hold the home screen and choose Pixel Suite settings.	לוחצים לחיצה ארוכה על מסך הבית ובוחרים ״ההגדרות של Pixel Suite״.
 One panel	לוח אחד
-Show hold menus as one panel instead of Pixel Launcher's separate cards.	הצגת תפריטי הלחיצה הארוכה בלוח אחד במקום הכרטיסים הנפרדים של משגר Pixel.
+Show hold menus as one panel instead of Pixel launcher's separate cards.	הצגת תפריטי הלחיצה הארוכה בלוח אחד במקום הכרטיסים הנפרדים של משגר Pixel.
 With One panel off, an app's shortcuts get their own card when they aren't hidden.	כש״לוח אחד״ כבוי, קיצורי הדרך של אפליקציה מופיעים בכרטיס משלהם, אלא אם הם מוסתרים.
+Shortcut order	סדר קיצורי הדרך
+Pixel launcher's own shortcuts	קיצורי הדרך של Pixel launcher
+Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	סדר קיצורי הדרך קובע איפה יופיעו קיצורי הדרך של Pixel Suite כשלוחצים לחיצה ארוכה על אפליקציה: מעל או מתחת לקיצורי הדרך של Pixel launcher.
+Pixel Suite section	קטע Pixel Suite
+Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	קיצורי הדרך של Pixel Suite בקטע נפרד. מקישים עליו כדי לפתוח או לסגור אותו.
+Open both at once	פתיחת שניהם יחד
+Keep the Pixel Suite section open when you open Shortcuts or Actions.	קטע Pixel Suite נשאר פתוח כשפותחים את קיצורי הדרך או את הפעולות.
+Show Pixel Suite shortcuts	הצגת קיצורי הדרך של Pixel Suite
+Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	כבו כל אחד מקיצורי הדרך של Pixel launcher כדי להסתיר אותו. כשכולם כבויים, הקטע 'פעולות' נעלם.
+Feature health	תקינות התכונות
+What an update broke, the moment it does	מה שעדכון שובר, ברגע שזה קורה
+Something stopped working	משהו הפסיק לעבוד
+Everything works	הכול עובד
+Not marked as good yet	עדיין לא סומן כתקין
+No checks yet	אין עדיין בדיקות
+Mark everything as good	סימון הכול כתקין
+Chrome	Chrome
+Pixel Suite	Pixel Suite
+Crash	קריסה
+Every feature checks itself. Share the report so problems can be fixed.	כל תכונה בודקת את עצמה. שתפו את הדוח כדי שאפשר יהיה לתקן בעיות.
+The report holds only logs related to fixes, nothing else. No personal data or information is collected.	הדוח מכיל רק יומנים שקשורים לתיקונים, ושום דבר נוסף. לא נאספים נתונים או מידע אישי.
+Share the app APK when needed	שיתוף ה-APK של האפליקציה בעת הצורך
+Needed with your first report, so it stays on.	נדרש בדוח הראשון שלכם, ולכן הוא נשאר מופעל.
+Hooks placed	הוקים שהותקנו
+Incompatible	לא תואם
+Issue	בעיה
+Check failed	הבדיקה נכשלה
+Handled error	שגיאה שטופלה
+New since it last worked	חדש מאז הפעם האחרונה שעבד
+Not found	לא נמצא
+Not working	לא עובד
+Nothing reported yet. Open the apps Pixel Suite works in, then come back.	עדיין אין דוחות. פתחו את האפליקציות ש-Pixel Suite פועל בהן וחזרו.
+Pixel Suite health report	דוח תקינות של Pixel Suite
+Premium	פרימיום
+Runs in	פועל ב
+Scope	היקף
+Share report	שיתוף הדוח
+Working	עובד
+Errors	שגיאות
+Normal features	תכונות רגילות
+Patreon features	תכונות Patreon
+Collecting logs…	אוסף יומנים…
+Analyzes every feature and finds what needs fixing	מנתח כל תכונה ומוצא מה צריך תיקון
+Health check	בדיקת תקינות
+Pixel Suite health check	בדיקת תקינות של Pixel Suite
+Mark as normal	סימון כתקין
+Did you test it?	בדקת את זה?
+LSPosed is in safe mode	LSPosed במצב בטוח
+Every feature is off until the phone restarts. Share the report so the cause can be found.	כל התכונות כבויות עד שהטלפון יופעל מחדש. שתפו את הדוח כדי שאפשר יהיה למצוא את הסיבה.
+Share the app too?	לשתף גם את האפליקציה?
+Some features aren't working with these apps. The report needs a copy of them so they can be fixed:	חלק מהתכונות לא פועלות עם האפליקציות האלה. כדי לתקן אותן, הדוח צריך עותק שלהן:
+If you choose No, nothing is shared.	אם בוחרים לא, שום דבר לא ישותף.
+Wallet (stock)	Wallet (מקורי)
+Wallet (stock) opens Google Wallet.	Wallet (מקורי) פותח את Google Wallet.
+Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	הדליקו או כבו את הפנס, פתחו את המצלמה או את Google Wallet (מקורי), או אל תעשו דבר.
+Share the app APK	שיתוף ה-APK של האפליקציה
+No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	לא נשלפים נתונים או מידע אישי. משותף רק ה-APK הבסיסי של האפליקציה, ושום דבר נוסף. זה עוזר למצוא אי-תאימות ולתקן אותה.
+For Android system features, Android's own system file is shared instead.	עבור תכונות מערכת של Android, משותף במקום זאת קובץ המערכת של Android עצמה.
+Android (system)	Android (מערכת)
+Share the Android system file	שיתוף קובץ המערכת של Android
+No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	לא נשלפים נתונים או מידע אישי. משותף רק קובץ המערכת של Android עצמה (services.jar), ושום דבר נוסף. זה עוזר למצוא אי-תאימות ולתקן אותה.
+For Android system features, Android's own system file (services.jar) is shared instead.	עבור תכונות מערכת של Android, משותף במקום זאת קובץ המערכת של Android עצמה (services.jar).
+Some features aren't working with this Android version. The report needs Android's system file so they can be fixed:	חלק מהתכונות לא פועלות עם גרסת Android הזו. כדי לתקן אותן, הדוח צריך את קובץ המערכת של Android:
+Preparing report	מכין את הדוח
+Reading the health check…	קורא את בדיקת התקינות…
+Collecting the system log…	אוסף את יומן המערכת…
+Collecting LSPosed logs…	אוסף את יומני LSPosed…
+Collecting crash logs…	אוסף את יומני הקריסות…
+Collecting system info…	אוסף את פרטי המערכת…
+Collecting Pixel Suite's log…	אוסף את היומן של Pixel Suite…
+Extracting APK…	מחלץ את ה-APK…
+Extracting the Android system file…	מחלץ את קובץ המערכת של Android…
+Packing the report…	אורז את הדוח…
+Opening share…	פותח את השיתוף…
+Pixel Suite shortcuts	קיצורי הדרך של Pixel Suite
+Pixel launcher shortcuts	קיצורי הדרך של Pixel launcher
+Hold an app on the home screen once, then come back: Pixel launcher's shortcuts show up here.	לחצו לחיצה ארוכה פעם אחת על אפליקציה במסך הבית וחזרו: קיצורי הדרך של Pixel launcher יופיעו כאן.
+Hold and drag a shortcut to move it. Turn its switch off to hide it.	לחצו לחיצה ארוכה וגררו קיצור דרך כדי להזיז אותו. כבו את המתג שלו כדי להסתיר אותו.
+Reorder and hide shortcuts	סידור והסתרה של קיצורי דרך
+Syncing dialer notes	מסנכרן את הערות החייגן

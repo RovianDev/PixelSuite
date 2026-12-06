@@ -100,7 +100,7 @@ final class RestartPill {
 
     static void changed(String key) {
         String pkg = scopeOf(key); if (pkg == null) return;
-        synchronized (pending) { pending.put(pkg, LAUNCHER.equals(pkg) ? "Pixel Launcher" : "Files"); }
+        synchronized (pending) { pending.put(pkg, LAUNCHER.equals(pkg) ? "Pixel launcher" : "Files"); }
     }
 
     RestartPill(Activity a, FrameLayout root, int accent, int onAccent) { this(a, root, accent, onAccent, false); }

@@ -63,7 +63,7 @@ final class DrawerFolderMenu {
 
         Rect frame = new Rect(); icon.getWindowVisibleDisplayFrame(frame);
         Rect visible = new Rect();
-        if (!icon.getGlobalVisibleRect(visible)) return;
+        if (!icon.getGlobalVisibleRect(visible)) { Health.trace("DrawerFolderMenu", "folder menu: its icon isn't on screen, menu not shown"); return; }
         int margin = FrostedSurface.dp(c, 12), gap = FrostedSurface.dp(c, 6);
         int width = FolderOptions.fitWidth(card, FrostedSurface.dp(c, 164 * Math.max(1f, c.getResources().getConfiguration().fontScale)), frame.width() - 2 * margin);
         int row = FrostedSurface.dp(c, 48), edge = card.getPaddingTop() + card.getPaddingBottom();
@@ -91,7 +91,13 @@ final class DrawerFolderMenu {
             }
         });
         window.showAtLocation(icon.getRootView(), Gravity.TOP | Gravity.LEFT, left, top);
-        FrostedSurface.popupWindow(menu, 20);
+        FrostedSurface.holdMenuWindow(menu, 20);
+
+        try {
+            final ScrollView lit = menu; final int want = FrostedSurface.holdMenuColor(c);
+            final float px = FrostedSurface.dp(c, 6), py = FrostedSurface.dp(c, 30);
+            menu.postDelayed(new Runnable() { public void run() { if (lit.isAttachedToWindow() && lit.getAlpha() > 0.99f) LookCheck.surface(lit, px, py, want, "DrawerFolderMenu", container == null ? "drawer folder menu" : "Home folder menu"); } }, 450);
+        } catch (Throwable t) { Health.caught(t); }
         menu.setAlpha(0); menu.animate().alpha(1).setDuration(150).start();
         open = window; holder = container;
     }

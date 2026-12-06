@@ -26,7 +26,7 @@ final class PhotosToasts {
             Xp.hookAllMethods(base, "onLayout", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) { seat((View) p.thisObject); }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Class<?> wm = Class.forName("android.view.WindowManagerImpl");
             Xp.hookAllMethods(wm, "addView", new Xp.Callback() {
@@ -41,7 +41,7 @@ final class PhotosToasts {
                     toast(root);
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.hookAllMethods(android.app.Activity.class, "onResume", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) { prewarm((android.app.Activity) p.thisObject); }
@@ -76,7 +76,7 @@ final class PhotosToasts {
                     return narrow(bar);
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void seat(View bar) {
@@ -181,7 +181,7 @@ final class PhotosToasts {
             if (fab == null || frosted.containsKey(fab)) return;
             frosted.put(fab, Boolean.TRUE);
             PillFrost.frost(fab, true);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
     static java.io.File cacheFile(android.content.Context c) { return new java.io.File(c.getCacheDir(), "pixelsuite-photos-tabbar"); }
     static void remember(android.content.Context c) {
@@ -217,7 +217,7 @@ final class PhotosToasts {
             });
             if (bar == null) return;
             matchBar(bar, PillFrost.apply(bar, root, false));
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static synchronized void mirror(View v, boolean on) {
@@ -229,7 +229,7 @@ final class PhotosToasts {
                         if (mirrored.containsKey(p.thisObject) && p.args[0] instanceof Float) p.args[0] = -(Float) p.args[0];
                     }
                 });
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         } else if (mirrored.isEmpty() && translationHook != null) {
             try { if (translationHook instanceof io.github.libxposed.api.XposedInterface.HookHandle) ((io.github.libxposed.api.XposedInterface.HookHandle) translationHook).unhook(); } catch (Throwable ignored) { }
             translationHook = null;

@@ -51,7 +51,7 @@ final class PrivacyBadges {
             Class<?> bubble = Xp.findClass("com.android.launcher3.BubbleTextView", cl);
             Xp.Callback draw = new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
-                    try { drawOnApp((View) p.thisObject, (Canvas) p.args[0]); } catch (Throwable error) { }
+                    try { drawOnApp((View) p.thisObject, (Canvas) p.args[0]); } catch (Throwable error) { Health.caught(error); }
                 }
             };
             int d = Xp.hookAllMethods(bubble, "drawRunningAppIndicatorIfNecessary", draw).size();
@@ -62,13 +62,13 @@ final class PrivacyBadges {
             Class<?> folderIcon = Xp.findClass("com.android.launcher3.folder.FolderIcon", cl);
             Xp.hookAllMethods(folderIcon, "dispatchDraw", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
-                    try { drawOnFolder((View) p.thisObject, (Canvas) p.args[0]); } catch (Throwable error) { }
+                    try { drawOnFolder((View) p.thisObject, (Canvas) p.args[0]); } catch (Throwable error) { Health.caught(error); }
                 }
             });
             Xp.hookAllMethods(folderIcon, "setIconVisible", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) { if (p.args.length == 1 && Boolean.TRUE.equals(p.args[0])) settled((View) p.thisObject); }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Class<?> drag = Xp.findClass("com.android.launcher3.dragndrop.DragController", cl);
             Xp.hookAllMethods(drag, "startDrag", new Xp.Callback() {
@@ -79,7 +79,7 @@ final class PrivacyBadges {
             };
             Xp.hookAllMethods(drag, "endDrag", end);
             try { Xp.hookAllMethods(Xp.findClass("com.android.launcher3.dragndrop.LauncherDragController", cl), "endDrag", end); } catch (Throwable ignored) { }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Class<?> launcher = Xp.findClass("com.android.launcher3.Launcher", cl);
             Xp.hookAllMethods(launcher, "onResume", new Xp.Callback() {
@@ -88,7 +88,7 @@ final class PrivacyBadges {
             Xp.hookAllMethods(launcher, "onPause", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) { resumed = false; resumeGen++; }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static boolean isFolder(Object info) {

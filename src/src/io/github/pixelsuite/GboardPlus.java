@@ -158,6 +158,9 @@ final class GboardPlus {
                 if (!(p.thisObject instanceof InputMethodService)) return;
                 final InputMethodService ims = (InputMethodService) p.thisObject;
                 for (long wait : new long[]{180, 600}) MAIN.postDelayed(new Runnable() { public void run() { try { keepBody(ims); } catch (Throwable ignored) { } } }, wait);
+                MAIN.postDelayed(new Runnable() { public void run() { try { checkRow(ims); } catch (Throwable error) { Health.caught(error); } } }, 700);
+
+                try { if (sBarFill != null && sPoints != null) refillWatch("as the keyboard opened"); } catch (Throwable error) { Health.caught(error); }
             }
         };
         Xp.hookAllMethods(InputMethodService.class, "doStartInput", started);
@@ -194,6 +197,172 @@ final class GboardPlus {
         boolean was = sOwnVis;
         sOwnVis = true;
         try { hidden.setVisibility(View.VISIBLE); } finally { sOwnVis = was; }
+    }
+
+    private static boolean keysShown(InputMethodService ims) {
+        try {
+            if (ims == null || !ims.isInputViewShown()) return false;
+            View decor = ims.getWindow().getWindow().getDecorView();
+            int id = decor.getResources().getIdentifier("keyboard_holder", "id", decor.getContext().getPackageName());
+            View found = id == 0 ? null : decor.findViewById(id);
+            if (!(found instanceof ViewGroup) || !found.isShown()) return false;
+            ViewGroup holder = (ViewGroup) found;
+            for (int i = 0; i < holder.getChildCount(); i++) {
+                View c = holder.getChildAt(i);
+                if (!c.getClass().getName().endsWith("KeyboardViewHolder") || "keyboard_header_view_holder".equals(idName(c)) || c.getVisibility() != View.VISIBLE || !(c instanceof ViewGroup)) continue;
+                ViewGroup body = (ViewGroup) c;
+                for (int j = 0; j < body.getChildCount(); j++) {
+                    View k = body.getChildAt(j);
+                    if (k.getVisibility() == View.VISIBLE && k.getHeight() > 0 && k.getClass().getName().endsWith("SoftKeyboardView") && k instanceof ViewGroup && ((ViewGroup) k).getChildCount() > 0) return true;
+                }
+            }
+        } catch (Throwable ignored) { }
+        return false;
+    }
+
+    private static volatile boolean sReplay;
+    private static volatile String sCallArgs = ""; private static volatile boolean sCallBlocked;
+    private static boolean rowOnScreen(InputMethodService ims) {
+        try {
+            if (!ims.isInputViewShown()) return false;
+            if (sBarType == null) sBarType = Class.forName(BAR, false, ims.getClassLoader());
+            return barOnScreen(ims.getWindow().getWindow().getDecorView(), sBarType) != null;
+        } catch (Throwable t) { return false; }
+    }
+    private static int sHideGen;
+    private static String sPanelSeen = "";
+
+    private static boolean panelShown(InputMethodService ims) {
+        try {
+            View decor = ims.getWindow().getWindow().getDecorView();
+            int id = decor.getResources().getIdentifier("keyboard_holder", "id", decor.getContext().getPackageName());
+            View found = id == 0 ? null : decor.findViewById(id);
+            if (!(found instanceof ViewGroup)) return false;
+            ViewGroup holder = (ViewGroup) found;
+            for (int i = 0; i < holder.getChildCount(); i++) {
+                View c = holder.getChildAt(i);
+                if ("keyboard_header_view_holder".equals(idName(c)) || c.getVisibility() != View.VISIBLE || c.getHeight() <= 0 || !(c instanceof ViewGroup)) continue;
+                ViewGroup body = (ViewGroup) c;
+                for (int j = 0; j < body.getChildCount(); j++) {
+                    View k = body.getChildAt(j);
+                    if (k.getVisibility() != View.VISIBLE || k.getHeight() < body.getHeight() / 3) continue;
+                    String n = k.getClass().getName();
+                    if (n.endsWith("SoftKeyboardView")) continue;
+                    sPanelSeen = n.substring(n.lastIndexOf('.') + 1) + (idName(k) == null ? "" : " #" + idName(k));
+                    return true;
+                }
+            }
+        } catch (Throwable ignored) { }
+        return false;
+    }
+
+    private static void settle(final Object holder, final Method hide, final Object[] args, final int gen, final long since) {
+        MAIN.postDelayed(new Runnable() { public void run() {
+            try {
+                if (gen != sHideGen) return;
+                InputMethodService ims = sIme.get();
+                long waited = android.os.SystemClock.uptimeMillis() - since;
+                if (keysShown(ims)) { watchRow("after the keys were swapped"); return; }
+                boolean closing = ims == null || !ims.isInputViewShown(), panel = !closing && panelShown(ims);
+                if (!closing && !panel && waited < 250) { settle(holder, hide, args, gen, since); return; }
+                sReplay = true;
+                try { hide.setAccessible(true); hide.invoke(holder, args); } finally { sReplay = false; }
+                barLetHide("after " + waited + " ms " + (closing ? "the keyboard is closing" : panel ? "a panel is open: " + sPanelSeen : "still no letters") + "", holder);
+            } catch (Throwable error) { Health.caught(error); }
+        } }, 16);
+    }
+
+    private static int sWatchGen, sReviveFailed;
+    private static void watchRow(final String why) {
+        final int gen = ++sWatchGen;
+        for (final long wait : new long[]{150, 450}) MAIN.postDelayed(new Runnable() { public void run() {
+            try { if (gen == sWatchGen || wait == 150) reviveRow(why + ", " + wait + " ms"); } catch (Throwable error) { Health.caught(error); }
+        } }, wait);
+    }
+    private static void reviveRow(String when) throws Throwable {
+        final InputMethodService ims = sIme.get();
+        if (ims == null || !on(KEY_ROWS) || sVoice || sCustomizing || !ims.isInputViewShown()) return;
+        if (ims.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) return;
+        if (sBarType == null) sBarType = Class.forName(BAR, false, ims.getClassLoader());
+        View decor = ims.getWindow().getWindow().getDecorView();
+
+        boolean letters = keysShown(ims), panel = panelShown(ims), shown = rowOnScreen(ims);
+        View seen = barOnScreen(decor, sBarType);
+        int icons = seen == null ? -1 : icons(seen);
+        android.util.Log.w("PixelSuite", "gboard bar: row check (" + when + "): letters " + (letters ? "on" : "off") + ", panel " + (panel ? sPanelSeen : "none") + ", bar " + (shown ? "on screen with " + icons + " icon(s) showing" : "not on screen") + (seen == null ? "" : ", " + barChain(seen)));
+        if (!letters || panel || (shown && icons > 0)) return;
+
+        if (shown && seen != null && items(seen) == 0 && refill("at the row check (" + when + ")")) {
+            final String w = when;
+            MAIN.postDelayed(new Runnable() { public void run() {
+                View now = null;
+                try { now = barOnScreen(ims.getWindow().getWindow().getDecorView(), sBarType); } catch (Throwable ignored) { }
+                android.util.Log.w("PixelSuite", "gboard bar: row " + (now != null && icons(now) > 0 ? "brought back" : "STILL missing") + " (" + w + ", refilled)");
+            } }, 50);
+            return;
+        }
+        java.util.List<View> bars = new ArrayList<View>();
+        allOf(decor, sBarType, bars);
+        StringBuilder b = new StringBuilder("gboard bar: row missing (" + when + "), chip " + (chipShowing() ? (android.os.SystemClock.uptimeMillis() - sChipAt) + " ms old" : "none") + "; " + bars.size() + " bar(s):");
+        int fixed = 0;
+        for (View bar : bars) {
+            if (!inHeader(bar)) { b.append(" [not in the header]"); continue; }
+            if (!bar.isAttachedToWindow()) continue;
+            for (View c = bar; c != null; c = c.getParent() instanceof View ? (View) c.getParent() : null) {
+                if (c.getVisibility() != View.VISIBLE) c.setVisibility(View.VISIBLE);
+                if (c.getAlpha() < 0.99f) c.setAlpha(1f);
+                if ("keyboard_header_view_holder".equals(idName(c))) break;
+            }
+            bar.requestLayout();
+            fixed++;
+        }
+        android.util.Log.w("PixelSuite", b.toString());
+        final String w = when; final int tried = fixed;
+        MAIN.postDelayed(new Runnable() { public void run() {
+            View now = null;
+            try { now = barOnScreen(ims.getWindow().getWindow().getDecorView(), sBarType); } catch (Throwable ignored) { }
+            boolean back = now != null && icons(now) > 0;
+            android.util.Log.w("PixelSuite", "gboard bar: row " + (back ? "brought back" : "STILL missing") + " (" + w + ", " + tried + " bar(s) made visible)");
+            if (back) { sReviveFailed = 0; return; }
+            if (++sReviveFailed >= 2) Health.problem("GboardPlus", "shortcuts row missing after switching the keyboard", "two rows are on and the letters are on screen, but the shortcuts row stayed missing after Pixel Suite tried to bring it back (" + w + "), " + sReviveFailed + " times");
+        } }, 50);
+    }
+
+    private static int icons(View v) {
+        if (!(v instanceof ViewGroup)) return v.getVisibility() == View.VISIBLE && v.getWidth() > 0 && v.getHeight() > 0 && v.getAlpha() > 0.05f ? 1 : 0;
+        if (v.getVisibility() != View.VISIBLE || v.getAlpha() <= 0.05f) return 0;
+        ViewGroup g = (ViewGroup) v; int n = 0;
+        for (int i = 0; i < g.getChildCount(); i++) n += icons(g.getChildAt(i));
+        return n;
+    }
+    private static String barChain(View bar) {
+        StringBuilder b = new StringBuilder("children");
+        if (bar instanceof ViewGroup) { ViewGroup g = (ViewGroup) bar; b.append(' ').append(g.getChildCount()).append(" ["); for (int i = 0; i < g.getChildCount() && i < 12; i++) { View c = g.getChildAt(i); String n = c.getClass().getName(); b.append(i == 0 ? "" : ", ").append(n.substring(n.lastIndexOf('.') + 1)).append(idName(c) == null ? "" : "#" + idName(c)).append(c.getVisibility() == View.VISIBLE ? "" : "/hidden").append(' ').append(c.getWidth()).append('x').append(c.getHeight()).append(c instanceof ViewGroup ? "/" + ((ViewGroup) c).getChildCount() : ""); } b.append(']'); }
+        b.append(", bar ").append(bar.getWidth()).append('x').append(bar.getHeight());
+        return b.toString();
+    }
+
+    private static void allOf(View v, Class<?> type, java.util.List<View> out) {
+        if (type.isInstance(v)) { out.add(v); return; }
+        if (!(v instanceof ViewGroup)) return;
+        ViewGroup g = (ViewGroup) v;
+        for (int i = 0; i < g.getChildCount(); i++) allOf(g.getChildAt(i), type, out);
+    }
+
+    private static Class<?> sBarType;
+    private static int sRowMissing;
+
+    private static void checkRow(InputMethodService ims) throws Throwable {
+        if (!on(KEY_ROWS) || sVoice || sCustomizing || ims == null || !ims.isInputViewShown()) return;
+        if (ims.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) return;
+        if (!keysShown(ims)) return;
+        if (sBarType == null) sBarType = Class.forName(BAR, false, ims.getClassLoader());
+        View decor = ims.getWindow().getWindow().getDecorView();
+        if (barOnScreen(decor, sBarType) != null) { sRowMissing = 0; return; }
+        if (android.os.SystemClock.uptimeMillis() - sLetAt > 2000L) return;
+        sRowMissing++;
+        Health.trace("GboardPlus", "gboard bar: the shortcuts row is missing 0.7 s after the keyboard opened, after Pixel Suite let Gboard hide it (" + sLetWhy + "), " + sRowMissing + " in a row");
+        if (sRowMissing >= 3) Health.problem("GboardPlus", "shortcuts row missing when the keyboard opened", "two rows are on, the letters are on screen and the shortcuts row isn't, " + sRowMissing + " times in a row; Pixel Suite had let Gboard hide it: " + sLetWhy);
     }
 
     static boolean searchField() { return sSearchField; }
@@ -3044,10 +3213,16 @@ final class GboardPlus {
         if (mgr == null || holder == null) { return; }
         final Class<?> hc = cl.loadClass(holder);
         final Class<?> bar = cl.loadClass(BAR);
+        String[] click = null;
+        try { click = cachedMethod(ims, "apclick", "Can't handle click event: The access points are not showing"); } catch (Throwable ignored) { }
+        final String clickName = click != null && click.length >= 2 && mgr.equals(click[0]) ? click[1] : null;
         for (Method m : cl.loadClass(mgr).getDeclaredMethods()) {
             Class<?>[] t = m.getParameterTypes();
             if (Modifier.isStatic(m.getModifiers()) || t.length < 1 || t[0].isPrimitive() || t[0].getName().startsWith("java") || t[0].getName().startsWith("android")) continue;
             final String sig = m.getName() + "/" + t.length + "/" + m.getReturnType().getSimpleName();
+
+            final boolean clicks = clickName != null ? clickName.equals(m.getName()) : (t.length == 1 && m.getReturnType() == boolean.class);
+            if (clicks) android.util.Log.w("PixelSuite", "gboard bar: shortcut taps with a chip up handled in " + mgr + "." + m.getName() + "(" + t[0].getName() + ")" + (clickName == null ? " (found by its shape; the log-text lookup found nothing)" : ""));
             Xp.hookMethod(m, new Xp.Callback() {
                 @Override protected void beforeHookedMethod(Xp.Param p) {
                     try {
@@ -3068,6 +3243,21 @@ final class GboardPlus {
                             String line = sb.append('}').toString();
                             if (!line.equals(sShowingSaid)) { sShowingSaid = line; }
                         }
+                        if (chipShowing()) {
+                            if (!clicks) return;
+                            android.app.Dialog dlg = ims == null ? null : ims.getWindow();
+                            View decor = dlg == null || dlg.getWindow() == null ? null : dlg.getWindow().peekDecorView();
+                            if (decor != null && barOnScreen(decor, bar) != null) {
+                                List<Field> flipped = new ArrayList<Field>();
+                                synchronized (sBarNormal) {
+                                    for (Map.Entry<Field, Boolean> e : booleans(h).entrySet())
+                                        if (!e.getValue() && Boolean.TRUE.equals(sBarNormal.get(e.getKey()))) { e.getKey().setBoolean(h, true); flipped.add(e.getKey()); }
+                                }
+                                if (!flipped.isEmpty()) synchronized (sFlipped) { sFlipped.put(p, new Object[]{h, flipped}); }
+                            }
+                            return;
+                        }
+                        synchronized (sBarNormal) { sBarNormal.clear(); sBarNormal.putAll(booleans(h)); }
                         if (sShowingField == null || sPanelField == null || sShowingField.getBoolean(h) || sPanelField.getBoolean(h)) return;
                         android.app.Dialog dlg = ims == null ? null : ims.getWindow();
                         View decor = dlg == null || dlg.getWindow() == null ? null : dlg.getWindow().peekDecorView();
@@ -3075,11 +3265,229 @@ final class GboardPlus {
                         sShowingField.setBoolean(h, true);
                     } catch (Throwable ignored) { }
                 }
+                @Override protected void afterHookedMethod(Xp.Param p) {
+                    try {
+                        Object[] done;
+                        synchronized (sFlipped) { done = sFlipped.remove(p); }
+                        if (done == null) return;
+                        for (Object f : (List<?>) done[1]) ((Field) f).setBoolean(done[0], false);
+                    } catch (Throwable ignored) { }
+                }
             });
         }
     }
 
+    private static volatile long sChipAt;
+    private static final Map<Object, Object[]> sFlipped = new java.util.IdentityHashMap<Object, Object[]>();
+    private static final Map<Field, Boolean> sBarNormal = new HashMap<Field, Boolean>();
+
+    private static boolean chipShowing() {
+        long at = sChipAt;
+        return at != 0L && android.os.SystemClock.uptimeMillis() - at < 20000L;
+    }
+
+    private static volatile long sSwitchAt = -100000L; private static volatile String sSwitchBy = "";
+
+    private static void watchSwitches(InputMethodService ims, ClassLoader cl) {
+        final class Mark extends Xp.Callback {
+            final String by; Mark(String by) { this.by = by; }
+            @Override protected void beforeHookedMethod(Xp.Param p) {
+                sSwitchAt = android.os.SystemClock.uptimeMillis(); sSwitchBy = by;
+                android.util.Log.w("PixelSuite", "gboard bar: keyboard switch starts (" + by + ")");
+                try { refillAfterSwitch(by); } catch (Throwable t) { Health.caught(t); }
+            }
+        }
+        int n = 0;
+        java.util.HashSet<Method> done = new java.util.HashSet<Method>();
+        for (Class<?> k = ims.getClass(); k != null && k != Object.class; k = k.getSuperclass())
+            for (Method m : k.getDeclaredMethods())
+                if ("onCurrentInputMethodSubtypeChanged".equals(m.getName()) && !Modifier.isAbstract(m.getModifiers()) && done.add(m)) { Xp.hookMethod(m, new Mark("language changed")); n++; }
+        for (String[] anchor : new String[][]{{"imeswitch", "switchToNextInputMethodEntry", "globe"}, {"kbswitch", "switchToKeyboardDirectly", "layout"}}) {
+            try {
+                String[] at = cachedMethod(ims, anchor[0], anchor[1]);
+                if (at == null || at.length < 2) { android.util.Log.w("PixelSuite", "gboard bar: no method found for \"" + anchor[1] + "\""); continue; }
+                for (Method m : cl.loadClass(at[0]).getDeclaredMethods()) if (m.getName().equals(at[1])) { Xp.hookMethod(m, new Mark(anchor[2] + ", " + at[0] + "." + at[1])); n++; }
+            } catch (Throwable t) { android.util.Log.w("PixelSuite", "gboard bar: " + anchor[1] + " not watched: " + t); }
+        }
+        android.util.Log.w("PixelSuite", "gboard bar: watching " + n + " keyboard-switch method(s)");
+    }
+
+    private static Method sBarFill; private static volatile Object sPoints; private static volatile boolean sRefilling;
+    private static int sRefillGen, sRefillFailed;
+    private static void watchFills(ClassLoader cl) throws Throwable {
+        Class<?> bar = cl.loadClass(BAR);
+        Method named = null, shaped = null; int n = 0;
+        for (Method m : bar.getDeclaredMethods()) {
+            Class<?>[] t = m.getParameterTypes();
+            if (Modifier.isStatic(m.getModifiers()) || m.getReturnType() != void.class || t.length != 1 || !List.class.isAssignableFrom(t[0])) continue;
+            n++; shaped = m; if ("l".equals(m.getName())) named = m;
+        }
+
+        final Method fill = named != null ? named : n == 1 ? shaped : null;
+        if (fill == null) {
+            android.util.Log.w("PixelSuite", "gboard bar: no row-fill method found (" + n + " shaped like it)");
+            Health.problem("GboardPlus", "shortcuts row fill not found", "this Gboard has no single method that fills the shortcuts row (" + n + " shaped like it), so the row can't be put back after switching the keyboard with a suggestion chip up");
+            return;
+        }
+        fill.setAccessible(true);
+        final boolean copy = fill.getParameterTypes()[0] == List.class;
+        Xp.hookMethod(fill, new Xp.Callback() {
+            @Override protected void afterHookedMethod(Xp.Param p) {
+                try {
+                    if (sRefilling || !(p.args[0] instanceof List)) return;
+                    List<?> l = (List<?>) p.args[0];
+                    long since = android.os.SystemClock.uptimeMillis() - sSwitchAt;
+                    if (l.isEmpty() || !headerOrLoose((View) p.thisObject)) return;
+                    sPoints = copy ? new ArrayList<Object>(l) : l;
+                } catch (Throwable t) { Health.caught(t); }
+            }
+        });
+        sBarFill = fill;
+        android.util.Log.w("PixelSuite", "gboard bar: row fill is " + bar.getSimpleName() + "." + fill.getName() + "(" + fill.getParameterTypes()[0].getName() + ")" + (named == null ? " (found by its shape)" : ""));
+    }
+    private static boolean headerOrLoose(View v) {
+        for (View c = v; c != null; c = c.getParent() instanceof View ? (View) c.getParent() : null) if ("keyboard_header_view_holder".equals(idName(c))) return true;
+        return v.getParent() == null;
+    }
+    private static int items(View bar) {
+        if (!(bar instanceof ViewGroup)) return 0;
+        ViewGroup g = (ViewGroup) bar; int n = 0;
+        for (int i = 0; i < g.getChildCount(); i++) if (g.getChildAt(i).getClass().getName().endsWith("AccessPointsBarItemSoftKeyView")) n++;
+        return n;
+    }
+
+    private static void refillAfterSwitch(final String by) {
+        if (sBarFill == null || !chipShowing() || !on(KEY_ROWS)) return;
+        if (sPoints == null) pointsFromBar();
+        if (sPoints == null) { android.util.Log.w("PixelSuite", "gboard bar: no shortcuts remembered yet to put back after this switch"); return; }
+        refillWatch("after a keyboard switch (" + by + ")");
+    }
+
+    private static android.view.ViewTreeObserver.OnPreDrawListener sWatchL;
+    private static android.view.ViewTreeObserver sWatchVto;
+    private static volatile long sWatchUntil; private static int sWatchDone; private static volatile String sWatchWhy = "";
+
+    private static int sHeld, sWatchDiag; private static boolean sHadRow;
+
+    private static boolean rowFilledNow(InputMethodService ims) {
+        try {
+            if (sBarType == null) sBarType = Class.forName(BAR, false, ims.getClassLoader());
+            java.util.List<View> bars = new ArrayList<View>();
+            allOf(ims.getWindow().getWindow().getDecorView(), sBarType, bars);
+            for (View b : bars) if (b.isShown() && inHeader(b) && items(b) > 0) return true;
+        } catch (Throwable ignored) { }
+        return false;
+    }
+    private static void refillWatch(final String why) {
+        if (sBarFill == null || sPoints == null || !on(KEY_ROWS)) return;
+        Runnable add = new Runnable() { public void run() {
+            try {
+                InputMethodService ims = sIme.get();
+                if (ims == null || ims.getWindow() == null || ims.getWindow().getWindow() == null) return;
+                final android.view.ViewTreeObserver vto = ims.getWindow().getWindow().getDecorView().getViewTreeObserver();
+                boolean fresh = sWatchL == null || android.os.SystemClock.uptimeMillis() > sWatchUntil;
+                sWatchUntil = android.os.SystemClock.uptimeMillis() + 700; sWatchDone = 0; sWatchWhy = why;
+                if (fresh) { sHeld = 0; sWatchDiag = 0; sHadRow = rowFilledNow(ims); }
+                if (sWatchL != null && sWatchVto == vto && vto.isAlive()) return;
+                try { if (sWatchL != null && sWatchVto != null && sWatchVto.isAlive()) sWatchVto.removeOnPreDrawListener(sWatchL); } catch (Throwable ignored) { }
+                sWatchVto = vto;
+                sWatchL = new android.view.ViewTreeObserver.OnPreDrawListener() {
+                    @Override public boolean onPreDraw() {
+                        boolean redo = false;
+                        if (android.os.SystemClock.uptimeMillis() > sWatchUntil || sWatchDone >= 3) {
+                            try { if (vto.isAlive()) vto.removeOnPreDrawListener(this); } catch (Throwable ignored) { }
+                            if (sWatchL == this) sWatchL = null;
+                            return true;
+                        }
+                        try { if (refill(sWatchWhy, true)) { sWatchDone++; redo = true; } } catch (Throwable t) { Health.caught(t); }
+                        return !redo;
+                    }
+                };
+                vto.addOnPreDrawListener(sWatchL);
+            } catch (Throwable t) { Health.caught(t); }
+        } };
+        if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) add.run(); else MAIN.post(add);
+    }
+
+    private static void pointsFromBar() {
+        try {
+            InputMethodService ims = sIme.get();
+            if (ims == null || !ims.isInputViewShown()) return;
+            if (sBarType == null) sBarType = Class.forName(BAR, false, ims.getClassLoader());
+            View bar = barOnScreen(ims.getWindow().getWindow().getDecorView(), sBarType);
+            int have = bar == null ? 0 : items(bar);
+            if (have == 0) return;
+            Class<?> want = sBarFill.getParameterTypes()[0];
+            for (Class<?> k = bar.getClass(); k != null && k != Object.class && !k.getName().startsWith("android."); k = k.getSuperclass())
+                for (Field f : k.getDeclaredFields()) {
+                    if (Modifier.isStatic(f.getModifiers()) || !List.class.isAssignableFrom(f.getType())) continue;
+                    f.setAccessible(true);
+                    Object v = f.get(bar);
+                    if (!(v instanceof List) || !want.isInstance(v) || ((List<?>) v).size() < have) continue;
+                    boolean views = false; for (Object o : (List<?>) v) if (o instanceof View) { views = true; break; }
+                    if (views) continue;
+                    sPoints = want == List.class ? new ArrayList<Object>((List<?>) v) : v;
+                    android.util.Log.w("PixelSuite", "gboard bar: shortcuts taken from the bar's " + f.getName() + " (" + ((List<?>) v).size() + ")");
+                    return;
+                }
+        } catch (Throwable t) { Health.caught(t); }
+    }
+
+    private static boolean refill(String why) throws Throwable { return refill(why, false); }
+    private static String sEmptySaid;
+    private static boolean refill(String why, boolean watching) throws Throwable {
+        final InputMethodService ims = sIme.get();
+        final Object pts = sPoints;
+        if (ims == null || sBarFill == null || !(pts instanceof List) || ((List<?>) pts).isEmpty()) return false;
+        if (!on(KEY_ROWS) || sVoice || sCustomizing || sClosing || !ims.isInputViewShown() || !chipShowing()) return false;
+        if (ims.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) return false;
+        if (sBarType == null) sBarType = Class.forName(BAR, false, ims.getClassLoader());
+        View decor = ims.getWindow().getWindow().getDecorView();
+        java.util.List<View> empty = new ArrayList<View>();
+        if (watching) {
+
+            java.util.List<View> bars = new ArrayList<View>();
+            allOf(decor, sBarType, bars);
+            boolean letters = keysShown(ims), panel = panelShown(ims), changed = false, filledShown = false;
+            for (View b : bars) {
+                if (!b.isAttachedToWindow() || !inHeader(b)) continue;
+                int it = items(b);
+                if (it == 0) empty.add(b);
+                if (letters && !panel && !b.isShown()) {
+                    for (View c = b; c != null; c = c.getParent() instanceof View ? (View) c.getParent() : null) {
+                        if (c.getVisibility() != View.VISIBLE) { c.setVisibility(View.VISIBLE); changed = true; }
+                        if ("keyboard_header_view_holder".equals(idName(c))) break;
+                    }
+                }
+                if (b.isShown() && it > 0) filledShown = true;
+            }
+            if (panel) {
+                return false;
+            }
+            if (empty.isEmpty()) {
+                if (changed) { android.util.Log.w("PixelSuite", "gboard bar: showed the hidden shortcuts row before drawing " + why); return true; }
+                if (letters && !filledShown && sHadRow && sHeld < 2) { sHeld++; android.util.Log.w("PixelSuite", "gboard bar: held the keyboard's frame back: the new letters are ready but the shortcuts row isn't yet (" + sHeld + ")"); return true; }
+                return false;
+            }
+        } else {
+            if (!keysShown(ims) || panelShown(ims)) return false;
+            final View bar = barOnScreen(decor, sBarType);
+            if (bar == null || !inHeader(bar) || items(bar) > 0) return false;
+            empty.add(bar);
+        }
+        final int wanted = ((List<?>) pts).size();
+        int put = 0;
+        sRefilling = true;
+        try { for (View bar : empty) { sBarFill.invoke(bar, pts); bar.requestLayout(); put += items(bar); } } finally { sRefilling = false; }
+        android.util.Log.w("PixelSuite", "gboard bar: refilled the shortcuts row " + why + ": " + put + " of " + wanted + " shortcut(s) on " + empty.size() + " bar(s), letters " + (keysShown(ims) ? "on" : "not yet drawn") + ", chip " + (android.os.SystemClock.uptimeMillis() - sChipAt) + " ms old");
+        if (put > 0) { sRefillFailed = 0; return true; }
+        if (++sRefillFailed >= 2) Health.problem("GboardPlus", "shortcuts row could not be refilled", "after switching the keyboard with a suggestion chip up, Pixel Suite put the shortcuts back on the empty row, but none appeared (" + sRefillFailed + " times)");
+        return true;
+    }
+
     static void prepareRowsClicks(InputMethodService ims, ClassLoader cl) throws Throwable {
+        try { watchSwitches(ims, cl); } catch (Throwable t) { Health.caught(t); }
+        try { watchFills(cl); } catch (Throwable t) { Health.caught(t); }
         String holder = Shortcuts.cachedClass(ims, "holder", HOLDER_STRING);
         if (holder == null) return;
         Method hide = null;
@@ -3092,6 +3500,7 @@ final class GboardPlus {
         Xp.hookMethod(hide, new Xp.Callback() {
             @Override protected void beforeHookedMethod(Xp.Param p) {
                 try {
+                    sCallArgs = "(" + p.args[0] + ", " + p.args[1] + ")"; sCallBlocked = false;
                     if (!on(KEY_ROWS)) return;
                     Context c = app();
                     if (c != null && c.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) return;
@@ -3101,9 +3510,24 @@ final class GboardPlus {
                     }
                     if (sClosing) return;
                     Field pf = sPanelField != null ? sPanelField : boolField(p.thisObject.getClass(), "p");
-                    if (pf != null && pf.getBoolean(p.thisObject)) return;
-                    if (sCustomizing) return;
-                    p.setResult(null);
+                    if (pf != null && pf.getBoolean(p.thisObject)) {
+
+                        if (sReplay) return;
+                        final InputMethodService ims = sIme.get();
+                        boolean letters = keysShown(ims);
+
+                        if (letters && chipShowing()) { watchRow("with a suggestion chip up"); sHideGen++; sCallBlocked = true; p.setResult(null); return; }
+
+                        if (!letters && ims != null && ims.isInputViewShown() && !panelShown(ims)) {
+                            p.setResult(null); sCallBlocked = true;
+                            settle(p.thisObject, (Method) p.method, p.args.clone(), ++sHideGen, android.os.SystemClock.uptimeMillis());
+                            return;
+                        }
+                        sHideGen++;
+                        barLetHide("panel field " + pf.getName() + " is true" + (letters ? "" : ims == null || !ims.isInputViewShown() ? ", the keyboard is closing" : ", a panel is open: " + sPanelSeen), p.thisObject); return;
+                    }
+                    if (sCustomizing) { barLetHide("customizing", p.thisObject); return; }
+                    p.setResult(null); sCallBlocked = true;
                 } catch (Throwable ignored) { }
             }
             @Override protected void afterHookedMethod(Xp.Param p) {
@@ -3121,6 +3545,13 @@ final class GboardPlus {
     }
 
     private static volatile boolean sClosing, sCustomizing;
+    private static String sLetSaid;
+
+    private static volatile long sLetAt;
+    private static volatile String sLetWhy = "";
+    private static void barLetHide(String why, Object holder) {
+        sLetAt = android.os.SystemClock.uptimeMillis(); sLetWhy = why;
+    }
     private static final Map<Field, Boolean> sShown = new HashMap<Field, Boolean>();
     private static Map<Field, Boolean> sHideSnapshot;
     private static WeakReference<Object> sHideHolder;
@@ -3739,6 +4170,20 @@ final class GboardPlus {
         if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) copyLayers(((ViewGroup) v).getChildAt(i), depth + 1, hide);
     }
 
+    private static Boolean sCustomizeId;
+    private static boolean customizeId(View v) {
+        Boolean ok = sCustomizeId;
+        if (ok == null) {
+
+            try {
+                android.content.res.Configuration en = new android.content.res.Configuration(v.getResources().getConfiguration()); en.setLocale(java.util.Locale.ENGLISH);
+                ok = "Hold and drag to customize".equals(v.getContext().createConfigurationContext(en).getResources().getString(0x7f140026));
+            } catch (Throwable t) { ok = false; }
+            sCustomizeId = ok;
+        }
+        return ok;
+    }
+
     private static boolean customizeText(View v, int depth) {
         if (depth > 22 || v.getVisibility() != View.VISIBLE) return false;
         if (v instanceof TextView) {
@@ -3746,7 +4191,8 @@ final class GboardPlus {
             if (c == null || c.length() < 8) return false;
             String t = c.toString();
             if (t.equals("Hold and drag to customize")) return true;
-            try { if (t.equals(v.getResources().getString(0x7f140026))) return v.getWidth() > 0; } catch (Throwable ignored) { }
+
+            try { if (customizeId(v) && t.equals(v.getResources().getString(0x7f140026))) return v.getWidth() > 0; } catch (Throwable ignored) { }
             return false;
         }
         if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) if (customizeText(((ViewGroup) v).getChildAt(i), depth + 1)) return true;
@@ -4946,7 +5392,14 @@ final class GboardPlus {
     }
 
     private static boolean keptOut(Object request) {
-        if (request == null) return false;
+        List<String> kinds = chipKinds(request);
+        if (kinds == null || kinds.isEmpty()) return false;
+        for (String c : kinds) if (SHOWN_CHIPS.contains(c)) return false;
+        return true;
+    }
+
+    private static List<String> chipKinds(Object request) {
+        if (request == null) return null;
         List<String> kinds = new ArrayList<String>();
         try {
             for (Class<?> k = request.getClass(); k != null && k != Object.class; k = k.getSuperclass()) {
@@ -4958,10 +5411,8 @@ final class GboardPlus {
                     else { String c = chipKind(v); if (c != null) kinds.add(c); }
                 }
             }
-        } catch (Throwable t) { return false; }
-        if (kinds.isEmpty()) return false;
-        for (String c : kinds) if (SHOWN_CHIPS.contains(c)) return false;
-        return true;
+        } catch (Throwable t) { return null; }
+        return kinds;
     }
 
     private static void hideImageClips(InputMethodService ims, ClassLoader cl) throws Throwable {
@@ -5013,7 +5464,8 @@ final class GboardPlus {
                     if (!on(KEY_ROWS) || sVoice || sCustomizing || p.thisObject == null) return;
                     Context c = app();
                     if (c != null && c.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) return;
-                    if (!onlyClipboardWaiting(p.thisObject)) return;
+                    if (!onlyClipboardWaiting(p.thisObject)) { sChipAt = 0L; return; }
+                    sChipAt = android.os.SystemClock.uptimeMillis();
                     p.setResult(ret == boolean.class ? Boolean.FALSE : null);
                 } catch (Throwable ignored) { }
             }
@@ -5088,7 +5540,9 @@ final class GboardPlus {
                 Xp.hookMethod(m, new Xp.Callback() {
                     @Override protected void beforeHookedMethod(Xp.Param p) {
                         try {
-                            if (!on(KEY_HIDE_CHIPS) || !keptOut(p.args[0])) return;
+                            boolean out = on(KEY_HIDE_CHIPS) && keptOut(p.args[0]);
+                            if (!out) { List<String> k = chipKinds(p.args[0]); if (k != null && !k.isEmpty()) sChipAt = android.os.SystemClock.uptimeMillis(); }
+                            if (!out) return;
                             p.setResult(null);
                         } catch (Throwable ignored) { }
                     }

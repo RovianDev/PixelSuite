@@ -162,8 +162,7 @@ final class DoodleOverlay extends FrameLayout {
         try {
             ScreenshotEditor.closeNativeTool();
             open(a, new StudioHost(canvas), ScreenshotEditor.lastDownRawY);
-        } catch (Throwable error) {
-        }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static DoodleOverlay open(Activity a, Host host, float toolbarRawY) throws Exception {
@@ -388,8 +387,7 @@ final class DoodleOverlay extends FrameLayout {
                 dispatcherType.getMethod("unregisterOnBackInvokedCallback", callbackType).invoke(dispatcher, backCallback);
                 backCallback = null;
             }
-        } catch (Throwable error) {
-        }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     void refresh() {

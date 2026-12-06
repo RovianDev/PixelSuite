@@ -33,7 +33,7 @@ final class OtaBlocker {
         try {
             Xp.hookAllMethods(Xp.findClass("com.android.server.am.ActivityManagerService", cl), "systemReady", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
-                    try { start((Context) Xp.getObjectField(p.thisObject, "mContext")); } catch (Throwable error) { }
+                    try { start((Context) Xp.getObjectField(p.thisObject, "mContext")); } catch (Throwable error) { Health.caught(error); }
                 }
             });
             for (String name : new String[]{"com.android.server.pm.IPackageManagerBase", "com.android.server.pm.PackageManagerService$IPackageManagerImpl"}) {
@@ -48,7 +48,7 @@ final class OtaBlocker {
                     }
                 });
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static synchronized void start(final Context c) {
@@ -68,7 +68,7 @@ final class OtaBlocker {
                     if (i.getData() != null && GMS.equals(i.getData().getSchemeSpecificPart())) h.postDelayed(apply, 5000);
                 }
             }, f, null, h);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void apply(Context c) {
@@ -93,9 +93,9 @@ final class OtaBlocker {
                 try {
                     if (pm.getComponentEnabledSetting(cn) == want) continue;
                     pm.setComponentEnabledSetting(cn, want, PackageManager.DONT_KILL_APP);
-                } catch (Throwable error) { }
+                } catch (Throwable error) { Health.caught(error); }
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         finally { sOurs.remove(); Binder.restoreCallingIdentity(id); }
     }
 

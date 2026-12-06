@@ -52,8 +52,8 @@ Search	検索
 Search unavailable	検索を利用できません
 Search, button	検索、ボタン
 Searching…	検索中…
-\nYour current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	\n現在の Pixel Suite の設定が置き換えられます。Pixel ランチャーが 1 回再起動します。
-• Pixel Launcher setup: drawer folders, sorting, renames and locks\n	• Pixel ランチャーの設定：ドロワーのフォルダ、並べ替え、名前の変更、ロック\n
+\nYour current Pixel Suite setup will be replaced. Pixel launcher restarts once.	\n現在の Pixel Suite の設定が置き換えられます。Pixel ランチャーが 1 回再起動します。
+• Pixel launcher setup: drawer folders, sorting, renames and locks\n	• Pixel ランチャーの設定：ドロワーのフォルダ、並べ替え、名前の変更、ロック\n
 • Share menu: pinned order and hidden apps\n	• 共有メニュー：固定の並び順と非表示のアプリ\n
 App and data	アプリとデータ
 App only	アプリのみ
@@ -252,28 +252,28 @@ Yours to keep on this phone. Patreon is not required.	このスマートフォ�
 • **IMS Stack** (com.android.imsstack)\n• **Phone Services** (com.android.phone)\n\nSelect both, then reboot. Later toggle changes apply instantly.	• **IMS Stack** (com.android.imsstack)\n• **電話サービス** (com.android.phone)\n\n両方を選択してから再起動してください。以降のスイッチ変更はすぐに反映されます。
 • **Phone Services** (com.android.phone)\n\nSelect it, then reboot. Later toggle changes apply instantly.	• **電話サービス** (com.android.phone)\n\n選択してから再起動してください。以降のスイッチ変更はすぐに反映されます。
 • **Phone** (com.google.android.dialer)\n• **System Framework** (system) — recording support\n\nReopen Phone after adding its scope.	• **電話** (com.google.android.dialer)\n• **システム フレームワーク** (system) — 録音のサポート\n\nスコープを追加したら電話アプリを開き直してください。
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher)	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher)
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — アイコン、フォルダ、メニュー、ドロワーのソフトエッジ\n• **システム UI** (com.android.systemui) — システムのメニューとメッセージ\n• **Pixel スタジオ** (com.google.android.apps.pixel.creativeassistant)\n• **Google フォト** (com.google.android.apps.photos) — エディタのメニュー\n\nスーパーダーク の追加スコープは専用ページに記載されています。
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — ランチャーの機能\n• **Google** (com.google.android.googlequicksearchbox) — Google 検索でのカスタマイズしたアプリ\n• **システム UI** (com.android.systemui) — トーストの位置
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — ランチャーのアイコンと名前\n• **Google** (com.google.android.googlequicksearchbox) — ホーム画面の Google 検索
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — ジェスチャー バーの横のナビゲーション ボタン\n• **システム フレームワーク** (system) — アプリの下部メニューをボタンの上に保つ\n• **Gboard** (com.google.android.inputmethod.latin) — キーボードを閉じるボタン
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — 最近のアプリ\n• **システム UI** (com.android.systemui) — 横向きのステータスバー
+• **Pixel launcher** (com.google.android.apps.nexuslauncher)	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher)
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — アイコン、フォルダ、メニュー、ドロワーのソフトエッジ\n• **システム UI** (com.android.systemui) — システムのメニューとメッセージ\n• **Pixel スタジオ** (com.google.android.apps.pixel.creativeassistant)\n• **Google フォト** (com.google.android.apps.photos) — エディタのメニュー\n\nスーパーダーク の追加スコープは専用ページに記載されています。
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — ランチャーの機能\n• **Google** (com.google.android.googlequicksearchbox) — Google 検索でのカスタマイズしたアプリ\n• **システム UI** (com.android.systemui) — トーストの位置
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — ランチャーのアイコンと名前\n• **Google** (com.google.android.googlequicksearchbox) — ホーム画面の Google 検索
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — ジェスチャー バーの横のナビゲーション ボタン\n• **システム フレームワーク** (system) — アプリの下部メニューをボタンの上に保つ\n• **Gboard** (com.google.android.inputmethod.latin) — キーボードを閉じるボタン
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — 最近のアプリ\n• **システム UI** (com.android.systemui) — 横向きのステータスバー
 • **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshots\n• **Google Photos** (com.google.android.apps.photos) — photos	• **Pixel スタジオ** (com.google.android.apps.pixel.creativeassistant) — スクリーンショット\n• **Google フォト** (com.google.android.apps.photos) — 写真
 • **Pixel watch** (com.google.android.apps.wear.companion)	• **Pixel Watch** (com.google.android.apps.wear.companion)
 • **Play Store** (com.android.vending) — app update blocking\n• **System Framework** (system)\n• **Settings** (com.android.settings) — OTA and factory-reset blocking	• **Play ストア** (com.android.vending) — アプリのアップデートのブロック\n• **システム フレームワーク** (system)\n• **設定** (com.android.settings) — OTA と出荷時設定へのリセットのブロック
 • **Play Store** (com.android.vending)\n• **System Framework** (system), to restore a saved version	• **Play ストア** (com.android.vending)\n• **システム フレームワーク** (system), 保存したバージョンを復元するため
 • **Share sheet** (com.android.intentresolver)\n• **Google Photos** (com.google.android.apps.photos) — matching Photos share-page colors	• **共有シート** (com.android.intentresolver)\n• **Google フォト** (com.google.android.apps.photos) — フォトの共有ページの色合わせ
 • **System Framework** (system)	• **システム フレームワーク** (system)
-• **System Framework** (system) — app protection\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **システム フレームワーク** (system) — アプリの保護\n• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — アプリとフォルダのロック\n• **システム UI** (com.android.systemui) — 認証の確認画面\n\nスマートフォンの画面ロックを設定し、スコープを追加したら再起動してください。
-• **System Framework** (system) — the power button\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **システム フレームワーク** (system) — 電源ボタン\n• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — かこって検索
+• **System Framework** (system) — app protection\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **システム フレームワーク** (system) — アプリの保護\n• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — アプリとフォルダのロック\n• **システム UI** (com.android.systemui) — 認証の確認画面\n\nスマートフォンの画面ロックを設定し、スコープを追加したら再起動してください。
+• **System Framework** (system) — the power button\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **システム フレームワーク** (system) — 電源ボタン\n• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — かこって検索
 • **System Framework** (system) — update blocking\n• **Settings** (com.android.settings) — update and reset controls	• **システム フレームワーク** (system) — アップデートのブロック\n• **設定** (com.android.settings) — アップデートとリセットの管理
-• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **システム フレームワーク** (system) — スリープ解除、スリープ、スクリーンショット\n• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — アプリのドラッグ\n• **システム UI** (com.android.systemui) — 録画の操作部\n• **Pixel スタジオ** (com.google.android.apps.pixel.creativeassistant) — スクリーンショットの切り抜き
+• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **システム フレームワーク** (system) — スリープ解除、スリープ、スクリーンショット\n• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — アプリのドラッグ\n• **システム UI** (com.android.systemui) — 録画の操作部\n• **Pixel スタジオ** (com.google.android.apps.pixel.creativeassistant) — スクリーンショットの切り抜き
 • **System Framework** (system), to restore a saved version (also an older one)	• **システム フレームワーク** (system), 保存したバージョンを復元するため（古いバージョンも可）
 • **System Framework** (system)\n• **System UI** (com.android.systemui)	• **システム フレームワーク** (system)\n• **システム UI** (com.android.systemui)
 • **System UI** (com.android.systemui)	• **システム UI** (com.android.systemui)
 • **System UI** (com.android.systemui) — always-on display\n• **System Framework** (system) — starts the always-on display even with the other lock screen display options off	• **システム UI** (com.android.systemui) — 常に表示状態のディスプレイ\n• **システム フレームワーク** (system) — ロック画面の他の表示オプションがオフでも、常に表示状態のディスプレイを開始
 • **System UI** (com.android.systemui) — the lock screen PIN	• **システム UI** (com.android.systemui) — ロック画面の PIN
-• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **システム UI** (com.android.systemui)\n• **Pixel ランチャー** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **設定** (com.android.settings)\n• **設定サービス** (com.google.android.settings.intelligence)\n• **パッケージ インストーラ** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nエディタのスタイル設定には **Pixel スタジオ** (com.google.android.apps.pixel.creativeassistant) と **Google フォト** (com.google.android.apps.photos) も選択してください。スコープを追加したら再起動してください。
+• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **システム UI** (com.android.systemui)\n• **Pixel ランチャー** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **設定** (com.android.settings)\n• **設定サービス** (com.google.android.settings.intelligence)\n• **パッケージ インストーラ** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nエディタのスタイル設定には **Pixel スタジオ** (com.google.android.apps.pixel.creativeassistant) と **Google フォト** (com.google.android.apps.photos) も選択してください。スコープを追加したら再起動してください。
 Auto (A–Z)	自動（A～Z）
 Custom	カスタム
 Sort	並べ替え
@@ -379,7 +379,7 @@ Icon pack	アイコンパック
 Loading icon packs…	アイコンパックを読み込み中…
 Loading icons…	アイコンを読み込み中…
 No icon packs installed yet	アイコンパックがまだインストールされていません
-Pixel Launcher's own icons, including themed icons	Pixel ランチャー標準のアイコン（テーマアイコンを含む）
+Pixel launcher's own icons, including themed icons	Pixel ランチャー標準のアイコン（テーマアイコンを含む）
 System default	システムのデフォルト
 Unavailable	利用不可
 Rename app	アプリ名を変更
@@ -812,7 +812,7 @@ Capture, sleep, wake and app dragging.	撮影、スリープ、スリープ解�
 Changelog	変更履歴
 Changes apply the next time the chosen apps open.	選んだアプリを次に開いたときに反映されます。
 Changes only the text under icons.\nIcon size and shape stay the same.	アイコンの下のテキストだけを変更します。\nアイコンのサイズと形は変わりません。
-Changing this option restarts Pixel Launcher.	このオプションを変更するとPixel ランチャーが再起動します。
+Changing this option restarts Pixel launcher.	このオプションを変更するとPixel ランチャーが再起動します。
 Check for updates	アップデートを確認
 Check for updates automatically	アップデートを自動で確認
 Check for updates now	今すぐアップデートを確認
@@ -1294,15 +1294,15 @@ Only Chrome uses this VPN. Other apps keep their own connection.	この VPN を�
 All apps except Chrome	Chrome 以外のすべてのアプリ
 • 1 setting	• 1 個の設定
 • 1 custom icon	• 1 個のカスタムアイコン
-• Pixel Launcher setup: drawer folders, sorting, renames and locks	• Pixel ランチャーの設定：ドロワーのフォルダ、並べ替え、名前、ロック
+• Pixel launcher setup: drawer folders, sorting, renames and locks	• Pixel ランチャーの設定：ドロワーのフォルダ、並べ替え、名前、ロック
 • Share menu: pinned order and hidden apps	• 共有メニュー：固定した順序と非表示のアプリ
-Your current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	現在の Pixel Suite の設定は置き換えられます。Pixel ランチャーが一度再起動します。
+Your current Pixel Suite setup will be replaced. Pixel launcher restarts once.	現在の Pixel Suite の設定は置き換えられます。Pixel ランチャーが一度再起動します。
 Two rows, shortcuts on top	2 行、ショートカットが上
 Two rows	2 行
 Side buttons hidden	サイドボタンを非表示
 Menu button hidden	メニューボタンを非表示
 Emoji/voice hidden	絵文字/音声を非表示
-Adds navigation buttons beside the gesture bar. After the module update, restart Pixel Launcher once; button choices then apply live.	ジェスチャーバーの横にナビゲーションボタンを追加します。モジュール更新後にPixel ランチャーを一度再起動すると、以後ボタンの選択はすぐ反映されます。
+Adds navigation buttons beside the gesture bar. After the module update, restart Pixel launcher once; button choices then apply live.	ジェスチャーバーの横にナビゲーションボタンを追加します。モジュール更新後にPixel ランチャーを一度再起動すると、以後ボタンの選択はすぐ反映されます。
 Sign-in timed out	ログインがタイムアウトしました
 Address setup timed out	アドレスの設定がタイムアウトしました
 Server renewed its keys	サーバーが鍵を更新しました
@@ -1376,7 +1376,7 @@ Digital Wellbeing	Digital Wellbeing
 Enable these scopes in LSPosed and reboot. Only verified Settings-origin activities and safely identified scrolling regions are styled. Unsupported regions are skipped.	LSPosed でこれらのスコープを有効にして再起動してください。確認済みの設定から開いた画面と、安全に識別できたスクロール領域だけに適用されます。非対応の領域はスキップされます。
 Telegram	テレグラム
 Patreon	パトレオン
-Pixel Launcher	Pixel ランチャー
+Pixel launcher	Pixel ランチャー
 Pixel Studio	Pixel スタジオ
 Hold power button when locked	ロック中に電源ボタンを長押し
 While your phone is locked, a hold does what you pick in Hold power button when locked. Each choice works on its own.	スマートフォンがロックされているときは、「ロック中に電源ボタンを長押し」で選んだ操作が実行されます。それぞれの選択は別々に動作します。
@@ -1407,8 +1407,8 @@ Couldn't share. Try again.	共有できませんでした。もう一度お試�
 Your name	あなたの名前
 Optional	任意
 Game Over	ゲームオーバー
-{0}• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **システム UI** (com.android.systemui)\n• **Pixel ランチャー** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **設定** (com.android.settings)\n• **設定サービス** (com.google.android.settings.intelligence)\n• **パッケージ インストーラ** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nエディタのスタイル設定には **Pixel スタジオ** (com.google.android.apps.pixel.creativeassistant) と **Google フォト** (com.google.android.apps.photos) も選択してください。スコープを追加したら再起動してください。
-{0}• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — アイコン、フォルダ、メニュー、ドロワーのソフトエッジ\n• **システム UI** (com.android.systemui) — システムのメニューとメッセージ\n• **Pixel スタジオ** (com.google.android.apps.pixel.creativeassistant)\n• **Google フォト** (com.google.android.apps.photos) — エディタのメニュー\n\nスーパーダーク の追加スコープは専用ページに記載されています。
+{0}• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **システム UI** (com.android.systemui)\n• **Pixel ランチャー** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **設定** (com.android.settings)\n• **設定サービス** (com.google.android.settings.intelligence)\n• **パッケージ インストーラ** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nエディタのスタイル設定には **Pixel スタジオ** (com.google.android.apps.pixel.creativeassistant) と **Google フォト** (com.google.android.apps.photos) も選択してください。スコープを追加したら再起動してください。
+{0}• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — アイコン、フォルダ、メニュー、ドロワーのソフトエッジ\n• **システム UI** (com.android.systemui) — システムのメニューとメッセージ\n• **Pixel スタジオ** (com.google.android.apps.pixel.creativeassistant)\n• **Google フォト** (com.google.android.apps.photos) — エディタのメニュー\n\nスーパーダーク の追加スコープは専用ページに記載されています。
 {0} goes back to this version. Its data stays as it is now. If it doesn't open after, clear its storage in Settings.	{0} をこのバージョンに戻します。データは現在のままです。起動しなくなった場合は、設定でストレージを消去してください。
 There's no room on the speed dial for its {0} websites, so they'll be deleted with the folder.	スピードダイヤルに {0} 件のサイトを置く場所がないため、フォルダと一緒に削除されます。
 Saved {0}. Tap Update in Play Store. {1} is held back again once it's updated.	{0} を保存しました。Play Store で［更新］をタップしてください。更新後、{1} は再び保留されます。
@@ -2183,8 +2183,88 @@ Sort folders	フォルダを並べ替え
 Hold a folder on the home screen and choose Sort.	ホーム画面のフォルダを長押しして「並べ替え」を選びます。
 Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	アプリ、フォルダ、ホーム画面を長押ししたときに表示したい項目をオンにします。オフの項目は表示されません。
 Clear badge clears the notifications that can be dismissed, and the dot goes away.	「バッジを消去」は消去できる通知を消し、ドットも消えます。
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — 長押しメニュー\n• **システム フレームワーク** (system) — 強制停止
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — 長押しメニュー\n• **システム フレームワーク** (system) — 強制停止
 Hold the home screen and choose Pixel Suite settings.	ホーム画面を長押しして「Pixel Suite の設定」を選びます。
 One panel	1 つのパネル
-Show hold menus as one panel instead of Pixel Launcher's separate cards.	長押しメニューを Pixel ランチャーの別々のカードではなく、1 つのパネルで表示します。
+Show hold menus as one panel instead of Pixel launcher's separate cards.	長押しメニューを Pixel ランチャーの別々のカードではなく、1 つのパネルで表示します。
 With One panel off, an app's shortcuts get their own card when they aren't hidden.	「1 つのパネル」がオフのとき、アプリのショートカットは非表示でなければ専用のカードに表示されます。
+Shortcut order	ショートカットの順序
+Pixel launcher's own shortcuts	Pixel ランチャーのショートカット
+Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	ショートカットの順序では、アプリを長押ししたときに Pixel Suite のショートカットを Pixel ランチャーのショートカットの上と下のどちらに表示するかを決めます。
+Pixel Suite section	Pixel Suite セクション
+Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Pixel Suite のショートカットを専用のセクションにまとめます。タップすると開閉できます。
+Open both at once	両方同時に開く
+Keep the Pixel Suite section open when you open Shortcuts or Actions.	[ショートカット] や [操作] を開いても Pixel Suite セクションを開いたままにします。
+Show Pixel Suite shortcuts	Pixel Suite のショートカットを表示
+Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Pixel ランチャーのショートカットはオフにすると非表示になります。すべてオフにすると [操作] が消えます。
+Feature health	機能の状態
+What an update broke, the moment it does	アップデートで壊れたものをすぐに表示
+Something stopped working	動かなくなった機能があります
+Everything works	すべて正常です
+Not marked as good yet	まだ正常としてマークされていません
+No checks yet	まだチェックがありません
+Mark everything as good	すべて正常としてマーク
+Chrome	Chrome
+Pixel Suite	Pixel Suite
+Crash	クラッシュ
+Every feature checks itself. Share the report so problems can be fixed.	各機能は自己チェックします。問題を修正できるようにレポートを共有してください。
+The report holds only logs related to fixes, nothing else. No personal data or information is collected.	レポートに含まれるのは修正に関するログだけで、ほかには何も含まれません。個人データや個人情報は一切収集されません。
+Share the app APK when needed	必要なときにアプリの APK を共有
+Needed with your first report, so it stays on.	最初のレポートに必要なため、オンのままになります。
+Hooks placed	設置したフック
+Incompatible	非対応
+Issue	問題
+Check failed	チェック失敗
+Handled error	処理済みのエラー
+New since it last worked	前回正常に動作してから新たに発生
+Not found	見つかりません
+Not working	動作していません
+Nothing reported yet. Open the apps Pixel Suite works in, then come back.	まだレポートがありません。Pixel Suite が動作するアプリを開いてから戻ってください。
+Pixel Suite health report	Pixel Suite 状態レポート
+Premium	プレミアム
+Runs in	実行場所
+Scope	スコープ
+Share report	レポートを共有
+Working	正常
+Errors	エラー
+Normal features	通常の機能
+Patreon features	Patreon の機能
+Collecting logs…	ログを収集しています…
+Analyzes every feature and finds what needs fixing	すべての機能を分析し、修正が必要な点を見つけます
+Health check	ヘルスチェック
+Pixel Suite health check	Pixel Suite ヘルスチェック
+Mark as normal	正常としてマーク
+Did you test it?	テストしましたか？
+LSPosed is in safe mode	LSPosed はセーフモードです
+Every feature is off until the phone restarts. Share the report so the cause can be found.	スマートフォンを再起動するまで、すべての機能がオフになります。原因を調べるためにレポートを共有してください。
+Share the app too?	アプリも共有しますか？
+Some features aren't working with these apps. The report needs a copy of them so they can be fixed:	一部の機能がこれらのアプリで動作していません。修正するには、レポートにアプリのコピーが必要です：
+If you choose No, nothing is shared.	「いいえ」を選ぶと、何も共有されません。
+Wallet (stock)	ウォレット（標準）
+Wallet (stock) opens Google Wallet.	ウォレット（標準）は Google ウォレットを開きます。
+Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	ライトのオン/オフ、カメラまたは Google ウォレット（標準）を開く、または何もしない。
+Share the app APK	アプリの APK を共有
+No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	個人データや個人情報は一切取り出されません。共有されるのはアプリのベース APK だけで、ほかには何も含まれません。非互換の箇所を見つけて修正するのに役立ちます。
+For Android system features, Android's own system file is shared instead.	Android のシステム機能の場合は、代わりに Android 自体のシステムファイルが共有されます。
+Android (system)	Android（システム）
+Share the Android system file	Android のシステムファイルを共有
+No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	個人データや個人情報は一切取り出されません。共有されるのは Android 自体のシステムファイル（services.jar）だけで、ほかには何も含まれません。非互換の箇所を見つけて修正するのに役立ちます。
+For Android system features, Android's own system file (services.jar) is shared instead.	Android のシステム機能の場合は、代わりに Android 自体のシステムファイル（services.jar）が共有されます。
+Some features aren't working with this Android version. The report needs Android's system file so they can be fixed:	一部の機能がこの Android バージョンで動作していません。修正するには、レポートに Android のシステムファイルが必要です：
+Preparing report	レポートを準備中
+Reading the health check…	ヘルスチェックを読み込み中…
+Collecting the system log…	システムログを収集中…
+Collecting LSPosed logs…	LSPosed のログを収集中…
+Collecting crash logs…	クラッシュログを収集中…
+Collecting system info…	システム情報を収集中…
+Collecting Pixel Suite's log…	Pixel Suite のログを収集中…
+Extracting APK…	APK を抽出中…
+Extracting the Android system file…	Android のシステムファイルを抽出中…
+Packing the report…	レポートをまとめています…
+Opening share…	共有を開いています…
+Pixel Suite shortcuts	Pixel Suite のショートカット
+Pixel launcher shortcuts	Pixel launcher のショートカット
+Hold an app on the home screen once, then come back: Pixel launcher's shortcuts show up here.	ホーム画面でアプリを一度長押ししてから戻ると、Pixel launcher のショートカットがここに表示されます。
+Hold and drag a shortcut to move it. Turn its switch off to hide it.	ショートカットを長押ししてドラッグすると移動できます。スイッチをオフにすると非表示になります。
+Reorder and hide shortcuts	ショートカットの並べ替えと非表示
+Syncing dialer notes	ダイヤラーのメモを同期中

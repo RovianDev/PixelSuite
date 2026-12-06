@@ -35,7 +35,7 @@ final class SearchCalc {
         for (int i = 1; i < s.length(); i++) { char c = s.charAt(i); if ("+-*/^%".indexOf(c) >= 0) op = true; }
         if (s.matches(".*(sqrt|sin|cos|tan|log|ln|√|π).*")) op = true;
         if (!op) return null;
-        if (s.matches("[0-9]+(-[0-9]+)+") ) return null;
+        if (s.matches("[0-9]+(-[0-9]+)+") && (s.matches("[0-9]+(-0[0-9]+)+") || s.matches("[0-9]+(-[0-9]+){2,}") && s.matches(".*([0-9]{4}|(^|-)0[0-9]).*"))) return null;
         try {
             Parser p = new Parser(s.replace(",", ""));
             double v = p.expr();

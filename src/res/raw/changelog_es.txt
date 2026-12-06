@@ -1,3 +1,61 @@
+## v3.2.5
+Revisión de estado, un menú al mantener pulsado que ordenas tú, la sincronización con Keep a tu manera y una tarjeta de llamada que se queda arriba en Marcador Pixel, Google Wallet en el botón de encendido y muchas correcciones.
+
+✨ Novedades
+• **Revisión de estado** (al final de la página principal de Pixel Suite): cada función se revisa sola, así ves de un vistazo qué funciona en tu teléfono (verde), qué no (rojo), qué no admite tu versión de la app (amarillo) y tus funciones de Patreon (azul). Toca una función para ver dónde se ejecuta. ¿La probaste tú y va bien? Toca el **!** junto a ella y elige **Marcar como normal**. Los problemas que arregla una actualización desaparecen solos en cuanto la instalas. También te avisa cuando LSPosed está en modo seguro.
+• **Compartir informe**: ¿algo no funciona? Solo toca **Compartir informe** y envíalo. Es un único archivo con todo lo necesario para arreglarlo, incluidos los registros de LSPosed y el registro completo del sistema, así que no hay nada que compartir desde LSPosed, y ves lo que está haciendo mientras prepara el archivo (Recopilando el registro del sistema…, Extrayendo el APK…).
+• **¿Encontraste un fallo? Cuéntamelo en Telegram**: comparte siempre los problemas y fallos, con tu informe, en **[Bug reports](https://t.me/RovianDev/5)**, y pregunta lo que quieras en **[Help](https://t.me/RovianDev/7)**.
+• **Solo lo necesario**: el informe solo contiene registros relacionados con las correcciones, y no se recopilan datos ni información personal. Cuando una función deja de ir con tu versión de una app, el APK de esa app va incluido para poder arreglarlo; lo decide el interruptor **Compartir el APK de la app cuando haga falta**, que queda activado para tu primer informe.
+• **Ordena tu menú al mantener pulsado**: dos listas, Accesos directos de Pixel Suite y Accesos directos de Pixel launcher (Información de la app, Pausar app, Widgets, Quitar, Burbuja). Cada acceso directo tiene un interruptor para ocultarlo y un asa para arrastrarlo a su sitio. (Lanzador Pixel › Menú al mantener pulsado)
+• **Sección de Pixel Suite**: mantén los accesos directos de Pixel Suite en su propia sección del menú; tócala para abrirla o cerrarla, y elige si puede quedarse abierta junto con Atajos. (Lanzador Pixel › Menú al mantener pulsado)
+• **Abre Google Wallet pulsando dos veces el botón de encendido**: solo elige **Wallet (original)**. (Botones › Pulsar dos veces el botón de encendido)
+
+💎 Patreon
+• **Marcador Pixel: sincronización con Keep a tu manera**: un solo interruptor: activado, la nota va a Keep sola; desactivado, solo cuando tocas el icono de sincronizar de la nota. Cada nota tiene un icono de sincronizar y una papelera, y la papelera pregunta "Delete from Keep note?", así decides si Keep conserva su copia. Tus notas se quedan siempre en Marcador Pixel, y una sincronización tarda menos de 2 segundos. (Marcador Pixel › Settings › Sync to Keep automatically / manually)
+• **Keep muestra cuándo se está sincronizando**: el icono de Keep lleva una marca de pausa y "Sincronizando notas del marcador" mientras Marcador Pixel escribe una nota, y vuelve a abrirse en cuanto termina.
+• **Marcador Pixel: tu llamada se queda arriba**: una llamada entrante o en curso aparece en el panel de notificaciones como la misma tarjeta con sus botones (contestar con altavoz, rechazar, contestar, sonido, colgar), por encima de cualquier otra notificación.
+• **Marcador Pixel: elige dónde oyes la llamada**: mantén pulsado el botón de sonido y Teléfono, Altavoz y tu reloj o auriculares salen de él; toca uno o desliza hasta él. O dale a tu reloj su propio botón en lugar de En espera. (Marcador Pixel › Settings › Sound during calls)
+• **Marcador Pixel: contesta con altavoz**: la tarjeta de llamada tiene un botón de altavoz junto a Contestar. Tócalo para contestar con el altavoz, o mantenlo pulsado para elegir tu reloj.
+• **Marcador Pixel: ordena los botones de llamada**: mueve Silenciar, Teclado, Notas, En espera, Sonido y Grabar donde quieras. (Marcador Pixel › Settings › In-call buttons)
+• **Feed de widgets**: tirar hacia abajo para abrir Búsqueda Pixel se siente más limpio: el botón de menú sigue tu dedo, y la búsqueda se abre desde él en un solo movimiento suave al soltar. Funciona desde cualquier punto del feed, incluso desde la fecha o el tiempo.
+• **Marcador Pixel**: deslizar los botones de búsqueda y del teclado para ocultarlos (y traerlos de vuelta) es más fluido: siguen tu dedo sin aplastarse y se recogen en un movimiento limpio al soltar.
+• **Marcador Pixel**: fluido en pantallas de 120 Hz, sin pequeños tirones al abrir y cerrar cosas.
+• **Marcador Pixel**: el botón de sonido cambia en el instante en que lo tocas, por rápido que toques.
+
+🪄 Pulido
+• **Estilo de superficie original**: los menús de carpetas, Un solo panel y el menú de la pantalla de inicio usan el mismo color de tarjeta que los menús propios del Lanzador Pixel.
+• **Menú de la pantalla de inicio**: borde de Cristal esmerilado, como los demás menús.
+• **Ajustes de Pixel Suite en el menú de la pantalla de inicio**: actívalo o desactívalo con el nuevo interruptor en la parte superior de la página Lanzador Pixel, junto al título. (Lanzador Pixel)
+• **Página Menú al mantener pulsado** ordenada: sus opciones se agrupan según lo que mantienes pulsado (apps, accesos directos de apps, carpetas, pantalla de inicio). (Lanzador Pixel › Menú al mantener pulsado)
+• **Avisos**: un mensaje que ocupa dos líneas queda centrado.
+
+🛠️ Correcciones de Patreon
+• **Feed de Google** (fallos del propio Google, corregidos como parte del apoyo en Patreon): deslizar de vuelta a la pantalla de inicio justo después de abrir el feed funciona siempre, de forma fluida y sin que el feed se recargue, y en los idiomas de derecha a izquierda el gesto para volver va en la dirección correcta. Deslizar hacia el feed ya no oscurece la pantalla de inicio ni muestra un panel blanco antes de que aparezcan las tarjetas, y el feed se mueve como el Feed de widgets: sigue tu dedo, con la misma animación al soltar. Todos los cambios de Pixel Suite en el feed de Google ahora son parte de Patreon; sin él, el feed funciona exactamente como lo hizo Google.
+• **Feed de Google en los aspectos oscuros**: al abrirlo justo después de que se inicie la app de Google, ya no aparece por un instante una página negra vacía; las tarjetas aparecen con un fundido suave.
+• **Chrome+**: haz una captura de pantalla en Chrome y la opción de **captura con desplazamiento** está siempre, incluso después de que Chrome haya estado en segundo plano (un fallo del propio Chrome, corregido como parte del apoyo en Patreon).
+• **Gboard+**: los accesos directos bajo la barra de herramientas ya no desaparecen después de copiar algo o cambiar de idioma con el globo, y el icono del portapapeles abre el portapapeles aunque haya texto copiado, una contraseña u otra sugerencia sobre el teclado.
+• **Feed de widgets en la pantalla de bloqueo**: desbloquear con un patrón vuelve a funcionar mientras el feed está activado.
+• **Búsqueda Pixel**: la calculadora resta (1318-896), mover las pestañas en Qué buscar ya no cierra Pixel Suite, los iconos de la barra de estado toman el color de la pantalla de inicio en cuanto se cierra la búsqueda, y el panel Editar barra de búsqueda ya no se abre con una fila cortada por la mitad.
+• **Marcador Pixel**: cambiar entre Teléfono, Altavoz y tu reloj o auriculares siempre llega a donde tocaste, el botón del teclado se cierra sin que asome su borde, después de pasar una llamada al reloj puedes volver al teléfono, la barra de búsqueda y ambos botones son negros en el tema Negro y en Súper Oscuro, y buscar un nombre en árabe ya no separa sus letras.
+• **Pixel PDF**: Smart Scan nunca guarda ni comparte un PDF en blanco, y la lista de PDF ya no se desplaza hasta un gran espacio vacío.
+• **Bloqueador de anuncios**: "Bloquear anuncios en todas las apps" se queda activado cuando lo activas.
+• **Patreon**: después de cerrar sesión y volver a entrar, Grabación de llamadas y Ocultar anuncios en el feed de Google vuelven a estar como los tenías.
+
+🐞 Correcciones de Pixel Suite
+• **Cristal esmerilado sigue los colores de tu tema**: cada superficie esmerilada (avisos, barras de búsqueda, píldoras, carpetas, menús, paneles, la franja de arriba del cajón de apps y el suave degradado arriba y abajo de las páginas) toma el color de tu tema en lugar de un tono azul fijo. Súper Oscuro sigue siendo negro puro.
+• **Barra de estado**: el reloj y los iconos ya no parpadean en blanco un momento al pasar de una página a otra, en cualquier app.
+• **Bloqueador de Play Store**: las apps con una actualización pendiente vuelven a mostrarla (la versión instalada como Segura en verde, la nueva como No segura en rojo).
+• **Pulsar dos veces bajar volumen**: la cámara ya no se queda oculta detrás de la pantalla de bloqueo de vez en cuando. (Botones › Pulsar dos veces bajar volumen)
+• **Carpetas del cajón de apps**: una carpeta arrastrada a la pantalla de inicio conserva sus apps después de reiniciar, y un gesto para volver cancelado ya no cierra la carpeta abierta.
+• **Menú al mantener pulsado**: con Un solo panel, el menú de una app situada arriba en la pantalla de inicio se abre debajo de la app y no debajo de la barra de estado; un menú abierto sobre un resultado de búsqueda ya no queda detrás del teclado; todos los menús tienen el mismo color en cada aspecto, negro puro en Súper Oscuro. Con Un solo panel desactivado, ya no aparece una sombra oscura sobre los iconos detrás de los huecos entre las tarjetas, y los bordes de las tarjetas ya no parpadean cuando una se abre o se cierra.
+• **Grabación de pantalla**: el mensaje "Vídeo guardado" vuelve a leerse en modo claro y combina con tu aspecto.
+• **Google Fotos**: en el tema claro, el mensaje "Guardando vídeo…" del editor es claro y se lee bien (era oscuro con texto negro).
+• **Cambio de idioma**: los nombres de las apps en la pantalla de inicio y en el cajón de apps siguen el nuevo idioma al momento.
+• **Árabe, persa, hebreo**: en el menú al mantener pulsado, Forzar detención, Cambiar icono, Cambiar nombre, Bloquear app y Crear carpeta ya no se escriben encima de sus iconos, los menús de carpetas tienen sus iconos a la derecha y las listas de opciones van de derecha a izquierda.
+• **App Pixel Suite**: en el tema claro, el reloj y los iconos de la barra de estado ya no se vuelven blancos e ilegibles mientras hay un panel de opciones abierto.
+
+Instala sobre tu versión actual y reinicia.
+
 ## v3.2.2
 Elige lo que muestra tu menú al mantener pulsado, Un solo panel, accesos directos para Marcador Pixel y Pixel PDF, menús más fluidos en el cajón de apps y muchas correcciones.
 

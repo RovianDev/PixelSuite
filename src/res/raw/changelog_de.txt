@@ -1,3 +1,61 @@
+## v3.2.5
+Gesundheitscheck, ein Halte-Menü, das du selbst anordnest, Keep-Synchronisierung nach deinem Wunsch und eine Anrufkarte, die in Pixel Telefon oben bleibt, Google Wallet auf der Ein-/Aus-Taste und viele Fehlerbehebungen.
+
+✨ Neu
+• **Gesundheitscheck** (unten auf der Hauptseite von Pixel Suite): Jede Funktion prüft sich jetzt selbst, so siehst du auf einen Blick, was auf deinem Handy funktioniert (grün), was nicht (rot), was deine App-Version nicht unterstützt (gelb) und deine Patreon-Funktionen (blau). Tippe auf eine Funktion, um zu sehen, wo sie läuft. Selbst getestet und alles in Ordnung? Tippe auf das **!** daneben und wähle **Als normal markieren**. Probleme, die ein Update behoben hat, verschwinden von selbst, sobald du es installierst. Er zeigt dir auch, wenn LSPosed im abgesicherten Modus ist.
+• **Bericht teilen**: Funktioniert etwas nicht? Tippe einfach auf **Bericht teilen** und sende ihn. Es ist eine einzige Datei mit allem, was zur Behebung nötig ist, inklusive der Protokolle von LSPosed und des vollständigen Systemprotokolls, du musst also nichts aus LSPosed teilen, und du siehst, was gerade passiert, während die Datei vorbereitet wird (Systemprotokoll wird gesammelt…, APK wird extrahiert…).
+• **Einen Fehler gefunden? Sag es mir auf Telegram**: Teile Probleme und Fehler immer zusammen mit deinem Bericht in **[Bug reports](https://t.me/RovianDev/5)** und stelle alle Fragen in **[Help](https://t.me/RovianDev/7)**.
+• **Nur das Nötige**: Der Bericht enthält nur Protokolle, die für Fehlerbehebungen gebraucht werden, und es werden keine persönlichen Daten oder Informationen gesammelt. Funktioniert eine Funktion mit deiner Version einer App nicht mehr, geht die APK dieser App mit, damit es behoben werden kann; das entscheidet der Schalter **APK der App bei Bedarf teilen**, der für deinen ersten Bericht an bleibt.
+• **Ordne dein Halte-Menü**: zwei Listen, Pixel Suite-Verknüpfungen und Pixel launcher-Verknüpfungen (App-Info, App pausieren, Widgets, Entfernen, Bubble). Jede Verknüpfung hat einen Schalter zum Ausblenden und einen Griff, um sie an ihren Platz zu ziehen. (Pixel-Launcher › Halte-Menü)
+• **Pixel Suite-Bereich**: Behalte die Verknüpfungen von Pixel Suite in einem eigenen Bereich des Halte-Menüs; tippe darauf, um ihn zu öffnen oder zu schließen, und wähle, ob er zusammen mit den Verknüpfungen offen bleiben darf. (Pixel-Launcher › Halte-Menü)
+• **Google Wallet mit zweimal Drücken der Ein-/Aus-Taste öffnen**: Wähle einfach **Wallet (Original)**. (Schaltflächen › Ein-/Aus-Taste zweimal drücken)
+
+💎 Patreon
+• **Pixel Telefon: Keep-Synchronisierung nach deinem Wunsch**: ein Schalter: an, eine Notiz geht von selbst zu Keep; aus, nur wenn du auf das Synchronisierungssymbol der Notiz tippst. Jede Notiz hat ein Synchronisierungssymbol und einen Papierkorb, und der Papierkorb fragt „Delete from Keep note?“, so entscheidest du, ob Keep seine Kopie behält. Deine Notizen bleiben immer in Pixel Telefon, und eine Synchronisierung dauert weniger als 2 Sekunden. (Pixel Telefon › Settings › Sync to Keep automatically / manually)
+• **Keep zeigt, wenn synchronisiert wird**: Das Keep-Symbol bekommt ein Pausezeichen und „Dialer-Notizen werden synchronisiert“, während Pixel Telefon eine Notiz schreibt, und öffnet sich wieder, sobald es fertig ist.
+• **Pixel Telefon: Dein Anruf bleibt oben**: Ein eingehender oder laufender Anruf erscheint in der Benachrichtigungsleiste als dieselbe Karte mit ihren Tasten (über Lautsprecher annehmen, ablehnen, annehmen, Ton, auflegen), über allen anderen Benachrichtigungen.
+• **Pixel Telefon: Wähle, wo du den Anruf hörst**: Halte die Ton-Taste gedrückt und Telefon, Lautsprecher und deine Uhr oder Kopfhörer klappen aus ihr heraus; tippe auf eins oder gleite darauf. Oder gib deiner Uhr eine eigene Taste anstelle von Halten. (Pixel Telefon › Settings › Sound during calls)
+• **Pixel Telefon: Über Lautsprecher annehmen**: Die Anrufkarte hat neben Annehmen eine Lautsprecher-Taste. Tippe darauf, um über den Lautsprecher anzunehmen, oder halte sie gedrückt, um stattdessen deine Uhr zu wählen.
+• **Pixel Telefon: Ordne die Anruftasten**: Schiebe Stumm, Wähltasten, Notizen, Halten, Ton und Aufnahme dorthin, wo du sie haben willst. (Pixel Telefon › Settings › In-call buttons)
+• **Widget-Feed**: Das Herunterziehen für die Pixel-Suche fühlt sich sauberer an: Die Menütaste folgt deinem Finger, und die Suche öffnet sich in einer flüssigen Bewegung aus ihr heraus, wenn du loslässt. Das klappt überall im Feed, sogar auf dem Datum oder dem Wetter.
+• **Pixel Telefon**: Das Wegwischen (und Zurückholen) der Such- und Wähltasten-Schaltflächen fühlt sich flüssiger an: Sie folgen deinem Finger, ohne gestaucht zu werden, und verschwinden in einer sauberen Bewegung, wenn du loslässt.
+• **Pixel Telefon**: flüssig auf 120-Hz-Bildschirmen, ohne kleine Ruckler mehr, wenn sich etwas öffnet oder schließt.
+• **Pixel Telefon**: Die Ton-Taste wechselt im selben Moment, in dem du tippst, egal wie schnell du tippst.
+
+🪄 Feinschliff
+• **Oberflächenstil Original**: Ordnermenüs, Ein Feld und das Halte-Menü des Startbildschirms nutzen dieselbe Kartenfarbe wie die eigenen Menüs des Pixel-Launchers.
+• **Menü des Startbildschirms**: Milchglas-Rand wie bei den anderen Menüs.
+• **Pixel Suite-Einstellungen im Halte-Menü des Startbildschirms**: Schalte sie mit dem neuen Schalter oben auf der Seite Pixel-Launcher neben dem Titel ein oder aus. (Pixel-Launcher)
+• **Seite Halte-Menü** aufgeräumt: Ihre Optionen sind danach gruppiert, was du gedrückt hältst (Apps, App-Verknüpfungen, Ordner, Startbildschirm). (Pixel-Launcher › Halte-Menü)
+• **Toasts**: Eine Meldung, die auf zwei Zeilen umbricht, ist zentriert.
+
+🛠️ Patreon-Fehlerbehebungen
+• **Google-Feed** (Googles eigene Fehler, behoben als Teil der Patreon-Unterstützung): Direkt nach dem Öffnen des Feeds zurück zum Startbildschirm wischen klappt immer, flüssig und ohne dass der Feed neu lädt, und in Sprachen, die von rechts nach links geschrieben werden, geht ein Zurückwischen in die richtige Richtung. Das Wischen zum Feed dunkelt den Startbildschirm nicht mehr ab und zeigt keine weiße Fläche mehr, bevor die Karten erscheinen, und der Feed bewegt sich wie der Widget-Feed: Er folgt deinem Finger, mit derselben Animation beim Loslassen. Alle Google-Feed-Änderungen von Pixel Suite gehören jetzt zu Patreon; ohne Patreon funktioniert der Feed genau so, wie Google ihn gemacht hat.
+• **Google-Feed in den dunklen Looks**: Öffnest du ihn direkt nach dem Start der Google-App, blitzt keine leere schwarze Seite mehr auf; die Karten blenden sanft ein.
+• **Chrome+**: Mach einen Screenshot in Chrome und die Option für einen **scrollenden Screenshot** ist jedes Mal da, auch nachdem Chrome im Hintergrund war (Chromes eigener Fehler, behoben als Teil der Patreon-Unterstützung).
+• **Gboard+**: Die Verknüpfungen unter der Symbolleiste verschwinden nicht mehr, nachdem du etwas kopierst oder mit der Weltkugel die Sprache wechselst, und das Zwischenablage-Symbol öffnet die Zwischenablage, auch während kopierter Text, ein Passwort oder ein anderer Vorschlag über der Tastatur angezeigt wird.
+• **Widget-Feed auf dem Sperrbildschirm**: Das Entsperren mit einem Muster funktioniert wieder, während der Feed an ist.
+• **Pixel-Suche**: Der Rechner kann subtrahieren (1318-896), das Verschieben der Tabs in Was durchsucht wird schließt Pixel Suite nicht mehr, die Symbole der Statusleiste nehmen die Farbe des Startbildschirms an, sobald die Suche schließt, und das Feld Suchleiste bearbeiten öffnet sich nicht mehr mit einer halb abgeschnittenen Zeile.
+• **Pixel Telefon**: Das Wechseln zwischen Telefon, Lautsprecher und deiner Uhr oder deinen Ohrhörern landet immer dort, wo du getippt hast, die Wähltasten-Schaltfläche schließt sich, ohne dass ihr Rand aufblitzt, nachdem ein Anruf auf die Uhr gewechselt hat, kannst du zurück zum Telefon wechseln, die Suchleiste und beide Schaltflächen sind im Schwarz-Design und in Super-Dunkel schwarz, und die Suche nach einem arabischen Namen reißt seine Buchstaben nicht mehr auseinander.
+• **Pixel PDF**: Smart-Scan speichert oder teilt nie ein leeres PDF, und die PDF-Liste scrollt nicht mehr in eine große leere Fläche.
+• **Werbeblocker**: „Werbung in allen Apps blockieren“ bleibt an, wenn du es einschaltest.
+• **Patreon**: Nach dem Ab- und wieder Anmelden sind Anrufaufnahme und Werbung im Google-Feed ausblenden wieder so, wie du sie hattest.
+
+🐞 Fehlerbehebungen in Pixel Suite
+• **Milchglas folgt deinen Designfarben**: Jede Milchglasfläche (Toasts, Suchleisten, Pillen, Ordner, Menüs, Felder, der Streifen oben in der App-Übersicht und die sanfte Blende oben und unten auf Seiten) nimmt deine Designfarbe an statt eines festen Blautons. Super-Dunkel bleibt reines Schwarz.
+• **Statusleiste**: Uhr und Symbole blitzen nicht mehr kurz weiß auf, wenn du von Seite zu Seite gehst, in jeder App.
+• **Play Store-Blocker**: Apps mit einem wartenden Update zeigen es wieder an (die installierte Version grün als Sicher, die neue rot als Unsicher).
+• **Leiser-Taste zweimal drücken**: Die Kamera bleibt nicht mehr ab und zu hinter dem Sperrbildschirm verborgen. (Schaltflächen › Leiser-Taste zweimal drücken)
+• **Ordner in der App-Übersicht**: Ein auf den Startbildschirm gezogener Ordner behält nach einem Neustart seine Apps, und ein abgebrochenes Zurückwischen schließt den offenen Ordner nicht mehr.
+• **Halte-Menü**: Mit Ein Feld öffnet sich das Menü einer App weit oben auf dem Startbildschirm unter der App statt unter der Statusleiste; ein Menü auf einem Suchergebnis ist nicht mehr hinter der Tastatur versteckt; jedes Halte-Menü hat in jedem Look dieselbe Farbe, reines Schwarz in Super-Dunkel. Mit Ein Feld aus liegt kein dunkler Schatten mehr über den Symbolen hinter den Lücken zwischen den Karten, und die Ränder der Karten flackern nicht mehr, wenn eine auf- oder zugeht.
+• **Bildschirmaufnahme**: Die Meldung „Video gespeichert“ ist im hellen Modus wieder lesbar und passt zu deinem Look.
+• **Google Fotos**: Im hellen Design ist die Meldung „Video wird gespeichert…“ im Editor hell und lesbar (sie war dunkel mit schwarzem Text).
+• **Sprachwechsel**: App-Namen auf dem Startbildschirm und in der App-Übersicht folgen sofort der neuen Sprache.
+• **Arabisch, Persisch, Hebräisch**: Im Halte-Menü überdecken Beenden erzwingen, Symbol ändern, Umbenennen, App sperren und Ordner erstellen ihre Symbole nicht mehr, Ordnermenüs haben ihre Symbole rechts, und Auswahllisten sind von rechts nach links angeordnet.
+• **Pixel Suite-App**: Im hellen Design werden Uhr und Statusleistensymbole nicht mehr weiß und unlesbar, während ein Auswahlfeld offen ist.
+
+Über die aktuelle Version installieren und neu starten.
+
 ## v3.2.2
 Wähle, was dein Halte-Menü zeigt, Ein Feld, Verknüpfungen für Pixel Telefon und Pixel PDF, flüssigere Menüs in der App-Übersicht und viele Fehlerbehebungen.
 

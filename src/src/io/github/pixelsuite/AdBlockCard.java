@@ -105,7 +105,7 @@ final class AdBlockCard extends LinearLayout implements SharedPreferences.OnShar
         if(busy)return;busy=true;update.setEnabled(false);update.setText(I18n.cs("Updating…"));
         final Context app=getContext().getApplicationContext();
         WORK.execute(new Runnable(){public void run(){
-            final AdBlock.Result r=AdBlock.isOn()?AdBlock.update(app):AdBlock.setEnabled(app,true);
+            final AdBlock.Result r=AdBlock.isOn()?AdBlock.update(app,true):AdBlock.setEnabled(app,true);
             restartNote=r.needsReboot?"Restart the phone once to start blocking.":!r.ok?r.message:null;
             post(new Runnable(){public void run(){busy=false;if(!attached)return;update.setEnabled(true);update.setText(I18n.cs("Update lists"));refresh();if(!r.ok&&r.message!=null)AppToast.makeText(getContext(),I18n.cs(r.message),Toast.LENGTH_LONG).show();}});
         }});

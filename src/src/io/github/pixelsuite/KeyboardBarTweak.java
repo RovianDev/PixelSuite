@@ -47,14 +47,14 @@ final class KeyboardBarTweak {
             });
             Xp.deoptimizeAll(inflater, "inflateLayout");
             Xp.deoptimizeAll(inflater, "onFinishInflate");
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.hookAllMethods(Class.forName(NAV + "NavigationBarView"), "onFinishInflate", new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) {
-                    try { if (p.thisObject instanceof View){View bar=(View)p.thisObject;if(on())fixViews(bar);installNavArrow(bar);} } catch (Throwable error) { }
+                    try { if (p.thisObject instanceof View){View bar=(View)p.thisObject;if(on())fixViews(bar);installNavArrow(bar);} } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void installNavArrow(View bar){

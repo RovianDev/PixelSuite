@@ -65,7 +65,8 @@ final class AdBlock {
         if (on && !entitled(c)) { r.message = "The Ad blocker is part of Pixel Suite's Patreon features"; return r; }
         if (Root.run("settings put secure " + HOSTS_KEY + (on ? " 1" : " 0")) == null) { r.message = "Root access is needed"; return r; }
         if (!on) { removeModule(c); r.ok = true; return r; }
-        return isOn() ? update(c) : setEnabled(c, true);
+        prefs(c).edit().putBoolean("module", false).apply();
+        return isOn() ? update(c, true) : setEnabled(c, true);
     }
 
     private static boolean removedByUser(Context c) {
@@ -109,7 +110,8 @@ final class AdBlock {
         }
         if (on) {
             schedule(c);
-            return update(c);
+            if (hostsOn()) prefs(c).edit().putBoolean("module", false).apply();
+            return update(c, true);
         }
         cancel(c);
         removeModule(c);
@@ -139,6 +141,10 @@ final class AdBlock {
     }
 
     static Result update(Context c) {
+        return update(c, false);
+    }
+
+    static Result update(Context c, boolean asked) {
         Result r = new Result();
         if (!entitled(c)) { stop(c); r.message = "The Ad blocker is part of Pixel Suite's Patreon features"; return r; }
         Set<String> domains = new LinkedHashSet<String>(240000);
@@ -146,7 +152,7 @@ final class AdBlock {
         for (String url : LISTS) if (download(url, domains)) listsOk++;
         if (Cosmetic.update(c)) { listsOk++; domains.addAll(Cosmetic.blocked()); domains.removeAll(Cosmetic.allowed()); }
         for (String a : ALLOW) domains.remove(a);
-        if (hostsOn() && removedByUser(c)) Root.run("settings put secure " + HOSTS_KEY + " 0");
+        if (!asked && hostsOn() && removedByUser(c)) Root.run("settings put secure " + HOSTS_KEY + " 0");
         if (listsOk == 0 || domains.size() < 1000) {
             r.message = "Couldn't download the ad lists (no connection?). The current list stays.";
             prefs(c).edit().putString("error", r.message).apply();
@@ -229,7 +235,7 @@ final class AdBlock {
         File prop = new File(c.getCacheDir(), "adblock_module.prop");
         File service = new File(c.getCacheDir(), "adblock_service.sh");
         try {
-            writeText(prop, "id=pixelsuite_adblock\nname=Pixel Suite ad blocker\nversion=1.0\nversionCode=1\nauthor=RovianDev\n"
+            writeText(prop, "id=pixelsuite_adblock\nname=Pixel Suite ad blocker\nversion=1.1\nversionCode=2\nauthor=RovianDev\n"
                     + "description=Blocks ad and tracker domains for every app (hosts file). Managed by Pixel Suite > Google apps > Ad blocker; removes itself if Pixel Suite is uninstalled.\n");
             writeText(service, serviceScript());
         } catch (Throwable t) {
@@ -273,8 +279,9 @@ final class AdBlock {
                 + "chcon -R u:object_r:system_file:s0 \"$M/system\" 2>/dev/null\n"
                 + liveMount() + "\n"
                 + "until [ \"$(getprop sys.boot_completed)\" = 1 ]; do sleep 5; done\n"
-                + "sleep 20\n"
-                + "if ! pm path " + PKG + " >/dev/null 2>&1; then\n"
+                + "sleep 60\n"
+                + "for i in 1 2 3 4 5 6; do pm path " + PKG + " >/dev/null 2>&1 && exit 0; [ -d /data/data/" + PKG + " ] && exit 0; sleep 30; done\n"
+                + "if ! pm path " + PKG + " >/dev/null 2>&1 && [ ! -d /data/data/" + PKG + " ]; then\n"
                 + "  printf '" + MARK + " (removed)\\n127.0.0.1 localhost\\n::1 ip6-localhost\\n' > \"$F\"\n"
                 + "  touch \"$M/remove\"\n"
                 + "fi\n";

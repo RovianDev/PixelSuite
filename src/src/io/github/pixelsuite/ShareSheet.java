@@ -3027,9 +3027,6 @@ final class ShareSheet {
         }
     }
 
-
-
-
     private static void showUnhide(Activity a, Th th, View anchor, final Runnable action) { showUnhide(a, th, anchor, "Unhide app", action); }
 
     private static void showUnhide(Activity a, Th th, View anchor, String unhideLabel, final Runnable action) {
@@ -3059,7 +3056,6 @@ final class ShareSheet {
         pw.showAtLocation(anchor, Gravity.NO_GRAVITY, Math.max(dp(a, 8), x), y);
         pill.animate().alpha(1f).scaleX(1f).scaleY(1f).setDuration(160).setInterpolator(new DecelerateInterpolator()).start();
     }
-
 
     private static void launchContact(Activity a, Object la, Object t) {
         try {

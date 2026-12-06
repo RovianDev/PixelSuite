@@ -43,12 +43,13 @@ final class Xp {
 
     static Set<Object> hookAllMethods(Class<?> clazz, String name, Callback cb) {
         Set<Object> handles = new HashSet<Object>();
-        if (clazz == null) return handles;
+        if (clazz == null) { Health.miss(null, name); return handles; }
         for (Method m : clazz.getDeclaredMethods()) {
             if (!m.getName().equals(name)) continue;
             Object h = hook(m, cb);
             if (h != null) handles.add(h);
         }
+        if (handles.isEmpty()) Health.miss(clazz, name);
         return handles;
     }
 
@@ -69,8 +70,11 @@ final class Xp {
         for (int i = 0; i < types.length; i++) types[i] = asClass(typesAndCallback[i], clazz);
         try {
             Method m = clazz.getDeclaredMethod(name, types);
-            return hook(m, cb);
+            Object h = hook(m, cb);
+            if (h == null) Health.miss(clazz, name);
+            return h;
         } catch (Throwable t) {
+            Health.miss(clazz, name);
             return null;
         }
     }
@@ -110,6 +114,7 @@ final class Xp {
                     try {
                         cb.beforeHookedMethod(p);
                     } catch (Throwable t) {
+                        Health.error(cb, t);
                     }
                     if (!p.resultSet) {
                         Object res = chain.proceed(p.args);
@@ -118,12 +123,16 @@ final class Xp {
                     try {
                         cb.afterHookedMethod(p);
                     } catch (Throwable t) {
+                        Health.error(cb, t);
                     }
                     return p.result;
                 }
             };
-            return x.hook(exec).intercept(hooker);
+            Object h = x.hook(exec).intercept(hooker);
+            if (h != null) Health.placed(); else Health.miss(exec.getDeclaringClass(), exec.getName());
+            return h;
         } catch (Throwable t) {
+            Health.miss(executable.getDeclaringClass(), executable.getName() + " (hook refused: " + Health.clean(String.valueOf(t)) + ")");
             return null;
         }
     }

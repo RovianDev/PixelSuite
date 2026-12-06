@@ -83,14 +83,14 @@ final class PrivacyFolders {
                     if (id < 0) return;
                     lockedCopy = null;
                     PrivacyGuard.relock("h:" + id);
-                } catch (Throwable error) { }
+                } catch (Throwable error) { Health.caught(error); }
             }
         };
         try {
             Class<?> writer = Xp.findClass("com.android.launcher3.model.ModelWriter", cl);
             Xp.hookAllMethods(writer, "addItemToDatabase", saved);
             Xp.hookAllMethods(writer, "addOrMoveItemInDatabase", saved);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void install(ClassLoader cl) {
@@ -110,7 +110,7 @@ final class PrivacyFolders {
                         if (hovering) return;
                         Object icon = null; try { icon = LauncherFeatures.get(f, "mFolderIcon"); } catch (Throwable ignored) { }
                         ask(a, key, name(info), icon instanceof View ? (View) icon : null);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
             Xp.hookAllMethods(folder, "handleClose", new Xp.Callback() {
@@ -122,7 +122,7 @@ final class PrivacyFolders {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static boolean lockOn(Context c) {
@@ -151,7 +151,7 @@ final class PrivacyFolders {
                 int color = ((TextView) LauncherFeatures.get(row, "mBubbleText")).getCurrentTextColor();
                 icon.setBackground(new RecentsLock.Lock(color, isLocked ? 1f : 0f));
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void addDrawerRow(final android.widget.LinearLayout card, final Object info, final Runnable dismiss) {
@@ -166,7 +166,7 @@ final class PrivacyFolders {
                 int color = LauncherFeatures.surface(card.getContext(), FrostedSurface.dark(card.getContext()) ? "system_on_surface_dark" : "system_on_surface_light", FrostedSurface.dark(card.getContext()) ? 0xffeee9f1 : 0xff202027);
                 icon.setImageDrawable(new RecentsLock.Lock(color, isLocked ? 1f : 0f));
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void change(String key, String name, boolean isLocked) {
@@ -175,7 +175,7 @@ final class PrivacyFolders {
         i.putExtra(PrivacyLock.EXTRA_MODE, isLocked ? MODE_UNLOCK : MODE_LOCK);
         i.putExtra(EXTRA_FOLDER, key); i.putExtra(EXTRA_NAME, name);
         i.addFlags(Intent.FLAG_ACTIVITY_NO_ANIMATION);
-        try { a.startActivity(i, identity()); readAt = 0; } catch (Throwable error) { }
+        try { a.startActivity(i, identity()); readAt = 0; } catch (Throwable error) { Health.caught(error); }
     }
 
     private static final Map<String, Object[]> asking = new ConcurrentHashMap<String, Object[]>();
@@ -213,7 +213,7 @@ final class PrivacyFolders {
         i.putExtra(PrivacyLock.EXTRA_MODE, MODE_OPEN); i.putExtra(EXTRA_FOLDER, key); i.putExtra(EXTRA_NAME, name);
         i.putExtra(PrivacyRecents.EXTRA_TOKEN, token);
         i.addFlags(Intent.FLAG_ACTIVITY_NO_ANIMATION);
-        try { a.startActivity(i, identity()); } catch (Throwable error) { }
+        try { a.startActivity(i, identity()); } catch (Throwable error) { Health.caught(error); }
     }
 
     private static android.os.Bundle identity() {

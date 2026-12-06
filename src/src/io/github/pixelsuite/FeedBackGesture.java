@@ -75,7 +75,7 @@ final class FeedBackGesture {
     private static long sLastDownTime = -1;
 
     private static void afterDown(Object self, Object event) {
-        if (!(event instanceof MotionEvent)) return;
+        if (!(event instanceof MotionEvent) || !GoogleFeedGate.on()) return;
         MotionEvent ev = (MotionEvent) event;
         if (ev.getActionMasked() != MotionEvent.ACTION_DOWN || !ev.isFromSource(android.view.InputDevice.SOURCE_TOUCHSCREEN)) return;
         if (ev.getDownTime() == sLastDownTime) return;
@@ -114,6 +114,7 @@ final class FeedBackGesture {
     }
 
     private static boolean block(Object handler, MotionEvent ev) {
+        if (!GoogleFeedGate.on()) return false;
         Context c = context();
         if (c == null) return false;
         ComponentName top = top(c);
@@ -236,4 +237,5 @@ final class FeedBackGesture {
         try { return (Context) Class.forName("android.app.ActivityThread").getMethod("currentApplication").invoke(null); }
         catch (Throwable t) { return null; }
     }
+
 }

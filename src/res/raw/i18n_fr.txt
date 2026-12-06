@@ -52,8 +52,8 @@ Search	Rechercher
 Search unavailable	Recherche indisponible
 Search, button	Rechercher, bouton
 Searching…	Recherche…
-\nYour current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	\nVotre configuration actuelle de Pixel Suite sera remplacée. Lanceur Pixel redémarre une fois.
-• Pixel Launcher setup: drawer folders, sorting, renames and locks\n	• Configuration de Lanceur Pixel : dossiers du panneau, tri, noms et verrous\n
+\nYour current Pixel Suite setup will be replaced. Pixel launcher restarts once.	\nVotre configuration actuelle de Pixel Suite sera remplacée. Lanceur Pixel redémarre une fois.
+• Pixel launcher setup: drawer folders, sorting, renames and locks\n	• Configuration de Lanceur Pixel : dossiers du panneau, tri, noms et verrous\n
 • Share menu: pinned order and hidden apps\n	• Menu de partage : ordre épinglé et applis masquées\n
 App and data	Appli et données
 App only	Appli seulement
@@ -252,28 +252,28 @@ Yours to keep on this phone. Patreon is not required.	À vous pour de bon sur ce
 • **IMS Stack** (com.android.imsstack)\n• **Phone Services** (com.android.phone)\n\nSelect both, then reboot. Later toggle changes apply instantly.	• **IMS Stack** (com.android.imsstack)\n• **Services du téléphone** (com.android.phone)\n\nSélectionnez les deux, puis redémarrez. Les changements suivants s'appliquent tout de suite.
 • **Phone Services** (com.android.phone)\n\nSelect it, then reboot. Later toggle changes apply instantly.	• **Services du téléphone** (com.android.phone)\n\nSélectionnez-le, puis redémarrez. Les changements suivants s'appliquent tout de suite.
 • **Phone** (com.google.android.dialer)\n• **System Framework** (system) — recording support\n\nReopen Phone after adding its scope.	• **Téléphone** (com.google.android.dialer)\n• **Framework système** (system) — prise en charge de l'enregistrement\n\nRouvrez Téléphone après avoir ajouté son champ d'application.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher)	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher)
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — icônes, dossiers, menus et le bord doux du panneau des applis\n• **Interface système** (com.android.systemui) — menus et messages du système\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — menus de l'éditeur\n\nSuper Sombre liste ses champs d'application supplémentaires sur sa propre page.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — fonctionnalités du lanceur\n• **Google** (com.google.android.googlequicksearchbox) — applis personnalisées dans la recherche Google\n• **Interface système** (com.android.systemui) — position des messages toast
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — icônes et noms du lanceur\n• **Google** (com.google.android.googlequicksearchbox) — recherche Google de l'écran d'accueil
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — boutons de navigation à côté de la barre de gestes\n• **Framework système** (system) — les applis gardent leurs menus du bas au-dessus des boutons\n• **Gboard** (com.google.android.inputmethod.latin) — bouton de fermeture du clavier
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — applis récentes\n• **Interface système** (com.android.systemui) — barre d'état en paysage
+• **Pixel launcher** (com.google.android.apps.nexuslauncher)	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher)
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — icônes, dossiers, menus et le bord doux du panneau des applis\n• **Interface système** (com.android.systemui) — menus et messages du système\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — menus de l'éditeur\n\nSuper Sombre liste ses champs d'application supplémentaires sur sa propre page.
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — fonctionnalités du lanceur\n• **Google** (com.google.android.googlequicksearchbox) — applis personnalisées dans la recherche Google\n• **Interface système** (com.android.systemui) — position des messages toast
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — icônes et noms du lanceur\n• **Google** (com.google.android.googlequicksearchbox) — recherche Google de l'écran d'accueil
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — boutons de navigation à côté de la barre de gestes\n• **Framework système** (system) — les applis gardent leurs menus du bas au-dessus des boutons\n• **Gboard** (com.google.android.inputmethod.latin) — bouton de fermeture du clavier
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — applis récentes\n• **Interface système** (com.android.systemui) — barre d'état en paysage
 • **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshots\n• **Google Photos** (com.google.android.apps.photos) — photos	• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) — captures d'écran\n• **Google Photos** (com.google.android.apps.photos) — photos
 • **Pixel watch** (com.google.android.apps.wear.companion)	• **Pixel Watch** (com.google.android.apps.wear.companion)
 • **Play Store** (com.android.vending) — app update blocking\n• **System Framework** (system)\n• **Settings** (com.android.settings) — OTA and factory-reset blocking	• **Play Store** (com.android.vending) — blocage des mises à jour d'applis\n• **Framework système** (system)\n• **Paramètres** (com.android.settings) — blocage des OTA et de la réinitialisation
 • **Play Store** (com.android.vending)\n• **System Framework** (system), to restore a saved version	• **Play Store** (com.android.vending)\n• **Framework système** (system), pour restaurer une version enregistrée
 • **Share sheet** (com.android.intentresolver)\n• **Google Photos** (com.google.android.apps.photos) — matching Photos share-page colors	• **Menu de partage** (com.android.intentresolver)\n• **Google Photos** (com.google.android.apps.photos) — couleurs assorties de la page de partage de Photos
 • **System Framework** (system)	• **Framework système** (system)
-• **System Framework** (system) — app protection\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **Framework système** (system) — protection des applis\n• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — verrouillage des applis et dossiers\n• **Interface système** (com.android.systemui) — demandes d'authentification\n\nConfigurez le verrouillage de l'écran, puis redémarrez après avoir ajouté les champs d'application.
-• **System Framework** (system) — the power button\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **Framework système** (system) — le bouton Marche/Arrêt\n• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — Circle to Search
+• **System Framework** (system) — app protection\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **Framework système** (system) — protection des applis\n• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — verrouillage des applis et dossiers\n• **Interface système** (com.android.systemui) — demandes d'authentification\n\nConfigurez le verrouillage de l'écran, puis redémarrez après avoir ajouté les champs d'application.
+• **System Framework** (system) — the power button\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **Framework système** (system) — le bouton Marche/Arrêt\n• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — Circle to Search
 • **System Framework** (system) — update blocking\n• **Settings** (com.android.settings) — update and reset controls	• **Framework système** (system) — blocage des mises à jour\n• **Paramètres** (com.android.settings) — commandes de mise à jour et de réinitialisation
-• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **Framework système** (system) — réveil, veille et captures d'écran\n• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — glisser-déposer des applis\n• **Interface système** (com.android.systemui) — commandes d'enregistrement\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) — recadrage des captures d'écran
+• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **Framework système** (system) — réveil, veille et captures d'écran\n• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — glisser-déposer des applis\n• **Interface système** (com.android.systemui) — commandes d'enregistrement\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) — recadrage des captures d'écran
 • **System Framework** (system), to restore a saved version (also an older one)	• **Framework système** (system), pour restaurer une version enregistrée (même plus ancienne)
 • **System Framework** (system)\n• **System UI** (com.android.systemui)	• **Framework système** (system)\n• **Interface système** (com.android.systemui)
 • **System UI** (com.android.systemui)	• **Interface système** (com.android.systemui)
 • **System UI** (com.android.systemui) — always-on display\n• **System Framework** (system) — starts the always-on display even with the other lock screen display options off	• **Interface système** (com.android.systemui) — écran toujours allumé\n• **Framework système** (system) — lance l'écran toujours allumé même quand les autres options d'affichage de l'écran de verrouillage sont désactivées
 • **System UI** (com.android.systemui) — the lock screen PIN	• **Interface système** (com.android.systemui) — le code de l'écran de verrouillage
-• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **Interface système** (com.android.systemui)\n• **Lanceur Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Paramètres** (com.android.settings)\n• **Services des paramètres** (com.google.android.settings.intelligence)\n• **Programme d'installation de paquets** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nPour le style de l'éditeur, sélectionnez aussi **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) et **Google Photos** (com.google.android.apps.photos). Redémarrez après avoir ajouté les champs d'application.
+• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **Interface système** (com.android.systemui)\n• **Lanceur Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Paramètres** (com.android.settings)\n• **Services des paramètres** (com.google.android.settings.intelligence)\n• **Programme d'installation de paquets** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nPour le style de l'éditeur, sélectionnez aussi **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) et **Google Photos** (com.google.android.apps.photos). Redémarrez après avoir ajouté les champs d'application.
 Auto (A–Z)	Auto (A–Z)
 Custom	Personnalisé
 Sort	Trier
@@ -379,7 +379,7 @@ Icon pack	Pack d'icônes
 Loading icon packs…	Chargement des packs d'icônes…
 Loading icons…	Chargement des icônes…
 No icon packs installed yet	Aucun pack d'icônes installé
-Pixel Launcher's own icons, including themed icons	Les icônes de Lanceur Pixel, y compris les icônes à thème
+Pixel launcher's own icons, including themed icons	Les icônes de Lanceur Pixel, y compris les icônes à thème
 System default	Valeur par défaut du système
 Unavailable	Indisponible
 Rename app	Renommer l'appli
@@ -812,7 +812,7 @@ Capture, sleep, wake and app dragging.	Capture, veille, réveil et déplacement 
 Changelog	Journal des modifications
 Changes apply the next time the chosen apps open.	Les changements s'appliquent à la prochaine ouverture des applis choisies.
 Changes only the text under icons.\nIcon size and shape stay the same.	Change seulement le texte sous les icônes.\nLa taille et la forme des icônes restent les mêmes.
-Changing this option restarts Pixel Launcher.	Modifier cette option redémarre Lanceur Pixel.
+Changing this option restarts Pixel launcher.	Modifier cette option redémarre Lanceur Pixel.
 Check for updates	Rechercher des mises à jour
 Check for updates automatically	Rechercher automatiquement les mises à jour
 Check for updates now	Rechercher des mises à jour maintenant
@@ -1294,15 +1294,15 @@ Only Chrome uses this VPN. Other apps keep their own connection.	Seul Chrome uti
 All apps except Chrome	Toutes les applis sauf Chrome
 • 1 setting	• 1 réglage
 • 1 custom icon	• 1 icône personnalisée
-• Pixel Launcher setup: drawer folders, sorting, renames and locks	• Configuration de Lanceur Pixel : dossiers du tiroir, tri, noms et verrous
+• Pixel launcher setup: drawer folders, sorting, renames and locks	• Configuration de Lanceur Pixel : dossiers du tiroir, tri, noms et verrous
 • Share menu: pinned order and hidden apps	• Menu de partage : ordre épinglé et applis masquées
-Your current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	Votre configuration actuelle de Pixel Suite sera remplacée. Lanceur Pixel redémarre une fois.
+Your current Pixel Suite setup will be replaced. Pixel launcher restarts once.	Votre configuration actuelle de Pixel Suite sera remplacée. Lanceur Pixel redémarre une fois.
 Two rows, shortcuts on top	Deux rangées, raccourcis en haut
 Two rows	Deux rangées
 Side buttons hidden	Boutons latéraux masqués
 Menu button hidden	Bouton de menu masqué
 Emoji/voice hidden	Emoji/voix masqués
-Adds navigation buttons beside the gesture bar. After the module update, restart Pixel Launcher once; button choices then apply live.	Ajoute des boutons de navigation à côté de la barre de gestes. Après la mise à jour du module, redémarrez Lanceur Pixel une fois ; les boutons s'appliquent ensuite en direct.
+Adds navigation buttons beside the gesture bar. After the module update, restart Pixel launcher once; button choices then apply live.	Ajoute des boutons de navigation à côté de la barre de gestes. Après la mise à jour du module, redémarrez Lanceur Pixel une fois ; les boutons s'appliquent ensuite en direct.
 Sign-in timed out	Délai de connexion dépassé
 Address setup timed out	Délai de configuration de l'adresse dépassé
 Server renewed its keys	Le serveur a renouvelé ses clés
@@ -1376,7 +1376,7 @@ Digital Wellbeing	Bien-être numérique
 Enable these scopes in LSPosed and reboot. Only verified Settings-origin activities and safely identified scrolling regions are styled. Unsupported regions are skipped.	Activez ces portées dans LSPosed et redémarrez. Seuls les écrans ouverts depuis Paramètres vérifiés et les zones de défilement sûrement identifiées sont stylés. Les zones non prises en charge sont ignorées.
 Telegram	Telegram
 Patreon	Patreon
-Pixel Launcher	Lanceur Pixel
+Pixel launcher	Lanceur Pixel
 Pixel Studio	Studio Pixel
 Hold power button when locked	Maintenir le bouton Marche/Arrêt quand verrouillé
 While your phone is locked, a hold does what you pick in Hold power button when locked. Each choice works on its own.	Quand votre téléphone est verrouillé, un appui long fait ce que vous choisissez dans « Maintenir le bouton Marche/Arrêt quand verrouillé ». Chaque choix fonctionne séparément.
@@ -1407,8 +1407,8 @@ Couldn't share. Try again.	Impossible de partager. Réessayez.
 Your name	Votre nom
 Optional	Facultatif
 Game Over	Partie terminée
-{0}• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **Interface système** (com.android.systemui)\n• **Lanceur Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Paramètres** (com.android.settings)\n• **Services des paramètres** (com.google.android.settings.intelligence)\n• **Programme d'installation de paquets** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nPour le style de l'éditeur, sélectionnez aussi **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) et **Google Photos** (com.google.android.apps.photos). Redémarrez après avoir ajouté les champs d'application.
-{0}• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — icônes, dossiers, menus et le bord doux du panneau des applis\n• **Interface système** (com.android.systemui) — menus et messages du système\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — menus de l'éditeur\n\nSuper Sombre liste ses champs d'application supplémentaires sur sa propre page.
+{0}• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **Interface système** (com.android.systemui)\n• **Lanceur Pixel** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Paramètres** (com.android.settings)\n• **Services des paramètres** (com.google.android.settings.intelligence)\n• **Programme d'installation de paquets** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nPour le style de l'éditeur, sélectionnez aussi **Studio Pixel** (com.google.android.apps.pixel.creativeassistant) et **Google Photos** (com.google.android.apps.photos). Redémarrez après avoir ajouté les champs d'application.
+{0}• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — icônes, dossiers, menus et le bord doux du panneau des applis\n• **Interface système** (com.android.systemui) — menus et messages du système\n• **Studio Pixel** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — menus de l'éditeur\n\nSuper Sombre liste ses champs d'application supplémentaires sur sa propre page.
 {0} goes back to this version. Its data stays as it is now. If it doesn't open after, clear its storage in Settings.	{0} revient à cette version. Ses données restent telles quelles. Si elle ne s'ouvre plus ensuite, videz son stockage dans les paramètres.
 There's no room on the speed dial for its {0} websites, so they'll be deleted with the folder.	Il n'y a pas de place dans les raccourcis pour ses {0} sites ; ils seront supprimés avec le dossier.
 Saved {0}. Tap Update in Play Store. {1} is held back again once it's updated.	{0} sauvegardée. Touchez Mettre à jour dans le Play Store. {1} sera de nouveau retenue une fois à jour.
@@ -2183,8 +2183,88 @@ Sort folders	Trier les dossiers
 Hold a folder on the home screen and choose Sort.	Maintenez un dossier sur l'écran d'accueil et choisissez Trier.
 Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	Activez ce que vous voulez voir quand vous maintenez une appli, un dossier ou l'écran d'accueil. Ce qui est désactivé ne s'affiche pas.
 Clear badge clears the notifications that can be dismissed, and the dot goes away.	Effacer le badge efface les notifications qui peuvent être ignorées, et le point disparaît.
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — le menu d'appui prolongé\n• **Framework système** (system) — Forcer l'arrêt
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — le menu d'appui prolongé\n• **Framework système** (system) — Forcer l'arrêt
 Hold the home screen and choose Pixel Suite settings.	Maintenez l'écran d'accueil et choisissez Paramètres Pixel Suite.
 One panel	Un seul panneau
-Show hold menus as one panel instead of Pixel Launcher's separate cards.	Affiche les menus d'appui prolongé dans un seul panneau au lieu des cartes séparées du Lanceur Pixel.
+Show hold menus as one panel instead of Pixel launcher's separate cards.	Affiche les menus d'appui prolongé dans un seul panneau au lieu des cartes séparées du Lanceur Pixel.
 With One panel off, an app's shortcuts get their own card when they aren't hidden.	Quand Un seul panneau est désactivé, les raccourcis d'une appli ont leur propre carte s'ils ne sont pas masqués.
+Shortcut order	Ordre des raccourcis
+Pixel launcher's own shortcuts	Raccourcis de Pixel launcher
+Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	L'ordre des raccourcis définit où apparaissent ceux de Pixel Suite quand vous maintenez une appli : au-dessus ou en dessous de ceux de Pixel launcher.
+Pixel Suite section	Section Pixel Suite
+Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Regroupez les raccourcis de Pixel Suite dans une section à part. Appuyez dessus pour l'ouvrir ou la fermer.
+Open both at once	Ouvrir les deux à la fois
+Keep the Pixel Suite section open when you open Shortcuts or Actions.	Garde la section Pixel Suite ouverte quand vous ouvrez Raccourcis ou Actions.
+Show Pixel Suite shortcuts	Afficher les raccourcis Pixel Suite
+Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Désactivez n'importe quel raccourci de Pixel launcher pour le masquer. S'ils sont tous désactivés, Actions disparaît.
+Feature health	État des fonctionnalités
+What an update broke, the moment it does	Ce qu’une mise à jour casse, à l’instant même
+Something stopped working	Quelque chose ne fonctionne plus
+Everything works	Tout fonctionne
+Not marked as good yet	Pas encore marqué comme correct
+No checks yet	Aucune vérification pour l’instant
+Mark everything as good	Tout marquer comme correct
+Chrome	Chrome
+Pixel Suite	Pixel Suite
+Crash	Plantage
+Every feature checks itself. Share the report so problems can be fixed.	Chaque fonctionnalité se vérifie elle-même. Partagez le rapport pour que les problèmes puissent être corrigés.
+The report holds only logs related to fixes, nothing else. No personal data or information is collected.	Le rapport ne contient que les journaux liés aux corrections, rien d’autre. Aucune donnée ni information personnelle n’est collectée.
+Share the app APK when needed	Partager l’APK de l’appli si nécessaire
+Needed with your first report, so it stays on.	Nécessaire pour votre premier rapport, il reste donc activé.
+Hooks placed	Hooks placés
+Incompatible	Incompatible
+Issue	Problème
+Check failed	Vérification échouée
+Handled error	Erreur gérée
+New since it last worked	Nouveau depuis la dernière fois où ça marchait
+Not found	Introuvable
+Not working	Ne fonctionne pas
+Nothing reported yet. Open the apps Pixel Suite works in, then come back.	Aucun rapport pour l’instant. Ouvrez les apps où Pixel Suite agit, puis revenez.
+Pixel Suite health report	Rapport d’état de Pixel Suite
+Premium	Premium
+Runs in	S’exécute dans
+Scope	Portée
+Share report	Partager le rapport
+Working	Fonctionne
+Errors	Erreurs
+Normal features	Fonctionnalités normales
+Patreon features	Fonctionnalités Patreon
+Collecting logs…	Collecte des journaux…
+Analyzes every feature and finds what needs fixing	Analyse chaque fonctionnalité et repère ce qui doit être corrigé
+Health check	Bilan de santé
+Pixel Suite health check	Bilan de santé de Pixel Suite
+Mark as normal	Marquer comme normal
+Did you test it?	L’avez-vous testé ?
+LSPosed is in safe mode	LSPosed est en mode sans échec
+Every feature is off until the phone restarts. Share the report so the cause can be found.	Toutes les fonctions sont désactivées jusqu’au redémarrage du téléphone. Partagez le rapport pour trouver la cause.
+Share the app too?	Partager aussi l’appli ?
+Some features aren't working with these apps. The report needs a copy of them so they can be fixed:	Certaines fonctions ne marchent pas avec ces applis. Le rapport a besoin d’une copie de celles-ci pour les corriger :
+If you choose No, nothing is shared.	Si vous choisissez Non, rien n’est partagé.
+Wallet (stock)	Wallet (d’origine)
+Wallet (stock) opens Google Wallet.	Wallet (d’origine) ouvre Google Wallet.
+Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	Allumez ou éteignez la lampe, ouvrez l’appareil photo ou Google Wallet (d’origine), ou ne faites rien.
+Share the app APK	Partager l’APK de l’appli
+No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	Aucune donnée ni information personnelle n’est extraite. Seul l’APK de base de l’appli est partagé, rien d’autre. Cela aide à trouver toute incompatibilité et à la corriger.
+For Android system features, Android's own system file is shared instead.	Pour les fonctions du système Android, c’est le fichier système d’Android qui est partagé à la place.
+Android (system)	Android (système)
+Share the Android system file	Partager le fichier système d’Android
+No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	Aucune donnée ni information personnelle n’est extraite. Seul le fichier système d’Android (services.jar) est partagé, rien d’autre. Cela aide à trouver toute incompatibilité et à la corriger.
+For Android system features, Android's own system file (services.jar) is shared instead.	Pour les fonctions du système Android, c’est le fichier système d’Android (services.jar) qui est partagé à la place.
+Some features aren't working with this Android version. The report needs Android's system file so they can be fixed:	Certaines fonctions ne marchent pas avec cette version d’Android. Le rapport a besoin du fichier système d’Android pour les corriger :
+Preparing report	Préparation du rapport
+Reading the health check…	Lecture du bilan de santé…
+Collecting the system log…	Collecte du journal système…
+Collecting LSPosed logs…	Collecte des journaux LSPosed…
+Collecting crash logs…	Collecte des journaux de plantage…
+Collecting system info…	Collecte des infos système…
+Collecting Pixel Suite's log…	Collecte du journal de Pixel Suite…
+Extracting APK…	Extraction de l’APK…
+Extracting the Android system file…	Extraction du fichier système Android…
+Packing the report…	Compression du rapport…
+Opening share…	Ouverture du partage…
+Pixel Suite shortcuts	Raccourcis Pixel Suite
+Pixel launcher shortcuts	Raccourcis Pixel launcher
+Hold an app on the home screen once, then come back: Pixel launcher's shortcuts show up here.	Maintenez une appli sur l’écran d’accueil une fois, puis revenez : les raccourcis de Pixel launcher s’affichent ici.
+Hold and drag a shortcut to move it. Turn its switch off to hide it.	Maintenez et faites glisser un raccourci pour le déplacer. Désactivez son interrupteur pour le masquer.
+Reorder and hide shortcuts	Réorganiser et masquer les raccourcis
+Syncing dialer notes	Synchronisation des notes du téléphone

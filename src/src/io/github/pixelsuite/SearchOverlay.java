@@ -623,8 +623,33 @@ final class SearchOverlay extends Dialog implements Choreographer.FrameCallback 
         open = false;
         closeFrom = clamp(p); closeU = 0;
         closedAt = SystemClock.uptimeMillis();
+        matchHomeBars();
         hideKeyboard();
         kick();
+    }
+
+    private void matchHomeBars() {
+        try {
+            boolean light = false;
+            if (!WidgetPanel.sLock) {
+                Context c = dock.getContext();
+                while (c instanceof android.content.ContextWrapper && !(c instanceof android.app.Activity)) c = ((android.content.ContextWrapper) c).getBaseContext();
+                if (!(c instanceof android.app.Activity)) return;
+                View hd = ((android.app.Activity) c).getWindow().getDecorView();
+                light = (hd.getSystemUiVisibility() & 0x2000) != 0;
+                try {
+                    Object hc = View.class.getMethod("getWindowInsetsController").invoke(hd);
+                    if (hc != null) light = ((Integer) hc.getClass().getMethod("getSystemBarsAppearance").invoke(hc) & 8) != 0;
+                } catch (Throwable ignored) { }
+            }
+            View decor = getWindow().getDecorView();
+            int vis = decor.getSystemUiVisibility();
+            decor.setSystemUiVisibility(light ? vis | 0x2000 : vis & ~0x2000);
+            try {
+                Object wc = View.class.getMethod("getWindowInsetsController").invoke(decor);
+                if (wc != null) wc.getClass().getMethod("setSystemBarsAppearance", int.class, int.class).invoke(wc, light ? 8 : 0, 8);
+            } catch (Throwable ignored) { }
+        } catch (Throwable ignored) { }
     }
 
     private void finishClose() {
@@ -2341,7 +2366,7 @@ final class SearchOverlay extends Dialog implements Choreographer.FrameCallback 
         }
         this.glow = glow;
         tint(list, main, soft);
-        try {
+        if (!closing) try {
             boolean darkIcons = plain ? !look.dark : main == 0xff1b1b1f;
             View decor = getWindow().getDecorView();
             int vis = decor.getSystemUiVisibility();

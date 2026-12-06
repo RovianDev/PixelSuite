@@ -8,11 +8,23 @@ final class SuperDarkPalette {
   MENU=0xff0a0a0a,VEIL=0x14ffffff,LIGHT_VEIL=0x0fffffff,RIPPLE=0x33ffffff;
  static final float DIM=184f/255f;
  static final class Rim {
+
+  boolean sliced;
   Bitmap bitmap;final Paint paint=new Paint(Paint.ANTI_ALIAS_FLAG|Paint.FILTER_BITMAP_FLAG);
-  int left,top,width,height;float radius,density;
+  int left,top,width,height,wanted=-1,steady;float radius,density;
+  final Rect src=new Rect(),dst=new Rect();
   void draw(Canvas target,Rect bounds,float r,float d){
-   int w=bounds.width(),h=bounds.height();if(w<=0||h<=0)return;
-   if(bitmap==null||width!=w||height!=h||radius!=r||density!=d){
+   sliced=false;int w=bounds.width(),h=bounds.height();if(w<=0||h<=0)return;
+   if(h==wanted)steady++;else{wanted=h;steady=0;}
+   int slice=(int)Math.ceil(Math.max(r,7.2f*d)+4*d);
+   boolean same=bitmap!=null&&width==w&&radius==r&&density==d;
+   if(same&&height!=h&&steady<2&&height>=2*slice+1&&h>=2*slice+1){
+    src.set(0,0,w,slice);dst.set(bounds.left,bounds.top,bounds.left+w,bounds.top+slice);target.drawBitmap(bitmap,src,dst,paint);
+    src.set(0,height-slice,w,height);dst.set(bounds.left,bounds.top+h-slice,bounds.left+w,bounds.top+h);target.drawBitmap(bitmap,src,dst,paint);
+    src.set(0,slice,w,height-slice);dst.set(bounds.left,bounds.top+slice,bounds.left+w,bounds.top+h-slice);target.drawBitmap(bitmap,src,dst,paint);
+    sliced=true;return;
+   }
+   if(!same||height!=h){
     width=w;height=h;radius=r;density=d;
     bitmap=Bitmap.createBitmap(w,h,Bitmap.Config.ARGB_8888);Canvas c=new Canvas(bitmap);
     float inset=2.4f*d;Paint p=new Paint(Paint.ANTI_ALIAS_FLAG);p.setStyle(Paint.Style.STROKE);

@@ -59,7 +59,6 @@ final class SearchDock extends View implements Choreographer.FrameCallback {
         Zone(PixelSearch.Slot slot, boolean pill, boolean circle) { this.slot = slot; this.pill = pill; this.circle = circle; key = key(slot); }
     }
 
-
     static String key(PixelSearch.Slot s) { return s == null ? "pill" : s.type + "|" + s.value; }
 
     boolean editing;

@@ -52,8 +52,8 @@ Search	搜索
 Search unavailable	无法搜索
 Search, button	搜索，按钮
 Searching…	正在搜索…
-\nYour current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	\n你当前的 Pixel Suite 设置将被替换。Pixel 启动器会重启一次。
-• Pixel Launcher setup: drawer folders, sorting, renames and locks\n	• Pixel 启动器设置：抽屉文件夹、排序、重命名和锁定\n
+\nYour current Pixel Suite setup will be replaced. Pixel launcher restarts once.	\n你当前的 Pixel Suite 设置将被替换。Pixel 启动器会重启一次。
+• Pixel launcher setup: drawer folders, sorting, renames and locks\n	• Pixel 启动器设置：抽屉文件夹、排序、重命名和锁定\n
 • Share menu: pinned order and hidden apps\n	• 分享菜单：固定顺序和已隐藏的应用\n
 App and data	应用和数据
 App only	仅应用
@@ -252,28 +252,28 @@ Yours to keep on this phone. Patreon is not required.	在这部手机上永久�
 • **IMS Stack** (com.android.imsstack)\n• **Phone Services** (com.android.phone)\n\nSelect both, then reboot. Later toggle changes apply instantly.	• **IMS Stack** (com.android.imsstack)\n• **电话服务** (com.android.phone)\n\n两项都选中后重启手机。之后的开关更改会立即生效。
 • **Phone Services** (com.android.phone)\n\nSelect it, then reboot. Later toggle changes apply instantly.	• **电话服务** (com.android.phone)\n\n选中后重启手机。之后的开关更改会立即生效。
 • **Phone** (com.google.android.dialer)\n• **System Framework** (system) — recording support\n\nReopen Phone after adding its scope.	• **电话** (com.google.android.dialer)\n• **系统框架** (system) — 录音支持\n\n添加作用域后请重新打开电话应用。
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher)	• **Pixel 启动器** (com.google.android.apps.nexuslauncher)
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 图标、文件夹、菜单和抽屉柔和边缘\n• **系统界面** (com.android.systemui) — 系统菜单和消息\n• **Pixel 工作室** (com.google.android.apps.pixel.creativeassistant)\n• **Google 相册** (com.google.android.apps.photos) — 编辑器菜单\n\n超暗 的额外作用域列在它自己的页面上。
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 启动器功能\n• **Google** (com.google.android.googlequicksearchbox) — Google 搜索中的自定义应用\n• **系统界面** (com.android.systemui) — 提示消息位置
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 启动器图标和名称\n• **Google** (com.google.android.googlequicksearchbox) — 主屏幕 Google 搜索
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 手势栏旁的导航按钮\n• **系统框架** (system) — 应用的底部菜单保持在按钮上方\n• **Gboard** (com.google.android.inputmethod.latin) — 键盘收起按钮
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 最近使用的应用\n• **系统界面** (com.android.systemui) — 横屏状态栏
+• **Pixel launcher** (com.google.android.apps.nexuslauncher)	• **Pixel 启动器** (com.google.android.apps.nexuslauncher)
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 图标、文件夹、菜单和抽屉柔和边缘\n• **系统界面** (com.android.systemui) — 系统菜单和消息\n• **Pixel 工作室** (com.google.android.apps.pixel.creativeassistant)\n• **Google 相册** (com.google.android.apps.photos) — 编辑器菜单\n\n超暗 的额外作用域列在它自己的页面上。
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 启动器功能\n• **Google** (com.google.android.googlequicksearchbox) — Google 搜索中的自定义应用\n• **系统界面** (com.android.systemui) — 提示消息位置
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher icons and names\n• **Google** (com.google.android.googlequicksearchbox) — home-screen Google search	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 启动器图标和名称\n• **Google** (com.google.android.googlequicksearchbox) — 主屏幕 Google 搜索
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — navigation buttons beside the gesture bar\n• **System Framework** (system) — apps keep their bottom menus above the buttons\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard dismiss button	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 手势栏旁的导航按钮\n• **系统框架** (system) — 应用的底部菜单保持在按钮上方\n• **Gboard** (com.google.android.inputmethod.latin) — 键盘收起按钮
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 最近使用的应用\n• **系统界面** (com.android.systemui) — 横屏状态栏
 • **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshots\n• **Google Photos** (com.google.android.apps.photos) — photos	• **Pixel 工作室** (com.google.android.apps.pixel.creativeassistant) — 屏幕截图\n• **Google 相册** (com.google.android.apps.photos) — 照片
 • **Pixel watch** (com.google.android.apps.wear.companion)	• **Pixel Watch** (com.google.android.apps.wear.companion)
 • **Play Store** (com.android.vending) — app update blocking\n• **System Framework** (system)\n• **Settings** (com.android.settings) — OTA and factory-reset blocking	• **Play 商店** (com.android.vending) — 阻止应用更新\n• **系统框架** (system)\n• **设置** (com.android.settings) — 阻止 OTA 和恢复出厂设置
 • **Play Store** (com.android.vending)\n• **System Framework** (system), to restore a saved version	• **Play 商店** (com.android.vending)\n• **系统框架** (system), 用于恢复已保存的版本
 • **Share sheet** (com.android.intentresolver)\n• **Google Photos** (com.google.android.apps.photos) — matching Photos share-page colors	• **分享面板** (com.android.intentresolver)\n• **Google 相册** (com.google.android.apps.photos) — 相册分享页面配色一致
 • **System Framework** (system)	• **系统框架** (system)
-• **System Framework** (system) — app protection\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **系统框架** (system) — 应用保护\n• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 应用和文件夹锁\n• **系统界面** (com.android.systemui) — 身份验证提示\n\n请设置手机的屏幕锁定，并在添加作用域后重启手机。
-• **System Framework** (system) — the power button\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **系统框架** (system) — 电源键\n• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 圈定即搜
+• **System Framework** (system) — app protection\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app and folder locks\n• **System UI** (com.android.systemui) — authentication prompts\n\nSet up your phone's screen lock, then reboot after adding scopes.	• **系统框架** (system) — 应用保护\n• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 应用和文件夹锁\n• **系统界面** (com.android.systemui) — 身份验证提示\n\n请设置手机的屏幕锁定，并在添加作用域后重启手机。
+• **System Framework** (system) — the power button\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — Circle to Search	• **系统框架** (system) — 电源键\n• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 圈定即搜
 • **System Framework** (system) — update blocking\n• **Settings** (com.android.settings) — update and reset controls	• **系统框架** (system) — 阻止更新\n• **设置** (com.android.settings) — 更新和重置控制
-• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **系统框架** (system) — 唤醒、休眠和截屏\n• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 拖动应用\n• **系统界面** (com.android.systemui) — 录制控件\n• **Pixel 工作室** (com.google.android.apps.pixel.creativeassistant) — 截图剪裁
+• **System Framework** (system) — wake, sleep and screenshots\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — app dragging\n• **System UI** (com.android.systemui) — recording controls\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot cropping	• **系统框架** (system) — 唤醒、休眠和截屏\n• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 拖动应用\n• **系统界面** (com.android.systemui) — 录制控件\n• **Pixel 工作室** (com.google.android.apps.pixel.creativeassistant) — 截图剪裁
 • **System Framework** (system), to restore a saved version (also an older one)	• **系统框架** (system), 用于恢复已保存的版本（包括旧版本）
 • **System Framework** (system)\n• **System UI** (com.android.systemui)	• **系统框架** (system)\n• **系统界面** (com.android.systemui)
 • **System UI** (com.android.systemui)	• **系统界面** (com.android.systemui)
 • **System UI** (com.android.systemui) — always-on display\n• **System Framework** (system) — starts the always-on display even with the other lock screen display options off	• **系统界面** (com.android.systemui) — 息屏显示\n• **系统框架** (system) — 即使锁定屏幕的其他显示选项已关闭，也会启动息屏显示
 • **System UI** (com.android.systemui) — the lock screen PIN	• **系统界面** (com.android.systemui) — 锁定屏幕 PIN 码
-• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **系统界面** (com.android.systemui)\n• **Pixel 启动器** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **设置** (com.android.settings)\n• **设置服务** (com.google.android.settings.intelligence)\n• **软件包安装程序** (com.google.android.packageinstaller / com.android.packageinstaller)\n\n如需编辑器样式，还请选择 **Pixel 工作室** (com.google.android.apps.pixel.creativeassistant) 和 **Google 相册** (com.google.android.apps.photos)。添加作用域后请重启手机。
+• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	• **系统界面** (com.android.systemui)\n• **Pixel 启动器** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **设置** (com.android.settings)\n• **设置服务** (com.google.android.settings.intelligence)\n• **软件包安装程序** (com.google.android.packageinstaller / com.android.packageinstaller)\n\n如需编辑器样式，还请选择 **Pixel 工作室** (com.google.android.apps.pixel.creativeassistant) 和 **Google 相册** (com.google.android.apps.photos)。添加作用域后请重启手机。
 Auto (A–Z)	自动（A–Z）
 Custom	自定义
 Sort	排序
@@ -379,7 +379,7 @@ Icon pack	图标包
 Loading icon packs…	正在加载图标包…
 Loading icons…	正在加载图标…
 No icon packs installed yet	尚未安装图标包
-Pixel Launcher's own icons, including themed icons	Pixel 启动器自带的图标，包括主题图标
+Pixel launcher's own icons, including themed icons	Pixel 启动器自带的图标，包括主题图标
 System default	系统默认
 Unavailable	不可用
 Rename app	重命名应用
@@ -812,7 +812,7 @@ Capture, sleep, wake and app dragging.	截屏、休眠、唤醒和拖动应用�
 Changelog	更新日志
 Changes apply the next time the chosen apps open.	下次打开所选应用时生效。
 Changes only the text under icons.\nIcon size and shape stay the same.	只更改图标下方的文字。\n图标大小和形状不变。
-Changing this option restarts Pixel Launcher.	更改此选项会重启Pixel 启动器。
+Changing this option restarts Pixel launcher.	更改此选项会重启Pixel 启动器。
 Check for updates	检查更新
 Check for updates automatically	自动检查更新
 Check for updates now	立即检查更新
@@ -1294,15 +1294,15 @@ Only Chrome uses this VPN. Other apps keep their own connection.	只有 Chrome �
 All apps except Chrome	除 Chrome 外的所有应用
 • 1 setting	• 1 项设置
 • 1 custom icon	• 1 个自定义图标
-• Pixel Launcher setup: drawer folders, sorting, renames and locks	• Pixel 启动器设置：抽屉文件夹、排序、重命名和锁定
+• Pixel launcher setup: drawer folders, sorting, renames and locks	• Pixel 启动器设置：抽屉文件夹、排序、重命名和锁定
 • Share menu: pinned order and hidden apps	• 分享菜单：固定顺序和隐藏的应用
-Your current Pixel Suite setup will be replaced. Pixel Launcher restarts once.	当前的 Pixel Suite 设置将被替换。Pixel 启动器会重启一次。
+Your current Pixel Suite setup will be replaced. Pixel launcher restarts once.	当前的 Pixel Suite 设置将被替换。Pixel 启动器会重启一次。
 Two rows, shortcuts on top	两行，快捷方式在上
 Two rows	两行
 Side buttons hidden	侧边按钮已隐藏
 Menu button hidden	菜单按钮已隐藏
 Emoji/voice hidden	表情/语音已隐藏
-Adds navigation buttons beside the gesture bar. After the module update, restart Pixel Launcher once; button choices then apply live.	在手势条旁添加导航按钮。模块更新后，请重启Pixel 启动器一次；之后按钮选择会实时生效。
+Adds navigation buttons beside the gesture bar. After the module update, restart Pixel launcher once; button choices then apply live.	在手势条旁添加导航按钮。模块更新后，请重启Pixel 启动器一次；之后按钮选择会实时生效。
 Sign-in timed out	登录超时
 Address setup timed out	地址设置超时
 Server renewed its keys	服务器更新了密钥
@@ -1376,7 +1376,7 @@ Digital Wellbeing	数字健康
 Enable these scopes in LSPosed and reboot. Only verified Settings-origin activities and safely identified scrolling regions are styled. Unsupported regions are skipped.	请在 LSPosed 中启用这些作用域并重启。只会处理确认从设置打开的页面和安全识别的滚动区域，不支持的区域会被跳过。
 Telegram	电报
 Patreon	Patreon
-Pixel Launcher	Pixel 启动器
+Pixel launcher	Pixel 启动器
 Pixel Studio	Pixel 工作室
 Hold power button when locked	锁屏时按住电源键
 While your phone is locked, a hold does what you pick in Hold power button when locked. Each choice works on its own.	手机锁定时，按住电源键会执行你在“锁屏时按住电源键”中选择的操作。两个选项各自独立。
@@ -1407,8 +1407,8 @@ Couldn't share. Try again.	无法分享，请重试。
 Your name	你的名字
 Optional	可选
 Game Over	游戏结束
-{0}• **System UI** (com.android.systemui)\n• **Pixel Launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **系统界面** (com.android.systemui)\n• **Pixel 启动器** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **设置** (com.android.settings)\n• **设置服务** (com.google.android.settings.intelligence)\n• **软件包安装程序** (com.google.android.packageinstaller / com.android.packageinstaller)\n\n如需编辑器样式，还请选择 **Pixel 工作室** (com.google.android.apps.pixel.creativeassistant) 和 **Google 相册** (com.google.android.apps.photos)。添加作用域后请重启手机。
-{0}• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 图标、文件夹、菜单和抽屉柔和边缘\n• **系统界面** (com.android.systemui) — 系统菜单和消息\n• **Pixel 工作室** (com.google.android.apps.pixel.creativeassistant)\n• **Google 相册** (com.google.android.apps.photos) — 编辑器菜单\n\n超暗 的额外作用域列在它自己的页面上。
+{0}• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **Settings** (com.android.settings)\n• **Settings Services** (com.google.android.settings.intelligence)\n• **Package installer** (com.google.android.packageinstaller / com.android.packageinstaller)\n\nFor editor styling, also select **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) and **Google Photos** (com.google.android.apps.photos). Reboot after adding scopes.	{0}• **系统界面** (com.android.systemui)\n• **Pixel 启动器** (com.google.android.apps.nexuslauncher)\n• **Google** (com.google.android.googlequicksearchbox)\n• **Gboard** (com.google.android.inputmethod.latin)\n• **设置** (com.android.settings)\n• **设置服务** (com.google.android.settings.intelligence)\n• **软件包安装程序** (com.google.android.packageinstaller / com.android.packageinstaller)\n\n如需编辑器样式，还请选择 **Pixel 工作室** (com.google.android.apps.pixel.creativeassistant) 和 **Google 相册** (com.google.android.apps.photos)。添加作用域后请重启手机。
+{0}• **Pixel launcher** (com.google.android.apps.nexuslauncher) — icons, folders, menus and the drawer soft edge\n• **System UI** (com.android.systemui) — system menus and messages\n• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant)\n• **Google Photos** (com.google.android.apps.photos) — editor menus\n\nSuper Dark lists its extra scopes on its own page.	{0}• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 图标、文件夹、菜单和抽屉柔和边缘\n• **系统界面** (com.android.systemui) — 系统菜单和消息\n• **Pixel 工作室** (com.google.android.apps.pixel.creativeassistant)\n• **Google 相册** (com.google.android.apps.photos) — 编辑器菜单\n\n超暗 的额外作用域列在它自己的页面上。
 {0} goes back to this version. Its data stays as it is now. If it doesn't open after, clear its storage in Settings.	{0} 会回到此版本，数据保持现状。如果之后无法打开，请在设置中清除其存储空间。
 There's no room on the speed dial for its {0} websites, so they'll be deleted with the folder.	快速拨号已没有空间放下其中 {0} 个网站，它们会随文件夹一起删除。
 Saved {0}. Tap Update in Play Store. {1} is held back again once it's updated.	已保存 {0}。在 Play Store 中点按“更新”。更新后 {1} 会再次被暂缓。
@@ -2183,8 +2183,88 @@ Sort folders	排序文件夹
 Hold a folder on the home screen and choose Sort.	在主屏幕上按住文件夹，然后选择“排序”。
 Turn on what you want to see when you hold an app, a folder or the home screen. What's off doesn't show.	打开你想在按住应用、文件夹或主屏幕时看到的选项。关闭的选项不会显示。
 Clear badge clears the notifications that can be dismissed, and the dot goes away.	“清除标记”会清除可关闭的通知，圆点随之消失。
-• **Pixel Launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 长按菜单\n• **系统框架** (system) — 强行停止
+• **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 长按菜单\n• **系统框架** (system) — 强行停止
 Hold the home screen and choose Pixel Suite settings.	按住主屏幕，然后选择“Pixel Suite 设置”。
 One panel	单一面板
-Show hold menus as one panel instead of Pixel Launcher's separate cards.	将长按菜单显示为一个面板，而不是 Pixel 启动器的独立卡片。
+Show hold menus as one panel instead of Pixel launcher's separate cards.	将长按菜单显示为一个面板，而不是 Pixel 启动器的独立卡片。
 With One panel off, an app's shortcuts get their own card when they aren't hidden.	关闭“单一面板”时，未隐藏的应用快捷方式会显示在单独的卡片中。
+Shortcut order	快捷方式顺序
+Pixel launcher's own shortcuts	Pixel 启动器自带的快捷方式
+Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	快捷方式顺序决定按住应用时 Pixel Suite 的快捷方式显示在 Pixel 启动器自带快捷方式的上方还是下方。
+Pixel Suite section	Pixel Suite 分区
+Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	将 Pixel Suite 的快捷方式放在单独的分区中。点按即可展开或收起。
+Open both at once	同时展开两者
+Keep the Pixel Suite section open when you open Shortcuts or Actions.	打开“快捷方式”或“操作”时，Pixel Suite 分区保持展开。
+Show Pixel Suite shortcuts	显示 Pixel Suite 快捷方式
+Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	关闭 Pixel 启动器自带的任意快捷方式即可将其隐藏。全部关闭后，“操作”会消失。
+Feature health	功能健康
+What an update broke, the moment it does	更新一旦破坏了什么，立即可见
+Something stopped working	有功能停止工作
+Everything works	一切正常
+Not marked as good yet	尚未标记为正常
+No checks yet	尚无检查
+Mark everything as good	全部标记为正常
+Chrome	Chrome
+Pixel Suite	Pixel Suite
+Crash	崩溃
+Every feature checks itself. Share the report so problems can be fixed.	每个功能都会自检。分享报告，以便修复问题。
+The report holds only logs related to fixes, nothing else. No personal data or information is collected.	报告只包含与修复相关的日志，不含其他内容。不会收集任何个人数据或信息。
+Share the app APK when needed	需要时分享应用 APK
+Needed with your first report, so it stays on.	首次报告需要它，因此保持开启。
+Hooks placed	已挂钩
+Incompatible	不兼容
+Issue	问题
+Check failed	检查未通过
+Handled error	已处理的错误
+New since it last worked	自上次正常后新出现
+Not found	未找到
+Not working	无法使用
+Nothing reported yet. Open the apps Pixel Suite works in, then come back.	尚无报告。先打开 Pixel Suite 作用的应用，再回来查看。
+Pixel Suite health report	Pixel Suite 健康报告
+Premium	高级
+Runs in	运行于
+Scope	作用域
+Share report	分享报告
+Working	正常
+Errors	错误
+Normal features	普通功能
+Patreon features	Patreon 功能
+Collecting logs…	正在收集日志…
+Analyzes every feature and finds what needs fixing	分析每项功能，找出需要修复的地方
+Health check	健康检查
+Pixel Suite health check	Pixel Suite 健康检查
+Mark as normal	标记为正常
+Did you test it?	你测试过了吗？
+LSPosed is in safe mode	LSPosed 处于安全模式
+Every feature is off until the phone restarts. Share the report so the cause can be found.	在手机重启之前，所有功能都已关闭。请分享报告，以便找出原因。
+Share the app too?	同时分享应用吗？
+Some features aren't working with these apps. The report needs a copy of them so they can be fixed:	部分功能无法在这些应用中正常工作。报告需要附带它们的副本才能修复：
+If you choose No, nothing is shared.	如果选择“否”，则不会分享任何内容。
+Wallet (stock)	钱包（原生）
+Wallet (stock) opens Google Wallet.	钱包（原生）会打开 Google 钱包。
+Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	开关手电筒、打开相机或 Google 钱包（原生），或不执行任何操作。
+Share the app APK	分享应用 APK
+No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	不会提取任何个人数据或信息。只会分享应用的基础 APK，不附带其他任何内容。它有助于找出不兼容之处并加以修复。
+For Android system features, Android's own system file is shared instead.	对于 Android 系统功能，则会分享 Android 自身的系统文件。
+Android (system)	Android（系统）
+Share the Android system file	分享 Android 系统文件
+No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	不会提取任何个人数据或信息。只会分享 Android 自身的系统文件（services.jar），不附带其他任何内容。它有助于找出不兼容之处并加以修复。
+For Android system features, Android's own system file (services.jar) is shared instead.	对于 Android 系统功能，则会分享 Android 自身的系统文件（services.jar）。
+Some features aren't working with this Android version. The report needs Android's system file so they can be fixed:	部分功能无法在此 Android 版本上正常工作。报告需要附带 Android 的系统文件才能修复：
+Preparing report	正在准备报告
+Reading the health check…	正在读取健康检查…
+Collecting the system log…	正在收集系统日志…
+Collecting LSPosed logs…	正在收集 LSPosed 日志…
+Collecting crash logs…	正在收集崩溃日志…
+Collecting system info…	正在收集系统信息…
+Collecting Pixel Suite's log…	正在收集 Pixel Suite 的日志…
+Extracting APK…	正在提取 APK…
+Extracting the Android system file…	正在提取 Android 系统文件…
+Packing the report…	正在打包报告…
+Opening share…	正在打开分享…
+Pixel Suite shortcuts	Pixel Suite 快捷方式
+Pixel launcher shortcuts	Pixel launcher 快捷方式
+Hold an app on the home screen once, then come back: Pixel launcher's shortcuts show up here.	在主屏幕上长按一次任意应用，然后回到这里：Pixel launcher 的快捷方式就会显示。
+Hold and drag a shortcut to move it. Turn its switch off to hide it.	按住并拖动快捷方式即可移动。关闭它的开关即可隐藏。
+Reorder and hide shortcuts	重新排序和隐藏快捷方式
+Syncing dialer notes	正在同步拨号器笔记

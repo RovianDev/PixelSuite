@@ -60,8 +60,7 @@ public final class CallRecordingProvider extends ContentProvider {
                 if (inTree(tree, doc)) DocumentsContract.deleteDocument(cr, doc);
                 return new Bundle();
             }
-        } catch (Throwable error) {
-        } finally { Binder.restoreCallingIdentity(token); }
+        } catch (Throwable error) { Health.caught(error); } finally { Binder.restoreCallingIdentity(token); }
         return null;
     }
 

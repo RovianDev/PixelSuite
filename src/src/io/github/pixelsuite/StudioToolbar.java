@@ -116,7 +116,6 @@ final class StudioToolbar {
         try { return rawY >= android.content.res.Resources.getSystem().getDisplayMetrics().heightPixels * 0.75f; } catch (Throwable t) { return true; }
     }
 
-
     static void otherMenu() {
         main.post(new Runnable() { @Override public void run() {
             try { if (DoodleOverlay.active()) DoodleOverlay.leave(false); } catch (Throwable ignored) { }

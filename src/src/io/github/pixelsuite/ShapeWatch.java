@@ -68,7 +68,7 @@ final class ShapeWatch {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void installFolderShape() {
@@ -79,10 +79,10 @@ final class ShapeWatch {
                         Object state = p.getResult(); if (state == null) return;
                         Object icon = LauncherFeatures.get(state, "iconShape");
                         if (icon != null) LauncherFeatures.set(state, "folderShape", icon);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static void installThemedLookups() {
@@ -93,7 +93,7 @@ final class ShapeWatch {
             for (Object f : cache) if (f != null) { int v = flag.getInt(f); if ((v & 8) == 0) { flag.setInt(f, v | 8); } }
             Object fallback = type.getField("DEFAULT_LOOKUP_FLAG").get(null);
             if (fallback != null) { int v = flag.getInt(fallback); if ((v & 8) == 0) { flag.setInt(fallback, v | 8); } }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static final java.util.Set<String> neverThemed = new java.util.HashSet<String>();
@@ -130,10 +130,10 @@ final class ShapeWatch {
                             synchronized (neverThemed) { neverThemed.add(key); }
                             try { fadeIn((android.graphics.drawable.Drawable) LauncherFeatures.get(cell, "mIcon")); } catch (Throwable ignored) { }
                         } }, 800);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
     private static void fadeIn(final android.graphics.drawable.Drawable icon) {
         if (icon == null) return;
@@ -159,10 +159,10 @@ final class ShapeWatch {
                         }
                         int loading = ((Number) LauncherFeatures.get(p.thisObject, "loadingColor")).intValue();
                         LauncherFeatures.set(delegate, "fillColor", FrostedSurface.composite(loading, themedFill | 0xff000000));
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void install() {
@@ -182,7 +182,7 @@ final class ShapeWatch {
         try {
             Xp.hookAllMethods(LauncherFeatures.type("Launcher"), "onResume", check);
             Xp.hookAllMethods(LauncherFeatures.type("LauncherModel"), "rebindCallbacks", check);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void check(Activity a) {
@@ -193,7 +193,7 @@ final class ShapeWatch {
             if (now.equals(last)) return;
             last = now;
             refreshDrawer(a);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     static void refreshDrawer(Activity a) {
@@ -206,7 +206,7 @@ final class ShapeWatch {
                     if (list != null) { LauncherFeatures.call(LauncherFeatures.call(list, "getRecycledViewPool"), "clear"); LauncherFeatures.call(LauncherFeatures.call(list, "getAdapter"), "notifyDataSetChanged"); }
                 } catch (Throwable ignored) { }
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         LauncherFeatures.refresh();
     }
 }

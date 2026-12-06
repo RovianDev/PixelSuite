@@ -52,7 +52,7 @@ final class CropLook {
                         if (c == arcsCase) CropRemember.boxDrew(state);
                         if (c == cutCase) blur(canvas, fLong.getLong(p.thisObject));
                         else if (arcs(canvas, state, fLong.getLong(p.thisObject))) p.setResult(unit);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
             try {
@@ -62,8 +62,8 @@ final class CropLook {
                         try { CropRemember.pageSeen(TopBarKeep.currentPage()); } catch (Throwable ignored) { }
                     }
                 });
-            } catch (Throwable error) { }
-        } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static final java.util.Map<Class<?>, Method[]> chains = new java.util.HashMap<Class<?>, Method[]>();
@@ -171,7 +171,7 @@ final class CropLook {
 
     static void canvasDrew() {
         if (node == null || nodeBounds == null) return;
-        try { record(); } catch (Throwable error) { }
+        try { record(); } catch (Throwable error) { Health.caught(error); }
     }
 
     private static boolean record() throws Exception {
@@ -210,7 +210,6 @@ final class CropLook {
     static { for (Paint p : new Paint[]{mark, rim}) { p.setStyle(Paint.Style.STROKE); p.setStrokeCap(Paint.Cap.ROUND); } }
 
     static volatile long lastMarkColour = 0L;
-
 
     private static boolean arcs(Canvas canvas, Object state, long colour) {
         lastMarkColour = colour;

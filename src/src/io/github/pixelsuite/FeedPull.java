@@ -47,7 +47,8 @@ final class FeedPull extends View implements Choreographer.FrameCallback, Bounce
     private String said;
 
     private boolean say(String why, boolean answer) {
-        if (!why.equals(said)) { said = why; }
+
+        if (!why.equals(said)) { said = why; Health.trace("FeedPull", "pull to search: " + (answer ? "" : "not ready: ") + why); }
         return answer;
     }
 
@@ -77,7 +78,9 @@ final class FeedPull extends View implements Choreographer.FrameCallback, Bounce
 
     float shownNow() { return k; }
 
+    private float nudgeBy;
     @Override public void pulled(float by) {
+        nudgeBy = by;
         if (launching) return;
         holding = true;
         float f = by / reach();
@@ -86,18 +89,20 @@ final class FeedPull extends View implements Choreographer.FrameCallback, Bounce
             past = beyond;
             if (beyond) { performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK); popSpeed = 7f; tick(); }
         }
-        target = f;
-        shown = f;
-        speed = 0;
-        if (!handed) { base = ease(clamp(f)); frost(); }
+        float reachMax = dp(28);
+        nudge = by <= 0 ? 0f : reachMax * (1f - 1f / (by * 0.55f / reachMax + 1f));
+        nudgeSpeed = 0;
+        dots(nudge);
         if (made == null && by > dp(8)) make();
         tick();
         invalidate();
     }
 
     @Override public void released(boolean go) {
+        Health.trace("FeedPull", "pull to search: let go at " + Math.round(nudgeBy / density) + " dp (needs " + Math.round(reach() / density) + "), " + (go ? "opening search" : "not opening"));
         holding = false;
         past = false;
+        nudgeSpeed = 0;
         if (go && look != null && launch()) return;
         made = null;
         target = 0;
@@ -243,12 +248,12 @@ final class FeedPull extends View implements Choreographer.FrameCallback, Bounce
             final SearchOverlay o = made;
             made = null;
             handed = true;
-            if (o == null || !SearchOverlay.openPrepared(o)) { launching = false; gone(); target = 0; tick(); }
+            if (o == null || !SearchOverlay.openPrepared(o)) { launching = false; gone(); target = 0; tick(); Health.problem("FeedPull", "pull to search didn't open", "a pull past its reach on the Widgets feed didn't open Pixel search (" + (o == null ? "no search prepared" : "search refused to open") + ")"); }
             return true;
         } catch (Throwable t) {
             launching = false;
             gone();
-            android.util.Log.w("PixelSuite", "feed pull: open", t);
+            Health.caught(t); Health.problem("FeedPull", "pull to search didn't open", "a pull past its reach on the Widgets feed didn't open Pixel search: " + t);
             return false;
         }
     }
@@ -364,20 +369,39 @@ final class FeedPull extends View implements Choreographer.FrameCallback, Bounce
         }
     }
 
+    private float nudge, nudgeSpeed;
+
+    private void dots(float y) {
+        WidgetPanel.Menu m = panel == null ? null : panel.menu;
+        if (m == null) return;
+        float lift = clamp(y / dp(28));
+        m.setTranslationY(y);
+        m.setScaleX(1f + 0.06f * lift);
+        m.setScaleY(1f + 0.06f * lift);
+    }
+
     private void tick() { if (!ticking) { ticking = true; frameAt = 0; Choreographer.getInstance().postFrameCallback(this); } }
 
     @Override public void doFrame(long nanos) {
-        float dt = frameAt == 0 ? 1 / 60f : Math.min(.05f, (nanos - frameAt) / 1e9f);
+        float hz = 60f;
+        try { if (getDisplay() != null) hz = getDisplay().getRefreshRate(); } catch (Throwable ignored) { }
+        float dt = frameAt == 0 ? 1f / Math.max(30f, Math.min(240f, hz)) : Math.min(.05f, (nanos - frameAt) / 1e9f);
         frameAt = nanos;
         if (!holding) {
             float[] r = WidgetPanel.spring(shown, speed, target, launching ? 520 : 380, launching ? .9f : .85f, dt);
             shown = r[0]; speed = r[1];
+            if ((!handed || launching) && !given) { base = Math.max(base, ease(clamp(shown))); frost(); }
             if (!handed && !launching && !given) { base = ease(clamp(shown)); frost(); }
         }
         float[] q = WidgetPanel.spring(pop, popSpeed, 0, 520, .42f, dt); pop = q[0]; popSpeed = q[1];
+        if (!holding && (nudge != 0f || nudgeSpeed != 0f)) {
+            float[] n = WidgetPanel.spring(nudge, nudgeSpeed, 0, 420, .62f, dt); nudge = n[0]; nudgeSpeed = n[1];
+            if (Math.abs(nudge) < 0.3f && Math.abs(nudgeSpeed) < 5f) { nudge = 0; nudgeSpeed = 0; }
+            dots(nudge);
+        }
         invalidate();
         if (handAt != 0 && android.os.SystemClock.uptimeMillis() - handAt >= HAND) { handAt = 0; given = true; launching = false; holding = false; }
-        boolean still = handAt == 0 && (holding || (Math.abs(shown - target) < .002f && Math.abs(speed) < .01f)) && Math.abs(pop) < .002f && Math.abs(popSpeed) < .01f;
+        boolean still = handAt == 0 && (holding || (Math.abs(shown - target) < .002f && Math.abs(speed) < .01f)) && Math.abs(pop) < .002f && Math.abs(popSpeed) < .01f && (holding || (nudge == 0f && nudgeSpeed == 0f));
         if (still) {
             if (!holding) { shown = target; speed = 0; if (!handed && !launching && !given) { base = ease(clamp(shown)); frost(); } }
             pop = 0; popSpeed = 0; ticking = false; invalidate(); return;
@@ -392,9 +416,13 @@ final class FeedPull extends View implements Choreographer.FrameCallback, Bounce
     private boolean yielded;
     private final RectF start = new RectF();
 
+    private static String sNoDots;
     RectF origin() {
         WidgetPanel.Menu m = panel == null ? null : panel.menu;
-        if (m == null || m.getWidth() == 0 || !m.isAttachedToWindow() || m.getVisibility() != VISIBLE || m.pill.isEmpty() || m.open || m.p > 0.01f || m.q > 0.01f) return null;
+        String why = panel == null ? "no panel" : m == null ? "no menu" : m.getWidth() == 0 ? "menu not laid out" : !m.isAttachedToWindow() ? "menu detached" : m.getVisibility() != VISIBLE ? "menu hidden" : m.pill.isEmpty() ? "no dots pill" : m.open ? "menu open" : m.p > 0.01f || m.q > 0.01f ? "menu animating p=" + m.p + " q=" + m.q : null;
+        if (why != null && !why.equals(sNoDots)) android.util.Log.w("PixelSuite", "feed search: no dots to bloom from (" + why + ")");
+        sNoDots = why;
+        if (why != null) return null;
         m.getLocationOnScreen(spot);
         start.set(m.pill); start.offset(spot[0], spot[1]);
         return start;
@@ -486,7 +514,6 @@ final class FeedPull extends View implements Choreographer.FrameCallback, Bounce
             more = new SearchGlyph(SearchGlyph.MORE, look.ink);
             hint = I18n.t("Search your phone and the web");
         }
-
 
         float opened() { return k; }
 
@@ -600,5 +627,6 @@ final class FeedPull extends View implements Choreographer.FrameCallback, Bounce
         gone();
         made = null;
         shown = target = speed = pop = popSpeed = k = 0; holding = past = launching = false;
+        nudge = nudgeSpeed = 0; dots(0);
     }
 }

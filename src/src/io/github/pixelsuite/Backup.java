@@ -71,7 +71,9 @@ final class Backup {
         o.put("secure", secure);
         JSONArray files = new JSONArray();
         for (String[] s : sources(c)) {
-            List<String> out = Root.run("cd /data/data/" + s[0] + " 2>/dev/null || exit 0; find " + s[1] + " -type f 2>/dev/null | grep -v '/packs/' | while IFS= read -r f; do printf 'F\\t%s\\t' \"$f\"; base64 -w 0 \"$f\"; echo; done");
+            List<String> out = Root.global("cd /data/data/" + s[0] + " 2>/dev/null || exit 0; find " + s[1] + " -type f 2>/dev/null | grep -v '/packs/' | while IFS= read -r f; do printf 'F\\t%s\\t' \"$f\"; base64 -w 0 \"$f\"; echo; done");
+
+            Health.trace("Backup", "backup: " + s[0] + " " + s[1] + ": " + (out == null ? "not read" : out.size() + " files") + ", phone's own view " + Root.globalView());
             if (out == null) continue;
             for (String line : out) {
                 if (!line.startsWith("F\t")) continue;
@@ -162,7 +164,7 @@ final class Backup {
         if (app.length() > 0) b.append(" with Pixel Suite ").append(app);
         if (b.length() > 0) b.append(".\n\n");
         b.append("• ").append(settings).append(settings == 1 ? " setting" : " settings").append('\n');
-        if (launcher) b.append("• Pixel Launcher setup: drawer folders, sorting, renames and locks\n");
+        if (launcher) b.append("• Pixel launcher setup: drawer folders, sorting, renames and locks\n");
         if (icons > 0) b.append("• ").append(icons).append(icons == 1 ? " custom icon\n" : " custom icons\n");
         if (share) b.append("• Share menu: pinned order and hidden apps\n");
         JSONObject arcade = o.optJSONObject("arcade");
@@ -171,7 +173,7 @@ final class Backup {
             if (best != null && best.length() > 0) b.append("• Pixel Arcade: best scores\n");
             if (runs != null && runs.length() > 0) b.append(runs.length() == 1 ? "• 1 paused game\n" : "• " + runs.length() + " paused games\n");
         }
-        b.append("\nYour current Pixel Suite setup will be replaced. Pixel Launcher restarts once.");
+        b.append("\nYour current Pixel Suite setup will be replaced. Pixel launcher restarts once.");
         return b.toString();
     }
 
@@ -218,7 +220,7 @@ final class Backup {
                 cmd.append("fi\n");
             }
             cmd.append("true");
-            boolean ok = Root.run(cmd.toString()) != null;
+            boolean ok = Root.global(cmd.toString()) != null;
             if (ok) restoreArcade(c, o.optJSONObject("arcade"));
             if (!patron) {
                 try { AdBlock.stop(c); } catch (Throwable ignored) { }

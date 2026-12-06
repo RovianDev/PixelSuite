@@ -45,13 +45,13 @@ final class TopBarKeep {
                                 watchCopies(stateOf(p.thisObject));
                                 if (e == null || !"CROP_TOOL".equals(page)) return;
                                 CROP.set(Boolean.TRUE);
-                            } catch (Throwable error) { }
+                            } catch (Throwable error) { Health.caught(error); }
                         }
                         @Override protected void afterHookedMethod(Xp.Param p) { CROP.set(null); }
                     });
                 } catch (Throwable missing) { }
             }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static final android.os.Handler main = new android.os.Handler(android.os.Looper.getMainLooper());

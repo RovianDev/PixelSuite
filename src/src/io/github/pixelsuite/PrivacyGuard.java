@@ -37,15 +37,15 @@ final class PrivacyGuard {
                         boolean asked = ask(a, key, folderName(info), new Runnable() { public void run() {
                             passingDelete = true; passingKey = key;
                             try { Xp.callMethod(self, "onDeleteComplete", view, info); }
-                            catch (Throwable error) { }
+                            catch (Throwable error) { Health.caught(error); }
                             finally { passingDelete = false; passingKey = null; }
                         } }, new Runnable() { public void run() { restore(self, view != null ? view : heldView(info), info); } });
                         if (asked) p.setResult(null);
                         else remember(self, view, info, null);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Xp.hookAllMethods(Xp.findClass("com.android.launcher3.DeleteDropTarget", cl), "onDrop", new Xp.Callback() {
                 @Override protected void beforeHookedMethod(Xp.Param p) {
@@ -56,7 +56,7 @@ final class PrivacyGuard {
                     } catch (Throwable ignored) { }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Class<?> pill = Xp.findClass("com.android.launcher3.DropTargetHandler$onDeleteComplete$onDismissed$1", cl);
             final Field kind = intField(pill);
@@ -71,10 +71,10 @@ final class PrivacyGuard {
                         lastRemoved = null;
                         if (r.lockKey != null) relock(r.lockKey);
                         if (putBackAfterUndo(r)) p.setResult(null);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         installItemDeleteHandler(cl);
     }
 
@@ -95,15 +95,15 @@ final class PrivacyGuard {
                         boolean asked = ask(a, key, folderName(info), new Runnable() { public void run() {
                             passingDelete = true; passingKey = key;
                             try { Xp.callMethod(self, "completeDelete", args); }
-                            catch (Throwable error) { }
+                            catch (Throwable error) { Health.caught(error); }
                             finally { passingDelete = false; passingKey = null; }
                         } }, new Runnable() { public void run() { restore(self, heldView(info), info); } });
                         if (asked) p.setResult(null);
                         else remember(self, null, info, null);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         try {
             Class<?> pill = Xp.findClass("com.android.launcher3.dragndrop.ItemDeleteHandler$completeDelete$onDismissed$1", cl);
             final Field kind = intField(pill);
@@ -117,10 +117,10 @@ final class PrivacyGuard {
                         if (handler != null && handler != r.handler) return;
                         lastRemoved = null;
                         if (r.lockKey != null) relock(r.lockKey);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static final class Removed {
@@ -207,7 +207,7 @@ final class PrivacyGuard {
         try {
             Activity a = LauncherFeatures.activity.get(); if (a == null) return;
             a.sendBroadcast(new Intent(ACTION_RELOCK).setPackage("android").putExtra(PrivacyFolders.EXTRA_FOLDER, key));
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static java.lang.ref.WeakReference<View> held; private static java.lang.ref.WeakReference<Object> heldInfo;
@@ -222,7 +222,7 @@ final class PrivacyGuard {
             ((java.util.List<?>) Xp.getObjectField(controller, "pendingDeletes")).clear();
             Object writer = Xp.callMethod(Xp.getObjectField(controller, "activityContext"), "getModelWriter");
             for (java.lang.reflect.Method m : writer.getClass().getMethods()) if (m.getName().equals("resumeWrites") && m.getParameterTypes().length == 2) { m.invoke(writer, null, true); break; }
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
         Activity a = LauncherFeatures.activity.get();
         if (view == null || a == null) { reload(); return; }
         try {

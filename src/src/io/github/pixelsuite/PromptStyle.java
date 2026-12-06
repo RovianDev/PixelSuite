@@ -42,7 +42,7 @@ final class PromptStyle {
                         };
                         root.getViewTreeObserver().addOnGlobalLayoutListener(l);
                         Xp.setAdditionalInstanceField(root, "pixelsuite_prompt", l);
-                    } catch (Throwable error) { }
+                    } catch (Throwable error) { Health.caught(error); }
                 }
             });
             for (java.lang.reflect.Method m : container.getDeclaredMethods()) {
@@ -61,7 +61,7 @@ final class PromptStyle {
                 } catch (Throwable ignored) { }
             }
             warmLater(0);
-        } catch (Throwable error) { }
+        } catch (Throwable error) { Health.caught(error); }
     }
 
     private static View find(View root, String name) {
@@ -284,7 +284,7 @@ final class PromptStyle {
                         synchronized (apps) { apps.put(label, entry); }
                     } catch (Throwable ignored) { }
                 }
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         } }, "PixelSuitePromptWarm").start();
     }
 

@@ -126,8 +126,12 @@ public final class SearchScan extends Activity {
         chip = dark ? 0x24ffffff : 0x14000000;
         accent = tone(dark ? "system_accent1_200" : "system_accent1_600", dark ? 0xff8ab4f8 : 0xff1a73e8);
         onAccent = dark ? tone("system_accent1_800", 0xff0b1b33) : 0xffffffff;
-        dir = new File(getCacheDir(), "scans/session"); out = new File(getCacheDir(), "scans/out");
-        wipe(dir); wipe(out); dir.mkdirs(); out.mkdirs();
+        long now = System.currentTimeMillis();
+        File scans = new File(getCacheDir(), "scans");
+        File[] old = scans.listFiles();
+        if (old != null) for (File x : old) if (now - x.lastModified() > 12 * 3600 * 1000L) { wipe(x); x.delete(); }
+        dir = new File(scans, "session-" + now); out = new File(scans, "out-" + now);
+        dir.mkdirs(); out.mkdirs();
         thread = new HandlerThread("scan"); thread.start(); bg = new Handler(thread.getLooper());
         Window w = getWindow();
         w.setStatusBarColor(Color.BLACK); w.setNavigationBarColor(Color.BLACK);
@@ -474,6 +478,7 @@ public final class SearchScan extends Activity {
         super.onDestroy();
         main.removeCallbacksAndMessages(null);
         if (thread != null) thread.quitSafely();
+        if (dir != null) { wipe(dir); dir.delete(); }
         try { if (shutter != null) shutter.release(); } catch (Throwable ignored) { }
         shutter = null;
     }
@@ -820,7 +825,7 @@ public final class SearchScan extends Activity {
                     Paint paint = new Paint(Paint.FILTER_BITMAP_FLAG | Paint.ANTI_ALIAS_FLAG);
                     for (int k = 0; k < 2 && i + k < all.size(); k++) {
                         Bitmap one = finished(all.get(i + k), edge);
-                        if (one == null) continue;
+                        if (one == null) throw new IllegalStateException("page " + (i + k + 1) + " couldn't be read");
                         float cw = pw * 0.58f, chh = cw * one.getHeight() / one.getWidth();
                         if (chh > ph * 0.4f) { chh = ph * 0.4f; cw = chh * one.getWidth() / one.getHeight(); }
                         float cx = (pw - cw) / 2, cy = k == 0 ? ph * 0.27f - chh / 2 : ph * 0.69f - chh / 2;
@@ -831,26 +836,38 @@ public final class SearchScan extends Activity {
                     sheet.recycle();
                 }
             } else {
-                for (Page p : all) {
-                    Bitmap done = finished(p, edge);
-                    if (done == null) continue;
+                for (int i = 0; i < all.size(); i++) {
+                    Bitmap done = finished(all.get(i), edge);
+                    if (done == null) throw new IllegalStateException("page " + (i + 1) + " couldn't be read");
                     w.page(done, 595, 595f * done.getHeight() / done.getWidth(), q);
                     done.recycle();
                 }
             }
+            if (w.pages() == 0) throw new IllegalStateException("no pages");
             w.finish();
-        } catch (Exception e) { w.abort(); throw e; }
+        } catch (Throwable e) { w.abort(); f.delete(); throw e instanceof Exception ? (Exception) e : new Exception(e); }
         return f;
     }
 
     private Bitmap finished(Page p, int edge) {
-        Bitmap full = load(p.src, 4200);
-        if (full == null) return null;
-        Bitmap page = warp(full, p.quad, p.turn, edge);
-        full.recycle();
-        Bitmap done = filtered(page, p.filter);
-        if (done != page) page.recycle();
-        return done;
+        if (p.src == null || !p.src.isFile() || p.src.length() == 0) return null;
+        for (int side : new int[]{4200, 2800, 1800}) {
+            Bitmap full = null, page = null;
+            try {
+                full = load(p.src, side);
+                if (full == null) continue;
+                page = warp(full, p.quad, p.turn, Math.min(edge, side));
+                full.recycle(); full = null;
+                Bitmap done = filtered(page, p.filter);
+                if (done != page) page.recycle();
+                if (done != null) return done;
+            } catch (Throwable t) {
+                if (full != null) full.recycle();
+                if (page != null) page.recycle();
+                System.gc();
+            }
+        }
+        return null;
     }
 
     private static String clean(String s) {

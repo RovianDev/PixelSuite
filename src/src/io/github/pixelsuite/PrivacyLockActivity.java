@@ -187,7 +187,7 @@ public class PrivacyLockActivity extends Activity {
                         String value = PrivacyLock.join(list);
                         Root.run(value.isEmpty() ? "settings delete secure " + PrivacyFolders.KEY : "settings put secure " + PrivacyFolders.KEY + " '" + value + "'");
                     }
-                } catch (Throwable error) { }
+                } catch (Throwable error) { Health.caught(error); }
                 main.post(new Runnable() { public void run() {
                     try { sendBroadcast(new Intent(PrivacyGuard.ACTION_OK).setPackage(PrivacyLock.LAUNCHER).putExtra(PrivacyRecents.EXTRA_TOKEN, token)); } catch (Throwable ignored) { }
                     done(true);
@@ -236,7 +236,7 @@ public class PrivacyLockActivity extends Activity {
                 if (lock) list.add(item); else list.remove(item);
                 String value = PrivacyLock.join(list);
                 ok = Root.run(value.isEmpty() ? "settings delete secure " + key : "settings put secure " + key + " '" + value + "'") != null;
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
             final boolean saved = ok;
             main.post(new Runnable() { public void run() {
                 AppToast.makeText(PrivacyLockActivity.this, I18n.cs(!saved ? "Could not save. Is root allowed for Pixel Suite?" : lock ? label + " is locked" : label + " is unlocked"), Toast.LENGTH_SHORT).show();
@@ -257,7 +257,7 @@ public class PrivacyLockActivity extends Activity {
                 } catch (Throwable ignored) { }
                 int forward = getCallingActivity() != null || (getIntent().getFlags() & Intent.FLAG_ACTIVITY_FORWARD_RESULT) != 0 ? Intent.FLAG_ACTIVITY_FORWARD_RESULT : 0;
                 startIntentSender((IntentSender) extra, null, forward, forward, 0, options);
-            } catch (Throwable error) { }
+            } catch (Throwable error) { Health.caught(error); }
         }
         done(true);
     }

@@ -73,16 +73,21 @@ final class VolumeCamera {
         }
 
         if (ev.getAction() == KeyEvent.ACTION_DOWN && ev.getRepeatCount() == 0) {
-            sConsumingPress = gestureAllowed(ctx);
+
+            String why = blocked(ctx);
+            sConsumingPress = why == null;
+            long t = ev.getEventTime();
             if (!sConsumingPress) {
+                if (!"screen on".equals(why)) trace("press ignored: " + why + (sLastDown != 0 ? " (" + (t - sLastDown) + " ms after the last press)" : ""));
                 sLastDown = 0;
                 return false;
             }
-            long t = ev.getEventTime();
             if (sLastDown != 0 && t - sLastDown <= DOUBLE_PRESS_MS) {
+                trace("double press (" + (t - sLastDown) + " ms): " + (sTorch ? "flashlight" : "camera"));
                 sLastDown = 0;
                 if (sTorch) toggleTorch(ctx); else launchCamera(pwm, ctx);
             } else {
+                trace(sLastDown != 0 ? "press " + (t - sLastDown) + " ms after the last one: too slow (limit " + DOUBLE_PRESS_MS + " ms), counts as a first press" : "first press");
                 sLastDown = t;
             }
             return true;
@@ -90,31 +95,34 @@ final class VolumeCamera {
         return sConsumingPress;
     }
 
-    private static boolean gestureAllowed(Context ctx) {
+    private static String blocked(Context ctx) {
         try {
             PowerManager pm = (PowerManager) ctx.getSystemService(Context.POWER_SERVICE);
-            if (pm == null || pm.isInteractive()) return false;
+            if (pm == null) return "no power service";
+            if (pm.isInteractive()) return "screen on";
 
             DisplayManager dm = (DisplayManager) ctx.getSystemService(Context.DISPLAY_SERVICE);
             Display d = dm == null ? null : dm.getDisplay(Display.DEFAULT_DISPLAY);
-            if (d == null) return false;
+            if (d == null) return "no display";
             int state = d.getState();
             if (state != Display.STATE_ON && state != Display.STATE_DOZE
                     && state != Display.STATE_DOZE_SUSPEND) {
-                return false;
+                return "display state " + state + " (not AOD)";
             }
-            if (!isAodEnabled(ctx)) return false;
+            if (!isAodEnabled(ctx)) return "AOD off";
 
             KeyguardManager km = (KeyguardManager) ctx.getSystemService(Context.KEYGUARD_SERVICE);
-            if (km == null || !km.isKeyguardLocked()) return false;
+            if (km == null || !km.isKeyguardLocked()) return "not locked yet";
 
             AudioManager am = (AudioManager) ctx.getSystemService(Context.AUDIO_SERVICE);
-            if (am != null && mediaPlaying(ctx, am)) return false;
-            return !inCall(ctx, am);
+            if (am != null && mediaPlaying(ctx, am)) return "media playing";
+            return inCall(ctx, am) ? "in a call" : null;
         } catch (Throwable t) {
-            return false;
+            return "error " + t;
         }
     }
+
+    private static void trace(String s) { Health.trace("VolumeCamera", "vcam " + s); }
 
     private static boolean mediaPlaying(Context ctx, AudioManager am) {
         if (!am.isMusicActive()) return false;
@@ -191,17 +199,19 @@ final class VolumeCamera {
                 final KeyguardManager km = (KeyguardManager) ctx.getSystemService(Context.KEYGUARD_SERVICE);
                 boolean secure = false, locked = false;
                 try { secure = km != null && km.isDeviceSecure(); locked = km != null && km.isDeviceLocked(); } catch (Throwable ignored) { }
+                trace("launch: secure " + secure + ", locked " + locked);
                 if (!secure) { startCamera(ctx); return; }
-                if (locked) { startSecureCamera(ctx); return; }
-                if (!lockNow(policy)) return;
+                if (locked) { startSecureCamera(ctx, policy, true); return; }
+                if (!lockNow(policy)) { trace("launch stopped: couldn't lock first"); Health.problem("VolumeCamera", "camera not opened", "the phone could not be locked before opening the camera, so the camera was not opened"); return; }
                 final long until = SystemClock.uptimeMillis() + LOCK_WAIT_MS;
                 Bg.handler().postDelayed(new Runnable() {
                     @Override
                     public void run() {
                         boolean now = false;
                         try { now = km.isDeviceLocked(); } catch (Throwable ignored) { }
-                        if (now) { startSecureCamera(ctx); return; }
+                        if (now) { trace("locked, opening the camera"); startSecureCamera(ctx, policy, true); return; }
                         if (SystemClock.uptimeMillis() < until) Bg.handler().postDelayed(this, LOCK_POLL_MS);
+                        else trace("launch stopped: still not locked after " + LOCK_WAIT_MS + " ms");
                     }
                 }, LOCK_POLL_MS);
             }
@@ -239,23 +249,56 @@ final class VolumeCamera {
             if (sbm != null) {
                 Xp.callMethod(sbm, "onCameraLaunchGestureDetected",
                         SOURCE_POWER_DOUBLE_TAP);
-            }
+            } else trace("camera: no status bar service");
         } catch (Throwable t) {
+            trace("camera failed: " + t);
         }
 
         wakeIfStillAsleep(ctx);
+    }
+
+    private static void startSecureCamera(final Context ctx, final Object pwm, final boolean check) {
+        startSecureCamera(ctx);
+        if (!check || pwm == null) return;
+        Bg.handler().postDelayed(new Runnable() {
+            @Override public void run() {
+                try {
+                    PowerManager pm = (PowerManager) ctx.getSystemService(Context.POWER_SERVICE);
+                    KeyguardManager km = (KeyguardManager) ctx.getSystemService(Context.KEYGUARD_SERVICE);
+                    if (pm == null || !pm.isInteractive()) { trace("check: screen off, nothing to do"); return; }
+                    if (km == null || !km.isKeyguardLocked()) { trace("check: lock screen gone, camera shown"); return; }
+                    Object occ = Xp.callMethod(pwm, "isKeyguardOccluded");
+
+                    if (Boolean.TRUE.equals(occ)) { trace("check: camera shown over the lock screen"); return; }
+                    trace("check: camera hidden behind the lock screen, bringing it forward again");
+                    startSecureCamera(ctx);
+
+                    Bg.handler().postDelayed(new Runnable() { @Override public void run() {
+                        try {
+                            PowerManager pm2 = (PowerManager) ctx.getSystemService(Context.POWER_SERVICE);
+                            KeyguardManager km2 = (KeyguardManager) ctx.getSystemService(Context.KEYGUARD_SERVICE);
+                            if (pm2 == null || !pm2.isInteractive() || km2 == null || !km2.isKeyguardLocked()) return;
+                            if (Boolean.TRUE.equals(Xp.callMethod(pwm, "isKeyguardOccluded"))) { trace("check: camera shown after being brought forward"); return; }
+                            Health.problem("VolumeCamera", "camera stayed hidden", "the camera was opened by the volume-down double press but was still behind the lock screen after being brought forward again");
+                        } catch (Throwable t) { trace("second check failed: " + t); }
+                    } }, 1500);
+                } catch (Throwable t) { trace("check failed: " + t); }
+            }
+        }, 1000);
     }
 
     private static void startSecureCamera(final Context ctx) {
         try {
             android.content.Intent i = new android.content.Intent("android.media.action.STILL_IMAGE_CAMERA_SECURE");
             android.content.pm.ActivityInfo ai = secureCamera(ctx, i);
-            if (ai == null) return;
+            if (ai == null) { trace("secure camera: no camera app found"); Health.problem("VolumeCamera", "camera not opened", "no camera app answered the lock screen camera request"); return; }
             i.setClassName(ai.packageName, ai.name);
             i.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK | android.content.Intent.FLAG_ACTIVITY_EXCLUDE_FROM_RECENTS);
             Object current = android.os.UserHandle.class.getField("CURRENT").get(null);
             Context.class.getMethod("startActivityAsUser", android.content.Intent.class, android.os.UserHandle.class).invoke(ctx, i, current);
         } catch (Throwable t) {
+            trace("secure camera failed: " + t);
+            Health.problem("VolumeCamera", "camera not opened", "the lock screen camera could not be started: " + t);
             return;
         }
         try {

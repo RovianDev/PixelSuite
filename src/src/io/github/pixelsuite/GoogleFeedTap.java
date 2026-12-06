@@ -17,7 +17,7 @@ final class GoogleFeedTap {
             Xp.hookAllMethods(Activity.class, "dispatchTouchEvent", new Xp.Callback() {
                 @Override protected void beforeHookedMethod(Xp.Param p) {
                     try {
-                        if (!feed(p.thisObject) || p.args.length != 1 || !(p.args[0] instanceof MotionEvent)) return;
+                        if (!feed(p.thisObject) || p.args.length != 1 || !(p.args[0] instanceof MotionEvent) || !GoogleFeedGate.on()) return;
                         MotionEvent e = (MotionEvent) p.args[0];
                         switch (e.getActionMasked()) {
                             case MotionEvent.ACTION_DOWN: sDown = true; sX0 = e.getRawX(); sY0 = e.getRawY(); sTravel = 0; break;
@@ -35,7 +35,7 @@ final class GoogleFeedTap {
                     try {
                         float limit = 48 * android.content.res.Resources.getSystem().getDisplayMetrics().density;
                         boolean swiping = (sDown && sTravel >= limit) || (!sDown && sUpAt > 0 && SystemClock.uptimeMillis() - sUpAt <= 400 && sLastTravel >= limit);
-                        if (!swiping) return;
+                        if (!swiping || !GoogleFeedGate.on()) return;
                         android.content.Intent i = null;
                         for (Object a : p.args) if (a instanceof android.content.Intent) { i = (android.content.Intent) a; break; }
                         if (i == null) return;
