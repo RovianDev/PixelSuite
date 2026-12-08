@@ -2272,3 +2272,14 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	עדכון שלה עלול לשבור את {0}.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	אפשרויות שפועלות בתוך אפליקציה, כמו "חסימת שיחות WhatsApp", מונעות את עדכון האפליקציה כל עוד הן פועלות. כדי לבטל את הסימון שלה צריך להפעיל ״ביטול הנעילה של אפליקציות OEM״.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	מקובצים בקטע שנפתח ונסגר עם החצים שלו. כשכבוי: מופיעים ברשימה של התפריט.
+
+Keep your last manual shutter speed ready.	שמירת מהירות התריס הידנית האחרונה לשימוש הבא.
+Remember Pro camera settings	שמירת הגדרות מצלמת Pro
+Restore the last manual focus, ISO, shutter speed, white balance, Exposure, and Shadows values you selected in Google Camera's Pro controls.	משחזר את המיקוד הידני, ה-ISO, מהירות התריס, איזון הלבן, החשיפה והצללים האחרונים שנבחרו בפקדי Pro של Google Camera.
+This hook only runs with Google Camera 10.4.117.936816638.14. Other camera versions are left untouched.	ה-hook הזה פועל רק עם Google Camera 10.4.117.936816638.14. גרסאות מצלמה אחרות נשארות ללא שינוי.
+Remember the last manual shutter speed	לזכור את מהירות התריס הידנית האחרונה
+Restores Google Camera's last manual shutter speed in Pro controls. Restart Google Camera after adding this LSPosed scope.	משחזר את מהירות התריס הידנית האחרונה בפקדי Pro של Google Camera. יש להפעיל מחדש את Google Camera לאחר הוספת היקף LSPosed הזה.
+Each Pro control is saved separately. Reset one to Auto to clear only that value; Reset All clears all six.	כל פקד Pro נשמר בנפרד. אפס פקד אחד ל-Auto כדי למחוק רק את הערך שלו; איפוס הכול מוחק את כל ששת הערכים.
+Google Camera requires shutter speed and ISO to be Auto before Exposure or Shadows can be adjusted. Pixel Suite never resets them automatically.	Google Camera דורשת שמהירות התריס וה-ISO יהיו במצב Auto כדי לכוונן חשיפה או צללים. Pixel Suite לעולם לא מאפס אותם אוטומטית.
+
+• **Google Camera** (com.google.android.GoogleCamera) — manual shutter speed\n\nSelect Google Camera in LSPosed, then restart it. Only version 10.4.117.936816638.14 is supported.	• **Google Camera** (com.google.android.GoogleCamera) — מהירות תריס ידנית\n\nיש לבחור את Google Camera ב-LSPosed ואז להפעיל אותה מחדש. נתמכת רק גרסה 10.4.117.936816638.14.

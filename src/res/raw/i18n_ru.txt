@@ -2272,3 +2272,14 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	Обновление может сломать «{0}».
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Опции, работающие внутри приложения, например «Блокировать звонки WhatsApp», не дают ему обновляться, пока включены. Включите «Разблокировать OEM-приложения», чтобы снять отметку.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Собраны в разделе, который открывается и закрывается стрелками. Выкл.: показаны списком в меню.
+
+Keep your last manual shutter speed ready.	Держите под рукой последнюю выбранную вручную выдержку.
+Remember Pro camera settings	Запоминать настройки камеры Pro
+Restore the last manual focus, ISO, shutter speed, white balance, Exposure, and Shadows values you selected in Google Camera's Pro controls.	Восстанавливает последние выбранные в режиме Pro Google Camera ручную фокусировку, ISO, выдержку, баланс белого, экспозицию и тени.
+This hook only runs with Google Camera 10.4.117.936816638.14. Other camera versions are left untouched.	Этот хук работает только с Google Camera 10.4.117.936816638.14. Другие версии камеры не изменяются.
+Remember the last manual shutter speed	Запомнить последнюю ручную выдержку
+Restores Google Camera's last manual shutter speed in Pro controls. Restart Google Camera after adding this LSPosed scope.	Восстанавливает последнюю ручную выдержку в режиме Pro Google Camera. Перезапустите Google Camera после добавления этой области LSPosed.
+Each Pro control is saved separately. Reset one to Auto to clear only that value; Reset All clears all six.	Каждый элемент Pro сохраняется отдельно. Сбросьте один на Auto, чтобы удалить только его значение; «Сбросить всё» удаляет все шесть.
+Google Camera requires shutter speed and ISO to be Auto before Exposure or Shadows can be adjusted. Pixel Suite never resets them automatically.	Для настройки экспозиции или теней Google Camera требует установить выдержку и ISO в режим Auto. Pixel Suite никогда не сбрасывает их автоматически.
+
+• **Google Camera** (com.google.android.GoogleCamera) — manual shutter speed\n\nSelect Google Camera in LSPosed, then restart it. Only version 10.4.117.936816638.14 is supported.	• **Google Camera** (com.google.android.GoogleCamera) — ручная выдержка\n\nВыберите Google Camera в LSPosed и перезапустите её. Поддерживается только версия 10.4.117.936816638.14.

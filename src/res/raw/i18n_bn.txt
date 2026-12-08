@@ -2272,3 +2272,14 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	আপডেট করলে {0} নষ্ট হতে পারে।
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	যেসব অপশন কোনো অ্যাপের ভেতরে কাজ করে, যেমন "WhatsApp কল ব্লক করুন", সেগুলো চালু থাকলে সেই অ্যাপ আপডেট হয় না। টিক তুলতে OEM অ্যাপ আনলক করুন চালু করুন।
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	একটি বিভাগে একসাথে থাকে, যা তীরচিহ্ন দিয়ে খোলা ও বন্ধ করা যায়। বন্ধ থাকলে: মেনুতে তালিকাভুক্ত থাকে।
+
+Keep your last manual shutter speed ready.	সর্বশেষ ম্যানুয়াল শাটার স্পিডটি প্রস্তুত রাখুন।
+Remember Pro camera settings	Pro ক্যামেরার সেটিংস মনে রাখুন
+Restore the last manual focus, ISO, shutter speed, white balance, Exposure, and Shadows values you selected in Google Camera's Pro controls.	Google Camera-এর Pro controls-এ বেছে নেওয়া সর্বশেষ ম্যানুয়াল ফোকাস, ISO, শাটার স্পিড, হোয়াইট ব্যালান্স, এক্সপোজার ও শ্যাডো ফিরিয়ে আনে।
+This hook only runs with Google Camera 10.4.117.936816638.14. Other camera versions are left untouched.	এই হুকটি শুধু Google Camera 10.4.117.936816638.14-এ কাজ করে। অন্য ক্যামেরা সংস্করণ অপরিবর্তিত থাকে.
+Remember the last manual shutter speed	সর্বশেষ ম্যানুয়াল শাটার স্পিড মনে রাখুন
+Restores Google Camera's last manual shutter speed in Pro controls. Restart Google Camera after adding this LSPosed scope.	Google Camera-এর Pro কন্ট্রোলে সর্বশেষ ম্যানুয়াল শাটার স্পিড ফিরিয়ে আনে। এই LSPosed scope যোগ করার পর Google Camera রিস্টার্ট করুন।
+Each Pro control is saved separately. Reset one to Auto to clear only that value; Reset All clears all six.	প্রতিটি Pro কন্ট্রোল আলাদাভাবে সংরক্ষিত হয়। শুধু সেই মান মুছতে একটি কন্ট্রোল Auto-তে রিসেট করুন; Reset All ছয়টিই মুছে দেয়।
+Google Camera requires shutter speed and ISO to be Auto before Exposure or Shadows can be adjusted. Pixel Suite never resets them automatically.	Exposure বা Shadows বদলানোর আগে Google Camera-তে shutter speed ও ISO Auto থাকতে হবে। Pixel Suite এগুলো স্বয়ংক্রিয়ভাবে রিসেট করে না।
+
+• **Google Camera** (com.google.android.GoogleCamera) — manual shutter speed\n\nSelect Google Camera in LSPosed, then restart it. Only version 10.4.117.936816638.14 is supported.	• **Google Camera** (com.google.android.GoogleCamera) — ম্যানুয়াল শাটার স্পিড\n\nLSPosed-এ Google Camera নির্বাচন করে অ্যাপটি রিস্টার্ট করুন। শুধু 10.4.117.936816638.14 সংস্করণ সমর্থিত।

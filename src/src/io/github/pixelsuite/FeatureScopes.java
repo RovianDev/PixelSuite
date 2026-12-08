@@ -32,6 +32,7 @@ final class FeatureScopes {
   if("ota_blocker".equals(id))return "• **System Framework** (system) — update blocking\n• **Settings** (com.android.settings) — update and reset controls";
   if("blockers".equals(id))return "• **Play Store** (com.android.vending) — app update blocking\n• **System Framework** (system)\n• **Settings** (com.android.settings) — OTA and factory-reset blocking";
   if("google_dialer".equals(id))return "• **Phone** (com.google.android.dialer)\n• **System Framework** (system) — recording support\n\nReopen Phone after adding its scope.";
+  if("camera".equals(id))return "• **Google Camera** (com.google.android.GoogleCamera) — manual shutter speed\n\nSelect Google Camera in LSPosed, then restart it. Only version 10.4.117.936816638.14 is supported.";
   if("google_app".equals(id))return "• **Google** (com.google.android.googlequicksearchbox)";
   if("gboard".equals(id))return "• **Gboard** (com.google.android.inputmethod.latin)";
   if("pixel_watch".equals(id))return "• **Pixel watch** (com.google.android.apps.wear.companion)";

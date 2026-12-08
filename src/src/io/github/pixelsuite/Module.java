@@ -103,6 +103,8 @@ public class Module extends XposedModule {
             Safe.run(() -> ShareSheet.install(cl));
         } else if (FILES.equals(pkg)) {
             Safe.run(() -> FilesSort.install(cl));
+        } else if (GoogleCameraShutter.PACKAGE.equals(pkg)) {
+            Safe.run(() -> GoogleCameraShutter.install(cl));
         } else if (PhotosEditor.PACKAGE.equals(pkg)) {
             Safe.run(() -> PhotosEditor.install(cl));
             Safe.run(() -> PhotosDarkPanel.install());

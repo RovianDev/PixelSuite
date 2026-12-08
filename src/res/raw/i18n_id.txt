@@ -2272,3 +2272,14 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	Memperbaruinya dapat merusak {0}.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Opsi yang bekerja di dalam aplikasi, seperti "Blokir panggilan WhatsApp", mencegah aplikasi itu diperbarui selama aktif. Aktifkan Buka kunci aplikasi OEM untuk menghapus centangnya.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Dikelompokkan dalam bagian yang dibuka dan ditutup dengan panahnya. Nonaktif: tampil di daftar menu.
+
+Keep your last manual shutter speed ready.	Siapkan kecepatan rana manual terakhir.
+Remember Pro camera settings	Ingat setelan kamera Pro
+Restore the last manual focus, ISO, shutter speed, white balance, Exposure, and Shadows values you selected in Google Camera's Pro controls.	Memulihkan fokus manual, ISO, kecepatan rana, white balance, eksposur, dan Shadows terakhir yang dipilih di kontrol Pro Google Camera.
+This hook only runs with Google Camera 10.4.117.936816638.14. Other camera versions are left untouched.	Hook ini hanya berfungsi dengan Google Camera 10.4.117.936816638.14. Versi kamera lain tidak diubah.
+Remember the last manual shutter speed	Ingat kecepatan rana manual terakhir
+Restores Google Camera's last manual shutter speed in Pro controls. Restart Google Camera after adding this LSPosed scope.	Memulihkan kecepatan rana manual terakhir di kontrol Pro Google Camera. Mulai ulang Google Camera setelah menambahkan cakupan LSPosed ini.
+Each Pro control is saved separately. Reset one to Auto to clear only that value; Reset All clears all six.	Setiap kontrol Pro disimpan terpisah. Reset satu kontrol ke Auto untuk menghapus nilainya saja; Reset All menghapus keenamnya.
+Google Camera requires shutter speed and ISO to be Auto before Exposure or Shadows can be adjusted. Pixel Suite never resets them automatically.	Google Camera mengharuskan kecepatan rana dan ISO berada di Auto sebelum eksposur atau Shadows dapat disesuaikan. Pixel Suite tidak pernah meresetnya otomatis.
+
+• **Google Camera** (com.google.android.GoogleCamera) — manual shutter speed\n\nSelect Google Camera in LSPosed, then restart it. Only version 10.4.117.936816638.14 is supported.	• **Google Camera** (com.google.android.GoogleCamera) — kecepatan rana manual\n\nPilih Google Camera di LSPosed, lalu mulai ulang aplikasinya. Hanya versi 10.4.117.936816638.14 yang didukung.

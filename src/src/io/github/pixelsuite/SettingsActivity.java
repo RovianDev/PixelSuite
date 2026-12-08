@@ -88,6 +88,7 @@ public class SettingsActivity extends Activity {
     private BackupRestorePage mBackupPage;
     private PixelSearchPage mSearchPage;
     private TextView mBackupSummary;
+    private TextView mCameraShutterPresetSummary;
 
     private final Runnable mPatronChanged=new Runnable(){public void run(){if(!isFinishing()&&!isDestroyed()){updateAdProtectionStatus();load();if(mCallRecordingSettings!=null)mCallRecordingSettings.reload();if(mAppRoot!=null)PatronUi.apply(mAppRoot);}}};
 
@@ -718,6 +719,7 @@ public class SettingsActivity extends Activity {
         if("pixel_search".equals(id))return "Pixel search";
         if("suite_apps".equals(id))return "Pixel Suite apps";if("app_dialer".equals(id))return "Pixel dialer";if("app_scan".equals(id))return "Pixel PDF";
         if("otp".equals(id))return "Autofill OTP";
+        if("camera".equals(id))return "Google Camera";
         if("miscellaneous".equals(id))return "Miscellaneous";
 
         if("health".equals(id))return "Health check";
@@ -773,6 +775,7 @@ public class SettingsActivity extends Activity {
         if("pixel_search".equals(id))return "Everything on your phone, one search away.";
         if("suite_apps".equals(id))return "Apps that come with Pixel Suite.";if("app_dialer".equals(id))return "Your phone app, made for Pixel Suite.";if("app_scan".equals(id))return "Scan, convert, edit and sign PDFs.";
         if("otp".equals(id))return "One-time codes, filled in for you.";
+        if("camera".equals(id))return "Keep your last manual shutter speed ready.";
         if("miscellaneous".equals(id))return "Small fixes, simple controls.";
 
         if("health".equals(id))return "Analyzes every feature and finds what needs fixing";
@@ -1450,6 +1453,20 @@ public class SettingsActivity extends Activity {
             extraPreview(page,"otp_fill","Autofill OTP");
             return;
         }
+        if("camera".equals(id)){
+            LinearLayout controls=group(page);
+            row(controls,GoogleCameraShutter.KEY,"ic_ps_app_camera",mAccent,"Remember Pro camera settings","Restore the last manual focus, ISO, shutter speed, white balance, Exposure, and Shadows values you selected in Google Camera's Pro controls.");
+            navigation(controls,"Default shutter speed","1/"+cameraShutterPresetDenominator(),"ic_ps_app_camera",new Runnable(){public void run(){editCameraShutterPreset();}});
+            mCameraShutterPresetSummary=navigationSummary(controls);
+            finishGroup(controls);
+            section(page,"How it works");
+            explanation(page,"Each Pro control is saved separately. Reset one to Auto to clear only that value; Reset All clears all six.");
+            explanation(page,"Google Camera requires shutter speed and ISO to be Auto before Exposure or Shadows can be adjusted. Pixel Suite never resets them automatically.");
+            explanation(page,"The 1/N shortcut appears to the left of the shutter selector. Reopen the Camera control after changing its default.");
+            explanation(page,"This hook only runs with Google Camera 10.4.117.936816638.14. Other camera versions are left untouched.");
+            return;
+        }
+
         if("miscellaneous".equals(id)){
             LinearLayout controls=group(page);
 
@@ -1658,6 +1675,7 @@ public class SettingsActivity extends Activity {
 
         categories=homeSection(page,"More");
         navigation(categories,"Autofill OTP","Codes from your messages, right above the keyboard","ic_ps_otp",new Runnable(){public void run(){openPage("otp");}});
+        navigation(categories,"Google Camera","Remember the last manual shutter speed","ic_ps_app_camera",new Runnable(){public void run(){openPage("camera");}});
 
         navigation(categories,"Miscellaneous","Screenshots, accessibility, keyboard and developer options","ic_ps_miscellaneous",new Runnable(){public void run(){openPage("miscellaneous");}});
 
@@ -1783,6 +1801,65 @@ public class SettingsActivity extends Activity {
     }
 
     private int secureNow(String key,int fallback){try{return android.provider.Settings.Secure.getInt(getContentResolver(),key,fallback);}catch(Throwable t){return fallback;}}
+
+    private int cameraShutterPresetDenominator(){
+        return GoogleCameraShutter.normalizeShutterDenominator(
+                secureNow(GoogleCameraShutter.PRESET_DENOMINATOR_KEY,
+                        GoogleCameraShutter.DEFAULT_SHUTTER_DENOMINATOR));
+    }
+
+    private void editCameraShutterPreset(){
+        final android.widget.EditText input=new android.widget.EditText(this);
+        input.setSingleLine(true);
+        input.setSelectAllOnFocus(true);
+        input.setInputType(android.text.InputType.TYPE_CLASS_NUMBER);
+        input.setTextSize(TypedValue.COMPLEX_UNIT_SP,18);
+        input.setTextColor(mText);
+        input.setText(String.valueOf(cameraShutterPresetDenominator()));
+        input.setSelection(input.length());
+        LinearLayout field=new LinearLayout(this);
+        field.setOrientation(LinearLayout.VERTICAL);
+        field.setPadding(dp(24),dp(8),dp(24),0);
+        field.addView(input,new LinearLayout.LayoutParams(-1,-2));
+        final AlertDialog dialog=new AlertDialog.Builder(this)
+                .setTitle(I18n.cs("Default shutter speed"))
+                .setMessage(I18n.cs("Choose the denominator for the 1/N shortcut (1–100000)."))
+                .setView(field)
+                .setNegativeButton(I18n.cs("Cancel"),null)
+                .setPositiveButton(I18n.cs("Save"),null)
+                .create();
+        showSettingsDialog(dialog);
+        final android.widget.Button save=dialog.getButton(AlertDialog.BUTTON_POSITIVE);
+        if(save==null)return;
+        save.setOnClickListener(new View.OnClickListener(){public void onClick(View view){
+            final int denominator;
+            try{
+                denominator=Integer.parseInt(input.getText().toString().trim());
+            }catch(NumberFormatException invalid){
+                AppToast.makeText(SettingsActivity.this,I18n.cs("Enter a number from 1 to 100000"),Toast.LENGTH_SHORT).show();
+                return;
+            }
+            if(denominator<1||denominator>GoogleCameraShutter.MAX_SHUTTER_DENOMINATOR){
+                AppToast.makeText(SettingsActivity.this,I18n.cs("Enter a number from 1 to 100000"),Toast.LENGTH_SHORT).show();
+                return;
+            }
+            mSaves++;
+            IO.execute(new Runnable(){public void run(){
+                final boolean ok=Root.run("settings put secure "+GoogleCameraShutter.PRESET_DENOMINATOR_KEY+" "+denominator)!=null;
+                mMain.post(new Runnable(){public void run(){
+                    if(isFinishing()||isDestroyed())return;
+                    if(ok){
+                        if(mCameraShutterPresetSummary!=null)mCameraShutterPresetSummary.setText(I18n.cs("1/"+denominator));
+                        dialog.dismiss();
+                        AppToast.makeText(SettingsActivity.this,I18n.cs("Saved. Reopen the Camera control to update its shortcut."),Toast.LENGTH_SHORT).show();
+                    }else{
+                        showRootBanner(true);
+                        AppToast.makeText(SettingsActivity.this,I18n.cs("Couldn't save the shutter speed (root access needed)"),Toast.LENGTH_SHORT).show();
+                    }
+                }});
+            }});
+        }});
+    }
 
     private void feedSide(LinearLayout group,final String key,String icon,String title,String summary){
         final boolean lock=WidgetPanel.LOCK_SIDE_KEY.equals(key);

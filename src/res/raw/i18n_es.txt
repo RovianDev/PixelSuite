@@ -2272,3 +2272,14 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	Actualizarla puede romper {0}.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Las opciones que funcionan dentro de una app, como «Bloquear llamadas de WhatsApp», impiden que esa app se actualice mientras estén activadas. Activa Desbloquear apps OEM para desmarcarla.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Agrupados en una sección que abres y cierras con sus flechas. Desactivado: aparecen en la lista del menú.
+
+Keep your last manual shutter speed ready.	Ten lista la última velocidad de obturación manual.
+Remember Pro camera settings	Recordar ajustes de cámara Pro
+Restore the last manual focus, ISO, shutter speed, white balance, Exposure, and Shadows values you selected in Google Camera's Pro controls.	Restaura el último enfoque manual, ISO, velocidad de obturación, balance de blancos, exposición y sombras que elegiste en los controles Pro de Google Camera.
+This hook only runs with Google Camera 10.4.117.936816638.14. Other camera versions are left untouched.	Este hook solo funciona con Google Camera 10.4.117.936816638.14. Las demás versiones de la cámara no se modifican.
+Remember the last manual shutter speed	Recordar la última velocidad de obturación manual
+Restores Google Camera's last manual shutter speed in Pro controls. Restart Google Camera after adding this LSPosed scope.	Restaura la última velocidad manual del obturador en los controles Pro de Google Camera. Reinicia Google Camera después de añadir este ámbito de LSPosed.
+Each Pro control is saved separately. Reset one to Auto to clear only that value; Reset All clears all six.	Cada control Pro se guarda por separado. Restablece uno a Auto para borrar solo ese valor; Restablecer todo borra los seis.
+Google Camera requires shutter speed and ISO to be Auto before Exposure or Shadows can be adjusted. Pixel Suite never resets them automatically.	Google Camera requiere que la velocidad de obturación y el ISO estén en Auto para ajustar la exposición o las sombras. Pixel Suite nunca los restablece automáticamente.
+
+• **Google Camera** (com.google.android.GoogleCamera) — manual shutter speed\n\nSelect Google Camera in LSPosed, then restart it. Only version 10.4.117.936816638.14 is supported.	• **Google Camera** (com.google.android.GoogleCamera) — velocidad de obturación manual\n\nSelecciona Google Camera en LSPosed y reiníciala. Solo se admite la versión 10.4.117.936816638.14.

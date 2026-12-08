@@ -2272,3 +2272,14 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	更新它可能会导致“{0}”失效。
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	在应用内运作的选项（例如“屏蔽 WhatsApp 通话”）开启期间，该应用不会更新。开启“解锁 OEM 应用”即可取消勾选。
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	归入一个用箭头展开和收起的分区。关闭：直接列在菜单中。
+
+Keep your last manual shutter speed ready.	保留上次设置的手动快门速度，随时可用。
+Remember Pro camera settings	记住 Pro 相机设置
+Restore the last manual focus, ISO, shutter speed, white balance, Exposure, and Shadows values you selected in Google Camera's Pro controls.	恢复你在 Google Camera Pro 控制中上次选择的手动对焦、ISO、快门速度、白平衡、曝光和阴影。
+This hook only runs with Google Camera 10.4.117.936816638.14. Other camera versions are left untouched.	此 hook 仅适用于 Google Camera 10.4.117.936816638.14，不会更改其他相机版本。
+Remember the last manual shutter speed	记住上次的手动快门速度
+Restores Google Camera's last manual shutter speed in Pro controls. Restart Google Camera after adding this LSPosed scope.	在 Google Camera 的 Pro 控制中恢复上次的手动快门速度。添加此 LSPosed 作用域后，请重新启动 Google Camera。
+Each Pro control is saved separately. Reset one to Auto to clear only that value; Reset All clears all six.	每个 Pro 控件都会单独保存。将某个控件重置为 Auto 只会清除该值；“全部重置”会清除这六项。
+Google Camera requires shutter speed and ISO to be Auto before Exposure or Shadows can be adjusted. Pixel Suite never resets them automatically.	Google Camera 要求快门速度和 ISO 设为 Auto 后才能调整曝光或阴影。Pixel Suite 不会自动重置它们。
+
+• **Google Camera** (com.google.android.GoogleCamera) — manual shutter speed\n\nSelect Google Camera in LSPosed, then restart it. Only version 10.4.117.936816638.14 is supported.	• **Google Camera** (com.google.android.GoogleCamera) — 手动快门速度\n\n在 LSPosed 中选择 Google Camera，然后重新启动它。仅支持版本 10.4.117.936816638.14。

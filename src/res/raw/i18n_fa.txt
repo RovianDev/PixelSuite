@@ -2272,3 +2272,14 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	به‌روزرسانی آن ممکن است {0} را خراب کند.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	گزینه‌هایی که درون یک برنامه کار می‌کنند، مثل «مسدود کردن تماس‌های WhatsApp»، تا وقتی روشن‌اند نمی‌گذارند آن برنامه به‌روز شود. برای برداشتن تیک آن، «باز کردن قفل برنامه‌های OEM» را روشن کنید.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	در بخشی جمع شده‌اند که با فلش‌هایش باز و بسته می‌شود. خاموش: در فهرست منو نشان داده می‌شوند.
+
+Keep your last manual shutter speed ready.	آخرین سرعت شاتر دستی را آماده نگه دارید.
+Remember Pro camera settings	به‌خاطر سپردن تنظیمات دوربین Pro
+Restore the last manual focus, ISO, shutter speed, white balance, Exposure, and Shadows values you selected in Google Camera's Pro controls.	آخرین مقادیر فوکوس دستی، ISO، سرعت شاتر، تراز سفیدی، نوردهی و سایه‌های انتخاب‌شده در کنترل‌های Pro گوگل کمرا را بازیابی می‌کند.
+This hook only runs with Google Camera 10.4.117.936816638.14. Other camera versions are left untouched.	این هوک فقط با Google Camera 10.4.117.936816638.14 کار می‌کند. نسخه‌های دیگر دوربین بدون تغییر می‌مانند.
+Remember the last manual shutter speed	آخرین سرعت شاتر دستی را به خاطر بسپار
+Restores Google Camera's last manual shutter speed in Pro controls. Restart Google Camera after adding this LSPosed scope.	آخرین سرعت شاتر دستی را در کنترل‌های Pro گوگل کمرا بازیابی می‌کند. پس از افزودن این محدوده LSPosed، Google Camera را راه‌اندازی مجدد کنید.
+Each Pro control is saved separately. Reset one to Auto to clear only that value; Reset All clears all six.	هر کنترل Pro جداگانه ذخیره می‌شود. برای پاک‌کردن فقط یک مقدار، همان کنترل را به Auto بازنشانی کنید؛ «بازنشانی همه» هر شش مقدار را پاک می‌کند.
+Google Camera requires shutter speed and ISO to be Auto before Exposure or Shadows can be adjusted. Pixel Suite never resets them automatically.	Google Camera برای تنظیم نوردهی یا سایه‌ها به حالت Auto برای سرعت شاتر و ISO نیاز دارد. Pixel Suite آن‌ها را خودکار بازنشانی نمی‌کند.
+
+• **Google Camera** (com.google.android.GoogleCamera) — manual shutter speed\n\nSelect Google Camera in LSPosed, then restart it. Only version 10.4.117.936816638.14 is supported.	• **Google Camera** (com.google.android.GoogleCamera) — سرعت شاتر دستی\n\nدر LSPosed، Google Camera را انتخاب و سپس راه‌اندازی مجدد کنید. فقط نسخه 10.4.117.936816638.14 پشتیبانی می‌شود.

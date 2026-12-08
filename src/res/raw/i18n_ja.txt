@@ -2272,3 +2272,14 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	更新すると {0} が動かなくなることがあります。
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	アプリの中で動くオプション（「WhatsApp の通話をブロック」など）がオンの間、そのアプリは更新されません。チェックを外すには「OEM アプリのロックを解除」をオンにしてください。
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	矢印で開閉できるセクションにまとめます。オフ: メニューに一覧で表示します。
+
+Keep your last manual shutter speed ready.	前回の手動シャッタースピードを次回も使えます。
+Remember Pro camera settings	Proカメラ設定を記憶
+Restore the last manual focus, ISO, shutter speed, white balance, Exposure, and Shadows values you selected in Google Camera's Pro controls.	Google CameraのPro操作で最後に選んだマニュアルフォーカス、ISO、シャッタースピード、ホワイトバランス、露出、シャドウを復元します。
+This hook only runs with Google Camera 10.4.117.936816638.14. Other camera versions are left untouched.	このフックはGoogle Camera 10.4.117.936816638.14でのみ動作します。他のカメラバージョンには適用されません。
+Remember the last manual shutter speed	最後に使った手動シャッタースピードを記憶
+Restores Google Camera's last manual shutter speed in Pro controls. Restart Google Camera after adding this LSPosed scope.	Google CameraのPro操作で最後に使った手動シャッタースピードを復元します。このLSPosedスコープを追加した後、Google Cameraを再起動してください。
+Each Pro control is saved separately. Reset one to Auto to clear only that value; Reset All clears all six.	各Pro操作は個別に保存されます。1つの値だけ消すには、その操作をAutoにリセットしてください。「すべてリセット」では6項目すべて消去されます。
+Google Camera requires shutter speed and ISO to be Auto before Exposure or Shadows can be adjusted. Pixel Suite never resets them automatically.	Google Cameraでは、露出やシャドウを調整する前にシャッタースピードとISOをAutoにする必要があります。Pixel Suiteが自動でリセットすることはありません。
+
+• **Google Camera** (com.google.android.GoogleCamera) — manual shutter speed\n\nSelect Google Camera in LSPosed, then restart it. Only version 10.4.117.936816638.14 is supported.	• **Google Camera** (com.google.android.GoogleCamera) — 手動シャッタースピード\n\nLSPosedでGoogle Cameraを選択し、アプリを再起動してください。対応バージョンは10.4.117.936816638.14のみです。

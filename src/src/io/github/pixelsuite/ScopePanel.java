@@ -58,6 +58,7 @@ final class ScopePanel {
   if("WhatsApp".equals(name))return "Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.";
   if("Google".equals(name))return "google_app".equals(id)?"Removes sponsored cards and their empty space from the Google feed.":SuperDark.KEY.equals(id)?"Applies Super Dark to the Google app and feed.":"Shows customized app names and icons in home-screen Google search.";
   if("Phone".equals(name))return "Enables call recording and its controls in the Google Phone app.";
+  if("Google Camera".equals(name))return "Restores Google Camera's last manual shutter speed in Pro controls. Restart Google Camera after adding this LSPosed scope.";
   if("Pixel watch".equals(name))return "Enables QR-code eSIM setup in the Pixel Watch phone app.";
   if("Share sheet".equals(name))return "Reorders pinned sharing apps and adds hidden-app and contact folders to Android's share sheet.";
   if("Play Store".equals(name))return "Keeps selected apps on their current version by blocking their Play Store updates.";
