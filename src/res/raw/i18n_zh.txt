@@ -1123,7 +1123,7 @@ While charging and after the power button	充电时和按下电源键后
 While holding an app or folder, swipe with another finger to scroll or turn pages.	按住应用或文件夹时，用另一根手指滑动即可滚动或翻页。
 With Always-on display off, the power button turns the screen off into the always-on display. It goes off after the time you choose.	息屏显示关闭时，电源键会将屏幕切换为息屏显示，并在你选择的时间后关闭。
 With Super Dark-Mode, panels stay black.	使用 超暗模式 时，面板保持黑色。
-With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.	屏幕关闭且息屏显示开启时，按两次音量减键。通话或播放媒体时不可用。
+Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.	在息屏显示下或屏幕完全关闭时，按两次音量减键。通话或播放媒体时不可用。
 With the screen off, open the camera or turn the flashlight on or off.	屏幕关闭时，打开相机或开关手电筒。
 With themed icons on, the app drawer keeps each app's own colors.	开启主题图标后，应用抽屉仍保留每个应用自己的颜色。
 You can also hold the search bar and choose Hide widget. It hides right away.	你也可以按住搜索栏并选择“隐藏微件”，它会立即隐藏。
@@ -2272,3 +2272,4 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	更新它可能会导致“{0}”失效。
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	在应用内运作的选项（例如“屏蔽 WhatsApp 通话”）开启期间，该应用不会更新。开启“解锁 OEM 应用”即可取消勾选。
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	归入一个用箭头展开和收起的分区。关闭：直接列在菜单中。
+Keeps your PIN taps from turning the screen off.	防止输入 PIN 码时的点按关闭屏幕。

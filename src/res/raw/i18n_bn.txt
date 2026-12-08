@@ -1123,7 +1123,7 @@ While charging and after the power button	চার্জ হওয়ার স
 While holding an app or folder, swipe with another finger to scroll or turn pages.	অ্যাপ বা ফোল্ডার ধরে রেখে স্ক্রল বা পেজ উল্টাতে অন্য আঙুলে সোয়াইপ করুন।
 With Always-on display off, the power button turns the screen off into the always-on display. It goes off after the time you choose.	সবসময় চালু থাকা ডিসপ্লে বন্ধ থাকলে, পাওয়ার বোতাম স্ক্রিনকে সবসময় চালু থাকা ডিসপ্লেতে বদলে দেয়। আপনার বেছে নেওয়া সময় পরে এটি বন্ধ হয়।
 With Super Dark-Mode, panels stay black.	সুপার ডার্ক মোড-এ প্যানেল কালো থাকে।
-With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.	স্ক্রিন বন্ধ ও সবসময় চালু থাকা ডিসপ্লে চালু থাকলে ভলিউম কমানোর বোতাম দুবার চাপুন। কল বা মিডিয়া চলার সময় নয়।
+Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.	সবসময় চালু থাকা ডিসপ্লে থেকে বা স্ক্রিন পুরোপুরি বন্ধ থাকলেও ভলিউম কমানোর বোতাম দুবার চাপুন। কল বা মিডিয়া চলার সময় নয়।
 With the screen off, open the camera or turn the flashlight on or off.	স্ক্রিন বন্ধ থাকলে ক্যামেরা খুলুন বা ফ্ল্যাশলাইট চালু/বন্ধ করুন।
 With themed icons on, the app drawer keeps each app's own colors.	থিমযুক্ত আইকন চালু থাকলে অ্যাপ ড্রয়ার প্রতিটি অ্যাপের নিজস্ব রং রাখে।
 You can also hold the search bar and choose Hide widget. It hides right away.	সার্চ বার ধরে রেখে উইজেট লুকান বেছে নিতেও পারেন। সাথে সাথে লুকিয়ে যায়।
@@ -2272,3 +2272,4 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	আপডেট করলে {0} নষ্ট হতে পারে।
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	যেসব অপশন কোনো অ্যাপের ভেতরে কাজ করে, যেমন "WhatsApp কল ব্লক করুন", সেগুলো চালু থাকলে সেই অ্যাপ আপডেট হয় না। টিক তুলতে OEM অ্যাপ আনলক করুন চালু করুন।
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	একটি বিভাগে একসাথে থাকে, যা তীরচিহ্ন দিয়ে খোলা ও বন্ধ করা যায়। বন্ধ থাকলে: মেনুতে তালিকাভুক্ত থাকে।
+Keeps your PIN taps from turning the screen off.	PIN টাইপ করার ট্যাপে স্ক্রিন বন্ধ হওয়া আটকায়।

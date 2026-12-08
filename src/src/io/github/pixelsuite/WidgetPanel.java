@@ -3135,6 +3135,7 @@ final class WidgetPanel {
         static String busyWhat;
         static volatile float ownLastX;
         static int pinGuard, sideGuard;
+        static final int PIN_TAP_DP = 24; static final long PIN_TAP_MS = 300;
         static volatile long udfpsCut;
         static float ownLastTowards;
 
@@ -3333,6 +3334,7 @@ final class WidgetPanel {
             if (r != 0 && patternTouch) patternTaken(e, r);
             if (r == 1) p.setResult(Boolean.TRUE);
             else if (r == 2) p.args[0] = cancelOf(e);
+            else if (r == 3) { MotionEvent up = MotionEvent.obtain(e); up.offsetLocation(ownX0 - e.getRawX(), ownY0 - e.getRawY()); p.args[0] = up; }
         }
 
         static boolean patternTouch;
@@ -3406,13 +3408,34 @@ final class WidgetPanel {
                 } catch (Throwable t) { patternTouch = false; Health.caught(t); }
                 return out;
             }
+
             if (pinGuard != 0 && !ownArmed && !ownCatch && !ownDriving) {
-                if (a == MotionEvent.ACTION_UP || a == MotionEvent.ACTION_CANCEL) { boolean was = pinGuard == 2; pinGuard = 0; return was ? Math.max(out, 1) : out; }
+                if (a == MotionEvent.ACTION_POINTER_DOWN && pinGuard != 2) { pinGuard = 0; return out; }
+                float px = Math.abs(e.getRawX() - ownX0), py = Math.abs(e.getRawY() - ownY0);
+                long held = e.getEventTime() - e.getDownTime();
+                if (a == MotionEvent.ACTION_UP || a == MotionEvent.ACTION_CANCEL) {
+                    int was = pinGuard; pinGuard = 0;
+                    if (was == 2) return Math.max(out, 1);
+                    if (was == 3 && a == MotionEvent.ACTION_UP) {
+                        float lim = dp(sceneRoot.getContext(), PIN_TAP_DP);
+                        if (held <= PIN_TAP_MS && px <= lim && py <= lim) {
+                            Health.trace("WidgetPanel", "lock feed: sideways tap on the unlock screen kept (" + Math.round(px / dp(sceneRoot.getContext(), 1)) + " dp, " + held + " ms)");
+                            return 3;
+                        }
+                        releasePinKeys(); Health.trace("WidgetPanel", "lock feed: sideways move on the unlock screen held back");
+                        return 2;
+                    }
+                    return out;
+                }
                 if (pinGuard == 2) return Math.max(out, 1);
                 if (a == MotionEvent.ACTION_MOVE) {
-                    float px = Math.abs(e.getRawX() - ownX0), py = Math.abs(e.getRawY() - ownY0), ps = dp(sceneRoot.getContext(), 8);
+                    float ps = dp(sceneRoot.getContext(), 8);
+                    if (pinGuard == 3) {
+                        if (held > PIN_TAP_MS || px > dp(sceneRoot.getContext(), PIN_TAP_DP)) { pinGuard = 2; releasePinKeys(); Health.trace("WidgetPanel", "lock feed: sideways move on the unlock screen held back"); return 2; }
+                        return Math.max(out, 1);
+                    }
                     if (py > ps && py >= px) pinGuard = 0;
-                    else if (px > ps && px > py) { pinGuard = 2; releasePinKeys(); Health.trace("WidgetPanel", "lock feed: sideways move on the unlock screen held back"); return 2; }
+                    else if (px > ps && px > py) { pinGuard = 3; return Math.max(out, 1); }
                 }
             }
             if (sideGuard != 0 && !ownCatch && !ownDriving) {

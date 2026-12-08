@@ -64,7 +64,7 @@ final class HealthPage {
         n("Files (system)", false, "DocumentsSort", "FolderSpeed");
         n("Files by Google", false, "FilesSort");
         n("Double tap to sleep", false, "DoubleTapSleep");
-        n("Tap or Double-tap to wake", false, "DoubleTapWake");
+        n("Tap or Double-tap to wake", false, "DoubleTapWake", "LockPinGuard");
         n("Play Store blocker", false, "StoreBlocker", "Downgrade");
         n("App drawer folders", false, "DrawerFolders", "DrawerFolderDots", "DrawerSectionLabel", "DrawerScrollEdges");
         n("Folder options", false, "FolderRules", "OneAppFolders", "FolderSort");
@@ -76,7 +76,7 @@ final class HealthPage {
         n("Clipboard on the lock screen", false, "LockClipboard");
         n("Open apps without unlocking", false, "LockOpen");
         n("Lock screen", false, "LockChipTap", "LockTapHistory");
-        n("Miscellaneous", false, "MiscSystem", "RefreshRate90", "StatusBarFade", "StatusBarRegions", "SettingsActivity", "ProfileHeader", "Backup", "HealthPage");
+        n("Miscellaneous", false, "MiscSystem", "RefreshRate90", "StatusBarFade", "StatusBarRegions", "SettingsActivity", "ProfileHeader", "Backup", "HealthPage", "CtsWatch", "UnlockRippleGuard");
         n("Navigation buttons", false, "NavStrip", "NavButtons");
         n("OTA blocker", false, "OtaBlocker");
         n("Autofill OTP", false, "OtpFill");
@@ -886,7 +886,7 @@ final class HealthPage {
             put(z, "report.txt", report(a) + sys);
             if (Root.run("true") != null) {
                 step(t("Collecting the system log…"), 0.12f, 0.5f);
-                stream(z, "logs/logcat-all.txt", "logcat -b all -d -v threadtime 2>/dev/null", 16L << 20);
+                streamNewest(z, "logs/logcat-all.txt", "logcat -b all -d -v threadtime 2>/dev/null", 16L << 20);
                 step(t("Collecting LSPosed logs…"), 0.5f, 0.66f);
                 java.util.List<String> lsp = Root.run("ls -t /data/adb/lspd/log/ 2>/dev/null");
                 if (lsp != null) { int n = 0; for (String name : lsp) { if (name.length() == 0 || name.contains("/") || name.contains("'") || n++ >= 8) continue; stream(z, "logs/lsposed/" + name, "cat '/data/adb/lspd/log/" + name + "'", 6L << 20); } }
@@ -918,6 +918,28 @@ final class HealthPage {
 
     private static void put(java.util.zip.ZipOutputStream z, String name, String text) throws java.io.IOException {
         z.putNextEntry(new java.util.zip.ZipEntry(name)); z.write(text.getBytes("UTF-8")); z.closeEntry();
+    }
+
+    private static void streamNewest(java.util.zip.ZipOutputStream z, String name, String cmd, long max) {
+        Process p = null;
+        try {
+            z.putNextEntry(new java.util.zip.ZipEntry(name));
+            p = Runtime.getRuntime().exec(new String[]{"su", "-c", cmd});
+            java.io.BufferedReader r = new java.io.BufferedReader(new java.io.InputStreamReader(p.getInputStream(), "UTF-8"), 1 << 16);
+
+            java.util.ArrayDeque<String> keep = new java.util.ArrayDeque<String>();
+            long n = 0, dropped = 0;
+            for (String l; (l = r.readLine()) != null; ) {
+                keep.addLast(l); n += l.length() + 1;
+                while (n > max && !keep.isEmpty()) { n -= keep.removeFirst().length() + 1; dropped++; }
+            }
+            if (dropped > 0) z.write(("… (" + dropped + " older lines cut here, too long: this is the newest part)\n").getBytes("UTF-8"));
+            byte[] nl = {'\n'};
+            for (String l : keep) { z.write(Health.cleanLine(l).getBytes("UTF-8")); z.write(nl); }
+            z.closeEntry();
+        } catch (Throwable t) {
+            try { z.write(("(couldn't read: " + t + ")\n").getBytes("UTF-8")); z.closeEntry(); } catch (Throwable ignored) { }
+        } finally { if (p != null) p.destroy(); }
     }
 
     private static void stream(java.util.zip.ZipOutputStream z, String name, String cmd, long max) {

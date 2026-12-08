@@ -238,11 +238,13 @@ final class LauncherFeatures {
         if (v instanceof ViewGroup) { ViewGroup g = (ViewGroup) v; for (int i = 0; i < g.getChildCount(); i++) shownIcons(g.getChildAt(i), out); }
     }
 
-    private static void checkLabelsLater() { checkLabelsLater(0); }
-    private static void checkLabelsLater(final int attempt) {
+    private static volatile int labelCheckRun;
+    private static void checkLabelsLater() { checkLabelsLater(0, ++labelCheckRun); }
+    private static void checkLabelsLater(final int attempt, final int run) {
         new Handler(Looper.getMainLooper()).postDelayed(new Runnable() { public void run() {
             try {
 
+                if (run != labelCheckRun) return;
                 Activity act = activity.get(); if (act == null || act.getWindow() == null) return;
                 ArrayList<TextView> icons = new ArrayList<TextView>();
                 shownIcons(act.getWindow().getDecorView(), icons);
@@ -257,7 +259,7 @@ final class LauncherFeatures {
                     if (!shown.toString().trim().contentEquals(system)) { Health.problem("LauncherFeatures", "app name in the old language", "after a language change the icon \"" + shown + "\" should read \"" + system + "\""); return; }
                 }
 
-                if (checked == 0 && attempt < 20) { checkLabelsLater(attempt + 1); return; }
+                if (checked == 0 && attempt < 20) { checkLabelsLater(attempt + 1, run); return; }
                 Health.trace("LauncherFeatures", "labels: " + checked + " names checked after the language change, all current");
             } catch (Throwable error) { Health.caught(error); }
         } }, 3000);

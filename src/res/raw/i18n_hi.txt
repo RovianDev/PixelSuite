@@ -1123,7 +1123,7 @@ While charging and after the power button	चार्ज होते समय
 While holding an app or folder, swipe with another finger to scroll or turn pages.	किसी ऐप्लिकेशन या फ़ोल्डर को पकड़े रहते हुए, स्क्रोल करने या पेज पलटने के लिए दूसरी उंगली से स्वाइप करें।
 With Always-on display off, the power button turns the screen off into the always-on display. It goes off after the time you choose.	हमेशा चालू रहने वाला डिसप्ले बंद होने पर, पावर बटन स्क्रीन को हमेशा चालू रहने वाले डिसप्ले में बदल देता है। यह आपके चुने समय के बाद बंद हो जाता है।
 With Super Dark-Mode, panels stay black.	सुपर डार्क मोड के साथ पैनल काले रहते हैं।
-With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.	स्क्रीन बंद होने और हमेशा चालू रहने वाला डिसप्ले चालू होने पर, आवाज़ कम करने वाला बटन दो बार दबाएं। कॉल या मीडिया चलते समय नहीं।
+Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.	हमेशा चालू रहने वाले डिसप्ले से या स्क्रीन पूरी तरह बंद होने पर, आवाज़ कम करने वाला बटन दो बार दबाएं। कॉल या मीडिया चलते समय नहीं।
 With the screen off, open the camera or turn the flashlight on or off.	स्क्रीन बंद होने पर कैमरा खोलें या फ़्लैशलाइट चालू/बंद करें।
 With themed icons on, the app drawer keeps each app's own colors.	थीम वाले आइकॉन चालू होने पर ऐप्लिकेशन ड्रॉअर हर ऐप्लिकेशन के अपने रंग बनाए रखता है।
 You can also hold the search bar and choose Hide widget. It hides right away.	आप खोज बार को दबाकर रखकर विजेट छिपाएं भी चुन सकते हैं। यह तुरंत छिप जाता है।
@@ -2272,3 +2272,4 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	इसे अपडेट करने से {0} बिगड़ सकता है।
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	जो विकल्प किसी ऐप के अंदर काम करते हैं, जैसे "WhatsApp कॉल ब्लॉक करें", वे चालू रहने तक उस ऐप को अपडेट नहीं होने देते। सही का निशान हटाने के लिए OEM ऐप्लिकेशन अनलॉक करें चालू करें।
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	एक सेक्शन में एक साथ, जिसे उसके तीरों से खोलते और बंद करते हैं। बंद होने पर: मेन्यू की सूची में दिखते हैं।
+Keeps your PIN taps from turning the screen off.	PIN टाइप करते समय टैप से स्क्रीन बंद होने से रोकता है।

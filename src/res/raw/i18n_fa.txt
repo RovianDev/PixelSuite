@@ -1123,7 +1123,7 @@ While charging and after the power button	هنگام شارژ و پس از دک�
 While holding an app or folder, swipe with another finger to scroll or turn pages.	هنگام نگه داشتن یک برنامه یا پوشه، با انگشت دیگر صفحه را پیمایش کنید یا بین صفحات جابه‌جا شوید.
 With Always-on display off, the power button turns the screen off into the always-on display. It goes off after the time you choose.	وقتی نمایشگر همیشه روشن خاموش است، دکمه روشن/خاموش صفحه را به نمایشگر همیشه روشن می‌برد. پس از زمانی که انتخاب کنید خاموش می‌شود.
 With Super Dark-Mode, panels stay black.	با حالت فوق‌تیره، پانل‌ها سیاه می‌مانند.
-With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.	با صفحه خاموش و نمایشگر همیشه روشن فعال، دکمه کم کردن صدا را دو بار فشار دهید. نه هنگام تماس یا پخش رسانه.
+Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.	دکمه کم کردن صدا را دو بار فشار دهید؛ از نمایشگر همیشه روشن یا با صفحه کاملاً خاموش. نه هنگام تماس یا پخش رسانه.
 With the screen off, open the camera or turn the flashlight on or off.	با صفحه خاموش، دوربین را باز کنید یا چراغ‌قوه را روشن/خاموش کنید.
 With themed icons on, the app drawer keeps each app's own colors.	با روشن بودن نمادهای زمینه‌دار، کشوی برنامه رنگ‌های خود هر برنامه را نگه می‌دارد.
 You can also hold the search bar and choose Hide widget. It hides right away.	می‌توانید نوار جستجو را هم نگه دارید و «پنهان کردن ویجت» را انتخاب کنید. بلافاصله پنهان می‌شود.
@@ -2272,3 +2272,4 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	به‌روزرسانی آن ممکن است {0} را خراب کند.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	گزینه‌هایی که درون یک برنامه کار می‌کنند، مثل «مسدود کردن تماس‌های WhatsApp»، تا وقتی روشن‌اند نمی‌گذارند آن برنامه به‌روز شود. برای برداشتن تیک آن، «باز کردن قفل برنامه‌های OEM» را روشن کنید.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	در بخشی جمع شده‌اند که با فلش‌هایش باز و بسته می‌شود. خاموش: در فهرست منو نشان داده می‌شوند.
+Keeps your PIN taps from turning the screen off.	نمی‌گذارد ضربه‌هایتان روی پین صفحه را خاموش کند.

@@ -11,6 +11,8 @@ final class StatusBarRegions {
 
     private static final long HOLD_MS = 1500;
     private static final java.util.HashMap<Integer, Long> replayedAt = new java.util.HashMap<Integer, Long>();
+
+    private static final java.util.HashMap<Integer, Boolean> replayedLocked = new java.util.HashMap<Integer, Boolean>();
     private static final SparseArray<Object[]> lastRegions = new SparseArray<Object[]>();
     private static final SparseArray<Runnable> pending = new SparseArray<Runnable>();
     private static final ThreadLocal<Boolean> passing = new ThreadLocal<Boolean>();
@@ -56,17 +58,20 @@ final class StatusBarRegions {
                                     emptySince.remove(display); trace("d" + display + " regions back after " + (now() - since) + " ms (" + regions.length + ")" + (old != null ? " covered" : " after replay"));
 
                                     Long shown = replayedAt.remove(display);
+                                    boolean lockedThen = Boolean.TRUE.equals(replayedLocked.remove(display));
                                     long gap = old != null || shown == null ? -1 : now() - shown;
 
-                                    if (gap >= 0 && gap <= 1200 && locked()) { trace("d" + display + " gap " + gap + " ms on the lock screen: not counted"); gap = -1; }
+                                    if (gap >= 0 && gap <= 1200 && (lockedThen || locked())) { trace("d" + display + " gap " + gap + " ms on the lock screen: not counted"); gap = -1; }
                                     if (gap >= 0 && gap <= 1200) Health.problem("StatusBarRegions", "status bar icons flashed", "the status bar was without its icon colours for " + gap + " ms, right after the " + HOLD_MS + " ms cover ran out");
-                                } else replayedAt.remove(display);
+                                } else { replayedAt.remove(display); replayedLocked.remove(display); }
                                 lastRegions.put(display, regions);
                                 return;
                             }
                             Object[] keep = lastRegions.get(display);
                             if (regions != null && emptySince.get(display) == null) emptySince.put(display, now());
                             if (regions == null || keep == null) { trace("d" + display + (regions == null ? " null regions: passed" : " empty, nothing saved: uncovered")); return; }
+
+                            if (locked()) { trace("d" + display + " empty on the lock screen: passed"); return; }
                             trace("d" + display + " empty: covered with " + keep.length + (old != null ? " (again)" : ""));
                             final Object self = p.thisObject;
                             final Object[] original = p.args.clone();
@@ -74,7 +79,8 @@ final class StatusBarRegions {
                             Runnable later = new Runnable() { public void run() {
                                 synchronized (lastRegions) { if (pending.get(display) != this) return; pending.remove(display); lastRegions.remove(display); }
                                 trace("d" + display + " still empty after " + HOLD_MS + " ms: replayed");
-                                synchronized (lastRegions) { replayedAt.put(display, now()); }
+                                boolean lockedNow = locked();
+                                synchronized (lastRegions) { replayedAt.put(display, now()); replayedLocked.put(display, lockedNow); }
                                 passing.set(Boolean.TRUE);
                                 try { m.invoke(self, original); } catch (Throwable ignored) { } finally { passing.set(Boolean.FALSE); }
                             } };

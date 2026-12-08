@@ -1,3 +1,24 @@
+## v3.2.7
+🚀 Aralık güncellemesi
+• **Aralık güncellemesi desteği**: Pixel Suite, Android'in Aralık 2026 güncellemesine hazır.
+
+🔄 Değişiklikler
+• **Ses kısma düğmesine iki kez basma**, kamerayı veya el fenerini her zaman açık ekrandan açar; artık ekran tamamen kapalıyken de. (Düğmeler › Ses kısma düğmesine iki kez basma)
+
+🐞 Düzeltilen Google hataları
+• **Kilit ekranı**: parmak iziyle kilidi açtıktan hemen sonra kilitlediğinizde durum çubuğu alanında artık beyaz parlama olmuyor. Bu hata Kasım Pixel Drop güncellemesiyle gelmişti.
+
+🐞 Pixel Suite düzeltmeleri
+• **Ses kısma düğmesine iki kez basma**: kamera daha tutarlı açılıyor. (Düğmeler › Ses kısma düğmesine iki kez basma)
+
+🛠️ Patreon düzeltmeleri
+• **Widget akışı**: kilit ekranı akışı açıkken, parmağınız biraz kaydığında PIN tuş takımındaki hızlı dokunuşlar artık kaçmıyor.
+
+🧪 Düzeltme denemesi
+• **Kilitlemek için çift dokunun**, "Daha fazla güvenlik için PIN gerekli" ekranında PIN'inizi yazarken ekranı kapatıyordu (GitHub sorunu #5). (Hareketler › Uyandırmak için dokunun veya çift dokunun)
+
+Mevcut sürümün üzerine kurun ve yeniden başlatın.
+
 ## v3.2.6
 🔄 Basılı tutma menüsü değişiklikleri
 • **İkisini birden aç** ve **Tek panel** kaldırıldı: bunları 3.2.5'te kaldırmayı planlamıştım ama o sürümden çıkarmayı unuttum. Artık her basılı tutma menüsü, seçtiğiniz görünümde Pixel Başlatıcı'nın ayrı kartlarını kullanıyor. (Pixel Başlatıcı › Basılı tutma menüsü içindeydiler)

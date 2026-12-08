@@ -1123,7 +1123,7 @@ While charging and after the power button	Во время зарядки и по
 While holding an app or folder, swipe with another finger to scroll or turn pages.	Удерживая приложение или папку, проведите другим пальцем, чтобы прокрутить или перелистнуть страницу.
 With Always-on display off, the power button turns the screen off into the always-on display. It goes off after the time you choose.	Когда всегда включённый экран выключен, кнопка питания переводит экран в режим всегда включённого экрана. Он выключается через выбранное время.
 With Super Dark-Mode, panels stay black.	С «Сверхтёмный режим» панели остаются чёрными.
-With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.	При выключенном экране и включённом «Всегда включённом экране» дважды нажмите кнопку уменьшения громкости. Не во время звонков и воспроизведения медиа.
+Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.	Дважды нажмите кнопку уменьшения громкости на «Всегда включённом экране» или при полностью выключенном экране. Не во время звонков и воспроизведения медиа.
 With the screen off, open the camera or turn the flashlight on or off.	При выключенном экране откройте камеру или включите/выключите фонарик.
 With themed icons on, the app drawer keeps each app's own colors.	С тематическими значками меню приложений сохраняет собственные цвета каждого приложения.
 You can also hold the search bar and choose Hide widget. It hides right away.	Можно также удерживать строку поиска и выбрать «Скрыть виджет». Она исчезнет сразу.
@@ -2272,3 +2272,4 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	Обновление может сломать «{0}».
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Опции, работающие внутри приложения, например «Блокировать звонки WhatsApp», не дают ему обновляться, пока включены. Включите «Разблокировать OEM-приложения», чтобы снять отметку.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Собраны в разделе, который открывается и закрывается стрелками. Выкл.: показаны списком в меню.
+Keeps your PIN taps from turning the screen off.	Не даёт нажатиям при вводе PIN-кода выключать экран.

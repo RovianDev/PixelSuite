@@ -9,7 +9,8 @@ final class FeatureScopes {
   if(PowerHold.KEY.equals(id))return "• **System Framework** (system) — the power button\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — Circle to Search";
   if(PinAuto.KEY.equals(id))return "• **System UI** (com.android.systemui) — the lock screen PIN";
   if("aod".equals(id)||AodPlus.KEY_CHARGING.equals(id)||AodPlus.KEY_AFTER.equals(id))return "• **System UI** (com.android.systemui) — always-on display\n• **System Framework** (system) — starts the always-on display even with the other lock screen display options off";
-  if(Feature.DOUBLE_TAP_SLEEP.equals(id)||Feature.TAP_CHECK.equals(id)||Feature.FLASHLIGHT.equals(id)||Feature.THREE_FINGER.equals(id))return "• **System Framework** (system)";
+  if(Feature.TAP_CHECK.equals(id))return "• **System Framework** (system)\n• **System UI** (com.android.systemui) — the lock screen PIN";
+  if(Feature.DOUBLE_TAP_SLEEP.equals(id)||Feature.FLASHLIGHT.equals(id)||Feature.THREE_FINGER.equals(id))return "• **System Framework** (system)";
   if(Feature.VOLDOWN_CAMERA.equals(id)||"buttons".equals(id))return "• **System Framework** (system)\n• **System UI** (com.android.systemui)";
   if(ScreenRecordTidy.KEY.equals(id))return "• **System UI** (com.android.systemui)";
   if(Feature.SCREENSHOT_FREE_CROP.equals(id)||Feature.SCREENSHOT_DOODLES.equals(id))return "• **Pixel Studio** (com.google.android.apps.pixel.creativeassistant) — screenshot editor\n\nSave your edits first; changing this option restarts the editor.";

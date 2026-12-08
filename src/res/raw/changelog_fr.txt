@@ -1,3 +1,24 @@
+## v3.2.7
+🚀 Mise à jour de décembre
+• **Compatible avec la mise à jour de décembre** : Pixel Suite est prêt pour la mise à jour Android de décembre 2026.
+
+🔄 Changements
+• **Appuyer deux fois sur Volume -** ouvre l'appareil photo ou la lampe de poche depuis l'écran toujours allumé, et maintenant aussi avec l'écran complètement éteint. (Boutons › Appuyer deux fois sur Volume -)
+
+🐞 Bugs de Google corrigés
+• **Écran de verrouillage** : plus de flash blanc dans la zone de la barre d'état quand vous verrouillez juste après un déverrouillage par empreinte. Ce bug est arrivé avec la mise à jour Pixel Drop de novembre.
+
+🐞 Corrections de Pixel Suite
+• **Appuyer deux fois sur Volume -** : l'appareil photo s'ouvre de façon plus fiable. (Boutons › Appuyer deux fois sur Volume -)
+
+🛠️ Corrections Patreon
+• **Flux de widgets** : avec le flux de l'écran de verrouillage activé, les appuis rapides sur le clavier du code ne sont plus perdus quand votre doigt glisse un peu.
+
+🧪 Tentative de correction
+• **Appuyer deux fois pour verrouiller** éteignait l'écran pendant la saisie du code sur l'écran « Code requis pour plus de sécurité » (ticket GitHub n° 5). (Gestes › Appuyer une ou deux fois pour activer l'écran)
+
+Installez par-dessus votre version actuelle et redémarrez.
+
 ## v3.2.6
 🔄 Changements du menu d'appui prolongé
 • **Ouvrir les deux à la fois** et **Un seul panneau** ont disparu : je voulais les retirer dans la 3.2.5, mais j'ai oublié de les enlever de cette version. Tous les menus d'appui prolongé utilisent désormais les cartes séparées du Lanceur Pixel, avec votre style. (Ils se trouvaient dans Lanceur Pixel › Menu d'appui prolongé)

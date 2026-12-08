@@ -1123,7 +1123,7 @@ While charging and after the power button	Saat mengisi daya dan setelah tombol d
 While holding an app or folder, swipe with another finger to scroll or turn pages.	Sambil menahan aplikasi atau folder, geser dengan jari lain untuk scroll atau membalik halaman.
 With Always-on display off, the power button turns the screen off into the always-on display. It goes off after the time you choose.	Saat Tampilan Selalu Aktif nonaktif, tombol daya mematikan layar ke Tampilan Selalu Aktif. Tampilan mati setelah waktu yang Anda pilih.
 With Super Dark-Mode, panels stay black.	Dengan Mode Super Gelap, panel tetap hitam.
-With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.	Saat layar mati dan Tampilan Selalu Aktif aktif, tekan dua kali volume turun. Tidak saat panggilan atau saat media diputar.
+Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.	Tekan dua kali volume turun dari Tampilan Selalu Aktif atau saat layar mati sepenuhnya. Tidak saat panggilan atau saat media diputar.
 With the screen off, open the camera or turn the flashlight on or off.	Saat layar mati, buka kamera atau nyalakan/matikan senter.
 With themed icons on, the app drawer keeps each app's own colors.	Dengan ikon bertema aktif, panel aplikasi mempertahankan warna asli setiap aplikasi.
 You can also hold the search bar and choose Hide widget. It hides right away.	Anda juga dapat menahan kotak penelusuran lalu memilih Sembunyikan widget. Langsung tersembunyi.
@@ -2272,3 +2272,4 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	Memperbaruinya dapat merusak {0}.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Opsi yang bekerja di dalam aplikasi, seperti "Blokir panggilan WhatsApp", mencegah aplikasi itu diperbarui selama aktif. Aktifkan Buka kunci aplikasi OEM untuk menghapus centangnya.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Dikelompokkan dalam bagian yang dibuka dan ditutup dengan panahnya. Nonaktif: tampil di daftar menu.
+Keeps your PIN taps from turning the screen off.	Mencegah ketukan PIN mematikan layar.

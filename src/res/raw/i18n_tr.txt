@@ -1123,7 +1123,7 @@ While charging and after the power button	Şarj olurken ve güç düğmesinden s
 While holding an app or folder, swipe with another finger to scroll or turn pages.	Bir uygulamayı veya klasörü tutarken kaydırmak ya da sayfa çevirmek için başka bir parmakla kaydırın.
 With Always-on display off, the power button turns the screen off into the always-on display. It goes off after the time you choose.	Her zaman açık ekran kapalıyken güç düğmesi ekranı her zaman açık ekrana geçirir. Seçtiğiniz süreden sonra kapanır.
 With Super Dark-Mode, panels stay black.	Süper Karanlık Mod ile paneller siyah kalır.
-With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.	Ekran kapalı ve her zaman açık ekran açıkken ses kısma düğmesine iki kez basın. Aramalarda veya medya oynatılırken çalışmaz.
+Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.	Her zaman açık ekrandayken veya ekran tamamen kapalıyken ses kısma düğmesine iki kez basın. Aramalarda veya medya oynatılırken çalışmaz.
 With the screen off, open the camera or turn the flashlight on or off.	Ekran kapalıyken kamerayı açın veya el fenerini açıp kapatın.
 With themed icons on, the app drawer keeps each app's own colors.	Temalı simgeler açıkken uygulama çekmecesi her uygulamanın kendi renklerini korur.
 You can also hold the search bar and choose Hide widget. It hides right away.	Arama çubuğunu basılı tutup Widget'ı gizle'yi de seçebilirsiniz. Hemen gizlenir.
@@ -2272,3 +2272,4 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	Güncellemek {0} özelliğini bozabilir.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Bir uygulamanın içinde çalışan seçenekler, örneğin "WhatsApp aramalarını engelle", açık oldukları sürece o uygulamanın güncellenmesini engeller. İşaretini kaldırmak için OEM uygulamalarının kilidini aç'ı açın.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Okları ile açıp kapattığınız bir bölümde toplanır. Kapalı: menüde liste halinde görünür.
+Keeps your PIN taps from turning the screen off.	PIN yazarken yapılan dokunuşların ekranı kapatmasını önler.

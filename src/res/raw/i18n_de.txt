@@ -1123,7 +1123,7 @@ While charging and after the power button	Beim Laden und nach der Ein-/Aus-Taste
 While holding an app or folder, swipe with another finger to scroll or turn pages.	Wische beim Halten einer App oder eines Ordners mit einem anderen Finger, um zu scrollen oder umzublättern.
 With Always-on display off, the power button turns the screen off into the always-on display. It goes off after the time you choose.	Ist das Always-on-Display aus, schaltet die Ein-/Aus-Taste den Bildschirm ins Always-on-Display. Es geht nach der gewählten Zeit aus.
 With Super Dark-Mode, panels stay black.	Mit „Super-Dunkelmodus“ bleiben die Bereiche schwarz.
-With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.	Drücke bei ausgeschaltetem Bildschirm und aktivem Always-on-Display zweimal die Leiser-Taste. Nicht bei Anrufen oder während Medien laufen.
+Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.	Drücke zweimal die Leiser-Taste, vom Always-on-Display aus oder bei komplett ausgeschaltetem Bildschirm. Nicht bei Anrufen oder während Medien laufen.
 With the screen off, open the camera or turn the flashlight on or off.	Öffne bei ausgeschaltetem Bildschirm die Kamera oder schalte die Taschenlampe ein oder aus.
 With themed icons on, the app drawer keeps each app's own colors.	Mit aktivierten Designsymbolen behält die App-Übersicht die eigenen Farben jeder App.
 You can also hold the search bar and choose Hide widget. It hides right away.	Du kannst auch die Suchleiste gedrückt halten und „Widget ausblenden“ wählen. Sie verschwindet sofort.
@@ -2272,3 +2272,4 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	Ein Update kann {0} beeinträchtigen.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Optionen, die in einer App arbeiten, wie „WhatsApp-Anrufe blockieren“, halten diese App von Updates ab, solange sie an sind. Aktiviere „OEM-Apps freigeben“, um sie abzuwählen.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	In einem Bereich gesammelt, den du mit seinen Pfeilen öffnest und schließt. Aus: in der Liste des Menüs.
+Keeps your PIN taps from turning the screen off.	Verhindert, dass Tippen auf die PIN den Bildschirm ausschaltet.

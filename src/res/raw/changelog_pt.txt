@@ -1,3 +1,24 @@
+## v3.2.7
+🚀 Atualização de dezembro
+• **Compatível com a atualização de dezembro**: o Pixel Suite está pronto para a atualização do Android de dezembro de 2026.
+
+🔄 Mudanças
+• **Pressionar duas vezes diminuir volume** abre a câmera ou a lanterna na tela sempre ativada, e agora também com a tela totalmente desligada. (Botões › Pressionar duas vezes diminuir volume)
+
+🐞 Bugs do Google corrigidos
+• **Tela de bloqueio**: não aparece mais um clarão branco na área da barra de status quando você bloqueia logo depois de desbloquear com a impressão digital. Esse bug veio com a atualização Pixel Drop de novembro.
+
+🐞 Correções do Pixel Suite
+• **Pressionar duas vezes diminuir volume**: a câmera abre de forma mais consistente. (Botões › Pressionar duas vezes diminuir volume)
+
+🛠️ Correções do Patreon
+• **Feed de widgets**: com o feed da tela de bloqueio ativado, toques rápidos no teclado do PIN não se perdem mais quando o dedo desliza um pouco.
+
+🧪 Tentativa de correção
+• **Toque duplo para bloquear** desligava a tela enquanto você digitava o PIN na tela "PIN necessário para aumentar a segurança" (issue nº 5 do GitHub). (Gestos › Toque ou toque duplo para ativar)
+
+Instale por cima da sua versão atual e reinicie.
+
 ## v3.2.6
 🔄 Mudanças no menu ao tocar e segurar
 • **Abrir as duas ao mesmo tempo** e **Um painel** saíram: eu queria removê-las na 3.2.5, mas esqueci de tirá-las daquela versão. Agora todo menu ao tocar e segurar usa os cartões separados do Inicializador Pixel, no seu visual. (Ficavam em Inicializador Pixel › Menu ao tocar e segurar)

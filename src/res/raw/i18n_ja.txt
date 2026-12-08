@@ -1123,7 +1123,7 @@ While charging and after the power button	充電中と電源ボタンを押し�
 While holding an app or folder, swipe with another finger to scroll or turn pages.	アプリやフォルダを長押ししたまま、別の指でスワイプしてスクロールやページ切り替えができます。
 With Always-on display off, the power button turns the screen off into the always-on display. It goes off after the time you choose.	常に表示状態のディスプレイがオフのとき、電源ボタンで画面を常に表示状態のディスプレイに切り替えます。選んだ時間が過ぎるとオフになります。
 With Super Dark-Mode, panels stay black.	スーパーダークモード では、パネルは黒のままです。
-With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.	画面がオフで常に表示状態のディスプレイがオンのとき、音量小ボタンを 2 回押します。通話中やメディア再生中は使えません。
+Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.	常に表示状態のディスプレイからでも、画面が完全にオフのときでも、音量小ボタンを 2 回押します。通話中やメディア再生中は使えません。
 With the screen off, open the camera or turn the flashlight on or off.	画面オフのまま、カメラを起動したりライトをオン・オフしたりできます。
 With themed icons on, the app drawer keeps each app's own colors.	テーマアイコンがオンでも、アプリドロワーでは各アプリ本来の色を保ちます。
 You can also hold the search bar and choose Hide widget. It hides right away.	検索バーを長押しして「ウィジェットを非表示」を選ぶこともできます。すぐに非表示になります。
@@ -2272,3 +2272,4 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	更新すると {0} が動かなくなることがあります。
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	アプリの中で動くオプション（「WhatsApp の通話をブロック」など）がオンの間、そのアプリは更新されません。チェックを外すには「OEM アプリのロックを解除」をオンにしてください。
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	矢印で開閉できるセクションにまとめます。オフ: メニューに一覧で表示します。
+Keeps your PIN taps from turning the screen off.	PIN 入力のタップで画面がオフにならないようにします。

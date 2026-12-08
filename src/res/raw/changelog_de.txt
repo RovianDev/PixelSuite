@@ -1,3 +1,24 @@
+## v3.2.7
+🚀 Dezember-Update
+• **Unterstützt das Dezember-Update**: Pixel Suite ist bereit für das Android-Update vom Dezember 2026.
+
+🔄 Geändert
+• **Leiser-Taste zweimal drücken** öffnet die Kamera oder die Taschenlampe vom Always-on-Display aus, und jetzt auch bei komplett ausgeschaltetem Bildschirm. (Schaltflächen › Leiser-Taste zweimal drücken)
+
+🐞 Behobene Google-Fehler
+• **Sperrbildschirm**: kein weißes Aufblitzen mehr im Bereich der Statusleiste, wenn du direkt nach dem Entsperren per Fingerabdruck wieder sperrst. Dieser Fehler kam mit dem Pixel Drop vom November.
+
+🐞 Fehlerbehebungen in Pixel Suite
+• **Leiser-Taste zweimal drücken**: Die Kamera öffnet sich zuverlässiger. (Schaltflächen › Leiser-Taste zweimal drücken)
+
+🛠️ Patreon-Fehlerbehebungen
+• **Widget-Feed**: Bei aktivem Feed auf dem Sperrbildschirm gehen schnelle Tipper auf dem PIN-Feld nicht mehr verloren, wenn dein Finger leicht verrutscht.
+
+🧪 Ein Versuch zu beheben
+• **Doppeltippen zum Sperren** schaltete den Bildschirm aus, während du deine PIN auf dem Bildschirm „PIN zur Erhöhung der Sicherheit erforderlich“ eingibst (GitHub-Issue #5). (Gesten › Zum Aktivieren tippen oder doppeltippen)
+
+Über die aktuelle Version installieren und neu starten.
+
 ## v3.2.6
 🔄 Änderungen am Halte-Menü
 • **Beide gleichzeitig öffnen** und **Ein Feld** sind weg: Ich wollte sie schon in 3.2.5 entfernen, habe aber vergessen, sie aus diesem Build zu nehmen. Jedes Halte-Menü nutzt jetzt die getrennten Karten des Pixel-Launchers in deinem Look. (Sie waren unter Pixel-Launcher › Halte-Menü)

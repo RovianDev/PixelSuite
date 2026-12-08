@@ -1,3 +1,24 @@
+## v3.2.7
+🚀 Update Desember
+• **Mendukung update Desember**: Pixel Suite siap untuk update Android Desember 2026.
+
+🔄 Perubahan
+• **Tekan dua kali volume turun** membuka kamera atau senter dari Tampilan Selalu Aktif, dan sekarang juga saat layar mati sepenuhnya. (Tombol › Tekan dua kali volume turun)
+
+🐞 Bug Google yang diperbaiki
+• **Layar kunci**: tidak ada lagi kilatan putih di area bilah status saat Anda mengunci tepat setelah membuka kunci dengan sidik jari. Bug ini muncul bersama update Pixel Drop November.
+
+🐞 Perbaikan Pixel Suite
+• **Tekan dua kali volume turun**: kamera terbuka dengan lebih konsisten. (Tombol › Tekan dua kali volume turun)
+
+🛠️ Perbaikan Patreon
+• **Feed widget**: dengan feed layar kunci aktif, ketukan cepat pada papan PIN tidak lagi terlewat saat jari Anda sedikit bergeser.
+
+🧪 Upaya perbaikan
+• **Ketuk dua kali untuk mengunci** mematikan layar saat Anda mengetik PIN di layar "PIN diperlukan untuk keamanan tambahan" (masalah GitHub #5). (Gestur › Ketuk atau ketuk dua kali untuk membangunkan)
+
+Pasang di atas versi Anda saat ini lalu mulai ulang.
+
 ## v3.2.6
 🔄 Perubahan menu tahan
 • **Buka keduanya sekaligus** dan **Satu panel** dihapus: saya berniat menghapusnya di 3.2.5, tetapi lupa mengeluarkannya dari build tersebut. Kini setiap menu tahan memakai kartu terpisah Peluncur Pixel, sesuai tampilan Anda. (Dulu ada di Peluncur Pixel › Menu tahan)

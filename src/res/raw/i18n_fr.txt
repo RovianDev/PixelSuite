@@ -1123,7 +1123,7 @@ While charging and after the power button	Pendant la charge et après le bouton 
 While holding an app or folder, swipe with another finger to scroll or turn pages.	En maintenant une appli ou un dossier, balayez avec un autre doigt pour faire défiler ou changer de page.
 With Always-on display off, the power button turns the screen off into the always-on display. It goes off after the time you choose.	Quand l'écran toujours allumé est désactivé, le bouton Marche/Arrêt éteint l'écran vers l'écran toujours allumé. Il s'éteint après la durée choisie.
 With Super Dark-Mode, panels stay black.	Avec Mode Super Sombre, les panneaux restent noirs.
-With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.	Écran éteint et écran toujours allumé activé, appuyez deux fois sur Volume -. Pas pendant un appel ni pendant la lecture de médias.
+Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.	Appuyez deux fois sur Volume -, depuis l’écran toujours allumé ou avec l’écran complètement éteint. Pas pendant un appel ni pendant la lecture de médias.
 With the screen off, open the camera or turn the flashlight on or off.	Écran éteint, ouvrez l'appareil photo ou allumez/éteignez la lampe de poche.
 With themed icons on, the app drawer keeps each app's own colors.	Avec les icônes à thème, le panneau des applis garde les couleurs propres à chaque appli.
 You can also hold the search bar and choose Hide widget. It hides right away.	Vous pouvez aussi maintenir la barre de recherche et choisir Masquer le widget. Elle disparaît tout de suite.
@@ -2272,3 +2272,4 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	La mettre à jour peut casser {0}.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Les options qui agissent dans une app, comme « Bloquer les appels WhatsApp », empêchent sa mise à jour tant qu’elles sont activées. Activez Déverrouiller les applis OEM pour la décocher.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Regroupés dans une section qui s'ouvre et se ferme avec ses flèches. Désactivé : listés dans le menu.
+Keeps your PIN taps from turning the screen off.	Empêche les appuis sur le code PIN d’éteindre l’écran.

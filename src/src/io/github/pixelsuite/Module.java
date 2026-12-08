@@ -71,6 +71,8 @@ public class Module extends XposedModule {
             Safe.run(() -> VolumeCamera.installSystemUi(cl));
             Safe.run(() -> ScreenRecordTidy.install(cl));
             Safe.run(() -> WidgetPanel.installLock(cl));
+            Safe.run(() -> LockPinGuard.install(cl));
+            Safe.run(() -> UnlockRippleGuard.install(cl));
             Safe.run(() -> SuperDark.installSystemUi(cl));
             Safe.run(() -> StatusBarFade.installSystemUi(cl));
             Safe.run(() -> StatusBarRegions.install(cl));
@@ -140,6 +142,7 @@ public class Module extends XposedModule {
             Safe.run(() -> GoogleFeedTap.install(cl));
             Safe.run(() -> GoogleFeedReturn.install());
             Safe.run(() -> GoogleFeedFirstFrame.install());
+            Safe.run(() -> CtsWatch.install());
         } else if (SuperDarkApps.GBOARD.equals(pkg) || SETTINGS.equals(pkg) || SuperDarkApps.SETTINGS_SEARCH.equals(pkg)
                 || "com.google.android.packageinstaller".equals(pkg) || "com.android.packageinstaller".equals(pkg)) {
             Safe.run(() -> SuperDarkApps.install(cl, pkg));

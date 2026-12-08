@@ -879,7 +879,7 @@ public class SettingsActivity extends Activity {
             navChoice(choices,VolumeCamera.KEY_ACTION,"Double-press volume down",new String[]{"Off","Camera","Flashlight"},new String[]{"off","camera","flashlight"},"off");
             finishGroup(choices);
             section(page,"How it works");
-            explanation(page,"With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.");
+            explanation(page,"Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.");
             featurePreview(page,f);
             return;
         }
@@ -2260,7 +2260,8 @@ public class SettingsActivity extends Activity {
         final LinearLayout labels=new LinearLayout(this);labels.setOrientation(1);labels.addView(text(title,18,mText,false));
         final ImageView rowIcon=image;final String rowTitle=title;row.addOnLayoutChangeListener(new View.OnLayoutChangeListener(){public void onLayoutChange(View v,int l,int t,int r,int b,int ol,int ot,int or,int ob){checkRowGap(rowIcon,labels,rowTitle);}});
 
-        TextView description=text(summary,14,mTextSecondary,false);description.setMaxLines(2);description.setEllipsize(android.text.TextUtils.TruncateAt.END);description.setPadding(0,dp(4),0,0);labels.addView(description);
+        final TextView description=text(summary,14,mTextSecondary,false);description.setPadding(0,dp(4),0,0);labels.addView(description);
+        description.addOnLayoutChangeListener(new View.OnLayoutChangeListener(){public void onLayoutChange(View v,int l,int t,int r,int b,int ol,int ot,int or,int ob){checkRowText(description,rowTitle);}});
 
         row.addView(labels,new LinearLayout.LayoutParams(0,-2,1));TextView arrow=text("\u203a",28,mTextSecondary,false);arrow.setPadding(dp(12),0,0,0);row.addView(arrow);
 
@@ -2278,6 +2279,19 @@ public class SettingsActivity extends Activity {
             if(gap>=dp(8))return;
             sRowGapSaid=true;
             Health.problem("SettingsActivity","row text under its icon","\""+title+"\" in "+(I18n.lang()==null?"English":I18n.lang())+(rtl?" (right-to-left)":"")+": "+gap+" px between the icon and the text (needs "+dp(16)+")");
+        }catch(Throwable error){Health.caught(error);}
+    }
+
+    private static boolean sRowCutSaid;
+    private void checkRowText(TextView text,String title){
+        try{
+            if(sRowCutSaid)return;
+            android.text.Layout layout=text.getLayout();if(layout==null||text.getWidth()<=0)return;
+            int lines=layout.getLineCount();if(lines<=0)return;
+            int max=text.getMaxLines();
+            if(layout.getEllipsisCount(lines-1)<=0&&!(max>0&&lines>max))return;
+            sRowCutSaid=true;
+            Health.problem("SettingsActivity","row text cut","\""+title+"\" in "+(I18n.lang()==null?"English":I18n.lang())+": its description doesn't show whole ("+lines+" lines)");
         }catch(Throwable error){Health.caught(error);}
     }
 

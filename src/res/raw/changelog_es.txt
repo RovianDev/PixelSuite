@@ -1,3 +1,24 @@
+## v3.2.7
+🚀 Actualización de diciembre
+• **Compatible con la actualización de diciembre**: Pixel Suite está listo para la actualización de Android de diciembre de 2026.
+
+🔄 Cambios
+• **Pulsar dos veces bajar volumen** abre la cámara o la linterna desde la pantalla siempre activa, y ahora también con la pantalla totalmente apagada. (Botones › Pulsar dos veces bajar volumen)
+
+🐞 Errores de Google corregidos
+• **Pantalla de bloqueo**: ya no aparece un destello blanco en la zona de la barra de estado al bloquear justo después de desbloquear con la huella. Este error llegó con la actualización Pixel Drop de noviembre.
+
+🐞 Correcciones de Pixel Suite
+• **Pulsar dos veces bajar volumen**: la cámara se abre de forma más fiable. (Botones › Pulsar dos veces bajar volumen)
+
+🛠️ Correcciones de Patreon
+• **Feed de widgets**: con el feed de la pantalla de bloqueo activado, los toques rápidos en el teclado del PIN ya no se pierden cuando el dedo se desliza un poco.
+
+🧪 Intento de corrección
+• **Doble toque para bloquear** apagaba la pantalla mientras escribías el PIN en la pantalla «Se necesita el PIN para mayor seguridad» (incidencia n.º 5 de GitHub). (Gestos › Tocar o doble toque para activar)
+
+Instala sobre tu versión actual y reinicia.
+
 ## v3.2.6
 🔄 Cambios en el menú al mantener pulsado
 • **Abrir ambas a la vez** y **Un solo panel** ya no están: quería quitarlas en la 3.2.5, pero olvidé sacarlas de esa versión. Ahora todos los menús al mantener pulsado usan las tarjetas separadas del Lanzador Pixel, con tu estilo. (Estaban en Lanzador Pixel › Menú al mantener pulsado)

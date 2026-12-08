@@ -1123,7 +1123,7 @@ While charging and after the power button	Durante o carregamento e depois do bot
 While holding an app or folder, swipe with another finger to scroll or turn pages.	Enquanto segura um app ou uma pasta, deslize com outro dedo para rolar ou virar a página.
 With Always-on display off, the power button turns the screen off into the always-on display. It goes off after the time you choose.	Com a tela sempre ativada desligada, o botão liga/desliga apaga a tela para a tela sempre ativada. Ela desliga depois do tempo escolhido.
 With Super Dark-Mode, panels stay black.	Com o Modo Super Escuro, os painéis continuam pretos.
-With the screen off and Always-on display on, double-press volume down. Not during calls or while media plays.	Com a tela desligada e a tela sempre ativada ligada, pressione duas vezes diminuir volume. Não funciona durante chamadas nem com mídia tocando.
+Double-press volume down from the always-on display or with the screen completely off. Not during calls or while media plays.	Pressione duas vezes diminuir volume na tela sempre ativada ou com a tela totalmente desligada. Não funciona durante chamadas nem com mídia tocando.
 With the screen off, open the camera or turn the flashlight on or off.	Com a tela desligada, abra a câmera ou ligue/desligue a lanterna.
 With themed icons on, the app drawer keeps each app's own colors.	Com ícones com tema ativados, a gaveta de apps mantém as cores próprias de cada app.
 You can also hold the search bar and choose Hide widget. It hides right away.	Você também pode tocar e segurar a barra de pesquisa e escolher Ocultar widget. Ela some na hora.
@@ -2272,3 +2272,4 @@ Kept from updates while {0} is on, so an update can't break it. Turn that off, o
 Updating it may break {0}.	Atualizá-lo pode quebrar {0}.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Opções que funcionam dentro de um app, como "Bloquear chamadas do WhatsApp", impedem que esse app seja atualizado enquanto estiverem ativadas. Ative Desbloquear apps OEM para desmarcá-lo.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Agrupados em uma seção que você abre e fecha com as setas. Desativado: aparecem na lista do menu.
+Keeps your PIN taps from turning the screen off.	Impede que os toques no PIN desliguem a tela.
