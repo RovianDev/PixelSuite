@@ -43,6 +43,8 @@ final class StoreBlocker {
 
     static final String[][] FEATURE_APPS = {
             { DoNotAnnoyWhatsApp.KEY, "0", "Block WhatsApp calls", "com.whatsapp", "com.whatsapp.w4b" },
+
+            { PixelCamera.KEY, "0", "Keep manual settings", PixelCamera.PACKAGE },
     };
 
     static Map<String, String> featureApps(ContentResolver cr) {

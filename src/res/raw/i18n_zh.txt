@@ -2273,3 +2273,39 @@ Updating it may break {0}.	更新它可能会导致“{0}”失效。
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	在应用内运作的选项（例如“屏蔽 WhatsApp 通话”）开启期间，该应用不会更新。开启“解锁 OEM 应用”即可取消勾选。
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	归入一个用箭头展开和收起的分区。关闭：直接列在菜单中。
 Keeps your PIN taps from turning the screen off.	防止输入 PIN 码时的点按关闭屏幕。
+Pixel camera	Pixel 相机
+Keeps your manual settings	保留你的手动设置
+Your manual settings stay as you left them.	你的手动设置会保持原样。
+Keep manual settings	保留手动设置
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	重新打开相机时，快门速度、ISO、对焦和其他手动设置都会保持你设定的值。
+Shutter speed shortcut	快门速度快捷按钮
+Your Pixel camera version ({0}) isn't supported yet.	尚不支持你的 Pixel 相机版本（{0}）。
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	要忘记某项设置，请在相机中把它调回自动。在相机中全部重置会忘记所有设置。
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	快捷按钮显示在快门速度控件旁边：点一下即可设为该速度。它的 + 和 − 按钮以更小的步进调整。
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	开启期间，Play 商店拦截器会阻止 Pixel 相机更新，以免更新导致它失效。
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	输入 1/ 后面的数字（1 到 100000）。60 表示 1/60 秒。
+Enter a number from 1 to 100000	请输入 1 到 100000 之间的数字
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Pixel 相机** (com.google.android.GoogleCamera)\n\n添加作用域后请重新打开相机。
+Keeps your manual settings when you reopen the camera.	重新打开相机时保留你的手动设置。
+Your manual settings stay as you set them when you reopen the camera.	重新打开相机时，你的手动设置会保持原样。
+Pixel camera isn't installed.	未安装 Pixel 相机。
+Works with your Pixel camera ({0}).	适用于你的 Pixel 相机（{0}）。
+Settings it keeps	保留的设置
+Shutter speed	快门速度
+Stays at the speed you set.	保持你设置的速度。
+ISO	ISO
+Stays at the ISO you set.	保持你设置的 ISO。
+Focus	对焦
+Manual focus stays where you put it.	手动对焦保持在你设置的位置。
+White balance	白平衡
+Keeps the warmth you chose.	保持你选择的色温。
+Exposure	曝光
+Keeps the brightness you chose.	保持你选择的亮度。
+Shadows	阴影
+Keeps the shadows you chose.	保持你选择的阴影。
+Shortcut button	快捷按钮
+A button beside the shutter speed control sets your favorite speed in one tap.	快门速度控件旁的按钮可一键设为你最常用的速度。
+Shortcut speed	快捷速度
+Finer steps	更细的步进
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	+ 和 − 按钮可切换更多速度，例如 1/50、1/60 和 1/100。
+Turning a setting off here forgets it, so the camera uses its own again.	在这里关闭某项设置会将其忘记，相机会重新使用自己的设置。

@@ -323,7 +323,6 @@ final class KeepSyncBadge {
         View m = liftMark.get();
         if (lifted != null) { if (lastLift.get() != lifted) lastLift = new WeakReference<View>(lifted); }
         else {
-
             View was = lastLift.get();
             if (was != null && m != null && was.isAttachedToWindow() && was.isShown() && was.getAlpha() > 0.05f) lifted = was;
         }
@@ -439,7 +438,6 @@ final class KeepSyncBadge {
         if (syncing && act != null && act.getWindow() != null && act.getWindow().getDecorView().isAttachedToWindow() && (b == null || b.getParent() != act.getWindow().getDecorView() || !b.isAttachedToWindow())) { showBubble(); b = bubble.get(); }
         if (b == null || b.getParent() == null) return;
         try {
-
             if (lastScene == null || ++sceneAge > 5 || (lastScene.lifted != null && !lastScene.lifted.isAttachedToWindow())) { lastScene = scene(act); sceneAge = 0; }
             Scene s = lastScene;
             frameNo++;

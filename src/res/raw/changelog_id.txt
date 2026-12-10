@@ -1,3 +1,20 @@
+## v3.2.8
+✨ Baru
+• **Kamera Pixel menyimpan setelan manual Anda**: kecepatan rana, ISO, fokus, white balance, eksposur, dan bayangan tetap seperti yang Anda atur saat kamera dibuka lagi. Tidak perlu lagi mengatur 1/60 setiap kali di bawah lampu yang berkedip. Kembalikan setelan ke Otomatis di kamera untuk melupakannya. (Lain-lain › Kamera Pixel)
+• **Pilih apa yang disimpan**: aktifkan atau nonaktifkan tiap setelan. Halaman ini juga memberi tahu apakah versi kamera Anda didukung. (Lain-lain › Kamera Pixel)
+• **Pintasan kecepatan rana**: tombol di samping kontrol kecepatan rana mengatur kecepatan favorit Anda dengan sekali ketuk. Pilih 1/50, 1/60, 1/100, 1/120, atau kecepatan Anda sendiri. Aktifkan Langkah lebih halus agar + dan − bergerak dengan langkah lebih kecil. (Lain-lain › Kamera Pixel)
+
+💎 Patreon
+• **Pixel dialer**: panggilan WhatsApp dari tab Panggilan: cukup ketuk sebuah panggilan dan pilih nomor WhatsApp-nya untuk menelepon lewat WhatsApp, sama seperti dari Favorit.
+
+🛠️ Perbaikan Patreon
+• **Ikon papan klip Gboard+**: Memperbaiki masalah papan klip tidak terbuka saat kartu tersimpan Anda tampil di atas keyboard. Sekarang selalu terbuka.
+• **Gboard+**: Memperbaiki masalah kartu tersimpan di atas keyboard tidak bisa digeser ke kiri dan kanan.
+• **Tempel Gboard+**: Memperbaiki masalah satu ketukan bisa menempelkan teks dua kali.
+• **Feed widget**: Memperbaiki masalah, sesekali, feed tidak terbuka di layar kunci.
+
+Pasang di atas versi Anda saat ini lalu mulai ulang.
+
 ## v3.2.7
 🚀 Update Desember
 • **Mendukung update Desember**: Pixel Suite siap untuk update Android Desember 2026.

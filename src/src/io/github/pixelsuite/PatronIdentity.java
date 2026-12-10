@@ -35,7 +35,6 @@ final class PatronIdentity extends LinearLayout {
     patron.setBounds(Math.round(cx-width/2),Math.round(cy-height/2),Math.round(cx+width/2),Math.round(cy+height/2));patron.draw(c);
    }
    else{paint.setColor(dark?0xffdce8fa:0xff345374);paint.setTypeface(Typeface.create("sans-serif",Typeface.BOLD));paint.setTextSize(r*.7f);paint.setTextAlign(Paint.Align.CENTER);c.drawText(letter,cx,cy-(paint.ascent()+paint.descent())/2,paint);}
-
   }
  }
 }

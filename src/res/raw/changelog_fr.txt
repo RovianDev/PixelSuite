@@ -1,3 +1,20 @@
+## v3.2.8
+✨ Nouveautés
+• **L'appareil photo Pixel garde vos réglages manuels** : la vitesse d'obturation, l'ISO, la mise au point, la balance des blancs, l'exposition et les ombres restent tels que vous les avez réglés quand vous rouvrez l'appareil photo. Fini de remettre 1/60 à chaque fois sous un éclairage qui scintille. Remettez un réglage sur Automatique dans l'appareil photo pour l'oublier. (Divers › Appareil photo Pixel)
+• **Choisissez ce qui est conservé** : activez ou désactivez chaque réglage. La page vous indique aussi si votre version de l'appareil photo est prise en charge. (Divers › Appareil photo Pixel)
+• **Raccourci de vitesse d'obturation** : un bouton à côté du réglage de la vitesse d'obturation applique votre vitesse préférée en une touche. Choisissez 1/50, 1/60, 1/100, 1/120 ou votre propre vitesse. Activez Pas plus fins pour que + et − avancent par plus petits pas. (Divers › Appareil photo Pixel)
+
+💎 Patreon
+• **Pixel dialer** : appel WhatsApp depuis l'onglet Appels : touchez simplement un appel et choisissez son numéro WhatsApp pour appeler sur WhatsApp, comme depuis les Favoris.
+
+🛠️ Corrections Patreon
+• **Icône du presse-papiers de Gboard+** : corrige un problème où le presse-papiers ne s'ouvrait pas pendant que vos cartes enregistrées s'affichaient au-dessus du clavier. Il s'ouvre maintenant à chaque fois.
+• **Gboard+** : corrige un problème où vos cartes enregistrées au-dessus du clavier ne pouvaient pas défiler à gauche et à droite.
+• **Coller de Gboard+** : corrige un problème où une touche pouvait coller le texte deux fois.
+• **Flux de widgets** : corrige un problème où, en de rares occasions, le flux ne s'ouvrait pas sur l'écran de verrouillage.
+
+Installez par-dessus votre version actuelle et redémarrez.
+
 ## v3.2.7
 🚀 Mise à jour de décembre
 • **Compatible avec la mise à jour de décembre** : Pixel Suite est prêt pour la mise à jour Android de décembre 2026.

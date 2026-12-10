@@ -256,5 +256,4 @@ final class GoogleFeedAds {
         if (lp instanceof ViewGroup.MarginLayoutParams) { ((ViewGroup.MarginLayoutParams) lp).topMargin = was[1]; ((ViewGroup.MarginLayoutParams) lp).bottomMargin = was[2]; }
         item.post(new Runnable() { public void run() { item.requestLayout(); } });
     }
-
 }

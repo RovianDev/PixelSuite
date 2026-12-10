@@ -17,7 +17,6 @@ import io.github.libxposed.api.XposedInterface.Chain;
 import io.github.libxposed.api.XposedInterface.Hooker;
 
 final class Xp {
-
     private static volatile XposedInterface sX;
 
     private Xp() {}

@@ -28,6 +28,7 @@ final class PhoneStatus {
         {"BP4A.251205", "safe"},
         {"CP3A.261005", "safe"},
         {"CP4A.261105", "safe"},
+        {"CP4A.261205", "safe"},
     };
 
     private static java.lang.ref.WeakReference<Sheet> sOpen = new java.lang.ref.WeakReference<Sheet>(null);

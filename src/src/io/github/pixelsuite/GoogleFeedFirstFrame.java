@@ -69,7 +69,6 @@ final class GoogleFeedFirstFrame {
                     if (seen == CARDS || seen == COPY_CARDS) why = seen == CARDS ? "cards on the page" : "cards in the copy";
                     else if (now - first >= MAX_WAIT) why = "none found in " + MAX_WAIT + " ms";
                     else if (seen == NOT_LOOKED && !laterPosted) {
-
                         laterPosted = true;
                         decor.postOnAnimationDelayed(new Runnable() { public void run() { laterPosted = false; decor.invalidate(); } }, COPY_EVERY);
                     }
@@ -93,7 +92,6 @@ final class GoogleFeedFirstFrame {
                 out.start();
                 Health.trace("GoogleFeedFirstFrame", "feed first frame: cover lifted from frame " + f + ", " + waited + " ms after the first, " + reason + " (" + n + " looks taking " + cost + " ms)");
                 if (reason.startsWith("none")) {
-
                     decor.postDelayed(new Runnable() { public void run() {
                         try {
                             int later = cards(decor, true);

@@ -2273,3 +2273,39 @@ Updating it may break {0}.	עדכון שלה עלול לשבור את {0}.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	אפשרויות שפועלות בתוך אפליקציה, כמו "חסימת שיחות WhatsApp", מונעות את עדכון האפליקציה כל עוד הן פועלות. כדי לבטל את הסימון שלה צריך להפעיל ״ביטול הנעילה של אפליקציות OEM״.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	מקובצים בקטע שנפתח ונסגר עם החצים שלו. כשכבוי: מופיעים ברשימה של התפריט.
 Keeps your PIN taps from turning the screen off.	מונע מהקשות על קוד ה-PIN לכבות את המסך.
+Pixel camera	מצלמת Pixel
+Keeps your manual settings	שומרת על ההגדרות הידניות שלך
+Your manual settings stay as you left them.	ההגדרות הידניות שלך נשארות כפי שהשארת אותן.
+Keep manual settings	שמירת ההגדרות הידניות
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	מהירות התריס, ה-ISO, המיקוד ושאר ההגדרות הידניות שלך נשארים כפי שהגדרת אותם כשפותחים שוב את המצלמה.
+Shutter speed shortcut	קיצור דרך למהירות התריס
+Your Pixel camera version ({0}) isn't supported yet.	גרסת מצלמת Pixel שלך ({0}) עדיין לא נתמכת.
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	כדי לשכוח הגדרה, מחזירים אותה ל"אוטומטי" במצלמה. איפוס של כולן במצלמה שוכח את כולן.
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	קיצור הדרך מופיע ליד פקד מהירות התריס: הקשה אחת מגדירה את המהירות הזאת. הלחצנים + ו-− שלו משנים בצעדים קטנים יותר.
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	כל עוד האפשרות פועלת, חוסם חנות Play מונע את העדכון של מצלמת Pixel, כדי שעדכון לא ישבור אותה.
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	מזינים את המספר שאחרי 1/ (מ-1 עד 100000). 60 פירושו 1/60 שנייה.
+Enter a number from 1 to 100000	יש להזין מספר מ-1 עד 100000
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **מצלמת Pixel** (com.google.android.GoogleCamera)\n\nאחרי הוספת ההיקף שלה פותחים שוב את המצלמה.
+Keeps your manual settings when you reopen the camera.	שומרת על ההגדרות הידניות שלך כשפותחים שוב את המצלמה.
+Your manual settings stay as you set them when you reopen the camera.	ההגדרות הידניות שלך נשארות כפי שקבעת כשפותחים שוב את המצלמה.
+Pixel camera isn't installed.	מצלמת Pixel לא מותקנת.
+Works with your Pixel camera ({0}).	פועל עם מצלמת ה-Pixel שלך ({0}).
+Settings it keeps	הגדרות שנשמרות
+Shutter speed	מהירות תריס
+Stays at the speed you set.	נשארת במהירות שקבעת.
+ISO	ISO
+Stays at the ISO you set.	נשאר ב-ISO שקבעת.
+Focus	מיקוד
+Manual focus stays where you put it.	המיקוד הידני נשאר איפה ששמת אותו.
+White balance	איזון לבן
+Keeps the warmth you chose.	שומר על החמימות שבחרת.
+Exposure	חשיפה
+Keeps the brightness you chose.	שומרת על הבהירות שבחרת.
+Shadows	צללים
+Keeps the shadows you chose.	שומר על הצללים שבחרת.
+Shortcut button	כפתור קיצור
+A button beside the shutter speed control sets your favorite speed in one tap.	כפתור ליד בקרת מהירות התריס קובע את המהירות המועדפת עליך בהקשה אחת.
+Shortcut speed	מהירות הקיצור
+Finer steps	צעדים עדינים יותר
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	הכפתורים + ו־− עוברים בין יותר מהירויות, כמו 1/50, 1/60 ו־1/100.
+Turning a setting off here forgets it, so the camera uses its own again.	כיבוי הגדרה כאן שוכח אותה, והמצלמה חוזרת להשתמש בשלה.

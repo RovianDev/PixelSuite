@@ -27,7 +27,6 @@ final class DrawerDrag {
             if(android.os.SystemClock.uptimeMillis()-homeCopyAt>120000){homeCopy=null;return;}
             int folder=((Number)get(copy,"id")).intValue();
             if(folder<0){
-
                 if(homeCopyTries++<6){final Object w=writer,c2=copy;new android.os.Handler(android.os.Looper.getMainLooper()).postDelayed(new Runnable(){public void run(){saveHomeCopy(w,c2);}},250);}
                 else{homeCopy=null;Health.problem("DrawerDrag","folder on Home not saved","a drawer folder dropped on Home never got an ID from the launcher, so its apps could not be saved");}
                 return;

@@ -726,5 +726,4 @@ final class PhotosEditor {
         if (!gainmap && toOut != null) Kept.store(key, shapes);
         return out;
     }
-
 }

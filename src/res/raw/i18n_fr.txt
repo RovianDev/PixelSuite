@@ -2273,3 +2273,39 @@ Updating it may break {0}.	La mettre à jour peut casser {0}.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Les options qui agissent dans une app, comme « Bloquer les appels WhatsApp », empêchent sa mise à jour tant qu’elles sont activées. Activez Déverrouiller les applis OEM pour la décocher.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Regroupés dans une section qui s'ouvre et se ferme avec ses flèches. Désactivé : listés dans le menu.
 Keeps your PIN taps from turning the screen off.	Empêche les appuis sur le code PIN d’éteindre l’écran.
+Pixel camera	Appareil photo Pixel
+Keeps your manual settings	Conserve vos réglages manuels
+Your manual settings stay as you left them.	Vos réglages manuels restent tels que vous les avez laissés.
+Keep manual settings	Conserver les réglages manuels
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	La vitesse d'obturation, l'ISO, la mise au point et vos autres réglages manuels restent tels que vous les avez définis quand vous rouvrez l'appareil photo.
+Shutter speed shortcut	Raccourci de vitesse d'obturation
+Your Pixel camera version ({0}) isn't supported yet.	Votre version d'Appareil photo Pixel ({0}) n'est pas encore prise en charge.
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	Pour oublier un réglage, remettez-le sur Auto dans l'appareil photo. Les réinitialiser tous dans l'appareil photo les oublie tous.
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	Le raccourci s'affiche à côté de la commande de vitesse d'obturation : un appui règle cette vitesse. Ses boutons + et − avancent par plus petits pas.
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	Tant que cette option est activée, le Bloqueur du Play Store empêche la mise à jour d'Appareil photo Pixel, pour qu'une mise à jour ne casse rien.
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	Saisissez le nombre après 1/ (de 1 à 100000). 60 donne 1/60 de seconde.
+Enter a number from 1 to 100000	Saisissez un nombre de 1 à 100000
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Appareil photo Pixel** (com.google.android.GoogleCamera)\n\nRouvrez l'appareil photo après avoir ajouté son champ d'application.
+Keeps your manual settings when you reopen the camera.	Conserve vos réglages manuels quand vous rouvrez l'appareil photo.
+Your manual settings stay as you set them when you reopen the camera.	Vos réglages manuels restent tels que vous les avez laissés quand vous rouvrez l'appareil photo.
+Pixel camera isn't installed.	Pixel Caméra n'est pas installée.
+Works with your Pixel camera ({0}).	Fonctionne avec votre Pixel Caméra ({0}).
+Settings it keeps	Réglages conservés
+Shutter speed	Vitesse d'obturation
+Stays at the speed you set.	Reste à la vitesse que vous avez choisie.
+ISO	ISO
+Stays at the ISO you set.	Reste à l'ISO que vous avez choisi.
+Focus	Mise au point
+Manual focus stays where you put it.	La mise au point manuelle reste où vous l'avez placée.
+White balance	Balance des blancs
+Keeps the warmth you chose.	Garde la chaleur que vous avez choisie.
+Exposure	Exposition
+Keeps the brightness you chose.	Garde la luminosité que vous avez choisie.
+Shadows	Ombres
+Keeps the shadows you chose.	Garde les ombres que vous avez choisies.
+Shortcut button	Bouton raccourci
+A button beside the shutter speed control sets your favorite speed in one tap.	Un bouton à côté du réglage de vitesse d'obturation applique votre vitesse préférée d'une seule touche.
+Shortcut speed	Vitesse du raccourci
+Finer steps	Pas plus fins
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	Les boutons + et − passent par plus de vitesses, comme 1/50, 1/60 et 1/100.
+Turning a setting off here forgets it, so the camera uses its own again.	Désactiver un réglage ici l'oublie, et l'appareil photo reprend le sien.

@@ -245,5 +245,4 @@ final class PhotosToasts {
         return v instanceof TextView ? (TextView) v : null;
     }
     static int dp(View v, float d) { return Math.round(d * v.getResources().getDisplayMetrics().density); }
-
 }

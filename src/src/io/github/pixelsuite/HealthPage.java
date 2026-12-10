@@ -81,6 +81,7 @@ final class HealthPage {
         n("OTA blocker", false, "OtaBlocker");
         n("Autofill OTP", false, "OtpFill");
         n("Google Photos", false, "PhotosDarkPanel", "PhotosEditor", "PhotosShareColors", "PhotosToasts");
+        n("Pixel camera", false, "PixelCamera", "PixelCamera113");
         n("Unlock on the 4th digit", false, "PinAuto");
         n("Lock apps and folders", false, "PrivacyBadges", "PrivacyFolders", "PrivacyGuard", "PrivacyLock");
         n("Lock apps in recents", false, "PrivacyRecents", "RecentsLock");

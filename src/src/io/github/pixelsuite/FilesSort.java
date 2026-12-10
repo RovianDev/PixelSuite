@@ -12,7 +12,6 @@ import java.util.List;
 import java.util.concurrent.ConcurrentHashMap;
 
 final class FilesSort {
-
     private static volatile Context sContext;
 
     private FilesSort() {}

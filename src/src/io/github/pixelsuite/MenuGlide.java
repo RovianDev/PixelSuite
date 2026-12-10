@@ -54,7 +54,6 @@ final class MenuGlide implements ViewTreeObserver.OnPreDrawListener {
             MenuSection.hold(v);
             float x = v.getX(), y = v.getY(), b = y + v.getHeight();
             if (!Float.isNaN(lastX) && now - since > SETTLE) {
-
                 float dTop = y - lastY, dBottom = b - lastB;
                 float dx = x - lastX, dy = Math.signum(dTop) == Math.signum(dBottom) ? (Math.abs(dTop) < Math.abs(dBottom) ? dTop : dBottom) : 0f, jump = JUMP_DP * v.getResources().getDisplayMetrics().density;
                 if (Math.abs(dx) > jump || Math.abs(dy) > jump) {

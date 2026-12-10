@@ -11,7 +11,6 @@ import java.util.*;
 import java.util.concurrent.*;
 
 public final class PixelVpnService extends VpnService {
-
     static final String ACTION_CONNECT="io.github.pixelsuite.vpn.CONNECT",ACTION_STOP="io.github.pixelsuite.vpn.STOP",ACTION_SCOPE="io.github.pixelsuite.vpn.SCOPE",EXTRA_COUNTRY="country",EXTRA_SCOPE="scope",EXTRA_CHROME="chrome";
     static final int OFF=0,CONNECTING=1,ON=2;
     static final int PHONE=0,CHROME_ONLY=1,PHONE_NO_CHROME=2;

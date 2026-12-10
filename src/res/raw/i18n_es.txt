@@ -2273,3 +2273,39 @@ Updating it may break {0}.	Actualizarla puede romper {0}.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Las opciones que funcionan dentro de una app, como «Bloquear llamadas de WhatsApp», impiden que esa app se actualice mientras estén activadas. Activa Desbloquear apps OEM para desmarcarla.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Agrupados en una sección que abres y cierras con sus flechas. Desactivado: aparecen en la lista del menú.
 Keeps your PIN taps from turning the screen off.	Evita que los toques al escribir el PIN apaguen la pantalla.
+Pixel camera	Cámara Pixel
+Keeps your manual settings	Conserva tus ajustes manuales
+Your manual settings stay as you left them.	Tus ajustes manuales se quedan como los dejaste.
+Keep manual settings	Conservar ajustes manuales
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	La velocidad de obturación, el ISO, el enfoque y tus demás ajustes manuales se quedan como los pusiste al volver a abrir la cámara.
+Shutter speed shortcut	Acceso directo de velocidad de obturación
+Your Pixel camera version ({0}) isn't supported yet.	Tu versión de Cámara Pixel ({0}) aún no es compatible.
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	Para olvidar un ajuste, vuelve a ponerlo en Automático en la cámara. Si los restableces todos en la cámara, se olvidan todos.
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	El acceso directo aparece junto al control de velocidad de obturación: un toque pone esa velocidad. Sus botones + y − cambian en pasos más pequeños.
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	Mientras esté activado, el Bloqueador de Play Store impide que Cámara Pixel se actualice, para que una actualización no lo rompa.
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	Escribe el número que va después de 1/ (de 1 a 100000). 60 equivale a 1/60 de segundo.
+Enter a number from 1 to 100000	Escribe un número del 1 al 100000
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Cámara Pixel** (com.google.android.GoogleCamera)\n\nVuelve a abrir la cámara después de añadir su ámbito.
+Keeps your manual settings when you reopen the camera.	Conserva tus ajustes manuales al volver a abrir la cámara.
+Your manual settings stay as you set them when you reopen the camera.	Tus ajustes manuales se mantienen como los dejaste al volver a abrir la cámara.
+Pixel camera isn't installed.	Pixel Cámara no está instalada.
+Works with your Pixel camera ({0}).	Funciona con tu Pixel Cámara ({0}).
+Settings it keeps	Ajustes que conserva
+Shutter speed	Velocidad de obturación
+Stays at the speed you set.	Se queda en la velocidad que pusiste.
+ISO	ISO
+Stays at the ISO you set.	Se queda en el ISO que pusiste.
+Focus	Enfoque
+Manual focus stays where you put it.	El enfoque manual se queda donde lo pusiste.
+White balance	Balance de blancos
+Keeps the warmth you chose.	Conserva la calidez que elegiste.
+Exposure	Exposición
+Keeps the brightness you chose.	Conserva el brillo que elegiste.
+Shadows	Sombras
+Keeps the shadows you chose.	Conserva las sombras que elegiste.
+Shortcut button	Botón de acceso rápido
+A button beside the shutter speed control sets your favorite speed in one tap.	Un botón junto al control de velocidad de obturación pone tu velocidad favorita con un toque.
+Shortcut speed	Velocidad del acceso rápido
+Finer steps	Pasos más finos
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	Los botones + y − pasan por más velocidades, como 1/50, 1/60 y 1/100.
+Turning a setting off here forgets it, so the camera uses its own again.	Si desactivas un ajuste aquí, se olvida y la cámara vuelve a usar el suyo.

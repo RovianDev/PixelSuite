@@ -2273,3 +2273,39 @@ Updating it may break {0}.	更新すると {0} が動かなくなることがあ
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	アプリの中で動くオプション（「WhatsApp の通話をブロック」など）がオンの間、そのアプリは更新されません。チェックを外すには「OEM アプリのロックを解除」をオンにしてください。
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	矢印で開閉できるセクションにまとめます。オフ: メニューに一覧で表示します。
 Keeps your PIN taps from turning the screen off.	PIN 入力のタップで画面がオフにならないようにします。
+Pixel camera	Pixel カメラ
+Keeps your manual settings	マニュアル設定を保持します
+Your manual settings stay as you left them.	マニュアル設定がそのまま残ります。
+Keep manual settings	マニュアル設定を保持
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	カメラを開き直しても、シャッター スピード、ISO、フォーカスなどのマニュアル設定が設定したまま残ります。
+Shutter speed shortcut	シャッター スピードのショートカット
+Your Pixel camera version ({0}) isn't supported yet.	お使いの Pixel カメラのバージョン（{0}）にはまだ対応していません。
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	設定を忘れさせるには、カメラでその設定を自動に戻します。カメラですべてリセットすると、すべて忘れます。
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	ショートカットはシャッター スピードのコントロールの横に表示され、1 回タップするとその速度に設定されます。+ と − のボタンはより細かい刻みで動きます。
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	オンの間は、アップデートで動かなくならないよう、Play ストア ブロッカーが Pixel カメラをアップデートさせません。
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	1/ の後の数字を入力してください（1〜100000）。60 は 1/60 秒です。
+Enter a number from 1 to 100000	1〜100000 の数字を入力してください
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Pixel カメラ** (com.google.android.GoogleCamera)\n\nスコープを追加したらカメラを開き直してください。
+Keeps your manual settings when you reopen the camera.	カメラを開き直してもマニュアル設定を保持します。
+Your manual settings stay as you set them when you reopen the camera.	カメラを開き直しても、マニュアル設定は設定したままになります。
+Pixel camera isn't installed.	Pixel カメラがインストールされていません。
+Works with your Pixel camera ({0}).	お使いの Pixel カメラ（{0}）で動作します。
+Settings it keeps	保持する設定
+Shutter speed	シャッタースピード
+Stays at the speed you set.	設定したスピードのままになります。
+ISO	ISO
+Stays at the ISO you set.	設定した ISO のままになります。
+Focus	フォーカス
+Manual focus stays where you put it.	マニュアルフォーカスは合わせた位置のままになります。
+White balance	ホワイトバランス
+Keeps the warmth you chose.	選んだ色温度を保ちます。
+Exposure	露出
+Keeps the brightness you chose.	選んだ明るさを保ちます。
+Shadows	シャドウ
+Keeps the shadows you chose.	選んだシャドウを保ちます。
+Shortcut button	ショートカットボタン
+A button beside the shutter speed control sets your favorite speed in one tap.	シャッタースピードの操作の横にあるボタンで、お気に入りのスピードをワンタップで設定できます。
+Shortcut speed	ショートカットのスピード
+Finer steps	細かいステップ
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	+ と − のボタンで、1/50、1/60、1/100 など、より多くのスピードを選べます。
+Turning a setting off here forgets it, so the camera uses its own again.	ここで設定をオフにすると忘れられ、カメラは元の設定に戻ります。

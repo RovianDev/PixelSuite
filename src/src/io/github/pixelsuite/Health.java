@@ -109,6 +109,18 @@ final class Health {
         kick();
     }
 
+    static void unsupported(String what) {
+        String f = feature();
+        synchronized (LOCK) {
+            if (sMiss.size() >= MAX_MISS) return;
+            String k = f + "\t" + what.replace('\t', ' ').replace('\n', ' ');
+            if (sMiss.containsKey(k)) return;
+            sMiss.put(k, "");
+            sDirty = true;
+        }
+        kick();
+    }
+
     static void fail(Throwable t) {
         String f = feature(t.getStackTrace());
         if (f == null) f = feature();

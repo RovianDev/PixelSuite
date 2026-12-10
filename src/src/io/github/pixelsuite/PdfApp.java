@@ -457,7 +457,6 @@ public class PdfApp extends Activity {
     }
 
     private ListView list(BaseAdapter a) {
-
         ListView l = new ListView(this) {
             final android.graphics.Paint fill = new android.graphics.Paint();
             @Override protected void dispatchDraw(android.graphics.Canvas c) {

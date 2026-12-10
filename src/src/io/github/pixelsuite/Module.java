@@ -61,6 +61,13 @@ public class Module extends XposedModule {
         String pkg = param.getPackageName();
         if (GMS.equals(pkg)) return;
         if (DoNotAnnoyWhatsApp.owns(pkg)) { Safe.run(() -> DoNotAnnoyWhatsApp.install(cl)); return; }
+
+        if (PixelCamera.PACKAGE.equals(pkg)) {
+            Safe.run(() -> Xp.findAndHookMethod(android.app.Application.class, "attach", android.content.Context.class, new Xp.Callback() {
+                @Override protected void afterHookedMethod(Xp.Param p) { PixelCamera.install(cl, (android.content.Context) p.args[0]); }
+            }));
+            return;
+        }
         Safe.run(() -> SettingsScrollEdges.install(cl, pkg));
         Safe.run(() -> TextMenuStyle.install());
         if (SYSTEMUI.equals(pkg) && screenshotProcess()) {

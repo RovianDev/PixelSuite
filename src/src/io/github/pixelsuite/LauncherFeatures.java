@@ -243,7 +243,6 @@ final class LauncherFeatures {
     private static void checkLabelsLater(final int attempt, final int run) {
         new Handler(Looper.getMainLooper()).postDelayed(new Runnable() { public void run() {
             try {
-
                 if (run != labelCheckRun) return;
                 Activity act = activity.get(); if (act == null || act.getWindow() == null) return;
                 ArrayList<TextView> icons = new ArrayList<TextView>();
@@ -270,7 +269,6 @@ final class LauncherFeatures {
         String key = identity(info); if (key == null) return;
         LauncherIcon.apply(info,key);
         synchronized (originals) {
-
             String lang = String.valueOf(Locale.getDefault());
             try { Activity act = activity.get(); if (act != null) lang = String.valueOf(act.getResources().getConfiguration().locale); } catch (Throwable ignored) { }
             if (!lang.equals(labelLanguage)) {

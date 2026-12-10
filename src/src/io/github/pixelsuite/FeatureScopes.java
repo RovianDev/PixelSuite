@@ -40,6 +40,7 @@ final class FeatureScopes {
   if("chrome".equals(id)||"ad_blocker".equals(id))return "• **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.";
   if("google_news".equals(id))return "• **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.";
   if("google_apps".equals(id))return null;
+  if("camera".equals(id)||PixelCamera.KEY.equals(id))return "• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.";
   if(WidgetPanel.KEY.equals(id))return "• **Pixel launcher** (com.google.android.apps.nexuslauncher) — the Widgets feed on the home screen\n• **System UI** (com.android.systemui) — the Widgets feed on the lock screen\n• **System Framework** (android) — apps opened from the lock screen's feed";
   if("otp".equals(id))return "• **System Framework** (system) — reading codes as they arrive\n• **Gboard** (com.google.android.inputmethod.latin) — the code above your keyboard";
   if("miscellaneous".equals(id))return "• **System Framework** (system) — secure screenshots, accessibility hiding, Hide Developer Options and FPS\n• **System UI** (com.android.systemui) — faster screenshots\n• **Settings** (com.android.settings) — refresh rate slider and quick USB modes\n• **Gboard** (com.google.android.inputmethod.latin) — keyboard bar\n\nHide Developer Options works globally; no individual app scopes needed.";

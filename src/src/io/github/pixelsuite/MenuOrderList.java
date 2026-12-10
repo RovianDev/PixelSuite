@@ -17,7 +17,6 @@ import java.util.List;
 import java.util.concurrent.Executor;
 
 final class MenuOrderList {
-
     interface Switches {
         Switch make(String key, String title, Runnable changed);
 
@@ -111,7 +110,6 @@ final class MenuOrderList {
         hint.setTextSize(13); hint.setTextColor(text2);
         hint.setPadding(dp(8), dp(4), dp(4), dp(6));
         if (launcher && list.isEmpty()) {
-
             hint.setText(I18n.cs(loaded ? "Hold an app on the home screen once, then come back: Pixel launcher's shortcuts show up here." : "Hold and drag to change the order."));
             if (!loaded) hint.setVisibility(View.INVISIBLE);
             box.addView(hint);
@@ -141,7 +139,6 @@ final class MenuOrderList {
             final String own = launcher ? null : MenuOrder.ownKey(tag);
             final Switch sw;
             if (own != null) {
-
                 final Switch[] made = new Switch[1];
                 made[0] = switches.make(own, MenuOrder.name(tag), () -> name.setTextColor(made[0] != null && made[0].getVisibility() == View.VISIBLE && !made[0].isChecked() ? text2 : text));
                 sw = made[0];
@@ -198,7 +195,6 @@ final class MenuOrderList {
                         for (int j = 0; j < rows.getChildCount(); j++) rows.getChildAt(j).animate().cancel();
                         main.post(() -> {
                             if (moved) {
-
                                 List<String> kind = new ArrayList<String>(list);
                                 kind.add(to, kind.remove(start));
                                 List<String> next = full();

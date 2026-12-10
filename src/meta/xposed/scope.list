@@ -9,6 +9,7 @@ com.google.android.apps.pixel.creativeassistant
 com.google.android.inputmethod.latin
 com.android.settings
 com.google.android.apps.photos
+com.google.android.GoogleCamera
 com.google.android.dialer
 com.android.vending
 com.google.android.settings.intelligence

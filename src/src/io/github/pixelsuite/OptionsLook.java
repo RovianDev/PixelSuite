@@ -48,7 +48,6 @@ final class OptionsLook {
     }
 
     private static synchronized void attach(final View root) {
-
         try { android.app.Activity a = LauncherFeatures.activity.get(); if (a != null && a.getWindow() != null && a.getWindow().peekDecorView() == root) return; } catch (Throwable ignored) { }
         detach();
         final Context c = root.getContext();

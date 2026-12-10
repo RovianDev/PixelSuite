@@ -11,7 +11,6 @@ import android.view.KeyEvent;
 import java.lang.reflect.Method;
 
 final class Flashlight {
-
     static final String KEY_TARGET = "double_tap_power_button_gesture";
     static final String KEY_ENABLED = "double_tap_power_button_gesture_enabled";
 
@@ -67,7 +66,6 @@ final class Flashlight {
 
             hookIfPresent(gls, "handleWalletGesture");
             hookIfPresent(gls, "sendGestureTargetActivityPendingIntent");
-
         } catch (Throwable t) {
         }
     }
@@ -158,5 +156,4 @@ final class Flashlight {
         } catch (Throwable t) {
         }
     }
-
 }

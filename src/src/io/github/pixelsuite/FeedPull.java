@@ -47,7 +47,6 @@ final class FeedPull extends View implements Choreographer.FrameCallback, Bounce
     private String said;
 
     private boolean say(String why, boolean answer) {
-
         if (!why.equals(said)) { said = why; Health.trace("FeedPull", "pull to search: " + (answer ? "" : "not ready: ") + why); }
         return answer;
     }

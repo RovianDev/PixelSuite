@@ -2273,3 +2273,39 @@ Updating it may break {0}.	Обновление может сломать «{0}�
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Опции, работающие внутри приложения, например «Блокировать звонки WhatsApp», не дают ему обновляться, пока включены. Включите «Разблокировать OEM-приложения», чтобы снять отметку.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Собраны в разделе, который открывается и закрывается стрелками. Выкл.: показаны списком в меню.
 Keeps your PIN taps from turning the screen off.	Не даёт нажатиям при вводе PIN-кода выключать экран.
+Pixel camera	Камера Pixel
+Keeps your manual settings	Сохраняет ваши ручные настройки
+Your manual settings stay as you left them.	Ручные настройки остаются такими, как вы их оставили.
+Keep manual settings	Сохранять ручные настройки
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	Выдержка, ISO, фокус и другие ручные настройки остаются такими, как вы их задали, когда вы снова открываете камеру.
+Shutter speed shortcut	Быстрая кнопка выдержки
+Your Pixel camera version ({0}) isn't supported yet.	Ваша версия Камеры Pixel ({0}) пока не поддерживается.
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	Чтобы забыть настройку, верните её в камере на «Авто». Сброс всех настроек в камере забывает их все.
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	Кнопка появляется рядом с регулятором выдержки: одно касание задаёт эту выдержку. Кнопки + и − меняют её более мелкими шагами.
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	Пока это включено, Блокировщик Play Маркета не даёт Камере Pixel обновляться, чтобы обновление ничего не сломало.
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	Введите число после 1/ (от 1 до 100000). 60 означает 1/60 секунды.
+Enter a number from 1 to 100000	Введите число от 1 до 100000
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Камера Pixel** (com.google.android.GoogleCamera)\n\nОткройте камеру заново после добавления её области.
+Keeps your manual settings when you reopen the camera.	Сохраняет ваши ручные настройки, когда вы снова открываете камеру.
+Your manual settings stay as you set them when you reopen the camera.	Ручные настройки остаются такими, как вы их задали, когда вы снова открываете камеру.
+Pixel camera isn't installed.	Pixel Камера не установлена.
+Works with your Pixel camera ({0}).	Работает с вашей Pixel Камерой ({0}).
+Settings it keeps	Что сохраняется
+Shutter speed	Выдержка
+Stays at the speed you set.	Остаётся той, что вы задали.
+ISO	ISO
+Stays at the ISO you set.	Остаётся тем ISO, что вы задали.
+Focus	Фокус
+Manual focus stays where you put it.	Ручной фокус остаётся там, где вы его оставили.
+White balance	Баланс белого
+Keeps the warmth you chose.	Сохраняет выбранную теплоту.
+Exposure	Экспозиция
+Keeps the brightness you chose.	Сохраняет выбранную яркость.
+Shadows	Тени
+Keeps the shadows you chose.	Сохраняет выбранные тени.
+Shortcut button	Кнопка быстрого выбора
+A button beside the shutter speed control sets your favorite speed in one tap.	Кнопка рядом с регулятором выдержки ставит вашу любимую выдержку одним нажатием.
+Shortcut speed	Выдержка для кнопки
+Finer steps	Более мелкий шаг
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	Кнопки + и − проходят больше значений, например 1/50, 1/60 и 1/100.
+Turning a setting off here forgets it, so the camera uses its own again.	Если выключить настройку здесь, она забывается, и камера снова использует свою.

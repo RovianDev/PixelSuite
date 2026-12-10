@@ -89,7 +89,6 @@ final class SearchHearts {
         if (act == android.view.MotionEvent.ACTION_UP || act == android.view.MotionEvent.ACTION_CANCEL) {
             held = null; grab = 0;
             cell.animate().translationX(0).scaleX(1).scaleY(1).setDuration(320).setInterpolator(new SearchOverlay.Spring(0.6f)).start();
-
         }
         return true;
     }

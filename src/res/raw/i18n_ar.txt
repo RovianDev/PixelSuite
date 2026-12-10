@@ -2273,3 +2273,39 @@ Updating it may break {0}.	قد يؤدي تحديثه إلى تعطّل {0}.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	الخيارات التي تعمل داخل تطبيق، مثل «حظر مكالمات WhatsApp»، تمنع تحديث ذلك التطبيق ما دامت مفعّلة. فعّل فتح قفل تطبيقات الشركة المصنّعة لإلغاء تحديده.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	مجمّعة في قسم تفتحه وتغلقه بأسهمه. عند الإيقاف: تظهر ضمن القائمة.
 Keeps your PIN taps from turning the screen off.	يمنع نقراتك على رمز PIN من إطفاء الشاشة.
+Pixel camera	كاميرا Pixel
+Keeps your manual settings	تحتفظ بإعداداتك اليدوية
+Your manual settings stay as you left them.	تبقى إعداداتك اليدوية كما تركتها.
+Keep manual settings	الاحتفاظ بالإعدادات اليدوية
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	تبقى سرعة الغالق وISO والتركيز وباقي إعداداتك اليدوية كما ضبطتها عند إعادة فتح الكاميرا.
+Shutter speed shortcut	اختصار سرعة الغالق
+Your Pixel camera version ({0}) isn't supported yet.	إصدار كاميرا Pixel لديك ({0}) غير مدعوم بعد.
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	لنسيان إعداد، أعده إلى «تلقائي» في الكاميرا. وإعادة ضبطها كلها في الكاميرا تنسيها كلها.
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	يظهر الاختصار بجانب عنصر التحكم في سرعة الغالق: نقرة واحدة تضبط تلك السرعة. وزرّا + و− يغيّرانها بخطوات أصغر.
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	ما دام هذا الخيار مفعّلًا، يمنع حظر متجر Play تحديث كاميرا Pixel حتى لا يعطّله أي تحديث.
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	أدخل الرقم بعد 1/ (من 1 إلى 100000). الرقم 60 يعني 1/60 من الثانية.
+Enter a number from 1 to 100000	أدخل رقمًا من 1 إلى 100000
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **كاميرا Pixel** (com.google.android.GoogleCamera)\n\nأعد فتح الكاميرا بعد إضافة نطاقها.
+Keeps your manual settings when you reopen the camera.	تحتفظ بإعداداتك اليدوية عند إعادة فتح الكاميرا.
+Your manual settings stay as you set them when you reopen the camera.	تبقى إعداداتك اليدوية كما ضبطتها عند إعادة فتح الكاميرا.
+Pixel camera isn't installed.	كاميرا Pixel غير مثبّتة.
+Works with your Pixel camera ({0}).	يعمل مع كاميرا Pixel لديك ({0}).
+Settings it keeps	الإعدادات التي يحتفظ بها
+Shutter speed	سرعة الغالق
+Stays at the speed you set.	تبقى على السرعة التي ضبطتها.
+ISO	ISO
+Stays at the ISO you set.	يبقى على قيمة ISO التي ضبطتها.
+Focus	التركيز
+Manual focus stays where you put it.	يبقى التركيز اليدوي حيث وضعته.
+White balance	توازن الأبيض
+Keeps the warmth you chose.	يحتفظ بالدفء الذي اخترته.
+Exposure	التعريض
+Keeps the brightness you chose.	يحتفظ بالسطوع الذي اخترته.
+Shadows	الظلال
+Keeps the shadows you chose.	يحتفظ بالظلال التي اخترتها.
+Shortcut button	زر الاختصار
+A button beside the shutter speed control sets your favorite speed in one tap.	زر بجانب التحكم بسرعة الغالق يضبط سرعتك المفضلة بلمسة واحدة.
+Shortcut speed	سرعة الاختصار
+Finer steps	خطوات أدق
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	يتنقل الزران + و − بين سرعات أكثر، مثل 1/50 و1/60 و1/100.
+Turning a setting off here forgets it, so the camera uses its own again.	إيقاف أي إعداد هنا ينساه، فتعود الكاميرا إلى إعدادها.

@@ -2273,3 +2273,39 @@ Updating it may break {0}.	Memperbaruinya dapat merusak {0}.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Opsi yang bekerja di dalam aplikasi, seperti "Blokir panggilan WhatsApp", mencegah aplikasi itu diperbarui selama aktif. Aktifkan Buka kunci aplikasi OEM untuk menghapus centangnya.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Dikelompokkan dalam bagian yang dibuka dan ditutup dengan panahnya. Nonaktif: tampil di daftar menu.
 Keeps your PIN taps from turning the screen off.	Mencegah ketukan PIN mematikan layar.
+Pixel camera	Kamera Pixel
+Keeps your manual settings	Menyimpan setelan manual Anda
+Your manual settings stay as you left them.	Setelan manual Anda tetap seperti yang Anda tinggalkan.
+Keep manual settings	Simpan setelan manual
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	Kecepatan rana, ISO, fokus, dan setelan manual Anda lainnya tetap seperti yang Anda atur saat kamera dibuka lagi.
+Shutter speed shortcut	Pintasan kecepatan rana
+Your Pixel camera version ({0}) isn't supported yet.	Versi Kamera Pixel Anda ({0}) belum didukung.
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	Untuk melupakan satu setelan, kembalikan ke Otomatis di kamera. Mereset semuanya di kamera akan melupakan semuanya.
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	Pintasan muncul di samping kontrol kecepatan rana: satu ketukan menyetel kecepatan itu. Tombol + dan − bergerak dengan langkah lebih kecil.
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	Selama ini aktif, Pemblokir Play Store mencegah Kamera Pixel diupdate, agar update tidak merusaknya.
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	Masukkan angka setelah 1/ (1 sampai 100000). 60 berarti 1/60 detik.
+Enter a number from 1 to 100000	Masukkan angka dari 1 sampai 100000
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Kamera Pixel** (com.google.android.GoogleCamera)\n\nBuka lagi kamera setelah menambahkan cakupannya.
+Keeps your manual settings when you reopen the camera.	Menyimpan setelan manual Anda saat kamera dibuka lagi.
+Your manual settings stay as you set them when you reopen the camera.	Pengaturan manual Anda tetap seperti yang Anda atur saat membuka kamera lagi.
+Pixel camera isn't installed.	Kamera Pixel tidak terpasang.
+Works with your Pixel camera ({0}).	Berfungsi dengan Kamera Pixel Anda ({0}).
+Settings it keeps	Pengaturan yang disimpan
+Shutter speed	Kecepatan rana
+Stays at the speed you set.	Tetap di kecepatan yang Anda atur.
+ISO	ISO
+Stays at the ISO you set.	Tetap di ISO yang Anda atur.
+Focus	Fokus
+Manual focus stays where you put it.	Fokus manual tetap di tempat Anda meletakkannya.
+White balance	White balance
+Keeps the warmth you chose.	Menyimpan kehangatan yang Anda pilih.
+Exposure	Eksposur
+Keeps the brightness you chose.	Menyimpan kecerahan yang Anda pilih.
+Shadows	Bayangan
+Keeps the shadows you chose.	Menyimpan bayangan yang Anda pilih.
+Shortcut button	Tombol pintasan
+A button beside the shutter speed control sets your favorite speed in one tap.	Tombol di samping kontrol kecepatan rana mengatur kecepatan favorit Anda dengan sekali ketuk.
+Shortcut speed	Kecepatan pintasan
+Finer steps	Langkah lebih halus
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	Tombol + dan − melewati lebih banyak kecepatan, seperti 1/50, 1/60, dan 1/100.
+Turning a setting off here forgets it, so the camera uses its own again.	Menonaktifkan pengaturan di sini akan melupakannya, sehingga kamera kembali memakai pengaturannya sendiri.

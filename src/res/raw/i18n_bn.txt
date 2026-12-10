@@ -2273,3 +2273,39 @@ Updating it may break {0}.	আপডেট করলে {0} নষ্ট হত�
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	যেসব অপশন কোনো অ্যাপের ভেতরে কাজ করে, যেমন "WhatsApp কল ব্লক করুন", সেগুলো চালু থাকলে সেই অ্যাপ আপডেট হয় না। টিক তুলতে OEM অ্যাপ আনলক করুন চালু করুন।
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	একটি বিভাগে একসাথে থাকে, যা তীরচিহ্ন দিয়ে খোলা ও বন্ধ করা যায়। বন্ধ থাকলে: মেনুতে তালিকাভুক্ত থাকে।
 Keeps your PIN taps from turning the screen off.	PIN টাইপ করার ট্যাপে স্ক্রিন বন্ধ হওয়া আটকায়।
+Pixel camera	Pixel ক্যামেরা
+Keeps your manual settings	আপনার ম্যানুয়াল সেটিংস ধরে রাখে
+Your manual settings stay as you left them.	আপনার ম্যানুয়াল সেটিংস যেমন রেখেছিলেন তেমনই থাকে।
+Keep manual settings	ম্যানুয়াল সেটিংস ধরে রাখুন
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	ক্যামেরা আবার খুললে শাটার স্পিড, ISO, ফোকাস এবং আপনার অন্যান্য ম্যানুয়াল সেটিংস যেমন সেট করেছিলেন তেমনই থাকে।
+Shutter speed shortcut	শাটার স্পিড শর্টকাট
+Your Pixel camera version ({0}) isn't supported yet.	আপনার Pixel ক্যামেরার সংস্করণ ({0}) এখনও সমর্থিত নয়।
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	কোনো সেটিং ভুলে যেতে ক্যামেরায় সেটিকে আবার অটো করুন। ক্যামেরায় সবগুলো রিসেট করলে সবই ভুলে যায়।
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	শর্টকাটটি শাটার স্পিড কন্ট্রোলের পাশে দেখা যায়: এক ট্যাপেই সেই স্পিড সেট হয়। এর + ও − বোতাম ছোট ধাপে বদলায়।
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	এটি চালু থাকলে Play Store ব্লকার Pixel ক্যামেরাকে আপডেট হতে দেয় না, যাতে কোনো আপডেট এটি নষ্ট না করে।
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	1/-এর পরের সংখ্যাটি লিখুন (1 থেকে 100000)। 60 মানে এক সেকেন্ডের 1/60।
+Enter a number from 1 to 100000	1 থেকে 100000-এর মধ্যে একটি সংখ্যা লিখুন
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Pixel ক্যামেরা** (com.google.android.GoogleCamera)\n\nস্কোপ যোগ করার পর ক্যামেরা আবার খুলুন।
+Keeps your manual settings when you reopen the camera.	ক্যামেরা আবার খুললে আপনার ম্যানুয়াল সেটিংস ধরে রাখে।
+Your manual settings stay as you set them when you reopen the camera.	ক্যামেরা আবার খুললে আপনার ম্যানুয়াল সেটিং যেমন রেখেছিলেন তেমনই থাকে।
+Pixel camera isn't installed.	Pixel ক্যামেরা ইনস্টল করা নেই।
+Works with your Pixel camera ({0}).	আপনার Pixel ক্যামেরার ({0}) সাথে কাজ করে।
+Settings it keeps	যে সেটিংগুলো থাকে
+Shutter speed	শাটার স্পিড
+Stays at the speed you set.	আপনার সেট করা স্পিডে থাকে।
+ISO	ISO
+Stays at the ISO you set.	আপনার সেট করা ISO-তে থাকে।
+Focus	ফোকাস
+Manual focus stays where you put it.	ম্যানুয়াল ফোকাস যেখানে রেখেছেন সেখানেই থাকে।
+White balance	হোয়াইট ব্যালান্স
+Keeps the warmth you chose.	আপনার বেছে নেওয়া উষ্ণতা রাখে।
+Exposure	এক্সপোজার
+Keeps the brightness you chose.	আপনার বেছে নেওয়া উজ্জ্বলতা রাখে।
+Shadows	শ্যাডো
+Keeps the shadows you chose.	আপনার বেছে নেওয়া শ্যাডো রাখে।
+Shortcut button	শর্টকাট বোতাম
+A button beside the shutter speed control sets your favorite speed in one tap.	শাটার স্পিড কন্ট্রোলের পাশের একটি বোতাম এক ট্যাপে আপনার প্রিয় স্পিড সেট করে।
+Shortcut speed	শর্টকাট স্পিড
+Finer steps	সূক্ষ্ম ধাপ
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	+ এবং − বোতাম আরও বেশি স্পিডের মধ্য দিয়ে যায়, যেমন 1/50, 1/60 ও 1/100।
+Turning a setting off here forgets it, so the camera uses its own again.	এখানে কোনো সেটিং বন্ধ করলে সেটি ভুলে যায়, আর ক্যামেরা আবার নিজের সেটিং ব্যবহার করে।

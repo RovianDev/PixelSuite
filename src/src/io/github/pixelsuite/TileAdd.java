@@ -187,7 +187,6 @@ final class TileAdd {
             @Override protected void afterHookedMethod(Xp.Param p) {
                 if (sInAdd <= 0 || !Boolean.FALSE.equals(p.getResult())) return;
                 p.setResult(Boolean.TRUE);
-
             }
         };
         for (Class<?> k : classes)
@@ -217,5 +216,4 @@ final class TileAdd {
         }
         return out;
     }
-
 }

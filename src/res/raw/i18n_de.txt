@@ -2273,3 +2273,39 @@ Updating it may break {0}.	Ein Update kann {0} beeinträchtigen.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Optionen, die in einer App arbeiten, wie „WhatsApp-Anrufe blockieren“, halten diese App von Updates ab, solange sie an sind. Aktiviere „OEM-Apps freigeben“, um sie abzuwählen.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	In einem Bereich gesammelt, den du mit seinen Pfeilen öffnest und schließt. Aus: in der Liste des Menüs.
 Keeps your PIN taps from turning the screen off.	Verhindert, dass Tippen auf die PIN den Bildschirm ausschaltet.
+Pixel camera	Pixel Kamera
+Keeps your manual settings	Behält deine manuellen Einstellungen
+Your manual settings stay as you left them.	Deine manuellen Einstellungen bleiben, wie du sie eingestellt hast.
+Keep manual settings	Manuelle Einstellungen behalten
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	Verschlusszeit, ISO, Fokus und deine anderen manuellen Einstellungen bleiben so, wie du sie eingestellt hast, wenn du die Kamera wieder öffnest.
+Shutter speed shortcut	Verschlusszeit-Kurzbefehl
+Your Pixel camera version ({0}) isn't supported yet.	Deine Version der Pixel Kamera ({0}) wird noch nicht unterstützt.
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	Um eine Einstellung zu vergessen, stelle sie in der Kamera wieder auf Automatisch. Setzt du in der Kamera alle zurück, werden alle vergessen.
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	Der Kurzbefehl erscheint neben dem Regler für die Verschlusszeit: Einmal tippen stellt diese Zeit ein. Die Tasten + und − ändern sie in kleineren Schritten.
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	Solange dies aktiviert ist, hält der Play Store-Blocker die Pixel Kamera von Updates ab, damit ein Update nichts kaputt macht.
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	Gib die Zahl nach 1/ ein (1 bis 100000). 60 ergibt 1/60 Sekunde.
+Enter a number from 1 to 100000	Gib eine Zahl von 1 bis 100000 ein
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Pixel Kamera** (com.google.android.GoogleCamera)\n\nÖffne die Kamera neu, nachdem du ihren Bereich hinzugefügt hast.
+Keeps your manual settings when you reopen the camera.	Behält deine manuellen Einstellungen, wenn du die Kamera wieder öffnest.
+Your manual settings stay as you set them when you reopen the camera.	Deine manuellen Einstellungen bleiben so, wie du sie eingestellt hast, wenn du die Kamera wieder öffnest.
+Pixel camera isn't installed.	Pixel Kamera ist nicht installiert.
+Works with your Pixel camera ({0}).	Funktioniert mit deiner Pixel Kamera ({0}).
+Settings it keeps	Was behalten wird
+Shutter speed	Verschlusszeit
+Stays at the speed you set.	Bleibt bei der eingestellten Zeit.
+ISO	ISO
+Stays at the ISO you set.	Bleibt beim eingestellten ISO-Wert.
+Focus	Fokus
+Manual focus stays where you put it.	Der manuelle Fokus bleibt, wo du ihn eingestellt hast.
+White balance	Weißabgleich
+Keeps the warmth you chose.	Behält die gewählte Farbwärme.
+Exposure	Belichtung
+Keeps the brightness you chose.	Behält die gewählte Helligkeit.
+Shadows	Schatten
+Keeps the shadows you chose.	Behält die gewählten Schatten.
+Shortcut button	Kurzbefehl-Taste
+A button beside the shutter speed control sets your favorite speed in one tap.	Eine Taste neben der Verschlusszeit stellt deine Lieblingszeit mit einem Tippen ein.
+Shortcut speed	Kurzbefehl-Zeit
+Finer steps	Feinere Schritte
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	Die Tasten + und − gehen durch mehr Zeiten, etwa 1/50, 1/60 und 1/100.
+Turning a setting off here forgets it, so the camera uses its own again.	Schaltest du hier etwas aus, wird es vergessen und die Kamera nutzt wieder ihren eigenen Wert.

@@ -18,7 +18,6 @@ import java.lang.reflect.Method;
 import io.github.libxposed.api.XposedInterface;
 
 final class ThreeFinger {
-
     private ThreeFinger() {}
 
     private static final String PWM = "com.android.server.policy.PhoneWindowManager";

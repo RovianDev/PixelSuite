@@ -312,7 +312,6 @@ final class ComposeMenu {
     static void refreshCards() { try { place(); } catch (Throwable ignored) { } }
 
     static void cardHost(final ViewGroup popup, final BackdropSurface surface) {
-
         if (!positions || popup == null || surface == null) return;
         if (host.get() != popup) synchronized (cardStates) { cardStates.clear(); }
         host = new java.lang.ref.WeakReference<ViewGroup>(popup);
@@ -456,7 +455,6 @@ final class ComposeMenu {
         make.setAccessible(true);
         Object made = make.newInstance(header ? new ArrayList<Object>(compact) : new ArrayList<Object>(), list, deep, want);
         for (Method m : state.getClass().getMethods()) if (m.getName().equals("setValue") && m.getParameterTypes().length == 1) { m.invoke(state, made); break; }
-
     }
 
     private static int room(Object popup) {
@@ -545,7 +543,6 @@ final class ComposeMenu {
                     } catch (Throwable ignored) { }
                 }
             }).isEmpty()) positions = true;
-
         } catch (Throwable ignored) { }
         try {
             Xp.hookAllMethods(Class.forName("com.android.launcher3.util.QuickstepBackgroundBlurHelper", false, cl), "isBlurEnabled", new Xp.Callback() {

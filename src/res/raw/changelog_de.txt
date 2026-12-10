@@ -1,3 +1,20 @@
+## v3.2.8
+✨ Neu
+• **Pixel Kamera behält deine manuellen Einstellungen**: Verschlusszeit, ISO, Fokus, Weißabgleich, Belichtung und Schatten bleiben so, wie du sie eingestellt hast, wenn du die Kamera wieder öffnest. Kein erneutes Einstellen von 1/60 bei flackerndem Licht mehr. Stell etwas in der Kamera wieder auf Automatisch, damit es vergessen wird. (Sonstiges › Pixel Kamera)
+• **Wähle, was behalten wird**: Schalte jede Einstellung ein oder aus. Die Seite zeigt dir auch, ob deine Kameraversion funktioniert. (Sonstiges › Pixel Kamera)
+• **Kurzbefehl für die Verschlusszeit**: Eine Schaltfläche neben der Verschlusszeit stellt deine Lieblingszeit mit einem Tippen ein. Wähle 1/50, 1/60, 1/100, 1/120 oder deine eigene Zeit. Mit Feinere Schritte bewegen sich + und − in kleineren Schritten. (Sonstiges › Pixel Kamera)
+
+💎 Patreon
+• **Pixel dialer**: WhatsApp-Anruf aus dem Tab Anrufe: Tippe einfach auf einen Anruf und wähle seine WhatsApp-Nummer, um per WhatsApp anzurufen, genau wie aus den Favoriten.
+
+🛠️ Patreon-Fehlerbehebungen
+• **Gboard+ Zwischenablage-Symbol**: Behebt ein Problem, bei dem sich die Zwischenablage nicht öffnete, während deine gespeicherten Karten über der Tastatur angezeigt wurden. Sie öffnet sich jetzt jedes Mal.
+• **Gboard+**: Behebt ein Problem, bei dem sich deine gespeicherten Karten über der Tastatur nicht nach links und rechts wischen ließen.
+• **Gboard+ Einfügen**: Behebt ein Problem, bei dem ein Tippen den Text zweimal einfügen konnte.
+• **Widget-Feed**: Behebt ein Problem, bei dem sich der Feed in seltenen Fällen auf dem Sperrbildschirm nicht öffnete.
+
+Über die aktuelle Version installieren und neu starten.
+
 ## v3.2.7
 🚀 Dezember-Update
 • **Unterstützt das Dezember-Update**: Pixel Suite ist bereit für das Android-Update vom Dezember 2026.

@@ -31,7 +31,6 @@ final class HeartbeatDrawable extends Drawable {
     void pulse(float s) { pulse = s; }
 
     @Override protected void onBoundsChange(Rect b) {
-
         cx = b.exactCenterX(); cy = b.exactCenterY(); radius = b.width() * 22f / 56f;
         badge.setShader(new android.graphics.LinearGradient(cx - radius, cy - radius, cx + radius, cy + radius, new int[] {0xFFFF5C8A, 0xFFE2367C, 0xFF9B4DFF}, null, android.graphics.Shader.TileMode.CLAMP));
         int hs = Math.round(radius * 2 * 0.56f);

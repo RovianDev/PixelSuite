@@ -18,7 +18,6 @@ import java.util.Set;
 import java.util.WeakHashMap;
 
 final class ClearAll {
-
     private ClearAll() {}
 
     private static final String RECENTS_VIEW = "com.android.quickstep.views.RecentsView";
@@ -152,7 +151,6 @@ final class ClearAll {
             } catch (Throwable t) { }
 
             hideStockClearAll(cl);
-
         } catch (Throwable t) {
         }
     }

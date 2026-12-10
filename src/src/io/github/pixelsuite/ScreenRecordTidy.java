@@ -213,11 +213,9 @@ final class ScreenRecordTidy {
         float[] m = new float[20];
         m[4] = android.graphics.Color.red(fg); m[9] = android.graphics.Color.green(fg); m[14] = android.graphics.Color.blue(fg);
         if (bg >= 128) {
-
             float k = 255f / (LO - HI), s = (LO * k + 170f) / 255f;
             m[15] = -k * 0.299f; m[16] = -k * 0.587f; m[17] = -k * 0.114f; m[18] = s; m[19] = -170f;
         } else {
-
             float lo = Math.min(200f, bg + 30f), hi = Math.max(lo + 60f, 200f), k = 255f / (hi - lo), s = (-lo * k + 170f) / 255f;
             m[15] = k * 0.299f; m[16] = k * 0.587f; m[17] = k * 0.114f; m[18] = s; m[19] = -170f;
         }
@@ -445,7 +443,6 @@ final class ScreenRecordTidy {
                             synchronized (gone) {
                                 made = gone.get(p.args[i]);
                                 if (made == null) { made = alpha.invoke(null, height.invoke(null, bare != null ? bare : p.args[i], 0f), 0f); gone.put(p.args[i], made); }
-
                             }
                             p.args[i] = made;
                             return;
@@ -473,7 +470,6 @@ final class ScreenRecordTidy {
                         java.lang.reflect.Field f = arg.getClass().getDeclaredField("f$0"); f.setAccessible(true);
                         Object owner = f.get(arg);
                         if (owner != null && owner.getClass().getName().endsWith("RecordDetailsTargetViewModel")) {
-
                             p.setResult(null);
                             return;
                         }

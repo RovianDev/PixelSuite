@@ -16,7 +16,6 @@ import javax.crypto.spec.SecretKeySpec;
 import javax.net.ssl.*;
 
 final class SstpClient extends VpnTunnel {
-
     private static final int LCP=0xC021,PAP=0xC023,CHAP=0xC223,IPCP=0x8021,IPV4=0x0021;
     private static final SecureRandom RANDOM=new SecureRandom();
 

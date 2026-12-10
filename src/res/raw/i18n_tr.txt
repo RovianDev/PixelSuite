@@ -2273,3 +2273,39 @@ Updating it may break {0}.	Güncellemek {0} özelliğini bozabilir.
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	Bir uygulamanın içinde çalışan seçenekler, örneğin "WhatsApp aramalarını engelle", açık oldukları sürece o uygulamanın güncellenmesini engeller. İşaretini kaldırmak için OEM uygulamalarının kilidini aç'ı açın.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	Okları ile açıp kapattığınız bir bölümde toplanır. Kapalı: menüde liste halinde görünür.
 Keeps your PIN taps from turning the screen off.	PIN yazarken yapılan dokunuşların ekranı kapatmasını önler.
+Pixel camera	Pixel Kamera
+Keeps your manual settings	Manuel ayarlarınızı korur
+Your manual settings stay as you left them.	Manuel ayarlarınız bıraktığınız gibi kalır.
+Keep manual settings	Manuel ayarları koru
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	Kamerayı yeniden açtığınızda deklanşör hızı, ISO, odak ve diğer manuel ayarlarınız ayarladığınız gibi kalır.
+Shutter speed shortcut	Deklanşör hızı kısayolu
+Your Pixel camera version ({0}) isn't supported yet.	Pixel Kamera sürümünüz ({0}) henüz desteklenmiyor.
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	Bir ayarı unutturmak için kamerada onu yeniden Otomatik yapın. Kamerada hepsini sıfırlarsanız hepsi unutulur.
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	Kısayol, deklanşör hızı kontrolünün yanında görünür: tek dokunuş o hızı ayarlar. + ve − düğmeleri daha küçük adımlarla değiştirir.
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	Bu açıkken Play Store engelleyici, bir güncelleme bunu bozmasın diye Pixel Kamera'nın güncellenmesini engeller.
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	1/ ifadesinden sonraki sayıyı girin (1 ile 100000 arası). 60, saniyenin 1/60'ı demektir.
+Enter a number from 1 to 100000	1 ile 100000 arasında bir sayı girin
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Pixel Kamera** (com.google.android.GoogleCamera)\n\nKapsamını ekledikten sonra kamerayı yeniden açın.
+Keeps your manual settings when you reopen the camera.	Kamerayı yeniden açtığınızda manuel ayarlarınızı korur.
+Your manual settings stay as you set them when you reopen the camera.	Manuel ayarlarınız kamerayı yeniden açtığınızda bıraktığınız gibi kalır.
+Pixel camera isn't installed.	Pixel Kamera yüklü değil.
+Works with your Pixel camera ({0}).	Pixel Kameranızla çalışır ({0}).
+Settings it keeps	Korunan ayarlar
+Shutter speed	Deklanşör hızı
+Stays at the speed you set.	Ayarladığınız hızda kalır.
+ISO	ISO
+Stays at the ISO you set.	Ayarladığınız ISO'da kalır.
+Focus	Odak
+Manual focus stays where you put it.	Manuel odak bıraktığınız yerde kalır.
+White balance	Beyaz dengesi
+Keeps the warmth you chose.	Seçtiğiniz sıcaklığı korur.
+Exposure	Pozlama
+Keeps the brightness you chose.	Seçtiğiniz parlaklığı korur.
+Shadows	Gölgeler
+Keeps the shadows you chose.	Seçtiğiniz gölgeleri korur.
+Shortcut button	Kısayol düğmesi
+A button beside the shutter speed control sets your favorite speed in one tap.	Deklanşör hızı kontrolünün yanındaki düğme, en sevdiğiniz hızı tek dokunuşla ayarlar.
+Shortcut speed	Kısayol hızı
+Finer steps	Daha ince adımlar
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	+ ve − düğmeleri 1/50, 1/60 ve 1/100 gibi daha fazla hızdan geçer.
+Turning a setting off here forgets it, so the camera uses its own again.	Buradan bir ayarı kapatmak onu unutturur ve kamera yeniden kendi ayarını kullanır.

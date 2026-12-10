@@ -204,7 +204,6 @@ final class LauncherHideSearch {
         bar.setScaleX(0);bar.setScaleY(0);bar.setClickable(false);bar.setLongClickable(false);bar.setFocusable(false);
         bar.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS);
         if(bar instanceof ViewGroup)((ViewGroup)bar).setDescendantFocusability(ViewGroup.FOCUS_BLOCK_DESCENDANTS);
-
     }
 
     private static void keepDrawer(Object builder,Object hiddenProfile){

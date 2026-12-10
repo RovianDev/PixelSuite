@@ -2273,3 +2273,39 @@ Updating it may break {0}.	به‌روزرسانی آن ممکن است {0} را
 Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. Turn on Unlock OEM apps to uncheck it.	گزینه‌هایی که درون یک برنامه کار می‌کنند، مثل «مسدود کردن تماس‌های WhatsApp»، تا وقتی روشن‌اند نمی‌گذارند آن برنامه به‌روز شود. برای برداشتن تیک آن، «باز کردن قفل برنامه‌های OEM» را روشن کنید.
 Grouped in a section you open and close with its arrows. Off: listed in the menu.	در بخشی جمع شده‌اند که با فلش‌هایش باز و بسته می‌شود. خاموش: در فهرست منو نشان داده می‌شوند.
 Keeps your PIN taps from turning the screen off.	نمی‌گذارد ضربه‌هایتان روی پین صفحه را خاموش کند.
+Pixel camera	دوربین Pixel
+Keeps your manual settings	تنظیمات دستی شما را نگه می‌دارد
+Your manual settings stay as you left them.	تنظیمات دستی شما همان‌طور که گذاشته‌اید می‌ماند.
+Keep manual settings	نگه‌داشتن تنظیمات دستی
+Shutter speed, ISO, focus and your other manual settings stay as you set them when you reopen the camera.	سرعت شاتر، ISO، فوکوس و دیگر تنظیمات دستی شما با باز کردن دوباره دوربین همان‌طور که تنظیم کرده‌اید می‌ماند.
+Shutter speed shortcut	میان‌بر سرعت شاتر
+Your Pixel camera version ({0}) isn't supported yet.	نسخه دوربین Pixel شما ({0}) هنوز پشتیبانی نمی‌شود.
+To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	برای فراموش شدن یک تنظیم، آن را در دوربین دوباره روی «خودکار» بگذارید. با بازنشانی همه در دوربین، همه فراموش می‌شوند.
+The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	میان‌بر کنار کنترل سرعت شاتر نشان داده می‌شود: با یک ضربه همان سرعت تنظیم می‌شود. دکمه‌های + و − آن با گام‌های کوچک‌تر تغییر می‌دهند.
+While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	تا وقتی این گزینه روشن است، مسدودکننده Play Store نمی‌گذارد دوربین Pixel به‌روز شود تا به‌روزرسانی آن را خراب نکند.
+Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	عدد بعد از 1/ را وارد کنید (1 تا 100000). 60 یعنی 1/60 ثانیه.
+Enter a number from 1 to 100000	عددی از 1 تا 100000 وارد کنید
+• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **دوربین Pixel** (com.google.android.GoogleCamera)\n\nپس از افزودن دامنه دوربین، آن را دوباره باز کنید.
+Keeps your manual settings when you reopen the camera.	با باز کردن دوباره دوربین، تنظیمات دستی شما را نگه می‌دارد.
+Your manual settings stay as you set them when you reopen the camera.	تنظیمات دستی شما وقتی دوباره دوربین را باز می‌کنید همان‌طور که تنظیم کرده بودید می‌ماند.
+Pixel camera isn't installed.	دوربین Pixel نصب نیست.
+Works with your Pixel camera ({0}).	با دوربین Pixel شما کار می‌کند ({0}).
+Settings it keeps	تنظیماتی که نگه می‌دارد
+Shutter speed	سرعت شاتر
+Stays at the speed you set.	روی سرعتی که تنظیم کردید می‌ماند.
+ISO	ISO
+Stays at the ISO you set.	روی ISO که تنظیم کردید می‌ماند.
+Focus	فوکوس
+Manual focus stays where you put it.	فوکوس دستی همان جایی که گذاشتید می‌ماند.
+White balance	تراز سفیدی
+Keeps the warmth you chose.	گرمایی را که انتخاب کردید نگه می‌دارد.
+Exposure	نوردهی
+Keeps the brightness you chose.	روشنایی‌ای را که انتخاب کردید نگه می‌دارد.
+Shadows	سایه‌ها
+Keeps the shadows you chose.	سایه‌هایی را که انتخاب کردید نگه می‌دارد.
+Shortcut button	دکمه میانبر
+A button beside the shutter speed control sets your favorite speed in one tap.	دکمه‌ای کنار کنترل سرعت شاتر، سرعت دلخواه شما را با یک لمس تنظیم می‌کند.
+Shortcut speed	سرعت میانبر
+Finer steps	گام‌های ریزتر
+The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	دکمه‌های + و − از سرعت‌های بیشتری عبور می‌کنند، مثل 1/50، 1/60 و 1/100.
+Turning a setting off here forgets it, so the camera uses its own again.	خاموش کردن یک تنظیم در اینجا آن را فراموش می‌کند و دوربین دوباره از تنظیم خودش استفاده می‌کند.

@@ -11,7 +11,6 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
 final class Torch {
-
     private static Handler sHandler;
     private static CameraManager sCameraManager;
     private static volatile String sFlashId;

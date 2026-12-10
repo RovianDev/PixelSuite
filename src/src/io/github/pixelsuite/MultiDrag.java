@@ -598,7 +598,6 @@ final class MultiDrag {
 
     static void frost(final View button) {
         if (Boolean.TRUE.equals(Xp.getAdditionalInstanceField(button, "pixelsuite_frosted"))) {
-
             if (Boolean.TRUE.equals(Xp.getAdditionalInstanceField(button, "pixelsuite_look_due"))) {
                 Xp.setAdditionalInstanceField(button, "pixelsuite_look_due", null);
                 FrostedSurface.looked(button, "Drop target");

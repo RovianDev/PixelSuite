@@ -1,3 +1,20 @@
+## v3.2.8
+✨ Yeni
+• **Pixel Kamera manuel ayarlarınızı korur**: kamerayı yeniden açtığınızda enstantane hızı, ISO, odak, beyaz dengesi, pozlama ve gölgeler ayarladığınız gibi kalır. Titreyen ışıklar altında her seferinde 1/60'ı yeniden ayarlamaya son. Bir ayarı unutturmak için kamerada onu yeniden Otomatik'e alın. (Çeşitli › Pixel Kamera)
+• **Neyin korunacağını seçin**: her ayarı açın veya kapatın. Sayfa, kamera sürümünüzün çalışıp çalışmadığını da gösterir. (Çeşitli › Pixel Kamera)
+• **Enstantane hızı kısayolu**: enstantane hızı kontrolünün yanındaki bir düğme sevdiğiniz hızı tek dokunuşla ayarlar. 1/50, 1/60, 1/100, 1/120 veya kendi hızınızı seçin. + ve −'nin daha küçük adımlarla ilerlemesi için Daha ince adımlar'ı açın. (Çeşitli › Pixel Kamera)
+
+💎 Patreon
+• **Pixel dialer**: Aramalar sekmesinden WhatsApp araması: bir aramaya dokunup WhatsApp numarasını seçmeniz yeterli, Favoriler'deki gibi WhatsApp'tan arayın.
+
+🛠️ Patreon düzeltmeleri
+• **Gboard+ pano simgesi**: Kayıtlı kartlarınız klavyenin üstünde görünürken panonun açılmaması sorunu düzeltildi. Artık her seferinde açılıyor.
+• **Gboard+**: Klavyenin üstündeki kayıtlı kartlarınızın sola ve sağa kaydırılamaması sorunu düzeltildi.
+• **Gboard+ Yapıştır**: Tek dokunuşun metni iki kez yapıştırabilmesi sorunu düzeltildi.
+• **Widget akışı**: Akışın nadiren kilit ekranında açılmaması sorunu düzeltildi.
+
+Mevcut sürümün üzerine kurun ve yeniden başlatın.
+
 ## v3.2.7
 🚀 Aralık güncellemesi
 • **Aralık güncellemesi desteği**: Pixel Suite, Android'in Aralık 2026 güncellemesine hazır.

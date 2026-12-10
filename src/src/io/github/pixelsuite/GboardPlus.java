@@ -221,6 +221,7 @@ final class GboardPlus {
     }
 
     private static volatile boolean sReplay;
+
     private static volatile String sCallArgs = ""; private static volatile boolean sCallBlocked;
     private static boolean rowOnScreen(InputMethodService ims) {
         try {
@@ -255,6 +256,7 @@ final class GboardPlus {
         } catch (Throwable ignored) { }
         return false;
     }
+
 
     private static void settle(final Object holder, final Method hide, final Object[] args, final int gen, final long since) {
         MAIN.postDelayed(new Runnable() { public void run() {
@@ -358,7 +360,13 @@ final class GboardPlus {
         if (!keysShown(ims)) return;
         if (sBarType == null) sBarType = Class.forName(BAR, false, ims.getClassLoader());
         View decor = ims.getWindow().getWindow().getDecorView();
-        if (barOnScreen(decor, sBarType) != null) { sRowMissing = 0; return; }
+        View shownRow = barOnScreen(decor, sBarType);
+        if (shownRow != null) {
+            sRowMissing = 0;
+
+            if (shownRow instanceof ViewGroup) try { rememberActions((ViewGroup) shownRow); } catch (Throwable ignored) { }
+            return;
+        }
         if (android.os.SystemClock.uptimeMillis() - sLetAt > 2000L) return;
         sRowMissing++;
         Health.trace("GboardPlus", "gboard bar: the shortcuts row is missing 0.7 s after the keyboard opened, after Pixel Suite let Gboard hide it (" + sLetWhy + "), " + sRowMissing + " in a row");
@@ -863,11 +871,27 @@ final class GboardPlus {
                 strings.get(0).set(builder, LABELS[i]);
                 icon.set(builder, Icon.createWithBitmap(Glyph.draw(c, i)));
                 final int which = i;
-                setRun.invoke(builder, new Runnable() { public void run() { act(which); } });
+                setRun.invoke(builder, new Runnable() { public void run() { act(which, "gboard"); } });
                 out[i] = build.invoke(builder);
             }
             sDefs = out;
             return out;
+        }
+
+        private static long sActAt = -100000L; private static int sActWhich = -1; private static String sActBy = "";
+        private static int sTwiceSaid;
+
+        static void act(int which, String by) {
+            long now = android.os.SystemClock.uptimeMillis();
+            if (which == sActWhich && !by.equals(sActBy) && now - sActAt < 400L) {
+                String what = which >= 0 && which < LABELS.length ? LABELS[which] : String.valueOf(which);
+                Health.trace("GboardPlus", "gboard bar: " + what + " ran twice for one tap (" + sActBy + " then " + by + ", " + (now - sActAt) + " ms apart): the second was ignored");
+                if (++sTwiceSaid == 1) Health.problem("GboardPlus", "shortcut ran twice for one tap", what + ": by " + sActBy + " and by " + by + " " + (now - sActAt) + " ms later; the second is ignored");
+                sActWhich = -1;
+                return;
+            }
+            sActAt = now; sActWhich = which; sActBy = by;
+            act(which);
         }
 
         static void act(int which) {
@@ -909,8 +933,43 @@ final class GboardPlus {
             android.content.ClipboardManager cm = (android.content.ClipboardManager) ims.getSystemService(Context.CLIPBOARD_SERVICE);
             android.content.ClipData clip = cm == null ? null : cm.getPrimaryClip();
             CharSequence t = clip == null || clip.getItemCount() == 0 ? null : clip.getItemAt(0).coerceToText(ims);
-            if (t != null && t.length() > 0) ic.commitText(t, 1);
+            if (t != null && t.length() > 0) {
+                final int before = solid(ic);
+                final int pasted = solid(t);
+                ic.commitText(t, 1);
+                checkPaste(ims, before, pasted);
+            }
             else ic.performContextMenuAction(android.R.id.paste);
+        }
+
+        private static int solid(InputConnection ic) {
+            try { return solid(ic.getTextBeforeCursor(1 << 14, 0)) + solid(ic.getSelectedText(0)) + solid(ic.getTextAfterCursor(1 << 14, 0)); }
+            catch (Throwable t) { return -1; }
+        }
+
+        private static int solid(CharSequence c) {
+            int n = 0;
+            if (c != null) for (int i = 0; i < c.length(); i++) if (Character.isLetterOrDigit(c.charAt(i))) n++;
+            return n;
+        }
+
+        private static int sDoubledSaid;
+
+        private static void checkPaste(final InputMethodService ims, final int before, final int pasted) {
+            if (before < 0 || pasted <= 0) return;
+            final String app = ims.getCurrentInputEditorInfo() == null ? "?" : String.valueOf(ims.getCurrentInputEditorInfo().packageName);
+            MAIN.postDelayed(new Runnable() { public void run() {
+                try {
+                    InputConnection ic = ims.getCurrentInputConnection();
+                    int after = ic == null ? -1 : solid(ic);
+                    if (after < 0) return;
+                    int grew = after - before;
+                    if (grew == pasted * 2) {
+                        Health.trace("GboardPlus", "gboard bar: Paste went in twice in " + app + " (" + pasted + " letters or digits copied, the field grew by " + grew + "), one paste was run");
+                        if (++sDoubledSaid == 1) Health.problem("GboardPlus", "paste went in twice", "in " + app + ": one Paste added the copied text twice, though Pixel Suite pasted once (the app or the page added it again)");
+                    }
+                } catch (Throwable t) { Health.caught(t); }
+            } }, 700L);
         }
 
         private static boolean menu(InputConnection ic, String name) {
@@ -2882,6 +2941,128 @@ final class GboardPlus {
         try { item.performHapticFeedback(android.view.HapticFeedbackConstants.LONG_PRESS, android.view.HapticFeedbackConstants.FLAG_IGNORE_VIEW_SETTING); } catch (Throwable ignored) { }
     }};
     private static float sTapX, sTapY;
+
+    private static volatile WeakReference<View> sGbItem; private static float sGbX, sGbY;
+    private static volatile int sClickCalls; private static volatile WeakReference<Object> sApManager; private static volatile Method sApClick;
+    private static int sHandedTraces, sHandFailed;
+
+    private static volatile boolean sGbGhost;
+
+    private static volatile boolean sHanding;
+
+    private static void pressFeedback(View item) {
+        try { item.performHapticFeedback(android.view.HapticFeedbackConstants.KEYBOARD_TAP); } catch (Throwable ignored) { }
+        try {
+            android.media.AudioManager audio = (android.media.AudioManager) item.getContext().getSystemService(Context.AUDIO_SERVICE);
+
+            if (audio != null) audio.playSoundEffect(android.media.AudioManager.FX_KEYPRESS_STANDARD, -1f);
+        } catch (Throwable ignored) { }
+    }
+
+    private static void handNow(final View item) {
+        if (autofillShown(sIme.get()) && sHandedTraces < 20) { sHandedTraces++; Health.trace("GboardPlus", "gboard bar: tap on a Gboard icon with the saved-cards row up"); }
+        MAIN.post(new Runnable() { public void run() {
+            try {
+                if (!item.isAttachedToWindow() || !item.isShown()) return;
+                String what = handToGboard(item);
+                if (sHandedTraces < 20) { sHandedTraces++; Health.trace("GboardPlus", "gboard bar: a tap on an icon Gboard let go of: " + what); }
+                if (!what.startsWith("handed") && ++sHandFailed == 3) Health.problem("GboardPlus", "shortcut icon taps not reaching Gboard", "a tap on a Gboard icon in the shortcuts row couldn't be handed to Gboard: " + what);
+            } catch (Throwable t) { Health.caught(t); }
+        }});
+    }
+
+    private static void watchIgnoredTap(final View item) {
+        final int before = sClickCalls;
+        final WeakReference<View> ref = new WeakReference<View>(item);
+        if (sHandedTraces < 20 && autofillShown(sIme.get())) { sHandedTraces++; Health.trace("GboardPlus", "gboard bar: tap on a Gboard icon with the saved-cards row up"); }
+        MAIN.postDelayed(new Runnable() { public void run() {
+            try {
+                if (sClickCalls != before) return;
+                View v = ref.get();
+                if (v == null || !v.isAttachedToWindow() || !v.isShown()) return;
+                String what = handToGboard(v);
+                if (sHandedTraces < 20) { sHandedTraces++; Health.trace("GboardPlus", "gboard bar: a tap on a Gboard icon didn't reach Gboard (saved cards or another row up): " + what); }
+                if (!what.startsWith("handed") && ++sHandFailed == 3) Health.problem("GboardPlus", "shortcut icon taps not reaching Gboard", "a tap on a Gboard icon in the shortcuts row didn't reach Gboard and couldn't be handed to it: " + what);
+            } catch (Throwable t) { Health.caught(t); }
+        }}, 200);
+    }
+
+    private static final Map<String, Object> sActions = new HashMap<String, Object>();
+
+    private static Object pressAction(View item) throws Throwable {
+        View key = softKeyIn(item);
+        if (key == null) return null;
+        Object action = null;
+        for (Method m : key.getClass().getMethods()) {
+            Class<?>[] t = m.getParameterTypes();
+            if (t.length != 1 || !t[0].isEnum() || !m.getReturnType().getName().endsWith(".ActionDef")) continue;
+            Object press = t[0].getEnumConstants()[0];
+            if (action == null || "f".equals(m.getName())) { Object a = m.invoke(key, press); if (a != null) action = a; }
+        }
+        return action;
+    }
+
+    private static String actionKey(ViewGroup bar, View item, boolean byName) {
+        if (byName) { CharSequence cd = item.getContentDescription(); return cd == null || cd.length() == 0 ? null : "d:" + cd; }
+        return "i:" + bar.indexOfChild(item) + "/" + bar.getChildCount();
+    }
+
+    private static void rememberActions(ViewGroup bar) throws Throwable {
+        for (int i = 0; i < bar.getChildCount(); i++) {
+            View c = bar.getChildAt(i);
+            if (ours(bar, c) >= 0) continue;
+            Object a = pressAction(c);
+            if (a == null) continue;
+            synchronized (sActions) {
+                String n = actionKey(bar, c, true); if (n != null) sActions.put(n, a);
+                sActions.put(actionKey(bar, c, false), a);
+            }
+        }
+    }
+
+    private static String handToGboard(View item) throws Throwable {
+        Object manager = sApManager == null ? null : sApManager.get();
+        Method click = sApClick;
+        if (manager == null || click == null) return "Gboard's click method not seen yet";
+        if (softKeyIn(item) == null) return "no key view in the icon";
+        Object action = pressAction(item);
+        String from = "the icon";
+        if (action == null && item.getParent() instanceof ViewGroup) {
+            ViewGroup bar = (ViewGroup) item.getParent();
+            synchronized (sActions) {
+                String n = actionKey(bar, item, true);
+                if (n != null) action = sActions.get(n);
+                if (action == null) action = sActions.get(actionKey(bar, item, false));
+            }
+            from = "remembered";
+        }
+        if (action == null) return "the icon has no press action and none was remembered";
+        Class<?> eventType = click.getParameterTypes()[0];
+        Object data = null;
+        for (Method m : action.getClass().getMethods()) {
+            if (m.getParameterTypes().length != 0 || Modifier.isStatic(m.getModifiers())) continue;
+            for (Method f : eventType.getDeclaredMethods()) {
+                if (!Modifier.isStatic(f.getModifiers()) || f.getReturnType() != eventType || f.getParameterTypes().length != 1 || f.getParameterTypes()[0] != m.getReturnType()) continue;
+                if (data == null || "b".equals(m.getName())) data = m.invoke(action);
+            }
+        }
+        if (data == null) return "the press action has no event data";
+        Object event = null;
+        for (Method f : eventType.getDeclaredMethods())
+            if (Modifier.isStatic(f.getModifiers()) && f.getReturnType() == eventType && f.getParameterTypes().length == 1 && f.getParameterTypes()[0].isInstance(data)) { f.setAccessible(true); event = f.invoke(null, data); if ("d".equals(f.getName())) break; }
+        if (event == null) return "couldn't wrap the event";
+        click.setAccessible(true);
+        Object handled;
+        sHanding = true;
+        try { handled = click.invoke(manager, event); } finally { sHanding = false; }
+        return "handed to Gboard (" + from + " action, " + handled + ")";
+    }
+
+    private static View softKeyIn(View v) {
+        for (Class<?> k = v.getClass(); k != null && k != View.class; k = k.getSuperclass()) if (SOFT_KEY.equals(k.getName())) return v;
+        if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) { View f = softKeyIn(((ViewGroup) v).getChildAt(i)); if (f != null) return f; }
+        return null;
+    }
     private static final Map<View, View> sBars = new WeakHashMap<View, View>();
 
     private static void installBarTaps(ClassLoader cl) throws Throwable {
@@ -2898,14 +3079,15 @@ final class GboardPlus {
 
                     if (a == MotionEvent.ACTION_DOWN) {
                         sSnapKb = null;
-                        float[] d = toolbarOn() && !sVoice && !sCustomizing ? snapToKey(kb, e, keyClass, barClass) : null;
+                        float[] d = toolbarOn() && !sVoice && !sCustomizing && !onAutofillLine(kb.getRootView(), e.getRawY()) ? snapToKey(kb, e, keyClass, barClass) : null;
                         if (d != null) { sSnapKb = new WeakReference<View>(kb); sSnapDx = d[0]; sSnapDy = d[1]; }
                     }
                     if (a == MotionEvent.ACTION_DOWN) {
                         sSwipeDead = false; sSwipeTrack = false;
                         if (!sCustomizing && !sVoice) {
                             View hb = header(kb.getRootView());
-                            if (hb != null && hb.isShown() && inside(hb, e.getRawX(), e.getRawY())) { sSwipeTrack = true; sSwipeX = e.getRawX(); sSwipeY = e.getRawY(); }
+
+                            if (hb != null && hb.isShown() && inside(hb, e.getRawX(), e.getRawY()) && !onAutofillLine(kb.getRootView(), e.getRawY())) { sSwipeTrack = true; sSwipeX = e.getRawX(); sSwipeY = e.getRawY(); }
                         }
                     } else if (sSwipeDead) {
                         if (a == MotionEvent.ACTION_UP || a == MotionEvent.ACTION_CANCEL) { sSwipeDead = false; sSwipeTrack = false; }
@@ -2961,11 +3143,28 @@ final class GboardPlus {
                         if (!(bar instanceof ViewGroup) || !bar.isShown()) { return; }
                         View item = itemAt((ViewGroup) bar, e.getRawX(), e.getRawY());
                         int which = item == null ? -1 : ours((ViewGroup) bar, item);
+                        sGbItem = null;
+                        try { rememberActions((ViewGroup) bar); } catch (Throwable ignored) { }
+                        if (which < 0 && item != null) {
+                            sGbItem = new WeakReference<View>(item); sGbX = e.getRawX(); sGbY = e.getRawY();
+
+                            sGbGhost = false;
+                            try { sGbGhost = pressAction(item) == null; } catch (Throwable ignored) { }
+                            if (sGbGhost) pressFeedback(item);
+                        }
                         if (which < 0) return;
                         sTapItem = item; sTapWhich = which; sTapX = e.getRawX(); sTapY = e.getRawY();
                         if (which == 2 && !sCustomizing) MAIN.postDelayed(QS_HOLD, Math.min(300, android.view.ViewConfiguration.getLongPressTimeout()));
                         if (which == 2 && !sCustomizing) GboardSelectMenu.warm(sIme.get());
                         return;
+                    }
+                    final View gbItem = sGbItem == null ? null : sGbItem.get();
+                    if (gbItem != null) {
+                        if (a == MotionEvent.ACTION_MOVE) {
+                            int slop = android.view.ViewConfiguration.get(gbItem.getContext()).getScaledTouchSlop() * 2;
+                            if (Math.hypot(e.getRawX() - sGbX, e.getRawY() - sGbY) > slop) sGbItem = null;
+                        } else if (a == MotionEvent.ACTION_CANCEL) sGbItem = null;
+                        else if (a == MotionEvent.ACTION_UP) { sGbItem = null; if (sGbGhost) handNow(gbItem); else watchIgnoredTap(gbItem); }
                     }
                     final View item = sTapItem;
                     if (item == null) return;
@@ -2981,8 +3180,8 @@ final class GboardPlus {
                             MotionEvent cancel = MotionEvent.obtain(e);
                             cancel.setAction(MotionEvent.ACTION_CANCEL);
                             p.args[0] = cancel;
-                            if (w >= 0) MAIN.post(new Runnable() { public void run() { Shortcuts.act(w); } });
-                            else if (held && a == MotionEvent.ACTION_UP) MAIN.post(new Runnable() { public void run() { Shortcuts.act(3); } });
+                            if (w >= 0) MAIN.post(new Runnable() { public void run() { Shortcuts.act(w, "tap"); } });
+                            else if (held && a == MotionEvent.ACTION_UP) MAIN.post(new Runnable() { public void run() { Shortcuts.act(3, "tap"); } });
                         }
                     }
                 } catch (Throwable t) { Log.w("shortcut tap", t); }
@@ -2997,6 +3196,20 @@ final class GboardPlus {
     private static View sRouteTo;
     private static boolean sSwipeTrack, sSwipeDead;
     private static float sSwipeX, sSwipeY;
+
+    private static boolean onAutofillLine(View root, float ry) {
+        java.util.List<View> chips = new ArrayList<View>();
+        inlineViews(root, chips, 0);
+        int[] at = new int[2];
+        for (View c : chips) { c.getLocationOnScreen(at); if (ry >= at[1] && ry < at[1] + c.getHeight()) return true; }
+        return false;
+    }
+    private static void inlineViews(View v, java.util.List<View> out, int depth) {
+        if (v == null || depth > 24 || v.getVisibility() != View.VISIBLE) return;
+        for (Class<?> k = v.getClass(); k != null && k != View.class; k = k.getSuperclass())
+            if ("android.widget.inline.InlineContentView".equals(k.getName())) { if (v.isShown() && v.getHeight() > 0) out.add(v); return; }
+        if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) inlineViews(((ViewGroup) v).getChildAt(i), out, depth + 1);
+    }
 
     private static View header(View root) {
         if (root == null) return null;
@@ -3199,6 +3412,9 @@ final class GboardPlus {
 
     private static Field sShowingField, sPanelField;
 
+    private static Field sBarOpenField;
+    private static Field gateField() { return sBarOpenField != null ? sBarOpenField : sShowingField; }
+
     private static Field boolField(Class<?> c, String name) {
         for (Class<?> k = c; k != null && k != Object.class; k = k.getSuperclass())
             try { Field f = k.getDeclaredField(name); if (f.getType() == boolean.class && !Modifier.isStatic(f.getModifiers())) { f.setAccessible(true); return f; } } catch (NoSuchFieldException ignored) { }
@@ -3226,13 +3442,15 @@ final class GboardPlus {
             Xp.hookMethod(m, new Xp.Callback() {
                 @Override protected void beforeHookedMethod(Xp.Param p) {
                     try {
+                        if (clicks) { sShortcutTapAt = android.os.SystemClock.uptimeMillis(); sClickCalls++; sApManager = new WeakReference<Object>(p.thisObject); sApClick = (Method) p.method; }
                         if (!on(KEY_ROWS) || sVoice) return;
                         Context c = app();
                         if (c != null && c.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) return;
                         Object h = null;
-                        for (Field f : p.thisObject.getClass().getDeclaredFields()) if (f.getType() == hc && !Modifier.isStatic(f.getModifiers())) { f.setAccessible(true); h = f.get(p.thisObject); break; }
+                        List<Object> holders = new ArrayList<Object>();
+                        for (Field f : p.thisObject.getClass().getDeclaredFields()) if (f.getType() == hc && !Modifier.isStatic(f.getModifiers())) { f.setAccessible(true); Object o = f.get(p.thisObject); if (o != null) { if (h == null) h = o; holders.add(o); } }
                         if (h == null) return;
-                        if (!sShowingProbed) { sShowingProbed = true; sShowingField = boolField(h.getClass(), "o"); sPanelField = boolField(h.getClass(), "p"); }
+                        if (!sShowingProbed) { sShowingProbed = true; sShowingField = boolField(h.getClass(), "o"); sPanelField = boolField(h.getClass(), "p"); sBarOpenField = boolField(h.getClass(), "n"); }
                         InputMethodService ims = sIme.get();
                         if (sShowingField == null || sPanelField == null || !sShowingField.getBoolean(h)) {
                             android.app.Dialog w = ims == null ? null : ims.getWindow();
@@ -3243,7 +3461,8 @@ final class GboardPlus {
                             String line = sb.append('}').toString();
                             if (!line.equals(sShowingSaid)) { sShowingSaid = line; }
                         }
-                        if (chipShowing()) {
+
+                        if (chipShowing() || autofillShown(ims)) {
                             if (!clicks) return;
                             android.app.Dialog dlg = ims == null ? null : ims.getWindow();
                             View decor = dlg == null || dlg.getWindow() == null ? null : dlg.getWindow().peekDecorView();
@@ -3253,11 +3472,35 @@ final class GboardPlus {
                                     for (Map.Entry<Field, Boolean> e : booleans(h).entrySet())
                                         if (!e.getValue() && Boolean.TRUE.equals(sBarNormal.get(e.getKey()))) { e.getKey().setBoolean(h, true); flipped.add(e.getKey()); }
                                 }
+
+                                Field gate = gateField();
+                                if (gate != null && !gate.getBoolean(h) && !flipped.contains(gate)) { gate.setBoolean(h, true); flipped.add(gate); }
+
+                                List<Object> others = new ArrayList<Object>();
+                                if (gate != null) for (Object o : holders) if (o != h && gate.getDeclaringClass().isInstance(o) && !gate.getBoolean(o)) { gate.setBoolean(o, true); others.add(o); }
+                                if (!others.isEmpty()) synchronized (sFlippedOthers) { sFlippedOthers.put(p, others); }
                                 if (!flipped.isEmpty()) synchronized (sFlipped) { sFlipped.put(p, new Object[]{h, flipped}); }
-                            }
+                                else if (!chipShowing() && !sHanding) autofillTapUnhelped(sBarNormal.isEmpty());
+                                tapTrace("tap with " + (chipShowing() ? "a chip" : "an autofill row") + " up: turned on " + flipped.size() + " mark(s)");
+                            } else tapTrace("tap with " + (chipShowing() ? "a chip" : "an autofill row") + " up: the shortcuts row isn't on screen, left to Gboard");
                             return;
                         }
                         synchronized (sBarNormal) { sBarNormal.clear(); sBarNormal.putAll(booleans(h)); }
+
+                        if (clicks) {
+                            android.app.Dialog cd = ims == null ? null : ims.getWindow();
+                            View cdecor = cd == null || cd.getWindow() == null ? null : cd.getWindow().peekDecorView();
+                            Field gate = gateField();
+                            if (gate == null || cdecor == null || barOnScreen(cdecor, bar) == null) return;
+                            List<Field> mine = new ArrayList<Field>();
+                            if (!gate.getBoolean(h)) { gate.setBoolean(h, true); mine.add(gate); }
+                            List<Object> others = new ArrayList<Object>();
+                            for (Object o : holders) if (o != h && gate.getDeclaringClass().isInstance(o) && !gate.getBoolean(o)) { gate.setBoolean(o, true); others.add(o); }
+                            if (!others.isEmpty()) synchronized (sFlippedOthers) { sFlippedOthers.put(p, others); }
+                            if (!mine.isEmpty()) synchronized (sFlipped) { sFlipped.put(p, new Object[]{h, mine}); }
+                            if (!mine.isEmpty() || !others.isEmpty()) tapTrace("tap on a row Gboard had marked hidden: let through (" + (mine.size() + others.size()) + " holder(s))");
+                            return;
+                        }
                         if (sShowingField == null || sPanelField == null || sShowingField.getBoolean(h) || sPanelField.getBoolean(h)) return;
                         android.app.Dialog dlg = ims == null ? null : ims.getWindow();
                         View decor = dlg == null || dlg.getWindow() == null ? null : dlg.getWindow().peekDecorView();
@@ -3267,6 +3510,10 @@ final class GboardPlus {
                 }
                 @Override protected void afterHookedMethod(Xp.Param p) {
                     try {
+                        List<Object> others;
+                        synchronized (sFlippedOthers) { others = sFlippedOthers.remove(p); }
+                        Field gate = gateField();
+                        if (others != null && gate != null) for (Object o : others) gate.setBoolean(o, false);
                         Object[] done;
                         synchronized (sFlipped) { done = sFlipped.remove(p); }
                         if (done == null) return;
@@ -3275,6 +3522,48 @@ final class GboardPlus {
                 }
             });
         }
+    }
+
+    private static long sAutofillAt = -100000L; private static boolean sAutofill;
+    private static boolean autofillShown(InputMethodService ims) {
+        long now = android.os.SystemClock.uptimeMillis();
+        if (now - sAutofillAt < 150L) return sAutofill;
+        boolean shown = false;
+        try {
+            android.app.Dialog dlg = ims == null ? null : ims.getWindow();
+            View decor = dlg == null || dlg.getWindow() == null ? null : dlg.getWindow().peekDecorView();
+            shown = decor != null && autofillIn(decor, 0);
+        } catch (Throwable ignored) { }
+        sAutofillAt = now; sAutofill = shown;
+        return shown;
+    }
+
+    private static boolean autofillIn(View v, int depth) {
+        if (v == null || depth > 24 || v.getVisibility() != View.VISIBLE) return false;
+
+        for (Class<?> k = v.getClass(); k != null && k != View.class; k = k.getSuperclass())
+            if ("android.widget.inline.InlineContentView".equals(k.getName())) return v.isShown() && v.getWidth() > 0 && v.getHeight() > 0;
+        if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) if (autofillIn(((ViewGroup) v).getChildAt(i), depth + 1)) return true;
+        return false;
+    }
+
+    private static volatile long sShortcutTapAt = -100000L;
+    private static final Map<Object, List<Object>> sFlippedOthers = new java.util.IdentityHashMap<Object, List<Object>>();
+    private static int sTapTraces; private static long sTapTraceFrom;
+
+    private static void tapTrace(String what) {
+        long now = android.os.SystemClock.uptimeMillis();
+        if (now - sTapTraceFrom > 600000L) { sTapTraceFrom = now; sTapTraces = 0; }
+        if (sTapTraces >= 40) return;
+        sTapTraces++;
+        Health.trace("GboardPlus", "gboard bar: " + what);
+    }
+
+    private static int sAutofillUnhelped;
+
+    private static void autofillTapUnhelped(boolean neverSeen) {
+        Health.trace("GboardPlus", "gboard bar: shortcut tap with an autofill row up: nothing to turn back on" + (neverSeen ? " (the row hasn't been seen without a chip since Gboard started)" : ""));
+        if (++sAutofillUnhelped == 3) Health.problem("GboardPlus", "shortcut taps refused with an autofill row up", "the clipboard and other shortcuts may not answer while saved cards or passwords show above the keyboard" + (neverSeen ? " (the row hadn't been seen without one since Gboard started)" : ""));
     }
 
     private static volatile long sChipAt;
@@ -3337,6 +3626,7 @@ final class GboardPlus {
                     if (sRefilling || !(p.args[0] instanceof List)) return;
                     List<?> l = (List<?>) p.args[0];
                     long since = android.os.SystemClock.uptimeMillis() - sSwitchAt;
+
                     if (l.isEmpty() || !headerOrLoose((View) p.thisObject)) return;
                     sPoints = copy ? new ArrayList<Object>(l) : l;
                 } catch (Throwable t) { Health.caught(t); }
@@ -3434,7 +3724,6 @@ final class GboardPlus {
     }
 
     private static boolean refill(String why) throws Throwable { return refill(why, false); }
-    private static String sEmptySaid;
     private static boolean refill(String why, boolean watching) throws Throwable {
         final InputMethodService ims = sIme.get();
         final Object pts = sPoints;
@@ -3445,7 +3734,6 @@ final class GboardPlus {
         View decor = ims.getWindow().getWindow().getDecorView();
         java.util.List<View> empty = new ArrayList<View>();
         if (watching) {
-
             java.util.List<View> bars = new ArrayList<View>();
             allOf(decor, sBarType, bars);
             boolean letters = keysShown(ims), panel = panelShown(ims), changed = false, filledShown = false;
@@ -3511,11 +3799,15 @@ final class GboardPlus {
                     if (sClosing) return;
                     Field pf = sPanelField != null ? sPanelField : boolField(p.thisObject.getClass(), "p");
                     if (pf != null && pf.getBoolean(p.thisObject)) {
-
                         if (sReplay) return;
                         final InputMethodService ims = sIme.get();
                         boolean letters = keysShown(ims);
 
+                        if (letters && chipShowing() && android.os.SystemClock.uptimeMillis() - sShortcutTapAt < 700L) {
+                            sHideGen++;
+                            barLetHide("a shortcut tap opened a panel", p.thisObject);
+                            return;
+                        }
                         if (letters && chipShowing()) { watchRow("with a suggestion chip up"); sHideGen++; sCallBlocked = true; p.setResult(null); return; }
 
                         if (!letters && ims != null && ims.isInputViewShown() && !panelShown(ims)) {
@@ -3552,6 +3844,7 @@ final class GboardPlus {
     private static void barLetHide(String why, Object holder) {
         sLetAt = android.os.SystemClock.uptimeMillis(); sLetWhy = why;
     }
+
     private static final Map<Field, Boolean> sShown = new HashMap<Field, Boolean>();
     private static Map<Field, Boolean> sHideSnapshot;
     private static WeakReference<Object> sHideHolder;
@@ -4174,7 +4467,6 @@ final class GboardPlus {
     private static boolean customizeId(View v) {
         Boolean ok = sCustomizeId;
         if (ok == null) {
-
             try {
                 android.content.res.Configuration en = new android.content.res.Configuration(v.getResources().getConfiguration()); en.setLocale(java.util.Locale.ENGLISH);
                 ok = "Hold and drag to customize".equals(v.getContext().createConfigurationContext(en).getResources().getString(0x7f140026));

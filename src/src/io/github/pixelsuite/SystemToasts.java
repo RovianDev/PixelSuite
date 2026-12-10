@@ -86,7 +86,6 @@ final class SystemToasts {
         if (!SurfaceStyle.restyled(v.getContext())) return;
         android.widget.TextView msg = message(v);
         if (msg != null && msg.getTag(0x7f5c0001) == null) {
-
             final android.widget.TextView t = msg; t.setTag(0x7f5c0001, Boolean.TRUE);
             t.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
                 @Override public boolean onPreDraw() {

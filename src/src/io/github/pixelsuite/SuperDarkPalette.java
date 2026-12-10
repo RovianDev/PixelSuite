@@ -8,7 +8,6 @@ final class SuperDarkPalette {
   MENU=0xff0a0a0a,VEIL=0x14ffffff,LIGHT_VEIL=0x0fffffff,RIPPLE=0x33ffffff;
  static final float DIM=184f/255f;
  static final class Rim {
-
   boolean sliced;
   Bitmap bitmap;final Paint paint=new Paint(Paint.ANTI_ALIAS_FLAG|Paint.FILTER_BITMAP_FLAG);
   int left,top,width,height,wanted=-1,steady;float radius,density;

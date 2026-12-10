@@ -227,7 +227,6 @@ final class BackdropSurface extends GradientDrawable {
                 android.graphics.Rect b=getBounds();
                 rim.sliced=false;
                 if(split!=null&&s>0.01f){
-
                     float own=allBridged?1f-bridge:1f;
                     if(own>0.01f)for(RectF c:split){int slot=0;for(RectF o:split)if(o!=c&&(o.top<c.top||(o.top==c.top&&o.left<c.left)))slot++;rim.draw(canvas,c.left,c.top,c.right,c.bottom,Math.min(cardRadius,Math.min(c.width(),c.height())/2f),Math.round(255*s*own),slot);}
                     if(allBridged&&bridge>0.01f&&!split.isEmpty()){RectF u=new RectF(split.get(0));for(RectF c:split)u.union(c);rim.draw(canvas,u.left,u.top,u.right,u.bottom,Math.min(cardRadius,Math.min(u.width(),u.height())/2f),Math.round(255*s*bridge),7);}

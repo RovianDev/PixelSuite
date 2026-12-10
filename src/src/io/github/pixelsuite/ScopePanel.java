@@ -59,6 +59,7 @@ final class ScopePanel {
   if("Google".equals(name))return "google_app".equals(id)?"Removes sponsored cards and their empty space from the Google feed.":SuperDark.KEY.equals(id)?"Applies Super Dark to the Google app and feed.":"Shows customized app names and icons in home-screen Google search.";
   if("Phone".equals(name))return "Enables call recording and its controls in the Google Phone app.";
   if("Pixel watch".equals(name))return "Enables QR-code eSIM setup in the Pixel Watch phone app.";
+  if("Pixel camera".equals(name))return "Keeps your manual settings when you reopen the camera.";
   if("Share sheet".equals(name))return "Reorders pinned sharing apps and adds hidden-app and contact folders to Android's share sheet.";
   if("Play Store".equals(name))return "Keeps selected apps on their current version by blocking their Play Store updates.";
   if("Pixel launcher".equals(name))return "privacy".equals(id)?"Locks apps and folders, shows padlock badges, and protects locked apps in recents.":"Enables "+(I18n.on()?title:title.toLowerCase(java.util.Locale.ROOT))+" in Pixel launcher.";

@@ -50,7 +50,6 @@ final class PopupAbove {
                 java.lang.reflect.Method best = null;
                 for (Class<?> k = popup.getClass(); k != null && k != View.class && best == null; k = k.getSuperclass())
                     for (java.lang.reflect.Method m : k.getDeclaredMethods()) {
-
                         if (!m.getName().equals("orientAboutObject") && !m.getName().startsWith("orientAboutObject$")) continue;
                         boolean ok = true; for (Class<?> t : m.getParameterTypes()) if (t != boolean.class && t != int.class) ok = false;
                         if (ok && (best == null || m.getParameterTypes().length < best.getParameterTypes().length)) best = m;

@@ -2866,7 +2866,6 @@ final class DoubleTapWake {
                     if (mPrevUpAt != 0 && close && mDownAt - mPrevUpAt <= DOUBLE_GAP_MS) {
                         mPrevUpAt = 0;
                         if (onFingerprintSensor(mDownX, mDownY) || onFingerprintSensor(mPrevX, mPrevY)) {
-
                         } else if (SystemClock.uptimeMillis() - up <= STALE_TOUCH_MS && mArmed) {
                             onLockDoubleTap();
                         }

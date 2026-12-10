@@ -264,7 +264,6 @@ public class SettingsActivity extends Activity {
             LinearLayout.LayoutParams bp=new LinearLayout.LayoutParams(dp(30),dp(38));bp.leftMargin=dp(2);titleLine.addView(badge,bp);
             heading.addView(titleLine,new LinearLayout.LayoutParams(-1,-2));
         }else if("launcher".equals(pageId)){
-
             LinearLayout titleLine=new LinearLayout(this);titleLine.setGravity(Gravity.BOTTOM);
             titleLine.addView(title,new LinearLayout.LayoutParams(0,-2,1f));
             LinearLayout side=new LinearLayout(this);side.setOrientation(LinearLayout.VERTICAL);side.setGravity(Gravity.CENTER_HORIZONTAL);
@@ -713,6 +712,7 @@ public class SettingsActivity extends Activity {
         if("google_app".equals(id))return "Google app";if("gboard".equals(id))return "Gboard+";if("gboard_autocorrect".equals(id))return "Auto-correction";
 
         if("pixel_watch".equals(id))return "Pixel watch";
+        if("camera".equals(id))return "Pixel camera";
 
         if("pixelsuite_widget_panel".equals(id))return "Widgets feed";
         if("pixel_search".equals(id))return "Pixel search";
@@ -768,6 +768,7 @@ public class SettingsActivity extends Activity {
         if("google_app".equals(id))return "Hide ads in Google feed";if("gboard".equals(id))return "Toolbar, keys, resize, auto-correction, clipboard";if("gboard_autocorrect".equals(id))return "Choose the languages Gboard corrects.";
 
         if("pixel_watch".equals(id))return "eSIM setup with a QR code";
+        if("camera".equals(id))return "Your manual settings stay as you left them.";
 
         if("pixelsuite_widget_panel".equals(id))return "A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.";
         if("pixel_search".equals(id))return "Everything on your phone, one search away.";
@@ -914,7 +915,6 @@ public class SettingsActivity extends Activity {
                 return;
             }
             if("hold_menu".equals(f.key)){
-
                 final MenuOrderList orderLists=new MenuOrderList(this,IO,mText,mTextSecondary,new MenuOrderList.Switches(){
                     public Switch make(String key,String title,Runnable changed){return menuSwitch(key,title,changed);}
                     public void style(Switch sw){sw.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mAccent,mTextSecondary}));tintSwitchTrack("",sw);}});
@@ -1188,6 +1188,41 @@ public class SettingsActivity extends Activity {
             LinearLayout.LayoutParams protectionStatus=new LinearLayout.LayoutParams(-1,-2);protectionStatus.bottomMargin=dp(12);page.addView(mAdProtectionStatus,protectionStatus);updateAdProtectionStatus();
             mAdProtectionStatus.setOnClickListener(new View.OnClickListener(){public void onClick(View v){if(!PatronAccess.unlocked())PatronPaper.open(SettingsActivity.this,0,null);}});updateAdProtectionStatus();
             extraPreview(page,news?"209_google_news":"209_chrome",news?"Cleaner news articles":"Browse without empty ad boxes");return;
+        }
+
+        if("camera".equals(id)){
+            LinearLayout controls=group(page);
+            row(controls,PixelCamera.KEY,"ic_ps_procam_keep",mAccent,"Keep manual settings","Your manual settings stay as you set them when you reopen the camera.");
+            finishGroup(controls);
+            final String camera=PixelCamera.version(this);
+            if(camera.isEmpty())explanation(page,"Pixel camera isn't installed.");
+            else if(PixelCamera.supported(camera))explanation(page,"Works with your Pixel camera ("+camera+").");
+            else{
+                explanation(page,"Your Pixel camera version ("+camera+") isn't supported yet.");
+
+                if(!sCameraChecked){sCameraChecked=true;final android.content.Context app=getApplicationContext();IO.execute(new Runnable(){public void run(){Health.trace("PixelCamera","settings page: Pixel camera "+camera+" isn't supported yet. "+PixelCamera.check(app));}});}
+            }
+            section(page,"Settings it keeps");
+            LinearLayout kept=group(page);
+            row(kept,PixelCamera.KEEP_KEYS[PixelCamera.SHUTTER],"ic_ps_procam_shutter",mAccent,"Shutter speed","Stays at the speed you set.");
+            row(kept,PixelCamera.KEEP_KEYS[PixelCamera.ISO],"ic_ps_procam_iso",mAccent,"ISO","Stays at the ISO you set.");
+            row(kept,PixelCamera.KEEP_KEYS[PixelCamera.FOCUS],"ic_ps_procam_focus",mAccent,"Focus","Manual focus stays where you put it.");
+            row(kept,PixelCamera.KEEP_KEYS[PixelCamera.WHITE],"ic_ps_procam_wb",mAccent,"White balance","Keeps the warmth you chose.");
+            row(kept,PixelCamera.KEEP_KEYS[PixelCamera.EXPOSURE],"ic_ps_procam_exposure",mAccent,"Exposure","Keeps the brightness you chose.");
+            row(kept,PixelCamera.KEEP_KEYS[PixelCamera.SHADOWS],"ic_ps_procam_shadows",mAccent,"Shadows","Keeps the shadows you chose.");
+            finishGroup(kept);
+            section(page,"Shutter speed");
+            LinearLayout speed=group(page);
+            row(speed,PixelCamera.SHORTCUT_KEY,"ic_ps_procam_speed",mAccent,"Shortcut button","A button beside the shutter speed control sets your favorite speed in one tap.");
+            navigation(speed,"Shortcut speed","1/"+cameraShortcut(),"ic_ps_procam_pick",new Runnable(){public void run(){pickCameraShortcut();}});
+            mCameraShortcut=navigationSummary(speed);
+            row(speed,PixelCamera.STEPS_KEY,"ic_ps_procam_steps",mAccent,"Finer steps","The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.");
+            finishGroup(speed);
+            section(page,"How it works");
+            explanation(page,"To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.");
+            explanation(page,"Turning a setting off here forgets it, so the camera uses its own again.");
+            explanation(page,"While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.");
+            return;
         }
         if("pixel_watch".equals(id)){
             LinearLayout controls=group(page);
@@ -1469,6 +1504,8 @@ public class SettingsActivity extends Activity {
             }});
 
             mMiscChooseApps=controls.getChildAt(controls.getChildCount()-1);mSubRows.add(mMiscChooseApps);updateMiscPicker();
+
+            navigation(controls,"Pixel camera","Keeps your manual settings","ic_ps_procam",new Runnable(){public void run(){openPage("camera");}});
 
             row(controls,KeyboardBarTweak.KEY,"ic_ps_keyboard",mAccent,"Keyboard bar tweak","Hides the globe under your keyboard and moves the arrow to the right");
 
@@ -1994,9 +2031,25 @@ public class SettingsActivity extends Activity {
 
         final boolean rtlList=Rtl.on()&&dialog.getListView()!=null;
         if(rtlList)for(View p=dialog.getListView();p!=null&&p!=window.getDecorView();p=p.getParent() instanceof View?(View)p.getParent():null)p.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
-        if(dialog.getListView()!=null)dialog.getListView().setOnHierarchyChangeListener(new ViewGroup.OnHierarchyChangeListener(){public void onChildViewAdded(View parent,View child){colorSettingsDialog(child);if(rtlList){child.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);if(child instanceof TextView){((TextView)child).setTextDirection(View.TEXT_DIRECTION_RTL);((TextView)child).setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START);}}}public void onChildViewRemoved(View parent,View child){}});
+        if(dialog.getListView()!=null)dialog.getListView().setOnHierarchyChangeListener(new ViewGroup.OnHierarchyChangeListener(){public void onChildViewAdded(View parent,View child){colorSettingsDialog(child);if(rtlList)rtlChoice(child);}public void onChildViewRemoved(View parent,View child){}});
+        if(rtlList){android.widget.ListView lv=dialog.getListView();for(int i=0;i<lv.getChildCount();i++)rtlChoice(lv.getChildAt(i));}
 
         for(int which:new int[]{AlertDialog.BUTTON_POSITIVE,AlertDialog.BUTTON_NEGATIVE,AlertDialog.BUTTON_NEUTRAL})if(dialog.getButton(which)!=null)dialog.getButton(which).setTextColor(mAccent);
+    }
+
+    private static void rtlChoice(View child){
+        if(child instanceof android.widget.CheckedTextView){
+            child.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
+            ((TextView)child).setTextDirection(View.TEXT_DIRECTION_RTL);((TextView)child).setTextAlignment(View.TEXT_ALIGNMENT_VIEW_END);((TextView)child).setGravity(android.view.Gravity.RIGHT|android.view.Gravity.CENTER_VERTICAL);
+            final android.widget.CheckedTextView c=(android.widget.CheckedTextView)child;
+            c.post(new Runnable(){public void run(){try{
+                android.graphics.drawable.Drawable[] d=c.getCompoundDrawables();
+                if(d[0]==null&&(d[2]!=null||c.getCheckMarkDrawable()!=null))Health.problem("SettingsActivity","dialog choice on the wrong side","right-to-left: a choice dialog's radio or checkbox is on the right instead of the left");
+            }catch(Throwable error){Health.caught(error);}}});
+            return;
+        }
+        child.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
+        if(child instanceof TextView){((TextView)child).setTextDirection(View.TEXT_DIRECTION_RTL);((TextView)child).setTextAlignment(View.TEXT_ALIGNMENT_VIEW_START);}
     }
 
     private void styleSettingsWindow(Window window){
@@ -2114,7 +2167,6 @@ public class SettingsActivity extends Activity {
             final ImageView icon=(ImageView)((LinearLayout)group.getChildAt(group.getChildCount()-1)).getChildAt(0);
             Drawable base=drawable("ic_ps_heartbeat_heart");final HeartbeatDrawable heart=base==null?null:new HeartbeatDrawable(base.mutate());
             if(heart!=null){
-
                 icon.setImageDrawable(heart);icon.setBackground(null);icon.setPadding(0,0,0,0);icon.setElevation(0);icon.setScaleType(ImageView.ScaleType.FIT_XY);
                 LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(dp(56),dp(56));lp.leftMargin=-dp(6);lp.rightMargin=dp(10);lp.topMargin=-dp(6);lp.bottomMargin=-dp(6);icon.setLayoutParams(lp);
 
@@ -2528,6 +2580,52 @@ public class SettingsActivity extends Activity {
     }
 
     private LinearLayout mDarkTimes;private TextView mDarkFrom,mDarkTo;
+    private TextView mCameraShortcut;private static boolean sCameraChecked;
+    private int cameraShortcut(){return PixelCamera.normalizeShutterDenominator(secureNow(PixelCamera.PRESET_DENOMINATOR_KEY,PixelCamera.DEFAULT_SHUTTER_DENOMINATOR));}
+
+    private void pickCameraShortcut(){
+        final int[] picks={50,60,100,120};
+        final String[] labels={"1/50","1/60","1/100","1/120","Custom"};
+        int now=cameraShortcut(),selected=4;
+        for(int i=0;i<picks.length;i++)if(picks[i]==now)selected=i;
+        showSettingsDialog(new AlertDialog.Builder(this).setTitle(I18n.cs("Shortcut speed")).setSingleChoiceItems(I18n.all(labels),selected,(dialog,which)->{
+            dialog.dismiss();
+            if(which>=picks.length){editCameraShortcut();return;}
+            saveCameraShortcut(picks[which],null);
+        }).create());
+    }
+    private void saveCameraShortcut(final int denominator,final AlertDialog dialog){
+        mSaves++;
+        IO.execute(new Runnable(){public void run(){
+            final boolean ok=Root.run("settings put secure "+PixelCamera.PRESET_DENOMINATOR_KEY+" "+denominator+" && am force-stop "+PixelCamera.PACKAGE)!=null;
+            mMain.post(new Runnable(){public void run(){
+                if(isFinishing()||isDestroyed())return;
+                if(ok){if(mCameraShortcut!=null)mCameraShortcut.setText("1/"+denominator);if(dialog!=null)dialog.dismiss();}
+                else{showRootBanner(true);AppToast.makeText(SettingsActivity.this,I18n.cs("Couldn't save: root access needed"),Toast.LENGTH_SHORT).show();}
+            }});
+        }});
+    }
+
+    private void editCameraShortcut(){
+        final android.widget.EditText input=new android.widget.EditText(this);
+        input.setSingleLine(true);input.setSelectAllOnFocus(true);input.setInputType(android.text.InputType.TYPE_CLASS_NUMBER);
+        input.setTextSize(TypedValue.COMPLEX_UNIT_SP,18);input.setTextColor(mText);input.setTextDirection(View.TEXT_DIRECTION_LTR);
+        input.setText(String.valueOf(cameraShortcut()));input.setSelection(input.length());
+        LinearLayout field=new LinearLayout(this);field.setOrientation(LinearLayout.VERTICAL);field.setPadding(dp(24),dp(8),dp(24),0);
+        field.addView(input,new LinearLayout.LayoutParams(-1,-2));
+        final AlertDialog dialog=new AlertDialog.Builder(this).setTitle(I18n.cs("Shutter speed shortcut"))
+                .setMessage(I18n.cs("Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second."))
+                .setView(field).setNegativeButton(I18n.cs("Cancel"),null).setPositiveButton(I18n.cs("Save"),null).create();
+        showSettingsDialog(dialog);
+        final android.widget.Button save=dialog.getButton(AlertDialog.BUTTON_POSITIVE);
+        if(save==null)return;
+        save.setOnClickListener(new View.OnClickListener(){public void onClick(View view){
+            int typed=0;
+            try{typed=Integer.parseInt(input.getText().toString().trim());}catch(NumberFormatException invalid){}
+            if(typed<1||typed>PixelCamera.MAX_SHUTTER_DENOMINATOR){AppToast.makeText(SettingsActivity.this,I18n.cs("Enter a number from 1 to 100000"),Toast.LENGTH_SHORT).show();return;}
+            saveCameraShortcut(typed,dialog);
+        }});
+    }
     private int darkSetting(String key,int fallback){try{return android.provider.Settings.Secure.getInt(getContentResolver(),key,fallback);}catch(Throwable t){return fallback;}}
     private void updateDarkTimes(){
         if(mDarkFrom!=null)mDarkFrom.setText(I18n.cs(DarkPages.time(this,darkSetting(DarkPages.KEY_FROM,DarkPages.DEFAULT_FROM))));
@@ -2772,6 +2870,10 @@ public class SettingsActivity extends Activity {
         if(GboardMain.KEY.equals(key)||GboardToolbar.KEY.equals(key)||GboardPlus.KEY_SHORTCUTS.equals(key)||GboardPlus.KEY_KEYS.equals(key)||GboardPlus.KEY_CLIP.equals(key)||GboardPlus.KEY_HIDE_CHIPS.equals(key)||GboardPlus.KEY_HIDE_MENU.equals(key)||GboardPlus.KEY_HIDE_RIGHT.equals(key)||GboardPlus.KEY_DICTATION.equals(key)||GboardPlus.KEY_ROWS.equals(key)||GboardPlus.KEY_ROWS_TOP.equals(key)||GboardPlus.KEY_FREE.equals(key)||GboardPlus.KEY_DEL_LETTERS.equals(key)||GboardPlus.KEY_AR_NO_AUTOCORRECT.equals(key)||GboardFrost.KEY.equals(key))return put+" && am force-stop "+SuperDarkApps.GBOARD;
 
         if(WatchEsim.KEY.equals(key))return put+" && am force-stop "+WatchEsim.PACKAGE;
+
+        if(PixelCamera.KEY.equals(key))return put+" && am force-stop "+PixelCamera.PACKAGE;
+
+        if(PixelCamera.SHORTCUT_KEY.equals(key))return put+" && am force-stop "+PixelCamera.PACKAGE;
 
         if (Feature.FLASHLIGHT.equals(key) && on) {
             return put + "; settings put secure " + Flashlight.KEY_TARGET + " 0"

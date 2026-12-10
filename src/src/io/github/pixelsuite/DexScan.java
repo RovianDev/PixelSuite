@@ -341,5 +341,4 @@ final class DexScan {
         for (Mth m : ms) if (m.isStatic == isStatic && m.params.length == params) { if (r != null) return null; r = m; }
         return r;
     }
-
 }

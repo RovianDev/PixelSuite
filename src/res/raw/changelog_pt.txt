@@ -1,3 +1,20 @@
+## v3.2.8
+✨ Novidades
+• **A Câmera Pixel mantém seus ajustes manuais**: velocidade do obturador, ISO, foco, balanço de branco, exposição e sombras ficam como você deixou quando reabre a câmera. Nada de ajustar 1/60 de novo toda vez sob luzes que piscam. Volte um ajuste para Automático na câmera para esquecê-lo. (Diversos › Câmera Pixel)
+• **Escolha o que é mantido**: ative ou desative cada ajuste. A página também diz se a sua versão da câmera funciona. (Diversos › Câmera Pixel)
+• **Atalho de velocidade do obturador**: um botão ao lado do controle de velocidade do obturador define sua velocidade favorita com um toque. Escolha 1/50, 1/60, 1/100, 1/120 ou a sua própria velocidade. Ative Passos menores para que + e − andem em passos menores. (Diversos › Câmera Pixel)
+
+💎 Patreon
+• **Pixel dialer**: chamada de WhatsApp pela aba Chamadas: é só tocar numa chamada e escolher o número de WhatsApp dela para ligar pelo WhatsApp, do mesmo jeito que pelos Favoritos.
+
+🛠️ Correções do Patreon
+• **Ícone da área de transferência do Gboard+**: corrige um problema em que a área de transferência não abria enquanto seus cartões salvos apareciam acima do teclado. Agora ela abre sempre.
+• **Gboard+**: corrige um problema em que não dava para deslizar para os lados os cartões salvos acima do teclado.
+• **Colar do Gboard+**: corrige um problema em que um toque podia colar o texto duas vezes.
+• **Feed de widgets**: corrige um problema em que, em raras ocasiões, o feed não abria na tela de bloqueio.
+
+Instale por cima da sua versão atual e reinicie.
+
 ## v3.2.7
 🚀 Atualização de dezembro
 • **Compatível com a atualização de dezembro**: o Pixel Suite está pronto para a atualização do Android de dezembro de 2026.

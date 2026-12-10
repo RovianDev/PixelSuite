@@ -9,7 +9,6 @@ import android.os.SystemClock;
 import android.view.ViewConfiguration;
 
 final class DoubleTapSleep {
-
     private static final String SESSION = "com.android.server.wm.Session";
     private static final String COMMAND_TAP = "android.wallpaper.tap";
     private static final long WINDOW_MS = 400L;

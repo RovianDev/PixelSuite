@@ -127,7 +127,6 @@ final class MenuCheck {
             for (int i = 0; i < menu.getChildCount(); i++) { View v = menu.getChildAt(i); if (v != s && v.getVisibility() == View.VISIBLE && v.getHeight() >= 52 * c.getResources().getDisplayMetrics().density && v.getClass().getName().contains("ComposeView")) { card = v; break; } }
             if (card == null) return;
             LookCheck.settled(card, x, y, new LookCheck.Got() { @Override public void got(int stock) {
-
                 if ((stock >>> 24) >= 0xC0 && (section >>> 24) >= 0xC0 && !LookCheck.near(section, stock, 18)) Health.problem("ComposeMenu", "cards in two colours", "one menu, two card colours: Pixel Suite section " + LookCheck.hex(section) + ", launcher card " + LookCheck.hex(stock) + " (" + look + ")");
             } });
         } });

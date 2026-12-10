@@ -7,7 +7,6 @@ import java.util.List;
 import java.util.concurrent.TimeUnit;
 
 final class Root {
-
     private Root() {}
 
     static List<String> run(String command) {
