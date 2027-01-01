@@ -39,10 +39,12 @@ final class OpacitySlider extends View implements Choreographer.FrameCallback {
         if (!glide) { at = v; atV = 0; invalidate(); } else tick();
     }
 
-    private float left() { return getPaddingLeft() + 44 * d; }
+    boolean plain;
+    private float left() { return getPaddingLeft() + (plain ? 24 : 44) * d; }
     private float right() { return getWidth() - getPaddingRight() - 24 * d; }
 
     private void put(float x) {
+        if (watch != null) watch.run();
         value = Math.max(.01f, Math.min(1f, (x - left()) / Math.max(1f, right() - left())));
         boolean hit = mark > 0 && Math.abs(value - mark) < .025f;
         if (hit) value = mark;
@@ -59,7 +61,7 @@ final class OpacitySlider extends View implements Choreographer.FrameCallback {
     }
 
     private boolean locked;
-    Runnable refused;
+    Runnable refused, watch;
 
     private float dim = 1f;
     private android.animation.ValueAnimator dimming;
@@ -88,15 +90,19 @@ final class OpacitySlider extends View implements Choreographer.FrameCallback {
             if (a == MotionEvent.ACTION_DOWN) { performHapticFeedback(android.view.HapticFeedbackConstants.CLOCK_TICK); if (refused != null) refused.run(); }
             return true;
         }
-        if (a == MotionEvent.ACTION_DOWN) {
-            dragging = true;
-            if (getParent() != null) getParent().requestDisallowInterceptTouchEvent(true);
-            put(e.getX());
-        } else if (a == MotionEvent.ACTION_MOVE && dragging) put(e.getX());
-        else if (a == MotionEvent.ACTION_UP || a == MotionEvent.ACTION_CANCEL) { dragging = false; tick(); }
+
+        if (a == MotionEvent.ACTION_DOWN) { downX = e.getX(); downY = e.getY(); waiting = true; dragging = false; postDelayed(hold, 110); }
+        else if (a == MotionEvent.ACTION_MOVE) {
+            if (waiting) { float dx = Math.abs(e.getX() - downX), dy = Math.abs(e.getY() - downY); if (dy > 6 * d && dy > dx) { waiting = false; removeCallbacks(hold); } else if (dx > 4 * d) take(); }
+            if (dragging) put(e.getX());
+        } else if (a == MotionEvent.ACTION_UP) { removeCallbacks(hold); if (waiting) { take(); put(e.getX()); } waiting = false; dragging = false; tick(); }
+        else if (a == MotionEvent.ACTION_CANCEL) { removeCallbacks(hold); waiting = false; dragging = false; tick(); }
         return true;
     }
 
+    private float downX, downY; private boolean waiting;
+    private final Runnable hold = new Runnable() { @Override public void run() { if (waiting) { take(); put(downX); } } };
+    private void take() { removeCallbacks(hold); waiting = false; dragging = true; if (getParent() != null) getParent().requestDisallowInterceptTouchEvent(true); }
     private void tick() { if (ticking) return; ticking = true; last = 0; Choreographer.getInstance().postFrameCallback(this); }
 
     private static float[] spring(float x, float v, float to, float k, float zeta, float dt) {
@@ -136,9 +142,9 @@ final class OpacitySlider extends View implements Choreographer.FrameCallback {
         float rr = 8 * d, rx = getPaddingLeft() + 12 * d;
         paint.setShadowLayer(0, 0, 0, 0);
         paint.setColor(accent); paint.setStyle(Paint.Style.FILL); paint.setAlpha(Math.round(255 * at));
-        c.drawCircle(rx, cy, rr, paint);
+        if (!plain) c.drawCircle(rx, cy, rr, paint);
         paint.setStyle(Paint.Style.STROKE); paint.setStrokeWidth(1.8f * d); paint.setAlpha(255);
-        c.drawCircle(rx, cy, rr, paint);
+        if (!plain) c.drawCircle(rx, cy, rr, paint);
 
         float h = 3 * d + 1.2f * d * grab;
         paint.setStyle(Paint.Style.FILL);

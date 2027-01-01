@@ -66,7 +66,7 @@ final class LauncherFeatures {
     static boolean on(String key){return Boolean.TRUE.equals(enabled.get(key));}
     static void reload(Activity a){
         Map<String,Boolean> next=new java.util.HashMap<String,Boolean>();
-        for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,DrawerIconColors.KEY,CLEAR_BADGE_MENU,FORCE_STOP_MENU,FOLDER_RENAME_MENU,FOLDER_SORT_MENU})next.put(key,Feature.on(a,key));
+        for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,DrawerIconColors.KEY,CLEAR_BADGE_MENU,FORCE_STOP_MENU,ShareApk.KEY,FOLDER_RENAME_MENU,FOLDER_SORT_MENU})next.put(key,Feature.on(a,key));
         labelLevel=IconLabelScale.level(Settings.Secure.getInt(a.getContentResolver(),LABEL_LEVEL,2));
         SurfaceStyle.refresh();restyle=SurfaceStyle.restyled(a);styleDisc=restyle||!FrostedSurface.dark(a);
         enabled=next;
@@ -78,6 +78,7 @@ final class LauncherFeatures {
         loader = cl;
         LauncherHideSearch.install(cl);
         Safe.run(() -> LauncherHideGlance.install(cl));
+        Safe.run(() -> FeedHome.install(cl));
         Safe.run(() -> WidgetPanel.install(cl));
         Safe.run(() -> SearchDock.install(cl));
         Safe.run(() -> {
@@ -86,7 +87,7 @@ final class LauncherFeatures {
                     Activity a = (Activity) p.thisObject; activity = new WeakReference<Activity>(a); data = new LauncherData(a); reload(a);
                 }
                 protected void afterHookedMethod(Xp.Param p) {
-                    final Activity a=(Activity)p.thisObject;
+                    final Activity a=(Activity)p.thisObject; HomePlaces.watch(a);
                     ContentObserver observer=new ContentObserver(new Handler(Looper.getMainLooper())) {
                         public void onChange(boolean self) {
                             if (activity.get()!=a) return;
@@ -96,7 +97,7 @@ final class LauncherFeatures {
                             refresh();
                         }
                     };
-                    for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,LABEL_LEVEL,GRID_SIZE,DRAWER_GRID_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,SurfaceStyle.KEY,DrawerIconColors.KEY,CLEAR_BADGE_MENU,FORCE_STOP_MENU,FOLDER_RENAME_MENU,FOLDER_SORT_MENU})
+                    for(String key:new String[]{GRID,DRAWER,RENAME,ICONS,DRAG_PILL,HIDE_SHORTCUTS,HIDE_HOME_SHORTCUTS,NO_SWIPE_HINT,LABEL_SIZE,LABEL_LEVEL,GRID_SIZE,DRAWER_GRID_SIZE,FolderDrag.TWO_FINGER,MultiDrag.KEY,SurfaceStyle.KEY,DrawerIconColors.KEY,CLEAR_BADGE_MENU,FORCE_STOP_MENU,ShareApk.KEY,FOLDER_RENAME_MENU,FOLDER_SORT_MENU})
                         a.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(key),false,observer);
                     Xp.setAdditionalInstanceField(a,"pixelsuite_settings_observer",observer);
                     GoogleAliases.publish();
@@ -578,6 +579,18 @@ final class LauncherFeatures {
             if(activeFolderColors.get()!=null&&attr==c.getResources().getIdentifier("folderBackgroundColor","attr",c.getPackageName()))p.setResult(activeFolderColors.get());
             else if(activePreviewColor.get()!=null&&attr==c.getResources().getIdentifier("folderPreviewColor","attr",c.getPackageName()))p.setResult(activePreviewColor.get());
         }});
+
+        try{
+            int n=Xp.hookAllMethods(type("folder.Folder"),"getBackgroundColor",new Xp.Callback(){protected void afterHookedMethod(Xp.Param p){
+                try{Object bg=get(p.thisObject,"mBackground");if(frosted()&&bg instanceof BackdropSurface&&p.getResult() instanceof Integer)p.setResult(((BackdropSurface)bg).chosen((Integer)p.getResult()));}catch(Throwable error){Health.problem("FolderOptions","Folder color","An open folder has Android's color instead of yours: "+error);}
+            }}).size();
+            if(n>0){
+                int m=Xp.hookAllMethods(type("util.QuickstepBackgroundBlurHelper"),"drawFolderBlur",new Xp.Callback(){protected void beforeHookedMethod(Xp.Param p){
+                    try{Object bg=get(p.args[p.args.length-1],"mBackground");if(frosted()&&bg instanceof BackdropSurface&&!((BackdropSurface)bg).keepsLaunchers())p.setResult(null);}catch(Throwable error){Health.caught(error);}
+                }}).size();
+                if(m==0)Health.problem("FolderOptions","Folder color","An open folder is blurred twice: the launcher's own blur wasn't found");else Health.solved("FolderOptions","Folder color");
+            }
+        }catch(Throwable error){Health.problem("FolderOptions","Folder color","An open folder may have Android's color instead of yours: "+error);}
         Xp.hookAllMethods(type("folder.PreviewBackground"),"getBgColor",new Xp.Callback(){protected void afterHookedMethod(Xp.Param p){
             Object delegate=get(p.thisObject,"mInvalidateDelegate");
             if(delegate instanceof View&&styledPreview(((View)delegate).getTag()))p.setResult(FrostedSurface.closedFolderColor(((View)delegate).getContext()));
@@ -1115,6 +1128,14 @@ final class LauncherFeatures {
         if (on(FORCE_STOP_MENU) && ForceStop.target(info) != null) addFolderRow(rows, "Force stop", "pixelsuite_force_stop", 18, badge ? 1 : 0, new View.OnClickListener() {
             public void onClick(View v) { call(popup, "close", true); ForceStop.request(info); }
         });
+        if (on(ShareApk.KEY) && ShareApk.target(info) != null) {
+            int at = 0;
+            if (rows.findViewWithTag("pixelsuite_badge") != null) at++;
+            if (rows.findViewWithTag("pixelsuite_force_stop") != null) at++;
+            addFolderRow(rows, "Share APK", ShareApk.TAG, 19, at, new View.OnClickListener() {
+                public void onClick(View v) { call(popup, "close", true); ShareApk.request(info); }
+            });
+        }
     }
     static void addHomeFolderRows(final Object popup, final Object info) {
         ViewGroup rows = (ViewGroup) get(popup, "systemShortcutContainer");

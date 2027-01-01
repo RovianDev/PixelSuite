@@ -536,7 +536,7 @@ final class DoodleOverlay extends FrameLayout {
                     return true;
                 }
                 case MotionEvent.ACTION_POINTER_DOWN:
-                    if (e.getPointerCount() == 2) { if (host instanceof StudioHost) startZoom(e); else handOff(e); }
+                    if (e.getPointerCount() == 2) { if (host instanceof StudioHost) startZoom(e); else passTouch(e); }
                     return true;
                 case MotionEvent.ACTION_MOVE: {
                     if (mode == ZOOM) { if (e.getPointerCount() >= 2) zoomMove(e); return true; }
@@ -658,7 +658,7 @@ final class DoodleOverlay extends FrameLayout {
 
         void startZoom(MotionEvent e) {
             View c = zoomTarget();
-            if (c == null) { handOff(e); return; }
+            if (c == null) { passTouch(e); return; }
             revertStarted();
             float ox = e.getRawX() - e.getX(), oy = e.getRawY() - e.getY();
             StudioZoom.begin(c, (e.getX(0) + e.getX(1)) / 2f + ox, (e.getY(0) + e.getY(1)) / 2f + oy, spacing(e));
@@ -674,7 +674,7 @@ final class DoodleOverlay extends FrameLayout {
 
         void settleZoom() { StudioZoom.settle(zoomTarget()); }
 
-        void handOff(MotionEvent e) {
+        void passTouch(MotionEvent e) {
             revertStarted();
             View root = getRootView();
             int[] at = new int[2], rootAt = new int[2];

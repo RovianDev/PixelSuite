@@ -1,3 +1,3 @@
-# Pixel Suite 3.2.0 source
+# Pixel Suite 4.0.0 source
 
-Official release: v3.2.0, versionCode 630. See BUILD.md for compilation.
+Official release: v4.0.0, versionCode 1337. See BUILD.md for compilation.

@@ -5,7 +5,7 @@ Blocks ads in Chrome, Google News and other apps. The lists update daily.	Бло
 Fewer ads.\nFaster pages.	Меньше рекламы.\nБыстрее страницы.
 Preparing ad protection…	Подготовка защиты от рекламы…
 Restart the phone once to start blocking.	Перезагрузите телефон один раз, чтобы начать блокировку.
-Unlock with Patreon	Разблокировать с «Патреон»
+Unlock with a membership	Разблокировать по подписке
 Update lists	Обновить списки
 Updating…	Обновление…
 Works in every app and browser, also with Private DNS.	Работает во всех приложениях и браузерах, в том числе с частным DNS.
@@ -26,7 +26,7 @@ Couldn't save site settings. Try again.	Не удалось сохранить �
 Default for all websites	По умолчанию для всех сайтов
 Enter a domain or an http/https URL	Введите домен или URL http/https
 Filtering level	Уровень фильтрации
-Included with your Patreon unlock	Входит в разблокировку «Патреон»
+Included with your membership	Входит в вашу подписку
 Loading site settings…	Загрузка настроек сайтов…
 No allowed websites	Нет разрешённых сайтов
 No filtering	Без фильтрации
@@ -41,7 +41,7 @@ Reset all site settings	Сбросить все настройки сайтов
 Reset all site settings?	Сбросить все настройки сайтов?
 Saving…	Сохранение…
 Tap a website to change its level or use the default.	Нажмите на сайт, чтобы изменить его уровень или выбрать уровень по умолчанию.
-Unlock ad blocking with Patreon	Разблокировать блокировку рекламы с «Патреон»
+Unlock ad blocking with a membership	Разблокировать блокировку рекламы по подписке
 \nDefault for all websites	\nПо умолчанию для всех сайтов
 Close	Закрыть
 Clear search	Очистить поиск
@@ -242,7 +242,7 @@ This purchase pass is not valid for this phone.	Этот пропуск поку
 This purchase was revoked or moved to another phone.	Покупка отозвана или перенесена на другой телефон.
 Unlock	Разблокировать
 Unlocking…	Разблокировка…
-Yours to keep on this phone. Patreon is not required.	Навсегда ваше на этом телефоне. «Патреон» не нужен.
+Yours to keep on this phone. No membership needed.	Навсегда ваше на этом телефоне. Подписка не нужна.
 • **Chrome** (com.android.chrome) — Dark pages\n\nRestart Chrome after adding its scope.	• **Chrome** (com.android.chrome) — Тёмные страницы\n\nПерезапустите Chrome после добавления его области.
 • **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.	• **Chrome** (com.android.chrome) — очистка рекламных блоков в статьях, открытых в Chrome\n\nGoogle Новостям (com.google.android.apps.magazines) область не нужна. Блокировка рекламных доменов использует общесистемный блокировщик.
 • **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.	• **Chrome** (com.android.chrome) — очистка пустых рекламных блоков\n\nПерезапустите Chrome после добавления его области. Блокировке рекламных доменов область не нужна.
@@ -450,8 +450,8 @@ Welcome back!	С возвращением!
 ✨ Quest Complete!	✨ Квест выполнен!
 📜 A Quest for the Kind-Hearted	📜 Квест для добрых сердцем
 Google apps	Приложения Google
-Patreon feature	Функция «Патреон»
-Unlock this feature with Patreon	Разблокируйте эту функцию с «Патреон»
+Membership feature	Функция по подписке
+Unlock this feature with a membership	Разблокируйте эту функцию по подписке
 Android didn't allow the VPN. Open the VPN page and tap Connect.	Android не разрешил VPN. Откройте страницу VPN и нажмите «Подключить».
 Another VPN took over	Другой VPN перехватил подключение
 Checking that websites open…	Проверка открытия сайтов…
@@ -467,7 +467,7 @@ Open-source volunteer server	Волонтёрский сервер с откры
 No server answered	Ни один сервер не ответил
 Server stopped answering	Сервер перестал отвечать
 Trying the faster UDP connection (up to 30 s)…	Пробуем более быстрое UDP-подключение (до 30 с)…
-VPN is a Patreon feature	VPN — функция «Патреон»
+VPN is a membership feature	VPN доступен по подписке
 connections refused	в подключении отказано
 no answer	нет ответа
 Circle to Search isn't available	Circle to Search недоступен
@@ -515,17 +515,14 @@ Call ended	Вызов завершён
 Call log: Alex · Blocked	Журнал звонков: Алекс · Заблокирован
 Call recording	Запись звонков
 Camera (stock)	Камера (стандартная)
-Centered labels. Clearer view.	Подписи по центру. Чище вид.
 Change icon → Icon pack	Изменить значок → Набор значков
 Change icons	Изменить значки
 Choose Icon pack	Выбрать набор значков
 Choose a pack	Выберите набор
-Choose an image	Выберите изображение
 Cleaner articles in Chrome	Статьи в Chrome чище
 Clear all	Очистить все
 Collections	Коллекции
 Connected	Подключено
-Controls within reach	Управление под рукой
 Create	Создать
 Crop	Обрезать
 Crop freely	Свободная обрезка
@@ -536,7 +533,6 @@ Discover	Рекомендации
 Display & touch	Экран и касания
 Do Not Disturb	Не беспокоить
 Done	Готово
-Dot cleared	Точка убрана
 Downloads	Загрузки
 Drag to make a folder	Перетащите, чтобы создать папку
 Edit photo	Изменить фото
@@ -547,12 +543,10 @@ Erase all data	Удалить все данные
 Every tab in view	Все вкладки на виду
 Example app	Пример приложения
 Example pack	Пример набора
-Factory reset locked	Сброс настроек заблокирован
 Father	Отец
 Fill	Заполнить
 Flashlight	Фонарик
 Folder	Папка
-For you	Для вас
 Fri, Oct 16	пт, 16 окт.
 Friday, Oct 16	пятница, 16 окт.
 Friend	Друг
@@ -566,35 +560,25 @@ Hide several apps	Скрыть несколько приложений
 Hold	Удерживать
 Hold and drag pinned apps	Удерживайте и перетаскивайте закреплённые приложения
 Hold to unhide	Удерживайте, чтобы показать
-How about this spot?	Как насчёт этого места?
 Incoming call declined	Входящий вызов отклонён
 Incoming call deflected	Входящий вызов переадресован
-Incoming calls quiet	Входящие звонки без звука
 Internet	Интернет
-Keep Notes	Google Keep
-Let's find a new place.	Найдём новое место.
 Lock	Заблокировать
 Manage suggested contacts	Управлять предложенными контактами
 Message	Сообщение
 Minus hides the contacts row	Минус скрывает ряд контактов
-Mobile bookmarks	Мобильные закладки
 Mobile network	Мобильная сеть
 More of your feed	Больше из вашей ленты
 My folder	Моя папка
 New tab	Новая вкладка
 Newest first	Сначала новые
 News article	Новостная статья
-No empty ad boxes	Без пустых рекламных блоков
 No recent apps	Нет недавних приложений
-No sponsored gaps	Без спонсорских пробелов
 Notifications	Уведомления
 OTA blocker	Блокировщик OTA
 Oct 12, 10:20	12 окт., 10:20
 Oct 8, 08:10	8 окт., 08:10
-One app. Your choice.	Одно приложение. Ваш выбор.
 Open. Swipe. Close.	Открыть. Смахнуть. Закрыть.
-Order saved	Порядок сохранён
-Other bookmarks	Другие закладки
 Packages blocked	Пакеты заблокированы
 Perfect. See you there!	Отлично. До встречи!
 Phone	Телефон
@@ -615,18 +599,15 @@ Recorded	Записано
 Recording	Запись
 Recording saved	Запись сохранена
 Recordings / Calls	Recordings / Calls
-Restricted packages	Ограниченные пакеты
 Scan QR code	Сканировать QR-код
 Scan your carrier's code	Отсканируйте код оператора
 Screenshot	Скриншот
 Screenshot saved	Скриншот сохранён
-Scroll to continue	Прокрутите, чтобы продолжить
 Search the web	Искать в интернете
 Select	Выбрать
 Select apps	Выбрать приложения
 Sep 30, 21:00	30 сент., 21:00
 Share or restore hidden apps	Поделиться скрытыми приложениями или восстановить их
-Show touches	Показывать нажатия
 Sites	Сайты
 Software updates	Обновления ПО
 Sort  ⌄	Сортировка  ⌄
@@ -658,7 +639,6 @@ Yes! A coffee sounds good.	Да! Кофе — отличная идея.
 Yesterday	Вчера
 Yesterday 18:30	Вчера 18:30
 Your Pixel. Your way.	Ваш Pixel. Ваш стиль.
-Your tabs	Ваши вкладки
 ‹ Back	‹ Назад
 ↓ Move to bottom	↓ Переместить вниз
 Lock folder	Заблокировать папку
@@ -767,12 +747,12 @@ Ad blocker	Блокировщик рекламы
 Ad blocking for news browsing	Блокировка рекламы при чтении новостей
 Add-ons for Chrome+.	Дополнения для Chrome+.
 Adds Scan QR code to Mobile network when your carrier isn't listed	Добавляет «Сканировать QR-код» в «Мобильная сеть», если вашего оператора нет в списке
-All of Gboard+ at once. Your choices are kept while it's off	Весь Gboard+ сразу. Ваш выбор сохраняется, пока он выключен
+Turns all of Gboard+ on or off. Your choices are kept	Весь Gboard+ сразу. Ваш выбор сохраняется, пока он выключен
 Allow screenshots of secure screens	Разрешить скриншоты защищённых экранов
 Allow update notifications	Разрешить уведомления об обновлениях
 Always show Clear all	Всегда показывать «Очистить все»
 Always-on display	Всегда включённый экран
-Always-on display while plugged in	Всегда включённый экран при зарядке
+Keeps the always-on display on while your phone is plugged in	Всегда включённый экран при зарядке
 Apps & folders lock	Блокировка приложений и папок
 App drawer	Меню приложений
 App drawer folders	Папки в меню приложений
@@ -792,7 +772,7 @@ Backup & Restore keeps every saved version, also of uninstalled apps.	«Резе
 Backup restored	Резервная копия восстановлена
 Backup saved	Резервная копия сохранена
 Battery saver can still turn it off.	Режим энергосбережения всё ещё может его отключить.
-Block ads, with filtering per site	Блокировка рекламы с фильтрацией для каждого сайта
+Blocks ads, with its own level for each site	Блокировка рекламы с фильтрацией для каждого сайта
 Blocks ads while you read the news.	Блокирует рекламу, пока вы читаете новости.
 Blur Off	Без размытия
 Blur Off\nNo blur, solid surfaces.\n\nStock\nThe system's own look.\n\nFrosted Glass (Default)\nBlurs what's behind folders, menus and messages.	«Без размытия»\nБез размытия, сплошные поверхности.\n\n«Стандарт»\nСобственный вид системы.\n\n«Матовое стекло» (по умолчанию)\nРазмывает то, что за папками, меню и сообщениями.
@@ -866,7 +846,7 @@ Draw on screenshots and photos.	Рисуйте на скриншотах и фо
 Draw shapes and arrows on screenshots.	Рисуйте фигуры и стрелки на скриншотах.
 Draw shapes on photos: Edit → Doodles. They stay editable.	Рисуйте фигуры на фото: Изменить → «Рисунки». Их можно править позже.
 Ends	До
-Erase all data is greyed out in Settings while OTA blocker is on.	Пока включён блокировщик OTA, «Удалить все данные» в настройках неактивно.
+Greys out Erase all data in Settings while OTA blocker is on.	Пока включён блокировщик OTA, «Удалить все данные» в настройках неактивно.
 Every feature, fix and release	Каждая функция, исправление и релиз
 Feature preview	Предпросмотр функции
 Features preview	Предпросмотр функций
@@ -880,13 +860,13 @@ Folder grid	Сетка папки
 Folder sorting	Сортировка папки
 Folders	Папки
 Folders first, then your newest files.	Сначала папки, потом самые новые файлы.
-Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu.	Папки растут вместе с числом приложений. Выберите сетку в меню с тремя точками каждой папки.
+Folders grow as you add apps. Pick a grid from each folder's three-dot menu.	Папки растут вместе с числом приложений. Выберите сетку в меню с тремя точками каждой папки.
 Folders, dragging and app shortcuts	Папки, перетаскивание и ярлыки приложений
 Folders, dragging and app shortcuts.	Папки, перетаскивание и ярлыки приложений.
 Folders, drawer, names, search bar and recents	Папки, меню приложений, названия, строка поиска и недавние
 Folders, names, search bar and recents.	Папки, названия, строка поиска и недавние.
 Follows your dark theme schedule. In light theme, normal colors and blur come back.	Следует расписанию тёмной темы. В светлой теме возвращаются обычные цвета и размытие.
-For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.	Для Pixel Watch со своим мобильным тарифом: её сеть тоже отключается. Нужно приложение Pixel Suite для часов.
+If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.	Для Pixel Watch со своим мобильным тарифом: её сеть тоже отключается. Нужно приложение Pixel Suite для часов.
 For fingerprint or PIN protection, use Privacy & Security.	Для защиты отпечатком или PIN-кодом используйте «Конфиденциальность и безопасность».
 Free screenshot crop	Свободная обрезка скриншотов
 From Chrome to Chrome+	От Chrome к Chrome+
@@ -1006,10 +986,10 @@ Quick actions from your phone's buttons.	Быстрые действия кно�
 Recent	Недавние
 Record and save calls	Запись и сохранение звонков
 Record calls in the Phone app, in any country, without the announcement	Записывайте звонки в приложении «Телефон» в любой стране без предупреждения
-Reduce screenshot delay	Уменьшить задержку скриншота
+Faster screenshots	Уменьшить задержку скриншота
 Refresh rate slider	Ползунок частоты обновления
 Removes sponsored cards from your feed, with no gaps left	Убирает спонсорские карточки из ленты, не оставляя пробелов
-Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space.	Убирает строку поиска внизу главного экрана. Док опускается, и приложения занимают освободившееся место.
+Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space.	Убирает строку поиска внизу главного экрана. Док опускается, и приложения занимают освободившееся место.
 Removing apps from the home screen doesn't uninstall them.	При удалении приложений с главного экрана они не удаляются с телефона.
 Rename apps	Переименование приложений
 Reopen Settings to see the change.	Откройте настройки заново, чтобы увидеть изменение.
@@ -1047,8 +1027,8 @@ Show toasts	Показывать всплывающие сообщения
 Shows right away everywhere. Tap the reset arrow for the original icon.	Сразу видно везде. Нажмите стрелку сброса, чтобы вернуть исходный значок.
 Shows right away everywhere. Work profile and Private Space apps keep their names.	Сразу видно везде. Приложения в рабочем профиле и личном пространстве сохраняют свои названия.
 Silence	Без звука
-Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.	«Без звука», «Не беспокоить» и «Не надоедать» включаются удержанием и выключаются следующим. «Без помех» включает все три сразу.
-Silences calls and keeps you connected. Add its Quick Settings tile.	Глушит звонки и оставляет вас на связи. Добавьте плитку в Быстрые настройки.
+Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.	«Без звука», «Не беспокоить» и «Не надоедать» включаются удержанием и выключаются следующим. «Без помех» включает все три и отключает все остальные звуки, в том числе медиа. Звонят только ваши будильники. Удержите ещё раз: звук станет прежним, а «Не беспокоить» и «Не надоедать» выключатся.
+Silences calls and keeps you connected. Add its Quick settings tile.	Глушит звонки и оставляет вас на связи. Добавьте плитку в Быстрые настройки.
 Single tap	Одно нажатие
 Small fixes, simple controls.	Мелкие исправления, простое управление.
 Smoother hand-crafted animations, built-in extensions, bottom controls and a custom speed dial.	Более плавные анимации ручной работы, встроенные дополнения, управление внизу и своя панель быстрого доступа.
@@ -1075,7 +1055,7 @@ Take a screenshot	Сделать скриншот
 Tap Extensions on Chrome's new tab page to use them. Tap one for its settings, or hold it to pin it to the toolbar.	Нажмите «Дополнения» на странице новой вкладки Chrome, чтобы пользоваться ими. Нажмите на дополнение, чтобы открыть его настройки, или удерживайте, чтобы закрепить на панели.
 Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.	Нажмите «Дополнения» на странице новой вкладки, чтобы пользоваться ими. Удерживайте дополнение, чтобы закрепить его на панели.
 Tap an app to see its saved versions.	Нажмите на приложение, чтобы увидеть его сохранённые версии.
-Tap or Double-tap to wake	Пробуждение касанием или двойным касанием
+Tap or double tap to wake	Пробуждение касанием или двойным касанием
 Text size	Размер текста
 That isn't a Pixel Suite backup	Это не резервная копия Pixel Suite
 The 3 newest versions of each app are kept.	Хранятся 3 самые новые версии каждого приложения.
@@ -1174,7 +1154,7 @@ Unexpected APK size	Неожиданный размер APK
 Update could not be downloaded or verified. Check your connection and try again.	Не удалось скачать или проверить обновление. Проверьте подключение и повторите попытку.
 Verified. Opening Android installer…	Проверено. Открываем установщик Android…
 Verifying the official releases…	Проверка официальных релизов…
-Add the VPN tile to Quick Settings to connect with one tap.	Добавьте плитку VPN в Быстрые настройки, чтобы подключаться одним нажатием.
+Add the VPN tile to Quick settings to connect with one tap.	Добавьте плитку VPN в Быстрые настройки, чтобы подключаться одним нажатием.
 Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.	Только Chrome: включите VPN в дополнениях Chrome. Его использует только Chrome, и сайты видят эту страну.
 Connect	Подключить
 Couldn't connect	Не удалось подключиться
@@ -1194,7 +1174,7 @@ Refresh servers	Обновить серверы
 Tap Refresh servers	Нажмите «Обновить серверы»
 Turn off	Выключить
 Use for all apps	Для всех приложений
-VPN is part of Patreon premium	VPN входит в «Патреон» премиум
+VPN is part of the membership	VPN входит в подписку
 Couldn't ask for VPN permission	Не удалось запросить разрешение на VPN
 VPN permission is needed to connect	Для подключения нужно разрешение на VPN
 Russia	Россия
@@ -1229,7 +1209,7 @@ just now	только что
 1 hour ago	1 час назад
 1 day ago	1 день назад
 Ad lists: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite's own blocker.	Списки рекламы: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Собственный блокировщик Pixel Suite.
-The Ad blocker is part of Pixel Suite's Patreon features	Блокировщик рекламы входит в функции «Патреон» в Pixel Suite
+The Ad blocker is part of the Pixel Suite membership	Блокировщик рекламы входит в подписку Pixel Suite
 Root access is needed	Нужен root-доступ
 Off: ads are no longer blocked	Выключено: реклама больше не блокируется
 Couldn't download the ad lists (no connection?). The current list stays.	Не удалось загрузить списки (нет сети?). Текущий список остаётся.
@@ -1388,7 +1368,7 @@ Reboot to finish updating. Long-press to hide.	Перезагрузите тел
 Couldn't reboot: root access needed	Не удалось перезагрузить: нужен root-доступ
 Search in Chrome	Искать в Chrome
 Couldn't refresh: root access needed	Не удалось обновить: нужен root-доступ
-See-through keyboard background, with rims	Полупрозрачный фон клавиатуры с окантовкой
+A see-through keyboard with glowing edges	Полупрозрачный фон клавиатуры с окантовкой
 The keyboard's background turns to frosted glass: what's behind it shows through, blurred, with the rims. The keys stay as they are.	Фон клавиатуры становится матовым стеклом: то, что за ней, просвечивает размытым, с окантовкой. Клавиши остаются прежними.
 Frosted Gboard	Матовый Gboard
 Follows the phone language	Как язык телефона
@@ -1607,7 +1587,6 @@ Extra life	Доп. жизнь
 Bigger blast	Взрыв больше
 Speed up	Быстрее
 Portal open!	Портал открыт!
-Weapon upgrade!	Оружие улучшено!
 Rockets!	Ракеты!
 Double points	Двойные очки
 Poison bombs!	Ядовитые бомбы!
@@ -1682,7 +1661,7 @@ Shown	Показана
 Hidden	Скрыта
 Swipe gestures still work, also with the gesture bar hidden.	Жесты смахивания продолжают работать, даже когда панель жестов скрыта.
 Hide At a Glance	Скрыть «Самое важное»
-Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets.	Убирает «Самое важное» с верхней части главного экрана. Строка свободна для ваших приложений, папок и виджетов.
+Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets.	Убирает «Самое важное» с верхней части главного экрана. Строка свободна для ваших приложений, папок и виджетов.
 Hold an app, folder or widget and drop it in the free row.	Удерживайте приложение, папку или виджет и перетащите в свободную строку.
 For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.	Для Android 16 и более ранних версий. В более новых версиях «Самое важное» можно убрать прямо на главном экране.
 Code autofill	Автозаполнение кодов
@@ -1710,8 +1689,6 @@ Invisible	Невидимый
 Solid	Сплошной
 How much of the feed's background shows. The status bar and home bar follow it.	Насколько виден фон ленты. Строка состояния и полоса жестов подстраиваются под него.
 Hold a widget to move, resize or remove widgets, then tap the check mark.	Удерживайте виджет, чтобы перемещать виджеты, менять их размер или удалять, затем нажмите на галочку.
-Ditch the Google feed. Build your own.	Забудьте о ленте Google. Создайте свою.
-Strip out the Google feed completely and replace it with a fully customizable page of your own widgets.	Полностью уберите ленту Google и замените её страницей с вашими виджетами, которую можно настроить как угодно.
 Home screen	Главный экран
 Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.	Ваши виджеты в одном свайпе от экрана блокировки. Любое приложение, любой размер, без разблокировки телефона.
 How much of the feed's background shows.	Насколько виден фон ленты.
@@ -1721,22 +1698,16 @@ Couldn't add that widget	Не удалось добавить этот видж�
 Open apps without unlocking	Открывать приложения без разблокировки
 Saved.	Сохранено.
 Pixel Suite and Settings always ask to unlock.	Pixel Suite и Настройки всегда просят разблокировать телефон.
-Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.	Выбранные приложения открываются прямо на экране блокировки, без отпечатка, поэтому выбирайте внимательно. После выхода из приложения вы вернётесь на экран блокировки.
+The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.	Выбранные приложения открываются прямо на экране блокировки, без отпечатка, поэтому выбирайте внимательно. После выхода из приложения вы вернётесь на экран блокировки.
 Apps that open without unlocking	Приложения, открывающиеся без разблокировки
 Choose which apps open from the lock screen	Выберите, какие приложения открываются с экрана блокировки
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking. Swipe right to go back.	На экране блокировки приложение сначала просит разблокировать телефон, если вы не выбрали его в «Открывать приложения без разблокировки». Проведите вправо, чтобы вернуться.
 Your widgets, the weather and the date, one swipe from your home screen.	Ваши виджеты, погода и дата — в одном свайпе от главного экрана.
 Side	Сторона
-The feed comes in from this side of your home screen.	Лента появляется с этой стороны главного экрана.
-The feed comes in from this side of the lock screen.	Лента появляется с этой стороны экрана блокировки.
 Keep the Google feed	Оставить ленту Google
 Swipe the other way for the Google feed.	Проведите в другую сторону, чтобы открыть ленту Google.
-Choose the side for each feed. On the home screen, the Google feed can stay on the other side.	Выберите сторону для каждой ленты. На главном экране лента Google может остаться с другой стороны.
 Tap the date for your calendar and the weather for the forecast.	Нажмите на дату, чтобы открыть календарь, и на погоду, чтобы увидеть прогноз.
-To close a feed, swipe it back the way it came.	Чтобы закрыть ленту, проведите её обратно в ту сторону, откуда она появилась.
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.	На экране блокировки приложение сначала просит разблокировать телефон, если вы не выбрали его в «Открывать приложения без разблокировки».
-A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.	Полностью настраиваемая страница с вашими виджетами — с той стороны, которую вы выберете. Оставьте ленту Google с другой стороны или уберите её.
-Your own widgets, left or right.	Ваши виджеты — слева или справа.
 Left	Слева
 Right	Справа
 Google feed	Лента Google
@@ -1748,7 +1719,7 @@ Quick USB modes	Быстрые режимы USB
 Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.	Переключайтесь на передачу файлов, USB-модем и другие режимы USB без отпечатка или PIN-кода, пока телефон разблокирован.
 More USB options	Другие настройки USB
 Block WhatsApp calls	Блокировать звонки WhatsApp
-While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.	Пока включено «Не надоедать», звонки WhatsApp до вас не доходят, а звонящий видит «Не удаётся позвонить». Сообщения и ваши собственные звонки работают как обычно.
+WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.	Пока включено «Не надоедать», звонки WhatsApp до вас не доходят, а звонящий видит «Не удаётся позвонить». Сообщения и ваши собственные звонки работают как обычно.
 WhatsApp call turned away by Do Not Annoy	«Не надоедать» отклонил звонок WhatsApp
 Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.	Отклоняет звонки WhatsApp, пока включено «Не надоедать» и включена блокировка звонков WhatsApp. Перезапустите WhatsApp после добавления этой области.
 Opens folders with thousands of files quickly, in every app, without empty folders after going back. Reboot after adding this scope.	Быстро открывает папки с тысячами файлов в любом приложении, без пустых папок после возврата назад. Перезагрузитесь после добавления этой области.
@@ -1802,7 +1773,6 @@ Demon Twins	Демонические близнецы
 Glitch Emperor	Император глитчей
 What each extension does	Что делает каждое дополнение
 Kept from updates while {0} is on, so an update can't break it. Turn that off to let it update.	Не обновляется, пока включено «{0}», чтобы обновление его не сломало. Выключите, чтобы разрешить обновление.
-Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.	Опции, работающие внутри приложения, например «Блокировать звонки WhatsApp», не дают ему обновляться, пока включены. Здесь оно показано заблокированным.
 Its data wasn't found	Данные приложения не найдены
 Its saved data is incomplete	Сохранённые данные неполные
 The app isn't installed	Приложение не установлено
@@ -1818,10 +1788,7 @@ A new search bar on your home screen. Find apps, contacts, files, settings and m
 Look	Внешний вид
 Color	Цвет
 Blurs what's behind the bar, with glowing edges.	Размывает то, что за строкой, и добавляет светящиеся края.
-How much of the outer bar shows.	Насколько видна внешняя строка.
-How much of the search box and side buttons shows.	Насколько видны поле поиска и боковые кнопки.
 Voice search, Google Lens, Song search	Голосовой поиск, Google Объектив, Поиск песни
-Choose and order what shows up	Выберите, что показывать и в каком порядке
 Web search	Поиск в интернете
 What to search	Что искать
 Search inside files	Поиск внутри файлов
@@ -1851,9 +1818,7 @@ Shortcut	Ярлык
 Add a button	Добавить кнопку
 Choose an app	Выберите приложение
 Couldn't open your contacts	Не удалось открыть контакты
-Getting the app's shortcuts…	Получаем ярлыки приложения…
 Go to your home screen once, then try again.	Откройте главный экран, затем повторите попытку.
-In the search box	В поле поиска
 Left side	Слева
 Right side	Справа
 Looking through your files…	Просматриваем ваши файлы…
@@ -1864,8 +1829,6 @@ Move right	Переместить вправо
 Move up	Переместить вверх
 No buttons	Нет кнопок
 Preview	Предпросмотр
-Results show in this order. Turn off what you don't need.	Результаты идут в этом порядке. Выключите то, что не нужно.
-That side is full	Эта сторона заполнена
 This app has no shortcuts	У этого приложения нет ярлыков
 This contact has no phone number	У этого контакта нет номера телефона
 Turn Pixel search off and on again to allow searching your files.	Выключите и снова включите Поиск Pixel, чтобы разрешить поиск по файлам.
@@ -1957,7 +1920,7 @@ Added to favorite contacts	Добавлено в избранные контак
 Hold the search bar and add contacts first	Сначала удерживайте строку поиска и добавьте контакты
 No favorites in your dialer yet	В телефоне пока нет избранных
 Hide swipe-up hint	Скрыть подсказку о свайпе вверх
-Stops the hint that plays after a few short swipes that don't open the drawer.	Отключает подсказку, которая появляется после нескольких коротких свайпов, не открывших меню приложений.
+Stops the hint that shows after a few short swipes that don't open the drawer.	Отключает подсказку, которая появляется после нескольких коротких свайпов, не открывших меню приложений.
 Closing animation	Анимация закрытия
 Shutter	Шторка
 Glide	Скольжение
@@ -2014,13 +1977,9 @@ Calls, contacts, favorites and call recording.	Звонки, контакты, �
 Calls, favorites, contacts and recordings	Звонки, избранное, контакты и записи
 Dialer settings	Настройки звонилки
 Theme, sounds and call recording	Тема, звуки и запись звонков
-Install the Pixel Suite apps module in your root manager, then restart your phone.	Установите модуль Pixel Suite Apps в менеджере root и перезагрузите телефон.
 Look for new pages	Вид новых страниц
 Open Image to PDF	Открыть «Изображение в PDF»
 Open Pixel dialer	Открыть Pixel звонилку
-Photograph pages or pick photos	Снимите страницы или выберите фото
-Photograph pages or pick photos, straighten and tidy them, then save or share them as one PDF.	Снимите страницы или выберите фото, выровняйте и поправьте их, затем сохраните или отправьте одним PDF.
-Shows Image to PDF with your apps, with its own icon.	Показывает «Изображение в PDF» среди ваших приложений со своим значком.
 The Scan to PDF button on the search bar is set in Pixel search.	Кнопка «Сканировать в PDF» на строке поиска настраивается в разделе «Поиск Pixel».
 Turn Pixel dialer on first	Сначала включите Pixel звонилку
 Turn each app on or off and change its settings.	Включайте и отключайте каждое приложение и меняйте его настройки.
@@ -2116,7 +2075,7 @@ Delete these files?	Удалить эти файлы?
 Pinned	Закреплено
 Up to 5 apps that always come first in Featured apps. Tap an app to unpin it.	До 5 приложений, которые всегда идут первыми в избранных. Нажмите на приложение, чтобы открепить его.
 Seconds in the status bar	Секунды в строке состояния
-The clock at the top shows seconds. Uses a little more battery.	Часы вверху показывают секунды. Расходует чуть больше заряда.
+Shows seconds on the clock. Uses a little more battery.	Часы вверху показывают секунды. Расходует чуть больше заряда.
 Pull down at the top of the feed to search. Works even with the search bar off.	Потяните вниз вверху ленты, чтобы искать. Работает, даже если строка поиска выключена.
 Use Pixel search on the lock screen?	Использовать Поиск Pixel на заблокированном экране?
 Touch the fingerprint sensor to turn it on. Opening apps and other results still asks you to unlock.	Коснитесь сканера отпечатков, чтобы включить. Чтобы открыть приложения и другие результаты, всё равно нужна разблокировка.
@@ -2186,24 +2145,18 @@ Clear badge clears the notifications that can be dismissed, and the dot goes awa
 • **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Лаунчер Pixel** (com.google.android.apps.nexuslauncher) — меню удержания\n• **Системный фреймворк** (system) — «Остановить»
 Hold the home screen and choose Pixel Suite settings.	Удерживайте главный экран и выберите «Настройки Pixel Suite».
 One panel	Одна панель
-Show hold menus as one panel instead of Pixel launcher's separate cards.	Показывать меню удержания одной панелью вместо отдельных карточек Лаунчера Pixel.
-With One panel off, an app's shortcuts get their own card when they aren't hidden.	Когда «Одна панель» выключена, ярлыки приложения показываются на отдельной карточке, если они не скрыты.
 Shortcut order	Порядок ярлыков
 Pixel launcher's own shortcuts	Собственные ярлыки Pixel launcher
 Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	Порядок ярлыков определяет, где показываются ярлыки Pixel Suite, когда вы удерживаете приложение: выше или ниже собственных ярлыков Pixel launcher.
 Pixel Suite section	Раздел Pixel Suite
-Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Ярлыки Pixel Suite в отдельном разделе. Нажмите на него, чтобы открыть или закрыть.
 Open both at once	Открывать оба сразу
-Keep the Pixel Suite section open when you open Shortcuts or Actions.	Раздел Pixel Suite остаётся открытым, когда вы открываете «Ярлыки» или «Действия».
 Show Pixel Suite shortcuts	Показать ярлыки Pixel Suite
 Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Отключите любой из собственных ярлыков Pixel launcher, чтобы скрыть его. Если отключить все, раздел «Действия» исчезнет.
 Feature health	Состояние функций
 What an update broke, the moment it does	Что сломало обновление — сразу видно
 Something stopped working	Что-то перестало работать
 Everything works	Всё работает
-Not marked as good yet	Ещё не отмечено как исправное
 No checks yet	Проверок пока нет
-Mark everything as good	Отметить всё как исправное
 Chrome	Chrome
 Pixel Suite	Pixel Suite
 Crash	Сбой
@@ -2228,8 +2181,7 @@ Share report	Поделиться отчётом
 Working	Работает
 Errors	Ошибки
 Normal features	Обычные функции
-Patreon features	Функции Patreon
-Collecting logs…	Сбор журналов…
+Membership features	Функции по подписке
 Analyzes every feature and finds what needs fixing	Проверяет каждую функцию и находит, что нужно исправить
 Health check	Проверка состояния
 Pixel Suite health check	Проверка состояния Pixel Suite
@@ -2245,7 +2197,6 @@ Wallet (stock) opens Google Wallet.	Кошелёк (стандартно) отк
 Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	Включайте и выключайте фонарик, открывайте камеру или Google Кошелёк (стандартно) либо ничего не делайте.
 Share the app APK	Отправить APK приложения
 No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	Личные данные и информация не извлекаются. Отправляется только базовый APK приложения и ничего больше. Это помогает найти несовместимости и исправить их.
-For Android system features, Android's own system file is shared instead.	Для системных функций Android вместо этого отправляется собственный системный файл Android.
 Android (system)	Android (система)
 Share the Android system file	Отправить системный файл Android
 No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	Личные данные и информация не извлекаются. Отправляется только собственный системный файл Android (services.jar) и ничего больше. Это помогает найти несовместимости и исправить их.
@@ -2281,8 +2232,8 @@ Shutter speed, ISO, focus and your other manual settings stay as you set them wh
 Shutter speed shortcut	Быстрая кнопка выдержки
 Your Pixel camera version ({0}) isn't supported yet.	Ваша версия Камеры Pixel ({0}) пока не поддерживается.
 To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	Чтобы забыть настройку, верните её в камере на «Авто». Сброс всех настроек в камере забывает их все.
-The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	Кнопка появляется рядом с регулятором выдержки: одно касание задаёт эту выдержку. Кнопки + и − меняют её более мелкими шагами.
 While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	Пока это включено, Блокировщик Play Маркета не даёт Камере Pixel обновляться, чтобы обновление ничего не сломало.
+The Play Store blocker keeps Android Auto from updating, so an update can't break these features.	Блокировщик Play Маркета не даёт Android Auto обновляться, чтобы обновление не сломало эти функции.
 Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	Введите число после 1/ (от 1 до 100000). 60 означает 1/60 секунды.
 Enter a number from 1 to 100000	Введите число от 1 до 100000
 • **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Камера Pixel** (com.google.android.GoogleCamera)\n\nОткройте камеру заново после добавления её области.
@@ -2309,3 +2260,862 @@ Shortcut speed	Выдержка для кнопки
 Finer steps	Более мелкий шаг
 The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	Кнопки + и − проходят больше значений, например 1/50, 1/60 и 1/100.
 Turning a setting off here forgets it, so the camera uses its own again.	Если выключить настройку здесь, она забывается, и камера снова использует свою.
+Replace the installed app?	Заменить установленное приложение?
+This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good.	Эта сохранённая копия подписана иначе, чем приложение на телефоне, поэтому её нельзя установить поверх. «Заменить» сначала удаляет установленное приложение, а затем возвращает сохранённую копию. Всё, что сейчас есть в установленном приложении, удаляется навсегда.
+Share APK	Поделиться APK
+Getting the APK ready…	Подготовка APK…
+This app isn't installed	Это приложение не установлено
+Couldn't share this APK	Не удалось поделиться этим APK
+Hold an app and choose Share APK to send it to someone.	Удерживайте приложение и выберите «Поделиться APK», чтобы отправить его кому-нибудь.
+Share APK sends an app to someone. Apps made of several parts go out as one .apks file.	«Поделиться APK» отправляет приложение кому-нибудь. Приложения из нескольких частей уходят одним файлом .apks.
+Root	Root
+Keep root	Сохранение root
+Updating anyway? Turn on {0} first.	Всё равно обновляетесь? Сначала включите «{0}».
+Keep root through system updates.	Сохранение root при обновлениях системы.
+Keep root through system updates	Сохранение root при обновлениях системы
+{0} kept through system updates	{0} сохраняется при обновлениях системы
+Keep root through updates	Сохранять root при обновлениях
+Keep {0} through updates	Сохранять {0} при обновлениях
+After a system update, root is put back on the new system before you restart.	После обновления системы root возвращается в новую систему до перезагрузки.
+APatch isn't supported yet	APatch пока не поддерживается
+No supported root app found	Поддерживаемое root-приложение не найдено
+Couldn't set this up	Не удалось настроить
+Off. An update will remove root	Выключено. Обновление удалит root
+Testing…	Проверка…
+Installing to the inactive slot…	Установка в неактивный слот…
+Patching the new system…	Патч новой системы…
+Finishing the update…	Завершение обновления…
+Getting ready for the update…	Подготовка к обновлению…
+Test passed	Проверка пройдена
+Test failed. Nothing was changed on your system	Проверка не пройдена. В вашей системе ничего не изменено
+Done. Restart to finish	Готово. Перезагрузите, чтобы завершить
+Couldn't finish. Open {0} before restarting	Не удалось завершить. Откройте {0} перед перезагрузкой
+Update stopped. Root kept on this system	Обновление остановлено. Root сохранён в этой системе
+Installing the update…	Установка обновления…
+{0} isn't installed the usual way, so it can't be kept	{0} установлен нестандартно, поэтому сохранить его нельзя
+This system's original image wasn't found	Оригинальный образ этой системы не найден
+Updated with root kept	Обновлено, root сохранён
+Keep root after the update	Сохранить root после обновления
+Show or hide details	Показать или скрыть подробности
+Prepare root for the update	Подготовить root к обновлению
+Install the update	Установить обновление
+Patch the new system with {0}	Пропатчить новую систему через {0}
+Install to the inactive slot	Установить в неактивный слот
+Check it and arm the bootloop guard	Проверить и включить защиту от бутлупа
+your root app	вашего root-приложения
+Root app	Root-приложение
+Found on this phone	Найдено на этом телефоне
+Not on this phone	Нет на этом телефоне
+Last update	Последнее обновление
+Updated to {0} with root kept.	Обновлено до {0}, root сохранён.
+The update didn't start, so the phone went back to the previous system. Root was kept.	Обновление не запустилось, поэтому телефон вернулся к прежней системе. Root сохранён.
+Updated to {0} with root. Some modules were paused to get past a stuck start. Turn them back on in your root app when they support this system.	Обновлено до {0} с root. Некоторые модули приостановлены, чтобы пройти зависший запуск. Включите их в root-приложении, когда они будут поддерживать эту систему.
+The new system didn't finish starting, even with modules paused.	Новая система не запустилась до конца даже с приостановленными модулями.
+No system update since this was turned on	С момента включения обновлений системы не было
+Pixel Suite finds your root app by itself. When a system update installs, it patches the new system the same way that app does, before you restart.	Pixel Suite сам находит ваше root-приложение. Когда устанавливается обновление системы, он патчит новую систему так же, как это делает приложение, до перезагрузки.
+Your current system keeps its root, so the phone can always go back to it. The bootloader is never touched.	Текущая система сохраняет root, поэтому телефон всегда может к ней вернуться. Загрузчик никогда не затрагивается.
+Hold the card to run a test. It patches the other slot, checks it and puts the original back.	Удерживайте карточку, чтобы запустить проверку. Она патчит другой слот, проверяет его и возвращает оригинал.
+• **System Framework** (system), so a restart waits until root is on the new system	• **System Framework** (system), чтобы перезагрузка ждала, пока root не окажется в новой системе
+System report	Отчёт системы
+On all your phones	На всех ваших телефонах
+Your speed dial is the same on every phone with Chrome+, with sharp, full icons.	Ваша панель быстрого доступа одинакова на каждом телефоне с Chrome+, с чёткими полными значками.
+The other slot can't be tested right now. Nothing was changed	Другой слот сейчас проверить нельзя. Ничего не изменено
+Icon reset	Значок сброшен
+Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.	Задали сайту свою картинку? Удерживайте его, нажмите «Изменить», затем «Сбросить значок», чтобы вернуть значок сайта.
+Date next to the clock	Дата рядом с часами
+Shows the day or the date next to the time.	Строка состояния показывает день или дату рядом со временем.
+Battery power next to the clock	Мощность батареи рядом с часами
+Shows how many watts your phone is using or charging with, the battery temperature, or both.	Сколько ватт потребляет или получает телефон, температура батареи или и то и другое.
+Clock size	Размер часов
+Make the clock smaller or larger.	Делает часы в строке состояния меньше или больше.
+Bold clock	Жирные часы
+Makes the clock's numbers thicker.	Более толстые цифры для часов в строке состояния.
+Battery line	Линия батареи
+A thin line along the top of the screen shows your battery level: green while charging, orange and then red when it's low.	Линия у верхнего края показывает заряд батареи. Зелёная при зарядке, оранжевая и красная при низком заряде.
+Network speed	Скорость сети
+Shows your download and upload speed in the status bar.	С какой скоростью телефон скачивает и отправляет данные прямо сейчас, в строке состояния.
+Hide low speeds	Скрывать низкую скорость сети
+Shows the speed only when it's faster than this.	Скорость сети видна, только когда она выше этого значения.
+Touches	Касания
+Double tap to turn off the screen	Двойное нажатие для выключения экрана
+Double tap the status bar to turn off the screen.	Дважды нажмите на строку состояния, чтобы выключить экран.
+Swipe for brightness	Провести для яркости
+Swipe along the status bar to change the brightness.	Проведите пальцем по строке состояния, чтобы изменить яркость.
+Notification icons	Значки уведомлений
+How many notification icons show before the dot.	Сколько значков уведомлений показывает строка состояния до точки.
+Icons to hide	Какие значки скрыть
+Hides the Bluetooth icon.	Скрывает значок Bluetooth.
+Hides the Wi-Fi icon.	Скрывает значок Wi-Fi.
+Mobile signal	Мобильный сигнал
+Hides the signal bars.	Скрывает полоски сигнала.
+5G and 4G label	Метка 5G и 4G
+Hides the network type next to the signal bars.	Скрывает тип сети рядом с полосками сигнала.
+Roaming	Роуминг
+Hides the R shown while you're roaming.	Скрывает букву R, которая видна в роуминге.
+Hides the airplane icon.	Скрывает значок самолёта.
+Hides the VPN icon.	Скрывает значок VPN.
+Hotspot	Точка доступа
+Hides the hotspot icon.	Скрывает значок точки доступа.
+Modes and Do Not Disturb	Режимы и «Не беспокоить»
+Hides the icon of the mode that's on.	Скрывает значок включённого режима.
+Silent and vibrate	Без звука и вибрация
+Hides the silent and vibrate icon.	Скрывает значок беззвучного режима и вибрации.
+Data Saver	Экономия трафика
+Hides the Data Saver icon.	Скрывает значок экономии трафика.
+Headphones	Наушники
+Hides the icon for wired headphones.	Скрывает значок проводных наушников.
+Connected display	Подключённый экран
+Hides the icon for a connected screen.	Скрывает значок подключённого экрана.
+Work profile	Рабочий профиль
+Hides the briefcase shown in work apps.	Скрывает портфель, который виден в рабочих приложениях.
+Alarm icon until it's close	Будильник, пока он не скоро
+Shows the alarm icon only when your next alarm is this close.	Значок будильника виден, только когда до следующего будильника осталось столько времени.
+Quick settings	Быстрые настройки
+Picture at the top	Картинка вверху
+A picture behind the clock and buttons that fades into the panel.	Картинка за часами и кнопками, которая плавно переходит в панель.
+Picture strength	Чёткость картинки
+How clear the picture is.	Насколько ясно видна картинка.
+Mobile data usage	Использованный мобильный трафик
+Shows how much mobile data you've used, under the buttons.	Строка под кнопками с использованным мобильным трафиком.
+Buttons per row	Кнопок в ряду
+How many small buttons fit side by side.	Сколько маленьких кнопок помещается рядом.
+Rows per page	Рядов кнопок
+How many rows of buttons one page shows.	Сколько рядов показывает одна страница Быстрых настроек.
+Button shape	Форма кнопок
+Choose one shape for every button in Quick settings.	Все кнопки в Быстрых настройках получают эту форму.
+Show percentages	Проценты на ползунках
+Shows the percentage on the brightness and volume sliders.	Ползунки яркости и громкости показывают проценты.
+Close after tapping a button	Закрывать после нажатия кнопки
+Quick settings closes by itself after you tap a button.	Быстрые настройки закрываются сами после нажатия кнопки.
+Media player	Медиаплеер
+Straight progress bar	Прямая полоса воспроизведения
+Replaces the wavy progress bar with a straight one while music plays.	Без волны на полосе, пока играет музыка.
+Hide the speaker's name	Только значок динамика
+Shows only the icon of your speaker or headphones, so long song names fit better.	Скрывает название колонки или наушников, чтобы длинные названия песен помещались лучше.
+How long pop-ups stay	Сколько видны всплывающие уведомления
+How long a new notification stays at the top of the screen.	Время, через которое новое уведомление вверху исчезает само.
+Expanded notifications	Уведомления раскрыты полностью
+Shows the whole text of every notification, so you don't have to pull them down one by one.	Уведомления показывают весь текст, их не нужно раскрывать по одному.
+Quiet while you use your phone	Тишина, пока вы пользуетесь телефоном
+Notifications stay silent while you're using your phone. Calls and alarms still ring.	Уведомления не звонят и не вибрируют, пока экран включён и разблокирован. Звонки и будильники работают.
+Charging power and temperature	Мощность зарядки и температура
+Shows the watts and battery temperature next to the charging text.	Ватты и температура батареи рядом с текстом о зарядке на заблокированном экране.
+Double tap an empty spot on the lock screen.	Дважды нажмите на пустое место заблокированного экрана.
+Hide the status bar	Скрыть строку состояния
+Removes the carrier, icons and battery from the top of the lock screen.	Без оператора, значков и батареи вверху заблокированного экрана.
+Hide the unlock hint	Скрыть подсказку разблокировки
+Hides "Swipe up to open" at the bottom of the lock screen.	Скрывает «Проведите вверх, чтобы открыть» внизу заблокированного экрана.
+No PIN every 72 hours	Отпечаток без PIN-кода раз в 72 часа
+Your fingerprint keeps working, without the PIN Android asks for every 3 days. It still asks after a restart.	Отпечаток продолжает работать. Android не будет спрашивать PIN-код каждые 3 дня; после перезагрузки спросит.
+Volume keys	Кнопки громкости
+Volume keys control media	Кнопки громкости управляют медиа
+The volume keys always change the media volume, even when nothing's playing. Calls keep their own volume.	Кнопки громкости всегда меняют громкость медиа, даже если ничего не играет. У звонков своя громкость.
+First press changes the volume	Первое нажатие меняет громкость
+The first press changes the volume right away, instead of only showing the slider.	Уже первое нажатие меняет громкость, а не только показывает ползунок.
+Media volume steps	Шаги громкости медиа
+More steps change the volume less with each press. Restart your phone after you change it.	Чем больше шагов, тем меньше меняется громкость за нажатие. После изменения перезагрузите телефон.
+Hold to change songs	Удерживать для смены песни
+While music plays with the screen off, hold volume up for the next song and volume down for the previous one.	Когда экран выключен и играет музыка, удерживайте «громче» для следующей песни и «тише» для предыдущей.
+Screenshots	Скриншоты
+Silent screenshots	Скриншоты без звука
+No camera sound when you take a screenshot.	Без звука камеры при создании скриншота.
+No wave when you plug in	Без волны при подключении зарядки
+Hides the light that spreads over the screen when your phone starts charging.	Скрывает свет, который расходится по экрану в начале зарядки.
+No loud volume warning	Без предупреждения о громкости
+Turn your headphones up without the warning. Loud sound over a long time can damage your hearing.	Делайте наушники громче без предупреждения о слухе. Долгий громкий звук может повредить слух.
+Screen	Экран
+Rotate upside down	Поворот вверх ногами
+With auto-rotate on, the screen also turns when your phone is upside down.	При включённом автоповороте экран поворачивается, даже если держать телефон вверх ногами.
+Hide the rotate button	Скрыть кнопку поворота
+Hides the round button that shows up when you turn your phone while rotation is locked.	Круглая кнопка не появляется, когда вы поворачиваете телефон при заблокированном повороте.
+Size of the gesture bar	Размер полоски жестов
+Changes the line at the bottom of the screen. Gestures still work.	Линия внизу экрана. Жесты продолжают работать.
+Color of the gesture bar	Цвет полоски жестов
+Colors the line at the bottom of the screen, in every app.	Линия внизу экрана получает этот цвет во всех приложениях.
+Animation speed	Скорость всех анимаций
+How fast windows and pages move, in every app.	Как быстро двигаются окна и страницы во всех приложениях.
+Battery Saver keeps your theme	Режим энергосбережения не меняет тему
+Battery Saver won't switch your phone to the dark theme.	Режим энергосбережения больше не включает тёмную тему.
+Touch through overlays	Нажатия сквозь наложения
+Buttons still work under see-through overlays like screen filters. Android normally blocks those touches.	Кнопки работают под прозрачными наложениями, например фильтрами экрана. По умолчанию Android блокирует такие нажатия.
+Screenshots without the status bar	Скриншоты без строки состояния
+Leaves the time and icons at the top out of your screenshots.	Время и значки вверху не попадают на скриншоты.
+Pop-ups	Всплывающие окна
+No low battery message	Без сообщения о низком заряде
+Hides the pop-up when your battery is low. The battery icon still turns red.	Скрывает сообщение, когда батарея садится. Значок батареи всё равно становится красным.
+Skip the device log question	Без вопроса о журналах устройства
+Apps you've given log access can read logs without asking every time.	Приложения с доступом к журналам читают их без окна с вопросом каждый раз.
+No clipboard message	Без сообщения о буфере обмена
+Hides the message that says an app pasted from your clipboard.	Скрывает сообщение о том, что приложение вставило данные из буфера обмена.
+Links and menus	Ссылки и меню
+Open links in any app	Ссылки открываются в ваших приложениях
+Links offer every app that can open them, not just the ones the website approved.	Ссылки предлагают все приложения, которые могут их открыть, а не только одобренные сайтом.
+Hide apps from every share menu	Скрыть приложения из всех меню «Поделиться»
+Leave out the apps you never share to.	Выберите приложения, в которые вы никогда не отправляете.
+Hide apps from Open with	Скрыть приложения из «Открыть с помощью»
+Leave out the apps you never open files or links with. They still show if nothing else can open a file.	Выберите приложения, которыми вы никогда не открываете файлы и ссылки. Если открыть файл больше нечем, они всё равно появятся.
+Hide apps from the text menu	Скрыть приложения из меню текста
+Leave out the apps that add buttons you don't use when you select text.	Выберите приложения, которые добавляют ненужные кнопки при выделении текста.
+Workspace	Рабочее пространство
+Swipe diagonally from a bottom corner and your last apps open together: a large one and up to four small ones, all live. Tap a small one to swap it, pull it down to close it, swipe up from the bottom to leave. The assistant then uses the other corner.	Проведите по диагонали от нижнего угла, и последние приложения откроются вместе: одно большое и до четырёх маленьких, все работают. Нажмите на маленькое, чтобы поменять его местами, потяните вниз, чтобы закрыть. Чтобы выйти, проведите снизу вверх. Ассистент тогда использует другой угол.
+Bubbles	Пузыри
+Always open in a bubble	Всегда открывать в пузыре
+The apps you choose open in a bubble over whatever you're doing.	Выбранные приложения открываются в пузыре поверх текущего приложения.
+Links open in a bubble	Ссылки в пузыре
+Links you tap open in a bubble, so you never leave the app you're in.	Нажмите на ссылку в приложении, и она откроется в пузыре, а вы останетесь на том же месте.
+Share in a bubble	Делиться в пузыре
+The app you share to opens in a bubble, so you never leave the app you're in.	Приложение, в которое вы отправляете, открывается в пузыре, а вы остаётесь на том же месте.
+Private apps	Личные приложения
+Hide apps from recents	Скрыть приложения из недавних
+The apps you choose disappear from recents when you leave them.	Выбранные приложения не видны в недавних, как только вы из них вышли.
+Settings app	Приложение «Настройки»
+Never turn off the screen	Никогда не выключать экран
+Adds Never to the screen timeout list in Settings.	Добавляет «Никогда» в список времени отключения экрана в Настройках.
+More details in App info	Больше сведений в «О приложении»
+Adds the exact version, the Android it was made for, when it was installed and which app installed it.	Внизу страницы «О приложении»: точная версия, для какого Android создано, когда и каким приложением установлено.
+Straight to the app's permission	Сразу к разрешению приложения
+When an app asks to show over other apps, Settings opens its switch instead of the whole list.	Когда приложение просит показ поверх других, Настройки открывают его переключатель, а не весь список.
+Straight to the accessibility switch	Сразу к переключателю спецвозможностей
+When an app asks for accessibility access, Settings opens its page instead of the whole list.	Когда приложение просит доступ к спецвозможностям, Настройки открывают его страницу, а не весь список.
+Turn off by itself	Выключается само
+Private DNS with a VPN	Персональный DNS при VPN
+Turns off while a VPN is connected and comes back afterwards.	Выключается, пока подключён VPN, и потом включается снова.
+Turns off after this long with nothing connected.	Выключается, если столько времени ничего не подключено.
+Turns off after this long without a connection.	Выключается, если столько времени нет подключения.
+Turns off after nobody was connected for this long.	Выключается, если столько времени никто не подключён.
+Movements	Движения
+Shake twice for the flashlight	Встряхнуть дважды для фонарика
+Two quick chops with your phone in hand turn the flashlight on or off. With the screen off, pick up your phone first.	Два быстрых взмаха телефоном включают или выключают фонарик. Если экран выключен, сначала поднимите телефон.
+Twist twice for the camera	Повернуть дважды для камеры
+Turn your wrist quickly, twice, and the camera opens, also when your phone is locked.	Быстро поверните запястье дважды, и откроется камера, даже на заблокированном телефоне.
+Movement strength	Насколько сильным должно быть движение
+Lighter reacts sooner. Stronger avoids accidents.	Слабее — срабатывает быстрее. Сильнее — не срабатывает случайно.
+Touch lock	Блокировка касаний
+Add its Quick settings tile. One tap and the screen ignores touches, for children, videos and wet hands. Press the power button to unlock it.	Добавьте её плитку в Быстрые настройки. Одно нажатие, и экран не реагирует на касания: для детей, видео и мокрых рук. Чтобы разблокировать, нажмите кнопку питания.
+Day	День
+Date	Дата
+Day and date	День и дата
+Watts	Ватты
+Temperature	Температура
+Watts and temperature	Ватты и температура
+Together	Вместе
+Upload and download	Отправка и загрузка
+Always shown	Видна всегда
+Only a dot	Только точка
+1 hour	1 час
+3 hours	3 часа
+6 hours	6 часов
+12 hours	12 часов
+24 hours	24 часа
+Your wallpaper	Ваши обои
+Your own picture	Ваша картинка
+Soft	Мягко
+This week	Эта неделя
+This month	Этот месяц
+Rounded	Скруглённые
+Squares	Квадраты
+Round	Круглые
+2 seconds	2 секунды
+8 seconds	8 секунд
+1 minute	1 минута
+15 steps	15 шагов
+30 steps	30 шагов
+50 steps	50 шагов
+75 steps	75 шагов
+Short	Короткая
+Long	Длинная
+Faster	Быстрее
+Much faster	Намного быстрее
+Fastest	Самая быстрая
+Slower	Медленнее
+Right corner	Правый угол
+Left corner	Левый угол
+Both corners	Оба угла
+Only from its Quick settings button	Только кнопкой в Быстрых настройках
+Lighter	Слабее
+Stronger	Сильнее
+Teal	Бирюзовый
+5 minutes	5 минут
+10 minutes	10 минут
+30 minutes	30 минут
+2 hours	2 часа
+Saved. The share menu is shorter now.	Сохранено. Меню «Поделиться» стало короче.
+Saved. Open with is shorter now.	Сохранено. «Открыть с помощью» стало короче.
+Saved. The menu changes the next time an app opens.	Сохранено. Меню изменится при следующем открытии приложения.
+Saved. These apps open in a bubble now.	Сохранено. Эти приложения теперь открываются в пузыре.
+Saved. These apps no longer show up in recents.	Сохранено. Эти приложения больше не видны в недавних.
+Privacy & Security stayed empty without a screen lock	«Конфиденциальность и безопасность» оставалась пустой без блокировки экрана
+Status bar	Строка состояния
+Hide icons	Скрыть значки
+Quick settings and notifications	Быстрые настройки и уведомления
+Sound	Звук
+System	Система
+Movements and Touch lock	Движения и блокировка касаний
+The clock, network speed, icons and touches at the top.	Часы, скорость сети, значки и касания вверху.
+Choose what the status bar doesn't show.	Выберите, что не показывать в строке состояния.
+Your picture at the top, data used, extra buttons and pop-ups.	Ваша картинка вверху, трафик, дополнительные кнопки и всплывающие уведомления.
+Charging info, double tap and your fingerprint.	Сведения о зарядке, двойное нажатие и отпечаток.
+Volume keys and headphones.	Кнопки громкости и наушники.
+Rotation, gesture bar, animations, pop-ups and menus.	Поворот, полоска жестов, анимации, всплывающие окна и меню.
+Shake, twist, and a screen that ignores touches.	Встряхивание, поворот и экран, который не реагирует на касания.
+Icons	Значки
+Choose what the status bar doesn't show	Выберите, что не показывать в строке состояния
+Seconds	Секунды
+Your picture	Ваша картинка
+Choose a picture	Выбрать картинку
+For the top of Quick settings	Для верхней части Быстрых настроек
+More buttons	Другие кнопки
+Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.	Откройте Быстрые настройки, нажмите на карандаш и добавьте: Блокировка касаний, Всегда включённый экран, Не выключать экран, Выключить экран, Ползунок громкости, Скриншот, Персональный DNS, Мобильный интернет, Wi-Fi, Всплывающие уведомления, Автосинхронизация, Громкость приложений, 5G, Открыть в пузыре и Рабочее пространство.
+Press the power button. It also ends by itself when a call or an alarm rings.	Нажмите кнопку питания. Она также заканчивается сама при звонке или будильнике.
+Switch (,.) with (<>) on ?123	Заменить (,.) на (<>) на ?123
+After tapping ?123, the keys beside space type < and >	После нажатия ?123 клавиши рядом с пробелом вводят < и >
+Shake for the flashlight, twist for the camera	Встряхнуть для фонарика, повернуть для камеры
+Clock, network speed, icons and touches	Часы, скорость сети, значки и касания
+A picture at the top, data used and pop-ups	Картинка вверху, трафик и всплывающие уведомления
+Charging info, double tap and fingerprint	Сведения о зарядке, двойное нажатие и отпечаток
+Volume keys and headphones	Кнопки громкости и наушники
+Rotation, animations, pop-ups and menus	Поворот, анимации, всплывающие окна и меню
+Saved. Pull down Quick settings to see it.	Сохранено. Откройте Быстрые настройки, чтобы увидеть.
+This picture couldn't be opened	Не удалось открыть эту картинку
+Not available on this Android version.	Недоступно в этой версии Android.
+Turn it on in Pixel Suite	Включите в Pixel Suite
+Keep screen on	Не выключать экран
+Until you lock your phone	Пока вы не заблокируете телефон
+Volume panel	Панель громкости
+Private DNS	Персональный DNS
+Your provider	Ваш провайдер
+Mobile data	Мобильный интернет
+Notifications stay quiet	Уведомления остаются без звука
+Turn off the screen	Выключить экран
+Open in a bubble	Открыть в пузыре
+Touch is locked. Press the power button to unlock it	Касания заблокированы. Чтобы разблокировать, нажмите кнопку питания
+Touch works again	Касания снова работают
+Never	Никогда
+Version code {0}	Код версии {0}
+Made for Android {0}, needs {1} or newer	Создано для Android {0}, нужен {1} или новее
+Installed {0}	Установлено {0}
+Updated {0}	Обновлено {0}
+Installed by {0}	Установлено через {0}
+Pixel Suite options	Параметры Pixel Suite
+Share, open and text menus	Меню «Поделиться», «Открыть» и текста
+WhatsApp calls from dialer	Звонки WhatsApp из приложения «Телефон»
+Gboard+ after a restart	Gboard+ после перезагрузки
+Night filter	Ночной фильтр
+Nothing happens: the filter blocks the tap	Ничего не происходит: фильтр блокирует нажатие
+PIN required after 72 hours	PIN-код нужен через 72 часа
+Use this app	Использовать это приложение
+Display over other apps	Показ поверх других приложений
+Select some text here	Выделите здесь текст
+Your music	Ваша музыка
+Swipe up to open	Проведите вверх, чтобы открыть
+Listening loudly may damage your hearing	Громкое прослушивание может повредить слух
+Evening drive	Вечерняя поездка
+Day {0}	День {0}
+Opened	Открыто
+{0} used this week	{0} за эту неделю
+Media	Медиа
+First press	Первое нажатие
+Battery saver	Энергосбережение
+Meeting moved to 4 pm	Встреча перенесена на 16:00
+Open with	Открыть с помощью
+{0} used this month	{0} за этот месяц
+Ringtone	Рингтон
+Second press	Второе нажатие
+Don't allow	Не разрешать
+Allow once	Разрешить один раз
+Allow access to all device logs?	Разрешить доступ ко всем журналам устройства?
+pasted from your clipboard	вставлено из буфера обмена
+Battery low: 20% left	Низкий заряд: осталось 20%
+Morning light	Утренний свет
+Add an app	Добавить приложение
+Full screen	Во весь экран
+Close this app	Закрыть это приложение
+Hide icon: Bluetooth	Скрыть значок: Bluetooth
+Hide icon: Wi-Fi	Скрыть значок: Wi-Fi
+Hide icon: Mobile signal	Скрыть значок: Мобильный сигнал
+Hide icon: Airplane mode	Скрыть значок: Режим полета
+Hide icon: VPN	Скрыть значок: VPN
+Hide icon: Hotspot	Скрыть значок: Точка доступа
+Hide icon: Modes and Do Not Disturb	Скрыть значок: Режимы и «Не беспокоить»
+Hide icon: Silent and vibrate	Скрыть значок: Без звука и вибрация
+Hide icon: Data Saver	Скрыть значок: Экономия трафика
+Hide icon: Headphones	Скрыть значок: Наушники
+Hide icon: Connected display	Скрыть значок: Подключённый экран
+Hide icon: Work profile	Скрыть значок: Рабочий профиль
+Side spacing	Отступы по бокам
+Move the clock and icons closer to the edges of the screen, or further in.	Сдвигает часы и значки ближе к краям экрана или к центру.
+Closer to the edges	Ближе к краям
+Further in	Дальше от краёв
+Even further in	Ещё дальше от краёв
+Around the camera	Вокруг камеры
+Camera island	Остров у камеры
+Calls, timers, music, the flashlight and charging show around the camera. Tap it for the controls.	Звонки, таймеры, музыка, фонарик и зарядка отображаются вокруг камеры. Нажмите, чтобы открыть управление.
+Hides the battery icon. Quick settings still shows it.	Скрывает значок батареи. В Быстрых настройках он остаётся.
+Active button color	Цвет включённых кнопок
+Buttons you turned on in Quick settings get this color.	Кнопки, включённые в Быстрых настройках, получают этот цвет.
+Edge light	Подсветка края
+Lights up the edge of your screen when a notification arrives.	Край экрана светится, когда всплывает уведомление.
+The app's color	Цвет приложения
+Start recordings instantly	Запись экрана начинается сразу
+Skips the countdown before a screen recording.	Без обратного отсчёта перед записью.
+Each app	Каждое приложение
+Volume for each app	Громкость каждого приложения
+Set how loud every app plays. Add the App volume button to Quick settings, then tap it while something is playing.	Настройте громкость каждого приложения. Добавьте кнопку «Громкость приложений» в Быстрые настройки и нажмите её, когда что-то играет.
+Back swipe	Жест «Назад»
+Back swipe area	Где проводить, чтобы вернуться
+Swipes on the rest of the edge go to the app, for example to open its menu.	Жесты на остальной части края получает приложение, например чтобы открыть своё меню.
+The whole side	Весь край
+Lower two thirds	Нижние две трети
+Lower half	Нижняя половина
+Upper two thirds	Верхние две трети
+Upper half	Верхняя половина
+Back without vibration	Назад без вибрации
+Turns off the vibration when you swipe back.	Жест «Назад» больше не вибрирует.
+App volume	Громкость приложений
+Play something first. Every app with sound shows up here.	Сначала включите что-нибудь. Здесь появятся все приложения со звуком.
+4G is used	Используется 4G
+Hang up	Завершить
+Hide icon: Battery	Скрыть значок: Батарея
+Hotspot with USB and files	Точка доступа с USB и файлами
+While your hotspot is on, a USB cable can share your internet and your files at the same time.	Пока точка доступа включена, USB-кабель одновременно раздаёт интернет и открывает ваши файлы.
+Battery style	Вид батареи
+Choose how the battery looks in the status bar.	Как батарея выглядит в строке состояния.
+Circle and percentage	Круг и проценты
+Percentage	Проценты
+{0} (Default)	{0} (по умолчанию)
+Pick your own color	Выбрать свой цвет
+Color code	Код цвета
+Use this color	Использовать этот цвет
+Color wheel	Цветовой круг
+Brightness	Яркость
+Wallet	Кошелёк
+Hold three fingers to crop	Удержание тремя пальцами для обрезки
+Draw the area with your finger	Обведите область пальцем
+Share without saving	Поделиться без сохранения
+The picture couldn't be saved	Не удалось сохранить изображение
+Open picture	Открыть изображение
+Colors the buttons that are on, and the brightness slider.	Включённые кнопки и ползунок яркости получают этот цвет.
+Volume slider color	Цвет ползунков громкости
+Colors the volume slider and every slider in the volume panel.	Ползунок громкости и все ползунки на панели громкости получают этот цвет.
+Hides the wave of light on the lock screen and home screen when you start charging.	Убирает свет, который расходится по экрану в начале зарядки (экран блокировки/главный экран).
+Every app that's playing gets its own slider. Press a volume key and tap the button above the slider, or tap App volume in Quick settings.	Нажмите кнопку громкости и коснитесь кнопки над ползунком или коснитесь «Громкость приложений» в быстрых настройках. У каждого играющего приложения свой ползунок.
+Bluetooth button turns it off completely	Кнопка Bluetooth выключает его полностью
+Tapping Bluetooth in Quick settings turns it off in Settings too, not just until tomorrow.	Касание Bluetooth в быстрых настройках выключает и переключатель в Настройках, а не только до завтра.
+Wi-Fi button turns it off completely	Кнопка Wi-Fi выключает его полностью
+Tapping Wi-Fi in Quick settings turns it off in Settings too, instead of just leaving the network.	Касание Wi-Fi в быстрых настройках выключает и переключатель в Настройках, а не просто отключает от сети.
+Bluetooth button	Кнопка Bluetooth
+Wi-Fi button	Кнопка Wi-Fi
+Open camera	Открыть камеру
+Open Wallet	Открыть Кошелёк
+Shake twice	Встряхнуть дважды
+Make two quick chops with your phone in hand. Shake again to turn it off or close it.	Два быстрых взмаха с телефоном в руке. Встряхните ещё раз, чтобы выключить или закрыть.
+Twist twice	Повернуть дважды
+Turn your wrist twice, quickly. Twist again to turn it off or close it.	Быстро поверните запястье дважды. Поверните ещё раз, чтобы выключить или закрыть.
+The screen ignores every touch, for kids, videos or wet hands. Add its Quick settings tile to turn it on, and choose below how to end it.	Добавьте кнопку в быстрые настройки. Одно касание — и экран не реагирует на прикосновения: для детей, видео и мокрых рук. Ниже выберите, как это закончить.
+Power button	Кнопка питания
+One press ends Touch lock.	Нажмите один раз, чтобы снять блокировку касаний.
+Power button twice	Кнопка питания дважды
+The screen stays on. A single press turns it off as usual, and touch stays locked.	Экран остаётся включённым. Одно нажатие выключает его как обычно, а касания остаются заблокированными.
+Volume up twice	Громкость вверх дважды
+Press volume up twice quickly.	Быстро нажмите громкость вверх дважды.
+Volume down twice	Громкость вниз дважды
+Press volume down twice quickly.	Быстро нажмите громкость вниз дважды.
+Hold three fingers on the screen, pick an area, then save or share just that part.	Удерживайте три пальца на экране, выберите область и сохраните или отправьте только её.
+Save without tapping	Снимать без касания
+Draw the area with your finger. A second and a half after you let go, it's saved by itself.	Обведите область пальцем. Через полторы секунды после отпускания она сохранится сама.
+Google feed on the lock screen	Лента Google на экране блокировки
+Open stories without unlocking	Открывать статьи без разблокировки
+Volume slider	Ползунок громкости
+Run a test	Запустить проверку
+Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.	Встряхните или поверните дважды, быстро или медленно, как удобно. Продолжайте — и будет включаться и выключаться снова.
+Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.	Встряхните или поверните ещё раз, чтобы закрыть камеру или Кошелёк. Вы вернётесь туда, где были, и на экране блокировки тоже.
+With the screen off, pick up your phone first.	Если экран выключен, сначала поднимите телефон.
+Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.	Блокировка касаний также снимается сама при звонке или будильнике. Если все способы выключены, её всё равно снимает кнопка питания.
+Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.	Фонарик: дважды нажмите кнопку питания, чтобы включить или выключить, даже на заблокированном телефоне. «Камера» открывает камеру.
+Wallet opens Google Wallet.	«Кошелёк» открывает Google Кошелёк.
+Hide apps	Скрыть приложения
+Always loaded, one swipe from your home screen.	Всегда загружена, в одном свайпе от главного экрана.
+The same feed, one swipe from your lock screen.	Та же лента, в одном свайпе от экрана блокировки.
+Stories on the lock screen	Статьи на экране блокировки
+Stories and apps from the feed open right on the lock screen, in your default browser. Your Google account picture needs unlocking first.	Статьи и приложения из ленты открываются прямо на экране блокировки, в браузере по умолчанию. Для фото аккаунта Google сначала нужна разблокировка.
+Leaving a story you opened on the lock screen brings you back to the feed.	Выйдя из статьи, открытой на экране блокировки, вы вернётесь в ленту.
+Choose the side for each feed. The Google feed takes the other side.	Выберите сторону для каждой ленты. Лента Google займёт другую сторону.
+Shake or twist for the flashlight, camera or Wallet	Встряхните или поверните: фонарик, камера или Кошелёк
+Always ready, on the home and lock screen	Всегда готова, на главном экране и экране блокировки
+More options	Другие параметры
+The same picture as your home screen.	Та же картинка, что на главном экране.
+Remove your picture	Удалить картинку
+Touch is locked. Press the power button twice to unlock it	Касания заблокированы. Чтобы разблокировать, дважды нажмите кнопку питания
+Touch is locked. Press volume up twice to unlock it	Касания заблокированы. Чтобы разблокировать, дважды нажмите громкость вверх
+Touch is locked. Press volume down twice to unlock it	Касания заблокированы. Чтобы разблокировать, дважды нажмите громкость вниз
+Drag handles	Ручки для вытягивания
+Side of the handle	Сторона ручки
+Both sides	Обе стороны
+Height of the handle	Высота ручки
+Bottom	Внизу
+Barely visible	Едва заметна
+Sensitivity	Чувствительность
+Longer swipe	Более длинный жест
+Shorter swipe	Более короткий жест
+Size of the corner	Размер угла
+Along the bottom	Вдоль нижнего края
+Corner only	Только угол
+To the middle	До середины
+Up the side	Вверх по краю
+Past the middle	Выше середины
+Pull a dragger from the edge and your apps open side by side, all running. Tap the plus to add one, and it keeps the place you give it. Tap a small app to make it large, pull it down to remove it, or hold it to pin it. Swipe the same way, press Back or swipe up to close.	Потяните за одну из ручек, и ваши приложения откроются рядом, все работают. Добавляйте их плюсом: каждое остаётся на месте, которое вы ему дали. Нажмите на маленькое или проведите по ним пальцем, и оно выскочит вперёд. Потяните вниз, чтобы убрать, удерживайте, чтобы закрепить. Тот же жест закрывает его, «Назад» и свайп вверх тоже. Вы возвращаетесь туда, где были.
+No app found	Приложение не найдено
+Calls	Звонки
+Who you're talking to and for how long.	С кем вы говорите и как долго.
+Timers and stopwatches	Таймеры и секундомеры
+Music and videos	Музыка и видео
+What's playing, with its picture.	Что сейчас играет, с картинкой.
+While your flashlight is on.	Пока включён фонарик.
+Charging	Зарядка
+Your battery level for a moment when you plug in.	Уровень заряда на мгновение при подключении.
+Shows calls, timers, music, the flashlight and charging around the camera. Tap it for controls, and choose below what it shows.	Звонки, таймеры, музыка, фонарик и зарядка отображаются вокруг камеры. Нажмите, чтобы открыть управление, и выберите ниже, что показывать.
+Hold three fingers still until the screen dims, drag them over the area and lift them. Then save or share just that part.	Держите три пальца неподвижно, пока экран не потемнеет, проведите ими по области и отпустите. Затем сохраните или отправьте только её.
+Drag your fingers over the area	Проведите пальцами по области
+More steps mean smaller changes with each press. Works right away.	Чем больше шагов, тем меньше меняется громкость за нажатие. Действует сразу.
+Never turn off	Никогда не выключать
+Turns off after this long with nobody connected. Choose Never turn off to keep it on until you turn it off.	Выключается, если столько времени никто не подключён. С «Никогда не выключать» остаётся включённой, пока вы не выключите её.
+Feeds	Ленты
+Your widgets and the Google feed, left and right	Ваши виджеты и лента Google, слева и справа
+A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.	Страница ваших виджетов и лента Google в одном движении от главного экрана и экрана блокировки. Используйте обе, одну или ни одной.
+Enable Widgets feed	Включить ленту виджетов
+Enable Google feed	Включить ленту Google
+Without unlocking	Без разблокировки
+With both feeds on, they sit on opposite sides. Move one and the other changes sides too.	Если включены обе ленты, они находятся с разных сторон. Переместите одну, и другая тоже сменит сторону.
+The Google feed takes the other side.	Лента Google занимает другую сторону.
+The Google feed comes in from this side.	Лента Google выезжает с этой стороны.
+The Widgets feed comes in from this side.	Лента виджетов выезжает с этой стороны.
+The Widgets feed comes in from this side, the Google feed from the other.	Лента виджетов выезжает с этой стороны, лента Google с другой.
+To close a feed, swipe it back the way it came, go back or swipe up.	Чтобы закрыть ленту, смахните её обратно, вернитесь назад или проведите вверх.
+The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.	Лента Google наготове в фоне, поэтому появляется сразу и ничего не закрывает обои.
+Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.	Статьи и приложения из ленты Google открываются прямо на экране блокировки в браузере по умолчанию. Для фото аккаунта Google сначала нужно разблокировать телефон.
+Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.	Потяните вниз вверху ленты, чтобы искать. Вычисления, перевод единиц и звонки работают сразу. Чтобы открыть приложение, по-прежнему нужен отпечаток.
+Tap an app to open it	Нажмите на приложение, чтобы открыть
+Keep widgets up to date	Держать виджеты в порядке
+Widgets follow light and dark mode, stay visible while their app updates, and refresh when they're empty.	Каждый виджет следует светлой и тёмной теме, сохраняет содержимое, пока его приложение обновляется, и запрашивается снова, если он пуст.
+Widgets	Виджеты
+Light mode	Светлая тема
+Dark mode, widget too	Тёмная тема, виджет тоже
+Dark mode, widget stuck	Тёмная тема, виджет застрял
+Lights	Свет
+Door	Дверь
+Heating	Отопление
+All new	Совсем новое
+The NEW Android Auto	НОВЫЙ Android Auto
+Google's new look for your car: edge-to-edge maps, widgets, light and dark themes, quick settings and a new Gemini.	Совершенно новый облик от Google: карты от края до края, виджеты, светлая и тёмная темы, быстрые настройки и новый Gemini.
+Every app	Все приложения
+Any app in your car	Любое приложение в машине
+Every app on your phone opens on your car's screen while you're parked, with its phone layout. Your phone stays free for something else. If you drive off, what you had open comes back when you park again.	Любое приложение телефона открывается на экране машины, пока вы стоите, в своём телефонном виде. Телефон остаётся свободным для другого. Если вы поехали, открытое приложение вернётся, когда вы снова остановитесь.
+My apps	Мои приложения
+The apps you choose get their own tab in your car. Needs Any app in your car.	Выбранные приложения получают в машине свою вкладку. Нужно «Любое приложение в машине».
+Saved. Your car shows them right away.	Сохранено. Машина сразу их показывает.
+My phone in your car	Мой телефон в машине
+Your whole phone on your car's screen, and you use it there by touch. It's called My phone, next to your apps. Needs Any app in your car.	Весь ваш телефон на экране машины, управление касанием прямо там. Он называется «Мой телефон» и стоит рядом с приложениями. Нужно «Любое приложение в машине».
+Hide car apps	Скрыть приложения машины
+Choose which apps to leave out of your car's app list, even Google's own.	Выберите, чего не будет в списке приложений машины, в том числе пунктов Google.
+Saved. Your car shows it right away.	Сохранено. Машина сразу это показывает.
+Landscape apps	Приложения горизонтально
+The apps you choose start sideways in your car and fill its screen, even if they're made for a phone held upright. Needs Any app in your car.	Выбранные приложения запускаются в машине горизонтально и занимают весь экран, даже если сделаны для вертикального телефона. Нужно «Любое приложение в машине».
+Saved. It counts the next time you open the app in your car.	Сохранено. Сработает, когда вы в следующий раз откроете приложение в машине.
+Pin apps	Закрепить приложения
+Choose the small apps on your car's bar and put them in any order.	Маленькие приложения на панели машины: выберите их и расставьте в своём порядке.
+Split view	Разделённый экран
+Two apps side by side on your car's screen, with one tap. In your car you also make a pair by dropping one app on another. Needs Any app in your car.	Два приложения рядом на экране машины, одним касанием. В машине пару можно собрать, бросив одно приложение на другое. Нужно «Любое приложение в машине».
+Map card	Карточка у карты
+Video while driving	Видео во время езды
+In the car	В машине
+Hotspot in your car	Точка доступа в машине
+Turns on your phone's hotspot when Android Auto connects, and turns it off again when it disconnects.	Точка доступа телефона включается, когда Android Auto подключается, и выключается, когда он отключается.
+Calls with Gemini	Звонки с Gemini
+Say "Call" and a name, and your own phone app calls.	Скажите «Позвони» и имя, и звонит ваше собственное приложение «Телефон».
+YouTube	YouTube
+No corner, only its button or draggers	Без угла, только кнопка или ручки
+Side draggers	Ручки по бокам
+They light up when you touch them. Pull one out, or just tap it, to open the Workspace.	Они загораются, когда вы их касаетесь. Потяните одну, и рабочее пространство выйдет за пальцем, или просто коснитесь её.
+Side dragger position	Высота ручек по бокам
+Curved draggers	Изогнутые ручки
+They follow the round bottom corners of your screen. Pull one out, or just tap it, to open the Workspace.	Они повторяют круглые углы внизу экрана. Потяните одну, и рабочее пространство вырастет из своего угла, или просто коснитесь её.
+Dragger length	Длина ручек
+Dragger transparency	Прозрачные ручки
+Time left, or how long it's been running. Works with your Clock app.	Сколько времени осталось или сколько уже идёт. Только из приложения «Часы».
+Drag with the same fingers	Тянуть теми же пальцами
+After holding, keep your fingers down and drag up or down to mark the full width, as short or as tall as you like. Lift them when it fits.	Не поднимайте их после удержания: ведите вверх или вниз, и отметится вся ширина, сколь угодно низко или высоко. Поднимите, когда подходит.
+Saves the picture as soon as you let go. Share, edit or delete it from the corner.	Снимок сохраняется сам, когда вы отпускаете. Поделитесь им, измените или удалите в углу.
+Drag your fingers up or down	Ведите пальцами вверх или вниз
+Turn on The NEW Android Auto first.	Сначала включите «НОВЫЙ Android Auto».
+Set up Android Auto on your phone first.	Сначала настройте Android Auto на телефоне.
+Approve it in LSPosed	Разрешите в LSPosed
+It asks in a notification. Tap here if you don't see it.	Запрос приходит в уведомлении. Коснитесь здесь, если вы его не видите.
+Approve it in LSPosed's notification	Разрешите в уведомлении LSPosed
+Android Auto isn't on this phone	На этом телефоне нет Android Auto
+Tap to get it from the Play Store.	Коснитесь, чтобы установить его из Play Маркета.
+The Play Store isn't on this phone.	На этом телефоне нет Play Маркета.
+Waiting for you	Ждёт вас
+Not needed now	Сейчас не нужно
+Contacts and calls for the Google app	Контакты и звонки для приложения Google
+That's all. No developer mode, no unknown sources, and nothing on your car changes.	Это всё. Без режима разработчика, без неизвестных источников, и в машине ничего не меняется.
+Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.	Оба приложения работают вживую и отвечают на касания. Они открываются, пока вы стоите, и закрываются, когда вы едете. Два приложения навигации остаются открытыми.
+An app only runs there while you're parked. When you drive off, the card shows what it plays instead.	Приложение работает там, только пока вы стоите. Когда вы едете, карточка показывает то, что оно играет.
+The NEW look is there the next time your phone connects to your car.	НОВЫЙ облик появится, когда телефон в следующий раз подключится к машине.
+Car widgets	Виджеты машины
+Pick up to 6 widgets for your car's screen	Выберите до 6 виджетов для экрана машины
+Android Auto settings	Настройки Android Auto
+Your cars, wireless and what shows on the screen	Ваши машины, беспроводная связь и что видно на экране
+The first time, connect your phone to your car and follow the steps on both screens.	В первый раз подключите телефон к машине и следуйте шагам на обоих экранах.
+Android Auto	Android Auto
+Your phone on your car's screen	Ваш телефон на экране машины
+The small apps on your car's bar, in your order.	Маленькие приложения на панели машины, в вашем порядке.
+Two apps side by side. Drag the divider, or tap the arrows to swap them.	Два приложения рядом. Двигайте разделитель или коснитесь стрелок, чтобы поменять их местами.
+The card next to the map, with what you want in it.	Карточка рядом с картой, и в ней то, что вы хотите.
+Get the NEW Android Auto! Google's all-new look for your car, on your phone today.	Получите НОВЫЙ Android Auto! Совершенно новый облик от Google для вашей машины уже сегодня на вашем телефоне.
+Drop it on another app to open them side by side	Бросьте на другое приложение, чтобы открыть их рядом
+Twelve of them fit. Remove one in Pixel Suite first.	Помещается двенадцать. Сначала уберите одно в Pixel Suite.
+That didn't work. Try again.	Не получилось. Попробуйте ещё раз.
+It's in My apps	Оно в «Моих приложениях»
+New pair	Новая пара
+Your pinned apps. Hold one to move it, tap an app below to pin it.	Ваши закреплённые приложения. Удерживайте, чтобы переместить, коснитесь приложения ниже, чтобы закрепить.
+Tap an app below to pin it	Коснитесь приложения ниже, чтобы закрепить его
+Car apps	Приложения машины
+Your phone's apps	Приложения телефона
+Turn on Any app in your car first	Сначала включите «Любое приложение в машине»
+Two apps	Два приложения
+Phone app	Приложение телефона
+Car app	Приложение машины
+Six apps fit on the bar. Take one off first.	На панели помещается шесть приложений. Сначала уберите одно.
+Your car's screen. Every option below shows on it.	Экран вашей машины. На нём видна каждая функция ниже.
+Your car's screen	Экран вашей машины
+Android Auto is off	Android Auto выключен
+Pick an app	Выберите приложение
+No favorite contacts yet	Избранных контактов пока нет
+Parked	Стоим
+Driving	Едем
+My phone	Мой телефон
+The hotspot turns on with your car	Точка доступа включается вместе с машиной
+The hotspot stays as it is	Точка доступа остаётся как есть
+You have these two already	Эта пара у вас уже есть
+Twelve pairs fit. Remove one first.	Помещается двенадцать пар. Сначала уберите одну.
+Recents	Недавние
+Turn on Android Auto to start.	Включите Android Auto, чтобы начать.
+The first tab is what the dots open.	Точки открывают первую вкладку.
+The keyboard keeps this size in your car.	Клавиатура сохранит этот размер в машине.
+Drop it where you want it.	Отпустите там, где хотите.
+Let go to open them side by side.	Отпустите, чтобы открыть их рядом.
+Drop it on the screen to bring it back.	Бросьте на экран, чтобы вернуть.
+Drop it on the screen to add it.	Бросьте на экран, чтобы добавить.
+Drop it down here to add it to My apps.	Бросьте сюда вниз, чтобы добавить в «Мои приложения».
+Drop it anywhere, or down here to hide it.	Бросьте куда угодно или сюда вниз, чтобы скрыть.
+Drop it anywhere, or down here to remove it.	Бросьте куда угодно или сюда вниз, чтобы убрать.
+Let go to hide it from your car.	Отпустите, чтобы скрыть в машине.
+Let go to remove it.	Отпустите, чтобы убрать.
+Let go to bring it back.	Отпустите, чтобы вернуть.
+Let go to add it.	Отпустите, чтобы добавить.
+Drag the divider, or tap the arrows to swap the two.	Двигайте разделитель или коснитесь стрелок, чтобы поменять эти два местами.
+Your favorite contacts. Hold one to move it.	Ваши избранные контакты. Удерживайте, чтобы переместить.
+Drag the keyboard's upper corners to resize it.	Тяните верхние углы клавиатуры, чтобы изменить её размер.
+Tap the app to see the keyboard.	Коснитесь приложения, чтобы увидеть клавиатуру.
+Apps close when you drive off. Navigation stays open.	Приложения закрываются, когда вы едете. Навигация остаётся открытой.
+Hold an app or a tab to move it. Drop an app down here to hide it.	Удерживайте приложение или вкладку, чтобы переместить. Бросьте приложение сюда вниз, чтобы скрыть.
+Hidden from your car. Tap an app to bring it back.	Скрыты в машине. Коснитесь приложения, чтобы вернуть его.
+Tap an app to add it, or hold it and drag it where you want it.	Коснитесь приложения, чтобы добавить, или удерживайте и перетащите куда хотите.
+Hold an app on the screen and drop it here to add it to My apps.	Удерживайте приложение на экране и бросьте сюда, чтобы добавить в «Мои приложения».
+Your apps. Hold one on the screen and drop it here to add it.	Ваши приложения. Удерживайте одно на экране и бросьте сюда, чтобы добавить.
+Car apps opens first	Первыми открываются «Приложения машины»
+My apps opens first	Первыми открываются «Мои приложения»
+All apps opens first	Первыми открываются «Все приложения»
+Opens when you're parked	Открывается, пока вы стоите
+Closed while you drive	Закрыто, пока вы едете
+Nothing is playing	Ничего не играет
+New	Новая
+Text	Текст
+On your car's bar	На панели вашей машины
+One tap away, on the left side	В одном касании, слева
+Remove this pair	Убрать эту пару
+Tap again to remove it	Коснитесь ещё раз, чтобы убрать
+Two apps side by side in your car. Pick a pair, or make a new one.	Два приложения рядом в машине. Выберите пару или создайте новую.
+Your pairs	Ваши пары
+Pick two apps	Выберите два приложения
+Change an app	Сменить приложение
+This pair	Эта пара
+Open My phone on your car's screen.	Откройте «Мой телефон» на экране машины.
+Turn on My phone in Pixel Suite.	Включите «Мой телефон» в Pixel Suite.
+These two apps aren't together anymore.	Эти два приложения больше не вместе.
+Open it on your car's screen.	Откройте это на экране машины.
+Open again	Открыть снова
+Android Auto's own	Как в Android Auto
+Your music app, as always	Ваше музыкальное приложение, как всегда
+What's playing on your phone	Что играет на телефоне
+Its picture, title and buttons, from any app	Картинка, название и кнопки из любого приложения
+An app	Приложение
+Runs in the card while you're parked	Работает в карточке, пока вы стоите
+What the card next to the map shows.	Что показывает карточка рядом с картой.
+From which app	Из какого приложения
+Which app	Какое приложение
+Any app	Любое приложение
+Gemini no longer opens with a swipe from the corner you use here. Everywhere else it works as usual.	Gemini больше не открывается свайпом из угла, который вы используете здесь. Во всём остальном он работает как обычно.
+Sets	Наборы
+Set 2	Набор 2
+Set 3	Набор 3
+Set 4	Набор 4
+Set 5	Набор 5
+Set 6	Набор 6
+Your sets	Ваши наборы
+Opens from	Чем открывать
+Draggers	Ручки
+Swipe from a corner	Свайп из угла
+Work	Работа
+Different apps for work, home or anything else	Разные приложения для работы, дома и чего угодно ещё
+Your apps side by side, in sets with their own name	Ваши приложения рядом, в наборах со своим именем
+Your apps side by side, one swipe away.	Ваши приложения рядом, в одном свайпе от вас.
+A name and apps for each one, and what opens it.	Имя и приложения для каждого, и чем он открывается.
+Tap an app to open it large. Hold it to move it.	Коснитесь приложения, чтобы открыть его крупно. Удерживайте, чтобы переместить.
+Add an app below	Добавьте приложение ниже
+The app you tap opens here	Здесь откроется приложение, которого вы коснётесь
+Remove this set	Убрать этот набор
+Four apps fit. Take one out first.	Помещается четыре приложения. Сначала уберите одно.
+Six sets fit. Remove one first.	Помещается шесть наборов. Сначала уберите один.
+Left dragger	Левая ручка
+Right dragger	Правая ручка
+Left curve	Левый изгиб
+Right curve	Правый изгиб
+Quick settings button	Кнопка в быстрых настройках
+The sets of your Workspace. Pick one, or make a new one.	Наборы вашего рабочего пространства. Выберите один или создайте новый.
+Name of this set. Tap to change it.	Имя этого набора. Коснитесь, чтобы изменить.
+New set	Новый набор
+Pick your favorites and they get their own tab in your car.	Выбранные приложения получают в машине свою вкладку.
+Use your whole phone on your car's screen, by touch. You'll find it next to your apps as My phone.	Весь ваш телефон на экране машины, управление касанием прямо там. Он называется «Мой телефон» и стоит рядом с приложениями.
+The apps you pick open sideways and fill your car's screen, even ones made for upright phones.	Выбранные приложения запускаются в машине горизонтально и занимают весь экран, даже если сделаны для вертикального телефона.
+Open two apps side by side with one tap. You can also make a pair in your car: just drop one app on another.	Два приложения рядом на экране машины, одним касанием. В машине пару можно собрать, бросив одно приложение на другое.
+Show more than your music app next to the map: whatever's playing on your phone, or any app you like.	Карточка рядом с картой показывает то, что вам нравится, вместо музыкального приложения: то, что играет на телефоне, или любое приложение.
+Open any app from your phone on your car's screen while you're parked. It closes when you drive off and comes back when you park again. Swipe left or right to switch tabs.	Любое приложение телефона открывается на экране машины, пока вы стоите, в своём телефонном виде. Если вы поехали, открытое приложение вернётся, когда вы снова остановитесь. Проведите влево или вправо, чтобы переключить вкладку.
+Apps in your car	Приложения в машине
+Turned on for you	Включается само
+Nothing to set here. These turn on by themselves when an option above needs them.	Здесь ничего настраивать не нужно. Всё включается само, когда это нужно одной из опций выше.
+LSPosed asks you once. Tap Approve.	LSPosed спросит один раз. Нажмите Approve.
+So you can say "Call" and a name to Gemini.	Чтобы можно было сказать Gemini «Позвони» и имя.
+Only with Hotspot in your car.	Только с «Точка доступа в машине».
+Use it at your own risk	Используйте на свой страх и риск
+RovianDev isn't responsible for any damage, accident or fine it may cause. If you turn it on, you're responsible.	RovianDev не несёт ответственности за любой ущерб, аварию или штраф, к которым это может привести. Включая эту функцию, вы берёте ответственность на себя.
+Turn on Video while driving?	Включить «Видео во время езды»?
+Apps on your car's screen stay on while you drive, videos too. Please drive safely.	Приложения на экране машины остаются включёнными, пока вы едете, и видео тоже. Пожалуйста, ведите машину осторожно.
+Back button above the dots	Кнопка «Назад» над точками
+Adds a Back button to your car's bar, right above the dots. It works like Back on your phone.	Кнопка «Назад» прямо над точками на панели автомобиля — для приложений с телефона. Работает так же, как «Назад» на телефоне.
+Maps next to another app	Карты рядом с другим приложением
+While you navigate, Maps keeps its map on your car's screen.	Во время навигации Карты сохраняют карту на экране автомобиля.
+So it keeps its map next to another app.	Чтобы карта оставалась и рядом с другим приложением.
+Fast app list in your car	Быстрый список приложений в автомобиле
+Steady picture in your car	Стабильная картинка в машине
+Always show the buttons	Кнопки всегда на месте
+Back and the dots stay on your car's screen, even over full-screen videos.	Кнопка «Назад» и точки никогда не пропадают с экрана машины, даже когда видео на весь экран.
+They stay, in full screen too	Они остаются и на весь экран
+In full screen they go away	На весь экран они пропадают
+Drop on another app to pair, or on the bin to remove	Отпустите на другом приложении для пары или на корзине для удаления
+Could not remove this shortcut	Не удалось удалить этот ярлык
+Drag either corner for width or the middle handle for height.	Потяните любой угол для ширины или центральную ручку для высоты.
+Car keyboard	Клавиатура для авто
+A keyboard made for your car, with your Gboard languages and colors	Отдельная автоклавиатура с языками Gboard, темой и свободными ползунками
+A keyboard made for your car's screen, with your Gboard languages, and the size and look you like.	Отдельная клавиатура для экрана авто с языками Gboard, темой и свободным изменением размера.
+Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.	Показывается только на экране авто. Клавиатура телефона не меняется, а языки Gboard синхронизируются автоматически.
+Choose how your car keyboard looks and works.	Настройте отдельную клавиатуру для Android Auto.
+Appearance	Внешний вид
+System accent color	Акцентный цвет системы
+Uses your phone's colors	Повторяет динамическую тему телефона
+Background	Фон
+Glass	Стекло
+Key shape	Форма клавиш
+Sharp	Прямая
+Pill	Капсула
+Key borders	Границы клавиш
+Size and draggers	Размер и ползунки
+Letters and icons	Буквы и значки
+Corners	Углы
+Free position	Свободная позиция
+Drag the keyboard anywhere on your car screen	Перетаскивайте клавиатуру в любое место экрана
+Reset size and position	Сбросить размер и позицию
+Keyboard size and position reset	Размер и позиция клавиатуры сброшены
+Typing and layout	Ввод и раскладка
+Number row	Цифровой ряд
+Always show 1–0 above the letters	Всегда показывать 1–0 над буквами
+Key pop-ups	Всплывающие клавиши
+Haptic feedback	Виброотклик
+Languages from Gboard	Языки из Gboard
+Manage languages in Gboard	Управление языками в Gboard
+Your car keyboard uses every language you turn on in Gboard	Автоклавиатура использует все языки, включённые в Gboard
+Open Gboard settings to manage languages.	Откройте настройки Gboard для управления языками.
+Tap keys to test	Нажимайте клавиши для проверки
+Tap to open keyboard	Нажмите, чтобы открыть клавиатуру
+Type on the keys to test	Наберите текст на клавишах для проверки
+Drag any corner or handle to resize, or type to test.	Потяните любой угол или ползунок для изменения размера или введите текст.
+Patreon sign-in	Вход в Patreon
+No favorites in your dialer yet. Hold the search bar to add contacts	В приложении «Телефон» пока нет избранных. Удерживайте строку поиска, чтобы добавить контакты
+No junk on YouTube	YouTube без лишнего
+Hides Shorts and community posts with their photos, polls and comments, so only videos and playlists are left. YouTube restarts when you change this. Supports both YouTube & Morphe YouTube.	Скрывает Shorts и записи сообщества с их фото, опросами и комментариями, остаются только видео и плейлисты. При изменении YouTube перезапускается. Поддерживает и YouTube, и Morphe YouTube.
+Only with No junk on YouTube. Supports both YouTube & Morphe YouTube.	Только с «YouTube без лишнего». Поддерживает и YouTube, и Morphe YouTube.
+Lock the slider	Заблокировать ползунок
+Unlock Pixel Suite	Разблокировать Pixel Suite
+Where did you join?	Где вы оформили подписку?
+Sign in the same way, and everything unlocks.	Войдите тем же способом, и всё откроется.
+Both unlock everything. Choose where you'd like to join.	Оба варианта открывают всё. Выберите, где оформить подписку.
+Already a member? Unlock	Уже подписаны? Разблокировать
+Choose your plan	Выберите план
+On the page, tap Join and choose Pay annually or Pay monthly.	На странице нажмите Join и выберите оплату за год или за месяц.
+Unlock your membership	Разблокировать подписку
+Enter your code	Введите код
+Check your inbox and Junk/Spam folder. No code? Make sure it's the address you joined with.	Проверьте входящие и папку «Спам». Нет кода? Убедитесь, что это адрес вашей подписки.
+Send code	Отправить код
+Send a new code	Отправить новый код
+1 month free	1 месяц бесплатно
+{0} months free	{0} месяца бесплатно
+Save {0}%	Скидка {0} %
+Yearly	На год
+Monthly	На месяц
+a year	в год
+a month	в месяц
+Only {0} a month	Всего {0} в месяц
+Cancel anytime	Отмена в любой момент
+Join or sign in	Подписаться или войти
+See the plans	Посмотреть планы
+Sign in with Buy Me a Coffee	Войти через Buy Me a Coffee
+Member ✓	Подписка активна ✓
+Member verified	Подписка подтверждена
+Account	Аккаунт
+Thank you for supporting Pixel Suite. Everything is unlocked.	Спасибо за поддержку Pixel Suite. Всё разблокировано.
+Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙	Оформите подписку на Patreon или Buy Me a Coffee, чтобы открыть всё. Спасибо, что поддерживаете проект. 💙
+Sign-in expired. Please sign in again.	Срок входа истёк. Войдите снова.
+The code is incorrect or expired. Request a new code.	Код неверный или устарел. Запросите новый.
+This membership is no longer active.	Эта подписка больше не активна.
+Couldn’t send the email. Please try again in a minute.	Не удалось отправить письмо. Повторите через минуту.
+Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.	Подписчикам доступны НОВЫЙ Android Auto с любым приложением в машине, Widgets feed, Pixel search, Chrome+ и Gboard+, блокировщик рекламы и VPN, Pixel dialer с записью звонков и лента Google без рекламы. Вся поддержка идёт в приложение: успевать за обновлениями Android и приложений Google, чинить то, что они ломают, и создавать новые функции.
+Unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+, Gboard+, the Ad Blocker, VPN, call recording and an ad-free Google feed.	Откройте НОВЫЙ Android Auto с любым приложением в машине, Widgets feed, Pixel search, Chrome+, Gboard+, блокировщик рекламы, VPN, запись звонков и ленту Google без рекламы.
+Upgrade to yearly	Перейти на годовой план
+Only for members: pay for {0} months, get {1}.	Только для подписчиков: платите за {0} месяцев, получаете {1}.
+On Patreon, choose Annual and confirm. We add the extra month for you.	На Patreon выберите годовую оплату и подтвердите. Дополнительный месяц мы добавим сами.
+for {0} months	за {0} месяцев
+Yearly member ✓	Годовая подписка ✓
+Unsafe versions	Небезопасные версии
+Some features may not work with these versions. Tap the green one to get the version that was tested.	С этими версиями некоторые функции могут не работать. Нажмите на зелёную, чтобы получить проверенную версию.
+Join the members' Telegram	Вступить в Telegram участников
+Opening Telegram…	Открываем Telegram…
+Install Telegram first.	Сначала установите Telegram.
+The members' Telegram opens soon.	Telegram участников скоро откроется.
+This group is for members.	Эта группа только для участников.
+Sign in again, then try once more.	Войдите снова и повторите попытку.
+Your membership couldn't be checked. Try again shortly.	Не удалось проверить вашу подписку. Повторите попытку чуть позже.
+Try again in an hour.	Повторите попытку через час.
+Member since {0}	Участник с {0}
+Renews on {0}	Продление {0}
+Paid until {0}	Оплачено до {0}
+If you stop, you get 1 more month for free.	Если вы остановите подписку, получите ещё 1 месяц бесплатно.
+Monthly or yearly	Помесячно или за год
+One plan, everything unlocked	Один план, всё открыто
+Prefer to pay yearly? {0} a year on Buy Me a Coffee	Хотите платить раз в год? {0} в год на Buy Me a Coffee
+Don't share your code with anyone. It also works on a new phone, and using it signs you out on your other phones.	Никому не сообщайте свой код. Он работает и на новом телефоне, а при его использовании вы выйдете на других телефонах.
+Use an email address instead	Использовать адрес почты
+Enter the email address you joined with on Buy Me a Coffee, or your exclusive code.	Введите адрес почты, с которым вы вступили на Buy Me a Coffee, или свой личный код.
+Check your exclusive code and try again.	Проверьте личный код и попробуйте ещё раз.
+Code found	Код найден
+Do you want to sign in?	Хотите войти?
+Sign in	Войти

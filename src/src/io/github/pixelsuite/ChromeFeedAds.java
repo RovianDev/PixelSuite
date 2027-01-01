@@ -31,7 +31,7 @@ final class ChromeFeedAds {
     private static WeakReference<View> sFeed = new WeakReference<View>(null);
     private static final Map<View, int[]> sState = new WeakHashMap<View, int[]>();
     private static final Map<View, int[]> sFolded = new WeakHashMap<View, int[]>();
-    private static final Map<View, View> sTrimmed = new WeakHashMap<View, View>();
+    private static final OwnMap<View, View> sTrimmed = new OwnMap<View, View>();
     private static int sChecked, sAds;
     private static boolean sUnsafe;
     private static TextSpy sSpy;

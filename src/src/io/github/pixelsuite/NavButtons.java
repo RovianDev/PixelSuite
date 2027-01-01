@@ -166,7 +166,9 @@ final class NavButtons {
         if (old != null) old.closePanels();
         root.addView(b, new FrameLayout.LayoutParams(-1, -1));
         bar = new WeakReference<Bar>(b);
+        final View line = handle; handle.post(new Guarded() { @Override void go() { PixelMore.attached(line); } });
     }
+    static View handle() { Bar b = bar.get(); return b == null ? null : b.handle.get(); }
 
     private static int side(ContentResolver cr, String key, int fallback) {
         String v = Settings.Secure.getString(cr, key);

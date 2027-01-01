@@ -5,7 +5,7 @@ Blocks ads in Chrome, Google News and other apps. The lists update daily.	Chrome
 Fewer ads.\nFaster pages.	कम विज्ञापन।\nतेज़ पेज।
 Preparing ad protection…	विज्ञापन सुरक्षा तैयार हो रही है…
 Restart the phone once to start blocking.	ब्लॉक करना शुरू करने के लिए फ़ोन एक बार रीस्टार्ट करें।
-Unlock with Patreon	पैट्रियन से अनलॉक करें
+Unlock with a membership	सदस्यता से अनलॉक करें
 Update lists	सूचियां अपडेट करें
 Updating…	अपडेट हो रहा है…
 Works in every app and browser, also with Private DNS.	हर ऐप्लिकेशन और ब्राउज़र में काम करता है, निजी डीएनएस के साथ भी।
@@ -26,7 +26,7 @@ Couldn't save site settings. Try again.	साइट की सेटिंग �
 Default for all websites	सभी वेबसाइटों के लिए डिफ़ॉल्ट
 Enter a domain or an http/https URL	कोई डोमेन या http/https URL डालें
 Filtering level	फ़िल्टर का लेवल
-Included with your Patreon unlock	आपके पैट्रियन अनलॉक में शामिल
+Included with your membership	आपकी सदस्यता में शामिल
 Loading site settings…	साइट की सेटिंग लोड हो रही हैं…
 No allowed websites	अनुमति वाली कोई वेबसाइट नहीं
 No filtering	कोई फ़िल्टर नहीं
@@ -41,7 +41,7 @@ Reset all site settings	सभी साइट की सेटिंग री�
 Reset all site settings?	सभी साइट की सेटिंग रीसेट करें?
 Saving…	सेव हो रहा है…
 Tap a website to change its level or use the default.	लेवल बदलने या डिफ़ॉल्ट इस्तेमाल करने के लिए किसी वेबसाइट पर टैप करें।
-Unlock ad blocking with Patreon	पैट्रियन से विज्ञापन ब्लॉक करना अनलॉक करें
+Unlock ad blocking with a membership	सदस्यता से विज्ञापन ब्लॉक करना अनलॉक करें
 \nDefault for all websites	\nसभी वेबसाइटों के लिए डिफ़ॉल्ट
 Close	बंद करें
 Clear search	खोज मिटाएं
@@ -242,7 +242,7 @@ This purchase pass is not valid for this phone.	यह खरीदारी प
 This purchase was revoked or moved to another phone.	यह खरीदारी रद्द की गई या दूसरे फ़ोन पर ले जाई गई।
 Unlock	अनलॉक करें
 Unlocking…	अनलॉक हो रहा है…
-Yours to keep on this phone. Patreon is not required.	इस फ़ोन पर हमेशा के लिए आपका। पैट्रियन ज़रूरी नहीं है।
+Yours to keep on this phone. No membership needed.	इस फ़ोन पर हमेशा के लिए आपका। सदस्यता ज़रूरी नहीं है।
 • **Chrome** (com.android.chrome) — Dark pages\n\nRestart Chrome after adding its scope.	• **Chrome** (com.android.chrome) — डार्क पेज\n\nस्कोप जोड़ने के बाद Chrome रीस्टार्ट करें।
 • **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.	• **Chrome** (com.android.chrome) — Chrome से खुले लेखों में विज्ञापन बॉक्स की सफ़ाई\n\nGoogle समाचार (com.google.android.apps.magazines) को स्कोप नहीं चाहिए। विज्ञापन डोमेन ब्लॉक करने के लिए पूरे सिस्टम का ब्लॉकर इस्तेमाल होता है।
 • **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.	• **Chrome** (com.android.chrome) — विज्ञापन के खाली बॉक्स की सफ़ाई\n\nस्कोप जोड़ने के बाद Chrome रीस्टार्ट करें। विज्ञापन डोमेन ब्लॉक करने के लिए स्कोप नहीं चाहिए।
@@ -450,8 +450,8 @@ Welcome back!	वापसी पर स्वागत है!
 ✨ Quest Complete!	✨ क्वेस्ट पूरा हुआ!
 📜 A Quest for the Kind-Hearted	📜 नेक दिल वालों के लिए एक क्वेस्ट
 Google apps	Google ऐप्लिकेशन
-Patreon feature	पैट्रियन सुविधा
-Unlock this feature with Patreon	पैट्रियन से यह सुविधा अनलॉक करें
+Membership feature	सदस्यता सुविधा
+Unlock this feature with a membership	सदस्यता से यह सुविधा अनलॉक करें
 Android didn't allow the VPN. Open the VPN page and tap Connect.	Android ने VPN की अनुमति नहीं दी। VPN पेज खोलें और कनेक्ट करें पर टैप करें।
 Another VPN took over	किसी दूसरे VPN ने कनेक्शन ले लिया
 Checking that websites open…	जांचा जा रहा है कि वेबसाइटें खुल रही हैं…
@@ -467,7 +467,7 @@ Open-source volunteer server	ओपन-सोर्स वॉलंटियर 
 No server answered	किसी सर्वर ने जवाब नहीं दिया
 Server stopped answering	सर्वर ने जवाब देना बंद कर दिया
 Trying the faster UDP connection (up to 30 s)…	तेज़ UDP कनेक्शन आज़माया जा रहा है (30 सेकंड तक)…
-VPN is a Patreon feature	VPN एक पैट्रियन सुविधा है
+VPN is a membership feature	VPN एक सदस्यता सुविधा है
 connections refused	कनेक्शन अस्वीकार किए गए
 no answer	कोई जवाब नहीं
 Circle to Search isn't available	Circle to Search उपलब्ध नहीं है
@@ -515,17 +515,14 @@ Call ended	कॉल खत्म हुआ
 Call log: Alex · Blocked	कॉल लॉग: Alex · ब्लॉक किया गया
 Call recording	कॉल रिकॉर्डिंग
 Camera (stock)	कैमरा (स्टॉक)
-Centered labels. Clearer view.	बीच में लेबल। ज़्यादा साफ़ दृश्य।
 Change icon → Icon pack	आइकॉन बदलें → आइकॉन पैक
 Change icons	आइकॉन बदलें
 Choose Icon pack	आइकॉन पैक चुनें
 Choose a pack	कोई पैक चुनें
-Choose an image	कोई इमेज चुनें
 Cleaner articles in Chrome	Chrome में ज़्यादा साफ़ लेख
 Clear all	सभी हटाएं
 Collections	कलेक्शन
 Connected	कनेक्ट है
-Controls within reach	कंट्रोल पहुंच में
 Create	बनाएं
 Crop	काटें
 Crop freely	अपने हिसाब से काटें
@@ -536,7 +533,6 @@ Discover	Discover
 Display & touch	डिसप्ले और टच
 Do Not Disturb	परेशान न करें
 Done	हो गया
-Dot cleared	बिंदु हटाया गया
 Downloads	डाउनलोड
 Drag to make a folder	फ़ोल्डर बनाने के लिए खींचें
 Edit photo	फ़ोटो में बदलाव करें
@@ -547,12 +543,10 @@ Erase all data	सारा डेटा मिटाएं
 Every tab in view	हर टैब नज़र में
 Example app	उदाहरण ऐप्लिकेशन
 Example pack	उदाहरण पैक
-Factory reset locked	फ़ैक्ट्री रीसेट लॉक है
 Father	पिता
 Fill	भरें
 Flashlight	फ़्लैशलाइट
 Folder	फ़ोल्डर
-For you	आपके लिए
 Fri, Oct 16	शुक्र, 16 अक्टू॰
 Friday, Oct 16	शुक्रवार, 16 अक्टू॰
 Friend	दोस्त
@@ -566,35 +560,25 @@ Hide several apps	कई ऐप्लिकेशन छिपाएं
 Hold	होल्ड करें
 Hold and drag pinned apps	पिन किए गए ऐप्लिकेशन दबाकर खींचें
 Hold to unhide	दिखाने के लिए दबाकर रखें
-How about this spot?	यह जगह कैसी रहेगी?
 Incoming call declined	आने वाला कॉल अस्वीकार किया गया
 Incoming call deflected	आने वाला कॉल डायवर्ट किया गया
-Incoming calls quiet	आने वाले कॉल साइलेंट
 Internet	इंटरनेट
-Keep Notes	Keep नोट्स
-Let's find a new place.	चलिए नई जगह ढूंढते हैं।
 Lock	लॉक करें
 Manage suggested contacts	सुझाए गए संपर्क मैनेज करें
 Message	मैसेज
 Minus hides the contacts row	माइनस से संपर्कों की पंक्ति छिपती है
-Mobile bookmarks	मोबाइल बुकमार्क
 Mobile network	मोबाइल नेटवर्क
 More of your feed	आपकी फ़ीड से और
 My folder	मेरा फ़ोल्डर
 New tab	नया टैब
 Newest first	सबसे नया पहले
 News article	खबर
-No empty ad boxes	विज्ञापन के खाली बॉक्स नहीं
 No recent apps	हाल ही के कोई ऐप्लिकेशन नहीं
-No sponsored gaps	स्पॉन्सर की गई खाली जगह नहीं
 Notifications	सूचनाएं
 OTA blocker	OTA ब्लॉकर
 Oct 12, 10:20	12 अक्टू॰, 10:20
 Oct 8, 08:10	8 अक्टू॰, 08:10
-One app. Your choice.	एक ऐप्लिकेशन। आपकी पसंद।
 Open. Swipe. Close.	खोलें। स्वाइप करें। बंद करें।
-Order saved	क्रम सेव हो गया
-Other bookmarks	दूसरे बुकमार्क
 Packages blocked	पैकेज ब्लॉक किए गए
 Perfect. See you there!	बढ़िया। वहीं मिलते हैं!
 Phone	फ़ोन
@@ -615,18 +599,15 @@ Recorded	रिकॉर्ड किया गया
 Recording	रिकॉर्डिंग
 Recording saved	रिकॉर्डिंग सेव हो गई
 Recordings / Calls	Recordings / Calls
-Restricted packages	प्रतिबंधित पैकेज
 Scan QR code	QR कोड स्कैन करें
 Scan your carrier's code	अपने ऑपरेटर का कोड स्कैन करें
 Screenshot	स्क्रीनशॉट
 Screenshot saved	स्क्रीनशॉट सेव हो गया
-Scroll to continue	जारी रखने के लिए स्क्रोल करें
 Search the web	वेब पर खोजें
 Select	चुनें
 Select apps	ऐप्लिकेशन चुनें
 Sep 30, 21:00	30 सित॰, 21:00
 Share or restore hidden apps	छिपाए गए ऐप्लिकेशन शेयर करें या वापस लाएं
-Show touches	टैप दिखाएं
 Sites	साइटें
 Software updates	सॉफ़्टवेयर अपडेट
 Sort  ⌄	क्रम से लगाएं  ⌄
@@ -658,7 +639,6 @@ Yes! A coffee sounds good.	हां! कॉफ़ी अच्छी रहे�
 Yesterday	कल
 Yesterday 18:30	कल 18:30
 Your Pixel. Your way.	आपका Pixel. आपके अंदाज़ में।
-Your tabs	आपके टैब
 ‹ Back	‹ वापस जाएं
 ↓ Move to bottom	↓ सबसे नीचे ले जाएं
 Lock folder	फ़ोल्डर लॉक करें
@@ -767,12 +747,12 @@ Ad blocker	विज्ञापन ब्लॉकर
 Ad blocking for news browsing	खबरें पढ़ते समय विज्ञापन ब्लॉक करना
 Add-ons for Chrome+.	Chrome+ के ऐड-ऑन।
 Adds Scan QR code to Mobile network when your carrier isn't listed	आपकी मोबाइल कंपनी सूची में न हो, तो मोबाइल नेटवर्क में QR कोड स्कैन करें जोड़ता है
-All of Gboard+ at once. Your choices are kept while it's off	पूरा Gboard+ एक साथ। बंद रहने पर भी आपकी पसंद बनी रहती है
+Turns all of Gboard+ on or off. Your choices are kept	पूरा Gboard+ एक साथ। बंद रहने पर भी आपकी पसंद बनी रहती है
 Allow screenshots of secure screens	सुरक्षित स्क्रीन के स्क्रीनशॉट की अनुमति दें
 Allow update notifications	अपडेट की सूचनाओं की अनुमति दें
 Always show Clear all	सभी हटाएं हमेशा दिखाएं
 Always-on display	हमेशा चालू रहने वाला डिसप्ले
-Always-on display while plugged in	चार्ज होते समय हमेशा चालू रहने वाला डिसप्ले
+Keeps the always-on display on while your phone is plugged in	चार्ज होते समय हमेशा चालू रहने वाला डिसप्ले
 Apps & folders lock	ऐप्लिकेशन और फ़ोल्डर लॉक
 App drawer	ऐप्लिकेशन ड्रॉअर
 App drawer folders	ऐप्लिकेशन ड्रॉअर फ़ोल्डर
@@ -792,7 +772,7 @@ Backup & Restore keeps every saved version, also of uninstalled apps.	बैक�
 Backup restored	बैकअप वापस लाया गया
 Backup saved	बैकअप सेव हो गया
 Battery saver can still turn it off.	बैटरी सेवर इसे फिर भी बंद कर सकता है।
-Block ads, with filtering per site	हर साइट के लिए फ़िल्टर के साथ विज्ञापन ब्लॉक करें
+Blocks ads, with its own level for each site	हर साइट के लिए फ़िल्टर के साथ विज्ञापन ब्लॉक करें
 Blocks ads while you read the news.	खबरें पढ़ते समय विज्ञापन ब्लॉक करता है।
 Blur Off	ब्लर बंद
 Blur Off\nNo blur, solid surfaces.\n\nStock\nThe system's own look.\n\nFrosted Glass (Default)\nBlurs what's behind folders, menus and messages.	ब्लर बंद\nकोई धुंधलापन नहीं, ठोस सतहें।\n\nमूल\nसिस्टम का अपना लुक।\n\nफ्रॉस्टेड ग्लास (डिफ़ॉल्ट)\nफ़ोल्डर, मेन्यू और मैसेज के पीछे की चीज़ें धुंधली करता है।
@@ -866,7 +846,7 @@ Draw on screenshots and photos.	स्क्रीनशॉट और फ़ो�
 Draw shapes and arrows on screenshots.	स्क्रीनशॉट पर आकृतियां और तीर बनाएं।
 Draw shapes on photos: Edit → Doodles. They stay editable.	फ़ोटो पर आकृतियां बनाएं: बदलाव करें → डूडल. उनमें बाद में भी बदलाव हो सकता है।
 Ends	खत्म होगा
-Erase all data is greyed out in Settings while OTA blocker is on.	OTA ब्लॉकर चालू होने पर सेटिंग में सारा डेटा मिटाएं धूसर दिखता है।
+Greys out Erase all data in Settings while OTA blocker is on.	OTA ब्लॉकर चालू होने पर सेटिंग में सारा डेटा मिटाएं धूसर दिखता है।
 Every feature, fix and release	हर सुविधा, सुधार और रिलीज़
 Feature preview	सुविधा की झलक
 Features preview	सुविधाओं की झलक
@@ -880,13 +860,13 @@ Folder grid	फ़ोल्डर ग्रिड
 Folder sorting	फ़ोल्डर का क्रम
 Folders	फ़ोल्डर
 Folders first, then your newest files.	पहले फ़ोल्डर, फिर आपकी सबसे नई फ़ाइलें।
-Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu.	फ़ोल्डर अंदर के ऐप्लिकेशन की संख्या के साथ बड़े होते हैं। हर फ़ोल्डर के तीन बिंदु वाले मेन्यू से ग्रिड चुनें।
+Folders grow as you add apps. Pick a grid from each folder's three-dot menu.	फ़ोल्डर अंदर के ऐप्लिकेशन की संख्या के साथ बड़े होते हैं। हर फ़ोल्डर के तीन बिंदु वाले मेन्यू से ग्रिड चुनें।
 Folders, dragging and app shortcuts	फ़ोल्डर, खींचना और ऐप्लिकेशन शॉर्टकट
 Folders, dragging and app shortcuts.	फ़ोल्डर, खींचना और ऐप्लिकेशन शॉर्टकट।
 Folders, drawer, names, search bar and recents	फ़ोल्डर, ड्रॉअर, नाम, खोज बार और हाल ही के ऐप्लिकेशन
 Folders, names, search bar and recents.	फ़ोल्डर, नाम, खोज बार और हाल ही के ऐप्लिकेशन।
 Follows your dark theme schedule. In light theme, normal colors and blur come back.	आपके गहरे रंग वाली थीम के शेड्यूल के हिसाब से चलता है। हल्के रंग वाली थीम में सामान्य रंग और धुंधलापन लौट आते हैं।
-For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.	अपने मोबाइल प्लान वाली Pixel Watch के लिए: उसका नेटवर्क भी बंद हो जाता है। Pixel Suite वॉच ऐप्लिकेशन ज़रूरी है।
+If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.	अपने मोबाइल प्लान वाली Pixel Watch के लिए: उसका नेटवर्क भी बंद हो जाता है। Pixel Suite वॉच ऐप्लिकेशन ज़रूरी है।
 For fingerprint or PIN protection, use Privacy & Security.	फ़िंगरप्रिंट या पिन सुरक्षा के लिए निजता और सुरक्षा इस्तेमाल करें।
 Free screenshot crop	स्क्रीनशॉट को अपने हिसाब से काटना
 From Chrome to Chrome+	Chrome से Chrome+ तक
@@ -1006,10 +986,10 @@ Quick actions from your phone's buttons.	फ़ोन के बटन से �
 Recent	हाल ही के
 Record and save calls	कॉल रिकॉर्ड और सेव करें
 Record calls in the Phone app, in any country, without the announcement	फ़ोन ऐप्लिकेशन में किसी भी देश में, बिना घोषणा के कॉल रिकॉर्ड करें
-Reduce screenshot delay	स्क्रीनशॉट की देरी कम करें
+Faster screenshots	स्क्रीनशॉट की देरी कम करें
 Refresh rate slider	रीफ़्रेश रेट स्लाइडर
 Removes sponsored cards from your feed, with no gaps left	आपकी फ़ीड से स्पॉन्सर किए गए कार्ड हटाता है, बिना खाली जगह छोड़े
-Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space.	होम स्क्रीन के नीचे से खोज बार हटाता है। डॉक नीचे चला जाता है और ऐप्लिकेशन उस जगह का इस्तेमाल करते हैं।
+Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space.	होम स्क्रीन के नीचे से खोज बार हटाता है। डॉक नीचे चला जाता है और ऐप्लिकेशन उस जगह का इस्तेमाल करते हैं।
 Removing apps from the home screen doesn't uninstall them.	होम स्क्रीन से ऐप्लिकेशन हटाने पर वे अनइंस्टॉल नहीं होते।
 Rename apps	ऐप्लिकेशन के नाम बदलें
 Reopen Settings to see the change.	बदलाव देखने के लिए सेटिंग दोबारा खोलें।
@@ -1047,8 +1027,8 @@ Show toasts	टोस्ट दिखाएं
 Shows right away everywhere. Tap the reset arrow for the original icon.	तुरंत हर जगह दिखता है। मूल आइकॉन के लिए रीसेट तीर पर टैप करें।
 Shows right away everywhere. Work profile and Private Space apps keep their names.	तुरंत हर जगह दिखता है। वर्क प्रोफ़ाइल और प्राइवेट स्पेस के ऐप्लिकेशन के नाम वही रहते हैं।
 Silence	साइलेंट
-Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.	साइलेंट, परेशान न करें और तंग न करें दबाकर रखने से चालू और अगली बार दबाकर रखने से बंद होते हैं। कोई झंझट नहीं तीनों एक साथ करता है।
-Silences calls and keeps you connected. Add its Quick Settings tile.	कॉल साइलेंट करता है और आपको कनेक्ट रखता है। इसकी क्विक सेटिंग टाइल जोड़ें।
+Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.	साइलेंट, परेशान न करें और तंग न करें दबाकर रखने से चालू और अगली बार दबाकर रखने से बंद होते हैं। कोई झंझट नहीं तीनों को चालू करता है और बाकी सब भी म्यूट करता है, मीडिया भी। सिर्फ़ आपके अलार्म बजते हैं। दोबारा दबाकर रखें: आपकी आवाज़ पहले जैसी हो जाती है, और परेशान न करें और तंग न करें बंद हो जाते हैं।
+Silences calls and keeps you connected. Add its Quick settings tile.	कॉल साइलेंट करता है और आपको कनेक्ट रखता है। इसकी क्विक सेटिंग टाइल जोड़ें।
 Single tap	एक बार टैप करें
 Small fixes, simple controls.	छोटे सुधार, आसान कंट्रोल।
 Smoother hand-crafted animations, built-in extensions, bottom controls and a custom speed dial.	ज़्यादा स्मूद हाथ से बने ऐनिमेशन, बिल्ट-इन एक्सटेंशन, नीचे कंट्रोल और अपना स्पीड डायल।
@@ -1075,7 +1055,7 @@ Take a screenshot	स्क्रीनशॉट लें
 Tap Extensions on Chrome's new tab page to use them. Tap one for its settings, or hold it to pin it to the toolbar.	इस्तेमाल करने के लिए Chrome के नए टैब पेज पर एक्सटेंशन पर टैप करें। सेटिंग के लिए किसी पर टैप करें, या टूलबार पर पिन करने के लिए दबाकर रखें।
 Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.	इस्तेमाल करने के लिए नए टैब पेज पर एक्सटेंशन पर टैप करें। टूलबार पर पिन करने के लिए किसी को दबाकर रखें।
 Tap an app to see its saved versions.	सेव किए गए वर्शन देखने के लिए किसी ऐप्लिकेशन पर टैप करें।
-Tap or Double-tap to wake	चालू करने के लिए एक या दो बार टैप करें
+Tap or double tap to wake	चालू करने के लिए एक या दो बार टैप करें
 Text size	टेक्स्ट का साइज़
 That isn't a Pixel Suite backup	यह Pixel Suite का बैकअप नहीं है
 The 3 newest versions of each app are kept.	हर ऐप्लिकेशन के 3 सबसे नए वर्शन रखे जाते हैं।
@@ -1174,7 +1154,7 @@ Unexpected APK size	APK का साइज़ अनुमान से अल�
 Update could not be downloaded or verified. Check your connection and try again.	अपडेट डाउनलोड या पुष्टि नहीं हो सका। अपना कनेक्शन जांचें और फिर से कोशिश करें।
 Verified. Opening Android installer…	पुष्टि हो गई। Android इंस्टॉलर खुल रहा है…
 Verifying the official releases…	आधिकारिक रिलीज़ की पुष्टि हो रही है…
-Add the VPN tile to Quick Settings to connect with one tap.	एक टैप में कनेक्ट करने के लिए क्विक सेटिंग में VPN टाइल जोड़ें।
+Add the VPN tile to Quick settings to connect with one tap.	एक टैप में कनेक्ट करने के लिए क्विक सेटिंग में VPN टाइल जोड़ें।
 Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.	सिर्फ़ Chrome: Chrome के एक्सटेंशन से VPN चालू करें। सिर्फ़ Chrome इसका इस्तेमाल करता है, और वेबसाइटों को वही देश दिखता है।
 Connect	कनेक्ट करें
 Couldn't connect	कनेक्ट नहीं हो सका
@@ -1194,7 +1174,7 @@ Refresh servers	सर्वर रीफ़्रेश करें
 Tap Refresh servers	सर्वर रीफ़्रेश करें पर टैप करें
 Turn off	बंद करें
 Use for all apps	सभी ऐप्लिकेशन के लिए इस्तेमाल करें
-VPN is part of Patreon premium	VPN, पैट्रियन प्रीमियम का हिस्सा है
+VPN is part of the membership	VPN सदस्यता का हिस्सा है
 Couldn't ask for VPN permission	VPN की अनुमति नहीं मांगी जा सकी
 VPN permission is needed to connect	कनेक्ट करने के लिए VPN की अनुमति ज़रूरी है
 Russia	रूस
@@ -1229,7 +1209,7 @@ just now	अभी
 1 hour ago	1 घंटा पहले
 1 day ago	1 दिन पहले
 Ad lists: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite's own blocker.	विज्ञापन सूचियां: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0)। Pixel Suite का अपना ब्लॉकर।
-The Ad blocker is part of Pixel Suite's Patreon features	विज्ञापन ब्लॉकर Pixel Suite की पैट्रियन सुविधाओं का हिस्सा है
+The Ad blocker is part of the Pixel Suite membership	विज्ञापन ब्लॉकर Pixel Suite सदस्यता का हिस्सा है
 Root access is needed	रूट एक्सेस चाहिए
 Off: ads are no longer blocked	बंद: अब विज्ञापन ब्लॉक नहीं होंगे
 Couldn't download the ad lists (no connection?). The current list stays.	विज्ञापन सूचियां डाउनलोड नहीं हुईं (कनेक्शन नहीं?)। मौजूदा सूची बनी रहेगी।
@@ -1388,7 +1368,7 @@ Reboot to finish updating. Long-press to hide.	अपडेट पूरा क�
 Couldn't reboot: root access needed	रीबूट नहीं हो सका: रूट एक्सेस चाहिए
 Search in Chrome	Chrome में खोजें
 Couldn't refresh: root access needed	रीफ़्रेश नहीं हो सका: रूट एक्सेस चाहिए
-See-through keyboard background, with rims	किनारों के साथ पारदर्शी कीबोर्ड बैकग्राउंड
+A see-through keyboard with glowing edges	किनारों के साथ पारदर्शी कीबोर्ड बैकग्राउंड
 The keyboard's background turns to frosted glass: what's behind it shows through, blurred, with the rims. The keys stay as they are.	कीबोर्ड का बैकग्राउंड फ्रॉस्टेड ग्लास बन जाता है: उसके पीछे की चीज़ें धुंधली होकर दिखती हैं, किनारों के साथ। कुंजियां वैसी ही रहती हैं।
 Frosted Gboard	फ्रॉस्टेड Gboard
 Follows the phone language	फ़ोन की भाषा के हिसाब से
@@ -1607,7 +1587,6 @@ Extra life	एक और जान
 Bigger blast	बड़ा धमाका
 Speed up	तेज़ रफ़्तार
 Portal open!	पोर्टल खुल गया!
-Weapon upgrade!	हथियार अपग्रेड!
 Rockets!	रॉकेट!
 Double points	दोगुने पॉइंट
 Poison bombs!	ज़हरीले बम!
@@ -1682,7 +1661,7 @@ Shown	दिखे
 Hidden	छिपा
 Swipe gestures still work, also with the gesture bar hidden.	जेस्चर बार छिपा होने पर भी स्वाइप जेस्चर काम करते हैं।
 Hide At a Glance	एक नज़र में छिपाएं
-Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets.	होम स्क्रीन के ऊपर से एक नज़र में हटाता है। वह पंक्ति आपके ऐप्लिकेशन, फ़ोल्डर और विजेट के लिए खाली रहती है।
+Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets.	होम स्क्रीन के ऊपर से एक नज़र में हटाता है। वह पंक्ति आपके ऐप्लिकेशन, फ़ोल्डर और विजेट के लिए खाली रहती है।
 Hold an app, folder or widget and drop it in the free row.	किसी ऐप्लिकेशन, फ़ोल्डर या विजेट को दबाकर रखें और खाली पंक्ति में छोड़ें।
 For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.	Android 16 और उससे पुराने वर्शन के लिए। नए वर्शन में एक नज़र में को होम स्क्रीन से ही हटाया जा सकता है।
 Code autofill	कोड ऑटोफ़िल
@@ -1710,8 +1689,6 @@ Invisible	अदृश्य
 Solid	ठोस
 How much of the feed's background shows. The status bar and home bar follow it.	फ़ीड का बैकग्राउंड कितना दिखे। स्टेटस बार और होम बार इसी के हिसाब से बदलते हैं।
 Hold a widget to move, resize or remove widgets, then tap the check mark.	विजेट हिलाने, उनका आकार बदलने या हटाने के लिए किसी विजेट को दबाकर रखें, फिर सही के निशान पर टैप करें।
-Ditch the Google feed. Build your own.	Google फ़ीड हटाएँ। अपना खुद का बनाएँ।
-Strip out the Google feed completely and replace it with a fully customizable page of your own widgets.	Google फ़ीड को पूरी तरह हटाएँ और उसकी जगह अपने विजेट का पूरी तरह कस्टमाइज़ करने लायक पेज लगाएँ।
 Home screen	होम स्क्रीन
 Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.	आपके विजेट, लॉक स्क्रीन से बस एक स्वाइप दूर। कोई भी ऐप, कोई भी साइज़, फ़ोन अनलॉक किए बिना।
 How much of the feed's background shows.	फ़ीड का बैकग्राउंड कितना दिखे।
@@ -1721,22 +1698,16 @@ Couldn't add that widget	वह विजेट नहीं जोड़ा ज
 Open apps without unlocking	अनलॉक किए बिना ऐप खोलें
 Saved.	सेव हो गया।
 Pixel Suite and Settings always ask to unlock.	Pixel Suite और सेटिंग्स हमेशा अनलॉक माँगते हैं।
-Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.	आपके चुने हुए ऐप सीधे लॉक स्क्रीन पर खुलते हैं, बिना फ़िंगरप्रिंट के, इसलिए सोच-समझकर चुनें। ऐप से बाहर निकलने पर आप लॉक स्क्रीन पर लौट आते हैं।
+The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.	आपके चुने हुए ऐप सीधे लॉक स्क्रीन पर खुलते हैं, बिना फ़िंगरप्रिंट के, इसलिए सोच-समझकर चुनें। ऐप से बाहर निकलने पर आप लॉक स्क्रीन पर लौट आते हैं।
 Apps that open without unlocking	अनलॉक किए बिना खुलने वाले ऐप
 Choose which apps open from the lock screen	चुनें कि कौन-से ऐप लॉक स्क्रीन से खुलें
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking. Swipe right to go back.	लॉक स्क्रीन पर, कोई ऐप पहले अनलॉक माँगता है, जब तक आपने उसे अनलॉक किए बिना ऐप खोलें में न चुना हो। वापस जाने के लिए दाईं ओर स्वाइप करें।
 Your widgets, the weather and the date, one swipe from your home screen.	आपके विजेट, मौसम और तारीख, होम स्क्रीन से बस एक स्वाइप दूर।
 Side	तरफ़
-The feed comes in from this side of your home screen.	फ़ीड आपकी होम स्क्रीन की इस तरफ़ से आता है।
-The feed comes in from this side of the lock screen.	फ़ीड लॉक स्क्रीन की इस तरफ़ से आता है।
 Keep the Google feed	Google फ़ीड रखें
 Swipe the other way for the Google feed.	Google फ़ीड के लिए दूसरी ओर स्वाइप करें।
-Choose the side for each feed. On the home screen, the Google feed can stay on the other side.	हर फ़ीड के लिए तरफ़ चुनें। होम स्क्रीन पर, Google फ़ीड दूसरी तरफ़ बना रह सकता है।
 Tap the date for your calendar and the weather for the forecast.	कैलेंडर के लिए तारीख और पूर्वानुमान के लिए मौसम पर टैप करें।
-To close a feed, swipe it back the way it came.	फ़ीड बंद करने के लिए, उसे उसी ओर वापस स्वाइप करें जहाँ से वह आया था।
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.	लॉक स्क्रीन पर, कोई ऐप पहले अनलॉक माँगता है, जब तक आपने उसे अनलॉक किए बिना ऐप खोलें में न चुना हो।
-A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.	आपके अपने विजेट का पूरी तरह कस्टमाइज़ करने लायक पेज, आपकी चुनी हुई तरफ़। Google फ़ीड को दूसरी तरफ़ रखें या हटा दें।
-Your own widgets, left or right.	आपके अपने विजेट, बाईं या दाईं ओर।
 Left	बाएँ
 Right	दाएँ
 Google feed	Google फ़ीड
@@ -1748,7 +1719,7 @@ Quick USB modes	तेज़ USB मोड
 Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.	फ़ोन अनलॉक रहने पर फ़िंगरप्रिंट या पिन के बिना फ़ाइल ट्रांसफ़र, USB टेदरिंग और दूसरे USB मोड पर जाएँ।
 More USB options	USB के और विकल्प
 Block WhatsApp calls	WhatsApp कॉल ब्लॉक करें
-While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.	तंग न करें चालू रहने पर WhatsApp कॉल आप तक नहीं पहुंचतीं और कॉल करने वाले को कॉल नहीं हो सकती दिखता है। मैसेज और आपकी अपनी कॉल पहले की तरह चलती हैं।
+WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.	तंग न करें चालू रहने पर WhatsApp कॉल आप तक नहीं पहुंचतीं और कॉल करने वाले को कॉल नहीं हो सकती दिखता है। मैसेज और आपकी अपनी कॉल पहले की तरह चलती हैं।
 WhatsApp call turned away by Do Not Annoy	तंग न करें ने WhatsApp कॉल लौटा दी
 Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.	तंग न करें चालू और WhatsApp कॉल ब्लॉक करें ऑन होने पर WhatsApp कॉल लौटा देता है। यह स्कोप जोड़ने के बाद WhatsApp फिर से शुरू करें।
 Opens folders with thousands of files quickly, in every app, without empty folders after going back. Reboot after adding this scope.	हज़ारों फ़ाइलों वाले फ़ोल्डर हर ऐप में तेज़ी से खोलता है, वापस जाने पर फ़ोल्डर खाली नहीं दिखते। यह स्कोप जोड़ने के बाद रीबूट करें।
@@ -1802,7 +1773,6 @@ Demon Twins	दानव जुड़वाँ
 Glitch Emperor	ग्लिच सम्राट
 What each extension does	हर एक्सटेंशन क्या करता है
 Kept from updates while {0} is on, so an update can't break it. Turn that off to let it update.	{0} चालू रहने तक अपडेट नहीं होगा, ताकि कोई अपडेट इसे खराब न करे। अपडेट होने देने के लिए इसे बंद करें।
-Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.	जो विकल्प किसी ऐप के अंदर काम करते हैं, जैसे "WhatsApp कॉल ब्लॉक करें", वे चालू रहने तक उस ऐप को अपडेट नहीं होने देते। यह यहाँ लॉक दिखता है।
 Its data wasn't found	इसका डेटा नहीं मिला
 Its saved data is incomplete	इसका सेव किया गया डेटा अधूरा है
 The app isn't installed	ऐप इंस्टॉल नहीं है
@@ -1818,10 +1788,7 @@ A new search bar on your home screen. Find apps, contacts, files, settings and m
 Look	लुक
 Color	रंग
 Blurs what's behind the bar, with glowing edges.	बार के पीछे की चीज़ों को धुंधला करता है, चमकते किनारों के साथ।
-How much of the outer bar shows.	बाहरी बार कितना दिखे।
-How much of the search box and side buttons shows.	सर्च बॉक्स और साइड बटन कितने दिखें।
 Voice search, Google Lens, Song search	वॉइस सर्च, Google Lens, गाना खोजें
-Choose and order what shows up	चुनें कि क्या दिखे और किस क्रम में
 Web search	वेब सर्च
 What to search	क्या खोजें
 Search inside files	फ़ाइलों के अंदर खोजें
@@ -1851,9 +1818,7 @@ Shortcut	शॉर्टकट
 Add a button	बटन जोड़ें
 Choose an app	ऐप चुनें
 Couldn't open your contacts	आपके संपर्क नहीं खुल सके
-Getting the app's shortcuts…	ऐप के शॉर्टकट लाए जा रहे हैं…
 Go to your home screen once, then try again.	एक बार अपनी होम स्क्रीन पर जाएँ, फिर दोबारा कोशिश करें।
-In the search box	सर्च बॉक्स में
 Left side	बाईं ओर
 Right side	दाईं ओर
 Looking through your files…	आपकी फ़ाइलें देखी जा रही हैं…
@@ -1864,8 +1829,6 @@ Move right	दाईं ओर ले जाएँ
 Move up	ऊपर ले जाएँ
 No buttons	कोई बटन नहीं
 Preview	प्रीव्यू
-Results show in this order. Turn off what you don't need.	नतीजे इसी क्रम में दिखते हैं। जो ज़रूरी नहीं, उसे बंद करें।
-That side is full	यह तरफ़ भर चुकी है
 This app has no shortcuts	इस ऐप में कोई शॉर्टकट नहीं है
 This contact has no phone number	इस संपर्क का कोई फ़ोन नंबर नहीं है
 Turn Pixel search off and on again to allow searching your files.	अपनी फ़ाइलें खोजने देने के लिए Pixel सर्च को बंद करके फिर से चालू करें।
@@ -1957,7 +1920,7 @@ Added to favorite contacts	पसंदीदा संपर्कों मे
 Hold the search bar and add contacts first	पहले सर्च बार को दबाकर रखें और संपर्क जोड़ें
 No favorites in your dialer yet	आपके डायलर में अभी कोई पसंदीदा नहीं है
 Hide swipe-up hint	ऊपर स्वाइप का संकेत छिपाएँ
-Stops the hint that plays after a few short swipes that don't open the drawer.	ड्रॉअर न खोल पाने वाले कुछ छोटे स्वाइप के बाद दिखने वाला संकेत बंद करता है।
+Stops the hint that shows after a few short swipes that don't open the drawer.	ड्रॉअर न खोल पाने वाले कुछ छोटे स्वाइप के बाद दिखने वाला संकेत बंद करता है।
 Closing animation	बंद होने का एनिमेशन
 Shutter	शटर
 Glide	ग्लाइड
@@ -2014,13 +1977,9 @@ Calls, contacts, favorites and call recording.	कॉल, संपर्क, �
 Calls, favorites, contacts and recordings	कॉल, पसंदीदा, संपर्क और रिकॉर्डिंग
 Dialer settings	डायलर सेटिंग
 Theme, sounds and call recording	थीम, आवाज़ें और कॉल रिकॉर्डिंग
-Install the Pixel Suite apps module in your root manager, then restart your phone.	अपने रूट मैनेजर में Pixel Suite Apps मॉड्यूल इंस्टॉल करें, फिर फ़ोन रीस्टार्ट करें।
 Look for new pages	नए पन्नों का लुक
 Open Image to PDF	इमेज से PDF खोलें
 Open Pixel dialer	Pixel डायलर खोलें
-Photograph pages or pick photos	पन्नों की फ़ोटो लें या फ़ोटो चुनें
-Photograph pages or pick photos, straighten and tidy them, then save or share them as one PDF.	पन्नों की फ़ोटो लें या फ़ोटो चुनें, उन्हें सीधा और साफ़ करें, फिर एक PDF के रूप में सेव या शेयर करें।
-Shows Image to PDF with your apps, with its own icon.	इमेज से PDF को आपके ऐप्स में उसके अपने आइकन के साथ दिखाता है।
 The Scan to PDF button on the search bar is set in Pixel search.	सर्च बार का "PDF में स्कैन करें" बटन Pixel सर्च में सेट होता है।
 Turn Pixel dialer on first	पहले Pixel डायलर चालू करें
 Turn each app on or off and change its settings.	हर ऐप को चालू या बंद करें और उसकी सेटिंग बदलें।
@@ -2116,7 +2075,7 @@ Delete these files?	ये फ़ाइलें मिटाएँ?
 Pinned	पिन किया गया
 Up to 5 apps that always come first in Featured apps. Tap an app to unpin it.	अधिकतम 5 ऐप, जो फ़ीचर्ड ऐप में हमेशा सबसे पहले आते हैं। अनपिन करने के लिए ऐप पर टैप करें।
 Seconds in the status bar	स्टेटस बार में सेकंड
-The clock at the top shows seconds. Uses a little more battery.	ऊपर की घड़ी सेकंड दिखाती है। थोड़ी ज़्यादा बैटरी लगती है।
+Shows seconds on the clock. Uses a little more battery.	ऊपर की घड़ी सेकंड दिखाती है। थोड़ी ज़्यादा बैटरी लगती है।
 Pull down at the top of the feed to search. Works even with the search bar off.	खोजने के लिए फ़ीड में सबसे ऊपर नीचे खींचें। सर्च बार बंद होने पर भी काम करता है।
 Use Pixel search on the lock screen?	लॉक स्क्रीन पर Pixel सर्च इस्तेमाल करें?
 Touch the fingerprint sensor to turn it on. Opening apps and other results still asks you to unlock.	इसे चालू करने के लिए फ़िंगरप्रिंट सेंसर को छुएं। ऐप्स और दूसरे नतीजे खोलने के लिए अब भी अनलॉक करना होगा।
@@ -2186,24 +2145,18 @@ Clear badge clears the notifications that can be dismissed, and the dot goes awa
 • **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel लॉन्चर** (com.google.android.apps.nexuslauncher) — दबाकर रखने वाला मेन्यू\n• **सिस्टम फ़्रेमवर्क** (system) — ज़बरदस्ती रोकें
 Hold the home screen and choose Pixel Suite settings.	होम स्क्रीन को दबाकर रखें और Pixel Suite सेटिंग चुनें।
 One panel	एक पैनल
-Show hold menus as one panel instead of Pixel launcher's separate cards.	दबाकर रखने वाले मेन्यू Pixel लॉन्चर के अलग-अलग कार्ड के बजाय एक पैनल में दिखाएं।
-With One panel off, an app's shortcuts get their own card when they aren't hidden.	एक पैनल बंद होने पर, ऐप के शॉर्टकट छिपे न हों तो वे अपने अलग कार्ड में दिखते हैं।
 Shortcut order	शॉर्टकट का क्रम
 Pixel launcher's own shortcuts	Pixel लॉन्चर के अपने शॉर्टकट
 Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	शॉर्टकट का क्रम तय करता है कि ऐप को दबाकर रखने पर Pixel Suite के शॉर्टकट Pixel लॉन्चर के अपने शॉर्टकट के ऊपर दिखें या नीचे।
 Pixel Suite section	Pixel Suite सेक्शन
-Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Pixel Suite के शॉर्टकट को उनके अपने सेक्शन में रखें। खोलने या बंद करने के लिए उस पर टैप करें।
 Open both at once	दोनों एक साथ खोलें
-Keep the Pixel Suite section open when you open Shortcuts or Actions.	शॉर्टकट या कार्रवाइयां खोलने पर भी Pixel Suite सेक्शन खुला रखें।
 Show Pixel Suite shortcuts	Pixel Suite के शॉर्टकट दिखाएं
 Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Pixel लॉन्चर के किसी भी अपने शॉर्टकट को छिपाने के लिए उसे बंद करें। सभी बंद होने पर कार्रवाइयां हट जाती हैं।
 Feature health	फ़ीचर की सेहत
 What an update broke, the moment it does	अपडेट ने जो तोड़ा, वह तुरंत दिखता है
 Something stopped working	कुछ काम करना बंद हो गया
 Everything works	सब कुछ काम कर रहा है
-Not marked as good yet	अभी ठीक के रूप में चिह्नित नहीं
 No checks yet	अभी कोई जाँच नहीं
-Mark everything as good	सबको ठीक के रूप में चिह्नित करें
 Chrome	Chrome
 Pixel Suite	Pixel Suite
 Crash	क्रैश
@@ -2228,8 +2181,7 @@ Share report	रिपोर्ट शेयर करें
 Working	काम कर रहा है
 Errors	त्रुटियाँ
 Normal features	सामान्य फ़ीचर
-Patreon features	Patreon फ़ीचर
-Collecting logs…	लॉग इकट्ठा हो रहे हैं…
+Membership features	सदस्यता सुविधाएँ
 Analyzes every feature and finds what needs fixing	हर फ़ीचर का विश्लेषण करता है और बताता है कि क्या ठीक करना है
 Health check	हेल्थ चेक
 Pixel Suite health check	Pixel Suite हेल्थ चेक
@@ -2245,7 +2197,6 @@ Wallet (stock) opens Google Wallet.	Wallet (स्टॉक) Google Wallet ख�
 Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	फ़्लैशलाइट चालू या बंद करें, कैमरा या Google Wallet (स्टॉक) खोलें, या कुछ न करें।
 Share the app APK	ऐप का APK शेयर करें
 No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	कोई निजी डेटा या जानकारी नहीं निकाली जाती। सिर्फ़ ऐप का बेस APK शेयर होता है, उसके साथ और कुछ नहीं। इससे असंगतियाँ ढूँढकर ठीक करने में मदद मिलती है।
-For Android system features, Android's own system file is shared instead.	Android सिस्टम फ़ीचर के लिए, इसकी जगह Android की अपनी सिस्टम फ़ाइल शेयर होती है।
 Android (system)	Android (सिस्टम)
 Share the Android system file	Android सिस्टम फ़ाइल शेयर करें
 No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	कोई निजी डेटा या जानकारी नहीं निकाली जाती। सिर्फ़ Android की अपनी सिस्टम फ़ाइल (services.jar) शेयर होती है, उसके साथ और कुछ नहीं। इससे असंगतियाँ ढूँढकर ठीक करने में मदद मिलती है।
@@ -2281,8 +2232,8 @@ Shutter speed, ISO, focus and your other manual settings stay as you set them wh
 Shutter speed shortcut	शटर स्पीड शॉर्टकट
 Your Pixel camera version ({0}) isn't supported yet.	आपके Pixel कैमरा का वर्शन ({0}) अभी समर्थित नहीं है।
 To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	किसी सेटिंग को भुलाने के लिए उसे कैमरा में वापस ऑटो पर करें। कैमरा में सभी को रीसेट करने पर सभी भुला दी जाती हैं।
-The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	शॉर्टकट शटर स्पीड कंट्रोल के पास दिखता है: एक टैप से वही स्पीड सेट हो जाती है। इसके + और − बटन छोटे चरणों में बदलते हैं।
 While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	जब तक यह चालू है, Play Store ब्लॉकर Pixel कैमरा को अपडेट नहीं होने देता, ताकि कोई अपडेट इसे बिगाड़ न सके।
+The Play Store blocker keeps Android Auto from updating, so an update can't break these features.	Play Store ब्लॉकर Android Auto को अपडेट नहीं होने देता, ताकि कोई अपडेट इन सुविधाओं को खराब न करे।
 Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	1/ के बाद की संख्या डालें (1 से 100000)। 60 का मतलब 1/60 सेकंड है।
 Enter a number from 1 to 100000	1 से 100000 के बीच की संख्या डालें
 • **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Pixel कैमरा** (com.google.android.GoogleCamera)\n\nस्कोप जोड़ने के बाद कैमरा दोबारा खोलें।
@@ -2309,3 +2260,862 @@ Shortcut speed	शॉर्टकट स्पीड
 Finer steps	बारीक कदम
 The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	+ और − बटन ज़्यादा स्पीड से गुज़रते हैं, जैसे 1/50, 1/60 और 1/100।
 Turning a setting off here forgets it, so the camera uses its own again.	यहाँ कोई सेटिंग बंद करने पर वह भूल जाती है और कैमरा फिर अपनी सेटिंग इस्तेमाल करता है।
+Replace the installed app?	इंस्टॉल ऐप बदलें?
+This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good.	यह सेव की गई कॉपी आपके फ़ोन के ऐप से अलग तरह से साइन की गई है, इसलिए इसे उसके ऊपर इंस्टॉल नहीं किया जा सकता। बदलें पहले इंस्टॉल ऐप हटाता है, फिर सेव की गई कॉपी वापस लाता है। इंस्टॉल ऐप में अभी जो कुछ है वह हमेशा के लिए मिट जाता है।
+Share APK	APK शेयर करें
+Getting the APK ready…	APK तैयार हो रहा है…
+This app isn't installed	यह ऐप इंस्टॉल नहीं है
+Couldn't share this APK	यह APK शेयर नहीं हो सका
+Hold an app and choose Share APK to send it to someone.	किसी ऐप को दबाकर रखें और उसे किसी को भेजने के लिए APK शेयर करें चुनें।
+Share APK sends an app to someone. Apps made of several parts go out as one .apks file.	APK शेयर करें किसी को ऐप भेजता है। कई हिस्सों वाले ऐप एक .apks फ़ाइल के रूप में जाते हैं।
+Root	रूट
+Keep root	रूट बनाए रखें
+Updating anyway? Turn on {0} first.	फिर भी अपडेट कर रहे हैं? पहले {0} चालू करें।
+Keep root through system updates.	सिस्टम अपडेट के बाद भी रूट बनाए रखें।
+Keep root through system updates	सिस्टम अपडेट के बाद भी रूट बनाए रखें
+{0} kept through system updates	सिस्टम अपडेट के बाद भी {0} बना रहता है
+Keep root through updates	अपडेट के बाद भी रूट बनाए रखें
+Keep {0} through updates	अपडेट के बाद भी {0} बनाए रखें
+After a system update, root is put back on the new system before you restart.	सिस्टम अपडेट के बाद, रीस्टार्ट से पहले नए सिस्टम पर रूट वापस लगा दिया जाता है।
+APatch isn't supported yet	APatch अभी समर्थित नहीं है
+No supported root app found	कोई समर्थित रूट ऐप नहीं मिला
+Couldn't set this up	इसे सेट अप नहीं किया जा सका
+Off. An update will remove root	बंद। अपडेट रूट हटा देगा
+Testing…	जाँच हो रही है…
+Installing to the inactive slot…	निष्क्रिय स्लॉट में इंस्टॉल हो रहा है…
+Patching the new system…	नया सिस्टम पैच हो रहा है…
+Finishing the update…	अपडेट पूरा हो रहा है…
+Getting ready for the update…	अपडेट की तैयारी हो रही है…
+Test passed	जाँच सफल
+Test failed. Nothing was changed on your system	जाँच विफल। आपके सिस्टम में कुछ नहीं बदला
+Done. Restart to finish	हो गया। पूरा करने के लिए रीस्टार्ट करें
+Couldn't finish. Open {0} before restarting	पूरा नहीं हुआ। रीस्टार्ट से पहले {0} खोलें
+Update stopped. Root kept on this system	अपडेट रुक गया। इस सिस्टम पर रूट बना रहा
+Installing the update…	अपडेट इंस्टॉल हो रहा है…
+{0} isn't installed the usual way, so it can't be kept	{0} सामान्य तरीके से इंस्टॉल नहीं है, इसलिए इसे बनाए नहीं रखा जा सकता
+This system's original image wasn't found	इस सिस्टम की मूल इमेज नहीं मिली
+Updated with root kept	रूट के साथ अपडेट हो गया
+Keep root after the update	अपडेट के बाद रूट बनाए रखें
+Show or hide details	विवरण दिखाएँ या छिपाएँ
+Prepare root for the update	अपडेट के लिए रूट तैयार करना
+Install the update	अपडेट इंस्टॉल करना
+Patch the new system with {0}	{0} से नया सिस्टम पैच करना
+Install to the inactive slot	निष्क्रिय स्लॉट में इंस्टॉल करना
+Check it and arm the bootloop guard	जाँचकर बूटलूप गार्ड चालू करना
+your root app	आपका रूट ऐप
+Root app	रूट ऐप
+Found on this phone	इस फ़ोन पर मिला
+Not on this phone	इस फ़ोन पर नहीं है
+Last update	पिछला अपडेट
+Updated to {0} with root kept.	रूट के साथ {0} पर अपडेट हो गया।
+The update didn't start, so the phone went back to the previous system. Root was kept.	अपडेट चालू नहीं हुआ, इसलिए फ़ोन पिछले सिस्टम पर लौट आया। रूट बना रहा।
+Updated to {0} with root. Some modules were paused to get past a stuck start. Turn them back on in your root app when they support this system.	रूट के साथ {0} पर अपडेट हो गया। अटके हुए स्टार्ट से निकलने के लिए कुछ मॉड्यूल रोके गए। जब वे इस सिस्टम का समर्थन करें, तो अपने रूट ऐप में उन्हें फिर चालू करें।
+The new system didn't finish starting, even with modules paused.	मॉड्यूल रोकने के बाद भी नया सिस्टम पूरी तरह चालू नहीं हुआ।
+No system update since this was turned on	इसे चालू करने के बाद से कोई सिस्टम अपडेट नहीं हुआ
+Pixel Suite finds your root app by itself. When a system update installs, it patches the new system the same way that app does, before you restart.	Pixel Suite आपका रूट ऐप खुद ढूँढ लेता है। जब सिस्टम अपडेट इंस्टॉल होता है, तो रीस्टार्ट से पहले यह नए सिस्टम को उसी तरह पैच करता है जैसे वह ऐप करता है।
+Your current system keeps its root, so the phone can always go back to it. The bootloader is never touched.	आपके मौजूदा सिस्टम का रूट बना रहता है, इसलिए फ़ोन हमेशा उस पर लौट सकता है। बूटलोडर को कभी नहीं छुआ जाता।
+Hold the card to run a test. It patches the other slot, checks it and puts the original back.	जाँच चलाने के लिए कार्ड को दबाकर रखें। यह दूसरे स्लॉट को पैच करता है, जाँचता है और मूल को वापस रख देता है।
+• **System Framework** (system), so a restart waits until root is on the new system	• **System Framework** (system), ताकि नए सिस्टम पर रूट लगने तक रीस्टार्ट रुका रहे
+System report	सिस्टम रिपोर्ट
+On all your phones	आपके सभी फ़ोन पर
+Your speed dial is the same on every phone with Chrome+, with sharp, full icons.	Chrome+ वाले हर फ़ोन पर आपका स्पीड डायल एक जैसा रहता है, साफ़ और पूरे आइकॉन के साथ।
+The other slot can't be tested right now. Nothing was changed	दूसरे स्लॉट की जाँच अभी नहीं हो सकती। कुछ नहीं बदला
+Icon reset	आइकॉन रीसेट हो गया
+Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.	किसी वेबसाइट को अपनी तस्वीर दी है? उसे दबाकर रखें, संपादित करें पर टैप करें, फिर वेबसाइट का आइकॉन वापस पाने के लिए आइकॉन रीसेट करें।
+Date next to the clock	घड़ी के बगल में तारीख
+Shows the day or the date next to the time.	स्टेटस बार समय के बगल में दिन या तारीख दिखाता है।
+Battery power next to the clock	घड़ी के बगल में बैटरी पावर
+Shows how many watts your phone is using or charging with, the battery temperature, or both.	आपका फ़ोन कितने वॉट इस्तेमाल करता है या चार्ज होता है, बैटरी का तापमान, या दोनों।
+Clock size	घड़ी का आकार
+Make the clock smaller or larger.	स्टेटस बार की घड़ी को छोटा या बड़ा करता है।
+Bold clock	मोटी घड़ी
+Makes the clock's numbers thicker.	स्टेटस बार की घड़ी के लिए मोटे अंक।
+Battery line	बैटरी लाइन
+A thin line along the top of the screen shows your battery level: green while charging, orange and then red when it's low.	ऊपरी किनारे की लाइन बताती है कि बैटरी कितनी भरी है। चार्ज होते समय हरी, कम होने पर नारंगी और लाल।
+Network speed	नेटवर्क स्पीड
+Shows your download and upload speed in the status bar.	आपका फ़ोन अभी कितनी तेज़ी से डाउनलोड और अपलोड कर रहा है, स्टेटस बार में।
+Hide low speeds	धीमी नेटवर्क स्पीड छिपाएं
+Shows the speed only when it's faster than this.	नेटवर्क स्पीड तभी दिखती है जब वह इससे तेज़ हो।
+Touches	टच
+Double tap to turn off the screen	स्क्रीन बंद करने के लिए दो बार टैप करें
+Double tap the status bar to turn off the screen.	स्क्रीन बंद करने के लिए स्टेटस बार पर दो बार टैप करें।
+Swipe for brightness	चमक के लिए स्लाइड करें
+Swipe along the status bar to change the brightness.	चमक बदलने के लिए स्टेटस बार पर उंगली स्लाइड करें।
+Notification icons	सूचना आइकॉन
+How many notification icons show before the dot.	बिंदु से पहले स्टेटस बार कितने सूचना आइकॉन दिखाए।
+Icons to hide	छिपाने वाले आइकॉन
+Hides the Bluetooth icon.	ब्लूटूथ आइकॉन छिपाता है।
+Hides the Wi-Fi icon.	Wi-Fi आइकॉन छिपाता है।
+Mobile signal	मोबाइल सिग्नल
+Hides the signal bars.	सिग्नल बार छिपाता है।
+5G and 4G label	5G और 4G लेबल
+Hides the network type next to the signal bars.	सिग्नल बार के बगल में नेटवर्क का टाइप छिपाता है।
+Roaming	रोमिंग
+Hides the R shown while you're roaming.	रोमिंग में दिखने वाला R छिपाता है।
+Hides the airplane icon.	हवाई जहाज़ का आइकॉन छिपाता है।
+Hides the VPN icon.	VPN आइकॉन छिपाता है।
+Hotspot	हॉटस्पॉट
+Hides the hotspot icon.	हॉटस्पॉट आइकॉन छिपाता है।
+Modes and Do Not Disturb	मोड और परेशान न करें
+Hides the icon of the mode that's on.	चालू मोड का आइकॉन छिपाता है।
+Silent and vibrate	साइलेंट और वाइब्रेट
+Hides the silent and vibrate icon.	साइलेंट और वाइब्रेट आइकॉन छिपाता है।
+Data Saver	डेटा बचाने की सेटिंग
+Hides the Data Saver icon.	डेटा बचाने की सेटिंग का आइकॉन छिपाता है।
+Headphones	हेडफ़ोन
+Hides the icon for wired headphones.	तार वाले हेडफ़ोन का आइकॉन छिपाता है।
+Connected display	कनेक्ट किया गया डिसप्ले
+Hides the icon for a connected screen.	कनेक्ट की गई स्क्रीन का आइकॉन छिपाता है।
+Work profile	वर्क प्रोफ़ाइल
+Hides the briefcase shown in work apps.	वर्क ऐप्लिकेशन में दिखने वाला ब्रीफ़केस छिपाता है।
+Alarm icon until it's close	अलार्म, समय पास आने तक
+Shows the alarm icon only when your next alarm is this close.	अलार्म आइकॉन तभी दिखता है जब आपका अगला अलार्म इतने पास हो।
+Quick settings	क्विक सेटिंग
+Picture at the top	ऊपर तस्वीर
+A picture behind the clock and buttons that fades into the panel.	घड़ी और बटन के पीछे एक तस्वीर जो पैनल में घुल जाती है।
+Picture strength	तस्वीर की गहराई
+How clear the picture is.	तस्वीर कितनी साफ़ दिखे।
+Mobile data usage	इस्तेमाल किया गया मोबाइल डेटा
+Shows how much mobile data you've used, under the buttons.	बटन के नीचे एक लाइन में आपका इस्तेमाल किया गया मोबाइल डेटा।
+Buttons per row	एक लाइन में बटन
+How many small buttons fit side by side.	कितने छोटे बटन एक साथ आ सकते हैं।
+Rows per page	बटन की लाइनें
+How many rows of buttons one page shows.	क्विक सेटिंग का एक पेज कितनी लाइनें दिखाए।
+Button shape	बटन का आकार
+Choose one shape for every button in Quick settings.	क्विक सेटिंग का हर बटन यह आकार लेता है।
+Show percentages	स्लाइडर पर प्रतिशत
+Shows the percentage on the brightness and volume sliders.	चमक और आवाज़ के स्लाइडर अपना प्रतिशत दिखाते हैं।
+Close after tapping a button	बटन टैप करने के बाद बंद करें
+Quick settings closes by itself after you tap a button.	बटन टैप करने के बाद क्विक सेटिंग अपने आप बंद हो जाती है।
+Media player	मीडिया प्लेयर
+Straight progress bar	सीधा प्रोग्रेस बार
+Replaces the wavy progress bar with a straight one while music plays.	संगीत चलते समय प्रोग्रेस बार पर लहर नहीं।
+Hide the speaker's name	सिर्फ़ स्पीकर का आइकॉन
+Shows only the icon of your speaker or headphones, so long song names fit better.	स्पीकर या हेडफ़ोन का नाम छिपाता है, ताकि लंबे गानों के नाम बेहतर दिखें।
+How long pop-ups stay	पॉप-अप कितनी देर रहें
+How long a new notification stays at the top of the screen.	ऊपर की नई सूचना के अपने आप हटने तक का समय।
+Expanded notifications	सूचनाएं पूरी खुलें
+Shows the whole text of every notification, so you don't have to pull them down one by one.	सूचनाएं अपना पूरा टेक्स्ट दिखाती हैं, एक-एक करके नीचे खींचने की ज़रूरत नहीं।
+Quiet while you use your phone	फ़ोन इस्तेमाल करते समय शांत
+Notifications stay silent while you're using your phone. Calls and alarms still ring.	स्क्रीन चालू और अनलॉक होने पर सूचनाएं न बजती हैं, न वाइब्रेट होती हैं। कॉल और अलार्म बजते रहते हैं।
+Charging power and temperature	चार्जिंग पावर और तापमान
+Shows the watts and battery temperature next to the charging text.	लॉक स्क्रीन पर चार्जिंग टेक्स्ट के बगल में वॉट और बैटरी का तापमान।
+Double tap an empty spot on the lock screen.	लॉक स्क्रीन की खाली जगह पर दो बार टैप करें।
+Hide the status bar	स्टेटस बार छिपाएं
+Removes the carrier, icons and battery from the top of the lock screen.	लॉक स्क्रीन के ऊपर कोई ऑपरेटर, आइकॉन या बैटरी नहीं।
+Hide the unlock hint	अनलॉक का संकेत छिपाएं
+Hides "Swipe up to open" at the bottom of the lock screen.	लॉक स्क्रीन के नीचे "खोलने के लिए ऊपर स्वाइप करें" छिपाता है।
+No PIN every 72 hours	72 घंटे वाले पिन के बिना फ़िंगरप्रिंट
+Your fingerprint keeps working, without the PIN Android asks for every 3 days. It still asks after a restart.	आपका फ़िंगरप्रिंट काम करता रहता है। Android हर 3 दिन में पिन नहीं मांगेगा; रीस्टार्ट के बाद अब भी मांगेगा।
+Volume keys	आवाज़ के बटन
+Volume keys control media	आवाज़ के बटन मीडिया कंट्रोल करें
+The volume keys always change the media volume, even when nothing's playing. Calls keep their own volume.	आवाज़ के बटन हमेशा मीडिया की आवाज़ बदलते हैं, भले ही कुछ न चल रहा हो। कॉल की आवाज़ अलग रहती है।
+First press changes the volume	पहली बार दबाने पर आवाज़ बदले
+The first press changes the volume right away, instead of only showing the slider.	पहली बार दबाते ही आवाज़ बदल जाती है, सिर्फ़ स्लाइडर नहीं दिखता।
+Media volume steps	मीडिया की आवाज़ के स्टेप
+More steps change the volume less with each press. Restart your phone after you change it.	ज़्यादा स्टेप होने पर हर बार आवाज़ कम बदलती है। बदलने के बाद फ़ोन रीस्टार्ट करें।
+Hold to change songs	गाना बदलने के लिए दबाकर रखें
+While music plays with the screen off, hold volume up for the next song and volume down for the previous one.	स्क्रीन बंद हो और संगीत चल रहा हो, तो अगले गाने के लिए आवाज़ बढ़ाने वाला और पिछले के लिए घटाने वाला बटन दबाकर रखें।
+Screenshots	स्क्रीनशॉट
+Silent screenshots	बिना आवाज़ के स्क्रीनशॉट
+No camera sound when you take a screenshot.	स्क्रीनशॉट लेते समय कैमरे की आवाज़ नहीं।
+No wave when you plug in	प्लग लगाने पर लहर नहीं
+Hides the light that spreads over the screen when your phone starts charging.	चार्जिंग शुरू होने पर स्क्रीन पर फैलने वाली रोशनी छिपाता है।
+No loud volume warning	तेज़ आवाज़ की चेतावनी नहीं
+Turn your headphones up without the warning. Loud sound over a long time can damage your hearing.	सुनने की चेतावनी के बिना हेडफ़ोन की आवाज़ बढ़ाएं। लंबे समय तक तेज़ आवाज़ से सुनने की क्षमता को नुकसान हो सकता है।
+Screen	स्क्रीन
+Rotate upside down	उल्टा घुमाएं
+With auto-rotate on, the screen also turns when your phone is upside down.	ऑटो-रोटेट चालू होने पर, फ़ोन उल्टा पकड़ने पर भी स्क्रीन घूमती है।
+Hide the rotate button	घुमाने वाला बटन छिपाएं
+Hides the round button that shows up when you turn your phone while rotation is locked.	रोटेशन लॉक होने पर फ़ोन घुमाने से गोल बटन नहीं दिखता।
+Size of the gesture bar	जेस्चर बार का आकार
+Changes the line at the bottom of the screen. Gestures still work.	स्क्रीन के नीचे की लाइन। जेस्चर काम करते रहते हैं।
+Color of the gesture bar	जेस्चर बार का रंग
+Colors the line at the bottom of the screen, in every app.	स्क्रीन के नीचे की लाइन हर ऐप्लिकेशन में यह रंग लेती है।
+Animation speed	हर ऐनिमेशन की रफ़्तार
+How fast windows and pages move, in every app.	सभी ऐप्लिकेशन में विंडो और पेज कितनी तेज़ी से चलते हैं।
+Battery Saver keeps your theme	बैटरी सेवर आपकी थीम रखे
+Battery Saver won't switch your phone to the dark theme.	बैटरी सेवर अब गहरे रंग वाली थीम चालू नहीं करता।
+Touch through overlays	ओवरले के आर-पार टच
+Buttons still work under see-through overlays like screen filters. Android normally blocks those touches.	स्क्रीन फ़िल्टर जैसे पारदर्शी ओवरले के नीचे बटन काम करते रहते हैं। Android आम तौर पर ऐसे टच रोकता है।
+Screenshots without the status bar	स्टेटस बार के बिना स्क्रीनशॉट
+Leaves the time and icons at the top out of your screenshots.	ऊपर का समय और आइकॉन आपके स्क्रीनशॉट में नहीं आते।
+Pop-ups	पॉप-अप
+No low battery message	कम बैटरी का मैसेज नहीं
+Hides the pop-up when your battery is low. The battery icon still turns red.	बैटरी कम होने का मैसेज छिपाता है। बैटरी आइकॉन फिर भी लाल होता है।
+Skip the device log question	डिवाइस लॉग का सवाल नहीं
+Apps you've given log access can read logs without asking every time.	जिन ऐप्लिकेशन को आपने लॉग का ऐक्सेस दिया है, वे हर बार पूछे बिना लॉग पढ़ते हैं।
+No clipboard message	क्लिपबोर्ड का मैसेज नहीं
+Hides the message that says an app pasted from your clipboard.	यह मैसेज छिपाता है कि किसी ऐप्लिकेशन ने आपके क्लिपबोर्ड से चिपकाया।
+Links and menus	लिंक और मेन्यू
+Open links in any app	लिंक आपके ऐप्लिकेशन में खुलें
+Links offer every app that can open them, not just the ones the website approved.	लिंक वे सभी ऐप्लिकेशन दिखाते हैं जो उन्हें खोल सकते हैं, सिर्फ़ वेबसाइट के मंज़ूर किए हुए नहीं।
+Hide apps from every share menu	हर शेयर मेन्यू से ऐप्लिकेशन छिपाएं
+Leave out the apps you never share to.	वे ऐप्लिकेशन चुनें जिनमें आप कभी शेयर नहीं करते।
+Hide apps from Open with	"इससे खोलें" से ऐप्लिकेशन छिपाएं
+Leave out the apps you never open files or links with. They still show if nothing else can open a file.	वे ऐप्लिकेशन चुनें जिनसे आप कभी फ़ाइल या लिंक नहीं खोलते। अगर कोई और फ़ाइल नहीं खोल सकता, तो वे फिर भी दिखेंगे।
+Hide apps from the text menu	टेक्स्ट मेन्यू से ऐप्लिकेशन छिपाएं
+Leave out the apps that add buttons you don't use when you select text.	वे ऐप्लिकेशन चुनें जो टेक्स्ट चुनने पर ऐसे बटन जोड़ते हैं जो आप इस्तेमाल नहीं करते।
+Workspace	वर्कस्पेस
+Swipe diagonally from a bottom corner and your last apps open together: a large one and up to four small ones, all live. Tap a small one to swap it, pull it down to close it, swipe up from the bottom to leave. The assistant then uses the other corner.	नीचे के कोने से तिरछा स्वाइप करें और आपके पिछले ऐप्लिकेशन एक साथ खुलते हैं: एक बड़ा और चार तक छोटे, सभी चालू। बदलने के लिए छोटे पर टैप करें, बंद करने के लिए उसे नीचे खींचें। बाहर जाने के लिए नीचे से ऊपर स्वाइप करें। तब असिस्टेंट दूसरा कोना इस्तेमाल करता है।
+Bubbles	बबल
+Always open in a bubble	हमेशा बबल में खोलें
+The apps you choose open in a bubble over whatever you're doing.	आपके चुने हुए ऐप्लिकेशन मौजूदा ऐप्लिकेशन के ऊपर बबल में खुलते हैं।
+Links open in a bubble	लिंक बबल में खुलें
+Links you tap open in a bubble, so you never leave the app you're in.	ऐप्लिकेशन में लिंक पर टैप करें और वह बबल में खुलता है, ताकि आप वहीं रहें।
+Share in a bubble	बबल में शेयर करें
+The app you share to opens in a bubble, so you never leave the app you're in.	जिस ऐप्लिकेशन में आप शेयर करते हैं वह बबल में खुलता है, ताकि आप वहीं रहें।
+Private apps	निजी ऐप्लिकेशन
+Hide apps from recents	हाल ही के ऐप्लिकेशन से छिपाएं
+The apps you choose disappear from recents when you leave them.	आपके चुने हुए ऐप्लिकेशन से निकलने के बाद वे हाल ही की सूची में नहीं दिखते।
+Settings app	सेटिंग ऐप्लिकेशन
+Never turn off the screen	स्क्रीन कभी बंद न करें
+Adds Never to the screen timeout list in Settings.	सेटिंग में स्क्रीन टाइम आउट की सूची में "कभी नहीं" जोड़ता है।
+More details in App info	ऐप्लिकेशन की जानकारी में ज़्यादा विवरण
+Adds the exact version, the Android it was made for, when it was installed and which app installed it.	ऐप्लिकेशन की जानकारी के नीचे: सटीक वर्शन, किस Android के लिए बना, कब और किस ऐप्लिकेशन से इंस्टॉल हुआ।
+Straight to the app's permission	सीधे ऐप्लिकेशन की अनुमति पर
+When an app asks to show over other apps, Settings opens its switch instead of the whole list.	जब कोई ऐप्लिकेशन दूसरों के ऊपर दिखने को कहता है, तो सेटिंग पूरी सूची के बजाय उसका स्विच खोलती है।
+Straight to the accessibility switch	सीधे सुलभता स्विच पर
+When an app asks for accessibility access, Settings opens its page instead of the whole list.	जब कोई ऐप्लिकेशन सुलभता का ऐक्सेस मांगता है, तो सेटिंग पूरी सूची के बजाय उसका पेज खोलती है।
+Turn off by itself	अपने आप बंद हो
+Private DNS with a VPN	VPN के साथ निजी DNS
+Turns off while a VPN is connected and comes back afterwards.	VPN कनेक्ट रहने तक बंद रहता है और बाद में वापस आता है।
+Turns off after this long with nothing connected.	इतनी देर तक कुछ कनेक्ट न होने पर बंद होता है।
+Turns off after this long without a connection.	इतनी देर तक कनेक्ट न रहने पर बंद होता है।
+Turns off after nobody was connected for this long.	इतनी देर तक किसी के कनेक्ट न होने पर बंद होता है।
+Movements	हरकतें
+Shake twice for the flashlight	फ़्लैशलाइट के लिए दो बार हिलाएं
+Two quick chops with your phone in hand turn the flashlight on or off. With the screen off, pick up your phone first.	फ़ोन हाथ में लेकर दो तेज़ झटके फ़्लैशलाइट चालू या बंद करते हैं। स्क्रीन बंद हो, तो पहले फ़ोन उठाएं।
+Twist twice for the camera	कैमरे के लिए दो बार घुमाएं
+Turn your wrist quickly, twice, and the camera opens, also when your phone is locked.	कलाई को तेज़ी से दो बार घुमाएं और कैमरा खुलता है, फ़ोन लॉक होने पर भी।
+Movement strength	हरकत कितनी तेज़ हो
+Lighter reacts sooner. Stronger avoids accidents.	हल्की जल्दी काम करती है। तेज़ गलती से चलने से बचाती है।
+Touch lock	टच लॉक
+Add its Quick settings tile. One tap and the screen ignores touches, for children, videos and wet hands. Press the power button to unlock it.	इसकी क्विक सेटिंग टाइल जोड़ें। एक टैप और स्क्रीन टच को अनदेखा करती है, बच्चों, वीडियो और गीले हाथों के लिए। अनलॉक करने के लिए पावर बटन दबाएं।
+Day	दिन
+Date	तारीख
+Day and date	दिन और तारीख
+Watts	वॉट
+Temperature	तापमान
+Watts and temperature	वॉट और तापमान
+Together	एक साथ
+Upload and download	अपलोड और डाउनलोड
+Always shown	हमेशा दिखे
+Only a dot	सिर्फ़ एक बिंदु
+1 hour	1 घंटा
+3 hours	3 घंटे
+6 hours	6 घंटे
+12 hours	12 घंटे
+24 hours	24 घंटे
+Your wallpaper	आपका वॉलपेपर
+Your own picture	आपकी अपनी तस्वीर
+Soft	हल्की
+This week	इस हफ़्ते
+This month	इस महीने
+Rounded	गोल किनारे
+Squares	चौकोर
+Round	गोल
+2 seconds	2 सेकंड
+8 seconds	8 सेकंड
+1 minute	1 मिनट
+15 steps	15 स्टेप
+30 steps	30 स्टेप
+50 steps	50 स्टेप
+75 steps	75 स्टेप
+Short	छोटी
+Long	लंबी
+Faster	तेज़
+Much faster	बहुत तेज़
+Fastest	सबसे तेज़
+Slower	धीमी
+Right corner	दायां कोना
+Left corner	बायां कोना
+Both corners	दोनों कोने
+Only from its Quick settings button	सिर्फ़ क्विक सेटिंग के बटन से
+Lighter	हल्की
+Stronger	तेज़
+Teal	टील
+5 minutes	5 मिनट
+10 minutes	10 मिनट
+30 minutes	30 मिनट
+2 hours	2 घंटे
+Saved. The share menu is shorter now.	सेव हो गया। शेयर मेन्यू अब छोटा है।
+Saved. Open with is shorter now.	सेव हो गया। "इससे खोलें" अब छोटा है।
+Saved. The menu changes the next time an app opens.	सेव हो गया। अगली बार ऐप्लिकेशन खुलने पर मेन्यू बदलेगा।
+Saved. These apps open in a bubble now.	सेव हो गया। ये ऐप्लिकेशन अब बबल में खुलते हैं।
+Saved. These apps no longer show up in recents.	सेव हो गया। ये ऐप्लिकेशन अब हाल ही की सूची में नहीं दिखते।
+Privacy & Security stayed empty without a screen lock	स्क्रीन लॉक के बिना निजता और सुरक्षा खाली रहती थी
+Status bar	स्टेटस बार
+Hide icons	आइकॉन छिपाएं
+Quick settings and notifications	क्विक सेटिंग और सूचनाएं
+Sound	आवाज़
+System	सिस्टम
+Movements and Touch lock	हरकतें और टच लॉक
+The clock, network speed, icons and touches at the top.	ऊपर की घड़ी, नेटवर्क स्पीड, आइकॉन और टच।
+Choose what the status bar doesn't show.	चुनें कि स्टेटस बार क्या न दिखाए।
+Your picture at the top, data used, extra buttons and pop-ups.	ऊपर आपकी तस्वीर, इस्तेमाल किया गया डेटा, ज़्यादा बटन और पॉप-अप।
+Charging info, double tap and your fingerprint.	चार्जिंग की जानकारी, दो बार टैप और आपका फ़िंगरप्रिंट।
+Volume keys and headphones.	आवाज़ के बटन और हेडफ़ोन।
+Rotation, gesture bar, animations, pop-ups and menus.	रोटेशन, जेस्चर बार, ऐनिमेशन, पॉप-अप और मेन्यू।
+Shake, twist, and a screen that ignores touches.	हिलाना, घुमाना, और टच को अनदेखा करने वाली स्क्रीन।
+Icons	आइकॉन
+Choose what the status bar doesn't show	चुनें कि स्टेटस बार क्या न दिखाए
+Seconds	सेकंड
+Your picture	आपकी तस्वीर
+Choose a picture	तस्वीर चुनें
+For the top of Quick settings	क्विक सेटिंग के ऊपरी हिस्से के लिए
+More buttons	और बटन
+Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.	क्विक सेटिंग नीचे खींचें, पेंसिल पर टैप करें और इन्हें जोड़ें: टच लॉक, हमेशा चालू रहने वाला डिसप्ले, स्क्रीन चालू रखें, स्क्रीन बंद करें, आवाज़ का स्लाइडर, स्क्रीनशॉट, निजी DNS, मोबाइल डेटा, Wi-Fi, पॉप-अप, अपने आप सिंक, ऐप की आवाज़, 5G, बबल में खोलें और वर्कस्पेस।
+Press the power button. It also ends by itself when a call or an alarm rings.	पावर बटन दबाएं। कॉल या अलार्म बजने पर यह अपने आप भी खत्म होता है।
+Switch (,.) with (<>) on ?123	?123 में (,.) की जगह (<>)
+After tapping ?123, the keys beside space type < and >	?123 टैप करने के बाद, स्पेस के बगल वाले बटन < और > लिखते हैं
+Shake for the flashlight, twist for the camera	फ़्लैशलाइट के लिए हिलाएं, कैमरे के लिए घुमाएं
+Clock, network speed, icons and touches	घड़ी, नेटवर्क स्पीड, आइकॉन और टच
+A picture at the top, data used and pop-ups	ऊपर तस्वीर, इस्तेमाल किया गया डेटा और पॉप-अप
+Charging info, double tap and fingerprint	चार्जिंग की जानकारी, दो बार टैप और फ़िंगरप्रिंट
+Volume keys and headphones	आवाज़ के बटन और हेडफ़ोन
+Rotation, animations, pop-ups and menus	रोटेशन, ऐनिमेशन, पॉप-अप और मेन्यू
+Saved. Pull down Quick settings to see it.	सेव हो गया। देखने के लिए क्विक सेटिंग नीचे खींचें।
+This picture couldn't be opened	यह तस्वीर नहीं खोली जा सकी
+Not available on this Android version.	Android के इस वर्शन पर उपलब्ध नहीं है।
+Turn it on in Pixel Suite	इसे Pixel Suite में चालू करें
+Keep screen on	स्क्रीन चालू रखें
+Until you lock your phone	जब तक आप फ़ोन लॉक न करें
+Volume panel	आवाज़ का पैनल
+Private DNS	निजी DNS
+Your provider	आपका प्रोवाइडर
+Mobile data	मोबाइल डेटा
+Notifications stay quiet	सूचनाएं शांत रहती हैं
+Turn off the screen	स्क्रीन बंद करें
+Open in a bubble	बबल में खोलें
+Touch is locked. Press the power button to unlock it	टच लॉक है। अनलॉक करने के लिए पावर बटन दबाएं
+Touch works again	टच फिर से काम कर रहा है
+Never	कभी नहीं
+Version code {0}	वर्शन कोड {0}
+Made for Android {0}, needs {1} or newer	Android {0} के लिए बना, {1} या नया चाहिए
+Installed {0}	इंस्टॉल हुआ {0}
+Updated {0}	अपडेट हुआ {0}
+Installed by {0}	{0} से इंस्टॉल हुआ
+Pixel Suite options	Pixel Suite के विकल्प
+Share, open and text menus	शेयर, खोलने और टेक्स्ट के मेन्यू
+WhatsApp calls from dialer	फ़ोन ऐप्लिकेशन से WhatsApp कॉल
+Gboard+ after a restart	रीस्टार्ट के बाद Gboard+
+Night filter	नाइट फ़िल्टर
+Nothing happens: the filter blocks the tap	कुछ नहीं होता: फ़िल्टर टैप को रोकता है
+PIN required after 72 hours	72 घंटे बाद पिन ज़रूरी
+Use this app	इस ऐप्लिकेशन का इस्तेमाल करें
+Display over other apps	दूसरे ऐप्लिकेशन के ऊपर दिखाएं
+Select some text here	यहां कुछ टेक्स्ट चुनें
+Your music	आपका संगीत
+Swipe up to open	खोलने के लिए ऊपर स्वाइप करें
+Listening loudly may damage your hearing	तेज़ आवाज़ में सुनने से सुनने की क्षमता को नुकसान हो सकता है
+Evening drive	शाम की ड्राइव
+Day {0}	दिन {0}
+Opened	खुल गया
+{0} used this week	इस हफ़्ते {0} इस्तेमाल हुआ
+Media	मीडिया
+First press	पहली बार दबाना
+Battery saver	बैटरी सेवर
+Meeting moved to 4 pm	मीटिंग अब शाम 4 बजे है
+Open with	इससे खोलें
+{0} used this month	इस महीने {0} इस्तेमाल हुआ
+Ringtone	रिंगटोन
+Second press	दूसरी बार दबाना
+Don't allow	अनुमति न दें
+Allow once	एक बार अनुमति दें
+Allow access to all device logs?	डिवाइस के सभी लॉग का ऐक्सेस देना है?
+pasted from your clipboard	ने आपके क्लिपबोर्ड से चिपकाया
+Battery low: 20% left	बैटरी कम है: 20% बची है
+Morning light	सुबह की रोशनी
+Add an app	ऐप्लिकेशन जोड़ें
+Full screen	फ़ुल स्क्रीन
+Close this app	यह ऐप्लिकेशन बंद करें
+Hide icon: Bluetooth	आइकॉन छिपाएं: ब्लूटूथ
+Hide icon: Wi-Fi	आइकॉन छिपाएं: वाई-फ़ाई
+Hide icon: Mobile signal	आइकॉन छिपाएं: मोबाइल सिग्नल
+Hide icon: Airplane mode	आइकॉन छिपाएं: हवाई जहाज़ मोड
+Hide icon: VPN	आइकॉन छिपाएं: VPN
+Hide icon: Hotspot	आइकॉन छिपाएं: हॉटस्पॉट
+Hide icon: Modes and Do Not Disturb	आइकॉन छिपाएं: मोड और परेशान न करें
+Hide icon: Silent and vibrate	आइकॉन छिपाएं: साइलेंट और वाइब्रेट
+Hide icon: Data Saver	आइकॉन छिपाएं: डेटा बचाने की सेटिंग
+Hide icon: Headphones	आइकॉन छिपाएं: हेडफ़ोन
+Hide icon: Connected display	आइकॉन छिपाएं: कनेक्ट किया गया डिसप्ले
+Hide icon: Work profile	आइकॉन छिपाएं: वर्क प्रोफ़ाइल
+Side spacing	किनारों की जगह
+Move the clock and icons closer to the edges of the screen, or further in.	घड़ी और आइकॉन को स्क्रीन के किनारों के पास या और अंदर ले जाता है।
+Closer to the edges	किनारों के पास
+Further in	और अंदर
+Even further in	उससे भी अंदर
+Around the camera	कैमरे के आसपास
+Camera island	कैमरा आइलैंड
+Calls, timers, music, the flashlight and charging show around the camera. Tap it for the controls.	कॉल, टाइमर, संगीत, फ़्लैशलाइट और चार्जिंग कैमरे के आसपास दिखते हैं। कंट्रोल के लिए उस पर टैप करें।
+Hides the battery icon. Quick settings still shows it.	बैटरी का आइकॉन छिपाता है। क्विक सेटिंग में यह दिखता रहेगा।
+Active button color	चालू बटनों का रंग
+Buttons you turned on in Quick settings get this color.	क्विक सेटिंग में चालू किए गए बटनों को यह रंग मिलता है।
+Edge light	किनारे की रोशनी
+Lights up the edge of your screen when a notification arrives.	सूचना आने पर स्क्रीन का किनारा चमकता है।
+The app's color	ऐप्लिकेशन का रंग
+Start recordings instantly	स्क्रीन रिकॉर्डिंग तुरंत शुरू
+Skips the countdown before a screen recording.	रिकॉर्डिंग से पहले कोई काउंटडाउन नहीं।
+Each app	हर ऐप्लिकेशन
+Volume for each app	हर ऐप्लिकेशन की आवाज़
+Set how loud every app plays. Add the App volume button to Quick settings, then tap it while something is playing.	तय करें कि हर ऐप्लिकेशन कितनी तेज़ बजे। क्विक सेटिंग में ऐप की आवाज़ बटन जोड़ें, फिर कुछ बजते समय उस पर टैप करें।
+Back swipe	वापस जाने का स्वाइप
+Back swipe area	वापस जाने के लिए कहां स्वाइप करें
+Swipes on the rest of the edge go to the app, for example to open its menu.	बाकी किनारे के स्वाइप ऐप्लिकेशन को मिलते हैं, जैसे उसका मेन्यू खोलने के लिए।
+The whole side	पूरा किनारा
+Lower two thirds	नीचे का दो-तिहाई
+Lower half	नीचे का आधा
+Upper two thirds	ऊपर का दो-तिहाई
+Upper half	ऊपर का आधा
+Back without vibration	बिना वाइब्रेशन वापस जाना
+Turns off the vibration when you swipe back.	स्वाइप से वापस जाने पर अब वाइब्रेशन नहीं होता।
+App volume	ऐप की आवाज़
+Play something first. Every app with sound shows up here.	पहले कुछ चलाएं। आवाज़ वाला हर ऐप्लिकेशन यहां दिखता है।
+4G is used	4G इस्तेमाल हो रहा है
+Hang up	कॉल काटें
+Hide icon: Battery	आइकॉन छिपाएं: बैटरी
+Hotspot with USB and files	USB और फ़ाइलों के साथ हॉटस्पॉट
+While your hotspot is on, a USB cable can share your internet and your files at the same time.	हॉटस्पॉट चालू रहने पर USB केबल आपका इंटरनेट और आपकी फ़ाइलें एक साथ शेयर करता है।
+Battery style	बैटरी का स्टाइल
+Choose how the battery looks in the status bar.	स्टेटस बार में बैटरी कैसी दिखे।
+Circle and percentage	गोला और प्रतिशत
+Percentage	प्रतिशत
+{0} (Default)	{0} (डिफ़ॉल्ट)
+Pick your own color	अपना रंग चुनें
+Color code	रंग का कोड
+Use this color	यह रंग इस्तेमाल करें
+Color wheel	कलर व्हील
+Brightness	चमक
+Wallet	Wallet
+Hold three fingers to crop	काटने के लिए तीन उंगलियां दबाए रखें
+Draw the area with your finger	उंगली से हिस्सा चुनें
+Share without saving	सेव किए बिना शेयर करें
+The picture couldn't be saved	तस्वीर सेव नहीं हो सकी
+Open picture	तस्वीर खोलें
+Colors the buttons that are on, and the brightness slider.	चालू बटन और चमक का स्लाइडर यह रंग लेते हैं।
+Volume slider color	आवाज़ के स्लाइडर का रंग
+Colors the volume slider and every slider in the volume panel.	आवाज़ का स्लाइडर और आवाज़ के पैनल के सभी स्लाइडर यह रंग लेते हैं।
+Hides the wave of light on the lock screen and home screen when you start charging.	फ़ोन चार्ज होना शुरू होने पर स्क्रीन पर फैलने वाली रोशनी छिपाता है (लॉक स्क्रीन/होम स्क्रीन)।
+Every app that's playing gets its own slider. Press a volume key and tap the button above the slider, or tap App volume in Quick settings.	आवाज़ का बटन दबाएं और स्लाइडर के ऊपर वाले बटन पर टैप करें, या क्विक सेटिंग में ऐप की आवाज़ पर टैप करें। आवाज़ चलाने वाले हर ऐप को अपना स्लाइडर मिलता है।
+Bluetooth button turns it off completely	ब्लूटूथ बटन इसे सच में बंद करता है
+Tapping Bluetooth in Quick settings turns it off in Settings too, not just until tomorrow.	क्विक सेटिंग में ब्लूटूथ पर टैप करने से सेटिंग का स्विच भी बंद होता है, सिर्फ़ कल तक नहीं।
+Wi-Fi button turns it off completely	Wi-Fi बटन इसे सच में बंद करता है
+Tapping Wi-Fi in Quick settings turns it off in Settings too, instead of just leaving the network.	क्विक सेटिंग में Wi-Fi पर टैप करने से सेटिंग का स्विच भी बंद होता है, सिर्फ़ नेटवर्क नहीं छूटता।
+Bluetooth button	ब्लूटूथ बटन
+Wi-Fi button	Wi-Fi बटन
+Open camera	कैमरा खोलें
+Open Wallet	Wallet खोलें
+Shake twice	दो बार हिलाएं
+Make two quick chops with your phone in hand. Shake again to turn it off or close it.	फ़ोन हाथ में लेकर तेज़ी से दो बार झटकें। बंद करने के लिए फिर से हिलाएं।
+Twist twice	दो बार घुमाएं
+Turn your wrist twice, quickly. Twist again to turn it off or close it.	कलाई तेज़ी से दो बार घुमाएं। बंद करने के लिए फिर से घुमाएं।
+The screen ignores every touch, for kids, videos or wet hands. Add its Quick settings tile to turn it on, and choose below how to end it.	इसकी क्विक सेटिंग टाइल जोड़ें। एक टैप से स्क्रीन छूने पर कुछ नहीं करती, बच्चों, वीडियो और गीले हाथों के लिए। नीचे चुनें कि यह कैसे खत्म हो।
+Power button	पावर बटन
+One press ends Touch lock.	टच लॉक खत्म करने के लिए एक बार दबाएं।
+Power button twice	पावर बटन दो बार
+The screen stays on. A single press turns it off as usual, and touch stays locked.	स्क्रीन चालू रहती है। एक बार दबाने से वह हमेशा की तरह बंद होती है और टच लॉक रहता है।
+Volume up twice	आवाज़ बढ़ाएं, दो बार
+Press volume up twice quickly.	आवाज़ बढ़ाने वाला बटन जल्दी से दो बार दबाएं।
+Volume down twice	आवाज़ घटाएं, दो बार
+Press volume down twice quickly.	आवाज़ घटाने वाला बटन जल्दी से दो बार दबाएं।
+Hold three fingers on the screen, pick an area, then save or share just that part.	स्क्रीन पर तीन उंगलियां दबाए रखें, हिस्सा चुनें, फिर सिर्फ़ वही हिस्सा सेव या शेयर करें।
+Save without tapping	टैप किए बिना लें
+Draw the area with your finger. A second and a half after you let go, it's saved by itself.	उंगली से हिस्सा चुनें। छोड़ने के डेढ़ सेकंड बाद वह अपने आप सेव हो जाता है।
+Google feed on the lock screen	लॉक स्क्रीन पर Google फ़ीड
+Open stories without unlocking	अनलॉक किए बिना खबरें खोलें
+Volume slider	आवाज़ का स्लाइडर
+Run a test	जांच चलाएं
+Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.	दो बार हिलाएं या घुमाएं, जितना तेज़ या धीमा चाहें। करते रहें और यह बार-बार चालू और बंद होता है।
+Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.	कैमरा या Wallet बंद करने के लिए फिर से हिलाएं या घुमाएं। आप वहीं लौटते हैं जहां थे, लॉक स्क्रीन पर भी।
+With the screen off, pick up your phone first.	स्क्रीन बंद हो तो पहले फ़ोन उठाएं।
+Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.	कॉल या अलार्म बजने पर टच लॉक अपने आप भी खत्म होता है। सभी तरीके बंद हों तब भी पावर बटन इसे खत्म करता है।
+Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.	फ़्लैशलाइट: चालू या बंद करने के लिए पावर बटन दो बार दबाएं, लॉक होने पर भी। कैमरा कैमरा खोलता है।
+Wallet opens Google Wallet.	Wallet, Google Wallet खोलता है।
+Hide apps	ऐप्लिकेशन छिपाएं
+Always loaded, one swipe from your home screen.	हमेशा तैयार, होम स्क्रीन से एक स्वाइप दूर।
+The same feed, one swipe from your lock screen.	वही फ़ीड, लॉक स्क्रीन से एक स्वाइप दूर।
+Stories on the lock screen	लॉक स्क्रीन पर खबरें
+Stories and apps from the feed open right on the lock screen, in your default browser. Your Google account picture needs unlocking first.	फ़ीड की खबरें और ऐप्लिकेशन सीधे लॉक स्क्रीन पर आपके डिफ़ॉल्ट ब्राउज़र में खुलते हैं। Google खाते की तस्वीर के लिए पहले अनलॉक करना होगा।
+Leaving a story you opened on the lock screen brings you back to the feed.	लॉक स्क्रीन पर खोली खबर से बाहर आने पर आप फ़ीड पर लौटते हैं।
+Choose the side for each feed. The Google feed takes the other side.	हर फ़ीड की ओर चुनें। Google फ़ीड दूसरी ओर रहता है।
+Shake or twist for the flashlight, camera or Wallet	फ़्लैशलाइट, कैमरा या Wallet के लिए हिलाएं या घुमाएं
+Always ready, on the home and lock screen	हमेशा तैयार, होम और लॉक स्क्रीन पर
+More options	और विकल्प
+The same picture as your home screen.	आपकी होम स्क्रीन वाली तस्वीर।
+Remove your picture	अपनी तस्वीर हटाएं
+Touch is locked. Press the power button twice to unlock it	टच लॉक है। अनलॉक करने के लिए पावर बटन दो बार दबाएं
+Touch is locked. Press volume up twice to unlock it	टच लॉक है। अनलॉक करने के लिए आवाज़ बढ़ाने वाला बटन दो बार दबाएं
+Touch is locked. Press volume down twice to unlock it	टच लॉक है। अनलॉक करने के लिए आवाज़ घटाने वाला बटन दो बार दबाएं
+Drag handles	खींचने के हैंडल
+Side of the handle	हैंडल की तरफ़
+Both sides	दोनों तरफ़
+Height of the handle	हैंडल की ऊंचाई
+Bottom	नीचे
+Barely visible	मुश्किल से दिखे
+Sensitivity	संवेदनशीलता
+Longer swipe	लंबा स्वाइप
+Shorter swipe	छोटा स्वाइप
+Size of the corner	कोने का आकार
+Along the bottom	नीचे के किनारे पर
+Corner only	सिर्फ़ कोना
+To the middle	बीच तक
+Up the side	किनारे पर ऊपर की ओर
+Past the middle	बीच से आगे तक
+Pull a dragger from the edge and your apps open side by side, all running. Tap the plus to add one, and it keeps the place you give it. Tap a small app to make it large, pull it down to remove it, or hold it to pin it. Swipe the same way, press Back or swipe up to close.	इसका कोई हैंडल खींचें और आपके ऐप्लिकेशन साथ-साथ खुलते हैं, सभी चालू। उन्हें प्लस से जोड़ें: हर एक आपकी दी हुई जगह पर रहता है। छोटे पर टैप करें या उन पर उंगली फिराएं तो वह सामने आ जाता है, हटाने के लिए नीचे खींचें, पिन करने के लिए दबाए रखें। वही स्वाइप इसे फिर बंद कर देता है, और बैक व ऊपर स्वाइप भी। आप वहीं लौटते हैं जहां थे।
+No app found	कोई ऐप्लिकेशन नहीं मिला
+Calls	कॉल
+Who you're talking to and for how long.	आप किससे और कितनी देर से बात कर रहे हैं।
+Timers and stopwatches	टाइमर और स्टॉपवॉच
+Music and videos	संगीत और वीडियो
+What's playing, with its picture.	जो चल रहा है, उसकी तस्वीर के साथ।
+While your flashlight is on.	जब फ़्लैशलाइट चालू हो।
+Charging	चार्जिंग
+Your battery level for a moment when you plug in.	चार्जर लगाने पर थोड़ी देर बैटरी का स्तर।
+Shows calls, timers, music, the flashlight and charging around the camera. Tap it for controls, and choose below what it shows.	कॉल, टाइमर, संगीत, फ़्लैशलाइट और चार्जिंग कैमरे के आसपास दिखते हैं। कंट्रोल के लिए उस पर टैप करें और नीचे चुनें कि क्या दिखे।
+Hold three fingers still until the screen dims, drag them over the area and lift them. Then save or share just that part.	स्क्रीन धुंधली होने तक तीन उंगलियां स्थिर रखें, उन्हें हिस्से पर खींचें और उठाएं। फिर सिर्फ़ वही हिस्सा सेव या शेयर करें।
+Drag your fingers over the area	उंगलियां हिस्से पर खींचें
+More steps mean smaller changes with each press. Works right away.	ज़्यादा स्टेप होने पर हर बार आवाज़ कम बदलती है। तुरंत काम करता है।
+Never turn off	कभी बंद न करें
+Turns off after this long with nobody connected. Choose Never turn off to keep it on until you turn it off.	इतनी देर तक किसी के कनेक्ट न होने पर बंद होता है। "कभी बंद न करें" चुनने पर यह आपके बंद करने तक चालू रहता है।
+Feeds	फ़ीड
+Your widgets and the Google feed, left and right	आपके विजेट और Google फ़ीड, बाएं और दाएं
+A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.	आपके अपने विजेट का एक पेज और Google फ़ीड, होम स्क्रीन और लॉक स्क्रीन से बस एक स्वाइप दूर। दोनों, एक या कोई नहीं इस्तेमाल करें।
+Enable Widgets feed	विजेट फ़ीड चालू करें
+Enable Google feed	Google फ़ीड चालू करें
+Without unlocking	बिना अनलॉक किए
+With both feeds on, they sit on opposite sides. Move one and the other changes sides too.	दोनों फ़ीड चालू होने पर वे आमने-सामने की तरफ़ होते हैं। एक को हटाएं तो दूसरा भी तरफ़ बदलता है।
+The Google feed takes the other side.	Google फ़ीड दूसरी तरफ़ रहता है।
+The Google feed comes in from this side.	Google फ़ीड इस तरफ़ से आता है।
+The Widgets feed comes in from this side.	विजेट फ़ीड इस तरफ़ से आता है।
+The Widgets feed comes in from this side, the Google feed from the other.	विजेट फ़ीड इस तरफ़ से और Google फ़ीड दूसरी तरफ़ से आता है।
+To close a feed, swipe it back the way it came, go back or swipe up.	फ़ीड बंद करने के लिए उसे वहीं वापस स्वाइप करें जहां से आया, पीछे जाएं या ऊपर स्वाइप करें।
+The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.	Google फ़ीड बैकग्राउंड में तैयार रहता है, इसलिए वॉलपेपर पर कुछ आए बिना तुरंत खुलता है।
+Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.	Google फ़ीड की ख़बरें और ऐप्लिकेशन लॉक स्क्रीन पर ही आपके डिफ़ॉल्ट ब्राउज़र में खुलते हैं। आपके Google खाते की फ़ोटो के लिए पहले अनलॉक करना होगा।
+Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.	खोजने के लिए फ़ीड में सबसे ऊपर से नीचे खींचें। हिसाब, इकाई बदलना और कॉल तुरंत काम करते हैं। ऐप्लिकेशन खोलने पर अब भी फ़िंगरप्रिंट मांगा जाता है।
+Tap an app to open it	खोलने के लिए किसी ऐप्लिकेशन पर टैप करें
+Keep widgets up to date	विजेट अप टू डेट रखें
+Widgets follow light and dark mode, stay visible while their app updates, and refresh when they're empty.	हर विजेट हल्के और गहरे मोड के साथ बदलता है, ऐप्लिकेशन अपडेट होने के दौरान अपनी सामग्री बनाए रखता है और खाली होने पर दोबारा मांगा जाता है।
+Widgets	विजेट
+Light mode	हल्का मोड
+Dark mode, widget too	गहरा मोड, विजेट भी
+Dark mode, widget stuck	गहरा मोड, विजेट अटका
+Lights	लाइटें
+Door	दरवाज़ा
+Heating	हीटिंग
+All new	बिल्कुल नया
+The NEW Android Auto	नया Android Auto
+Google's new look for your car: edge-to-edge maps, widgets, light and dark themes, quick settings and a new Gemini.	Google का बिल्कुल नया रूप: किनारे से किनारे तक मैप, विजेट, हल्का और गहरा, क्विक सेटिंग और नया Gemini।
+Every app	हर ऐप्लिकेशन
+Any app in your car	कार में कोई भी ऐप्लिकेशन
+Every app on your phone opens on your car's screen while you're parked, with its phone layout. Your phone stays free for something else. If you drive off, what you had open comes back when you park again.	गाड़ी खड़ी होने पर फ़ोन का हर ऐप्लिकेशन कार की स्क्रीन पर अपने फ़ोन वाले लेआउट में खुलता है। आपका फ़ोन दूसरे काम के लिए खाली रहता है। गाड़ी चलाने पर, जो खुला था वह दोबारा गाड़ी खड़ी करने पर वापस आ जाता है।
+My apps	मेरे ऐप्लिकेशन
+The apps you choose get their own tab in your car. Needs Any app in your car.	आपके चुने ऐप्लिकेशन को कार में अपना टैब मिलता है। "कार में कोई भी ऐप्लिकेशन" ज़रूरी है।
+Saved. Your car shows them right away.	सेव हो गया। आपकी कार उन्हें तुरंत दिखाती है।
+My phone in your car	कार में मेरा फ़ोन
+Your whole phone on your car's screen, and you use it there by touch. It's called My phone, next to your apps. Needs Any app in your car.	आपका पूरा फ़ोन कार की स्क्रीन पर, और वहीं छूकर इस्तेमाल करें। इसका नाम "मेरा फ़ोन" है, आपके ऐप्लिकेशन के बगल में। "कार में कोई भी ऐप्लिकेशन" ज़रूरी है।
+Hide car apps	कार के ऐप्लिकेशन छिपाएं
+Choose which apps to leave out of your car's app list, even Google's own.	चुनें कि कार की ऐप्लिकेशन सूची में क्या न दिखे, Google के अपने आइटम भी।
+Saved. Your car shows it right away.	सेव हो गया। आपकी कार इसे तुरंत दिखाती है।
+Landscape apps	लैंडस्केप ऐप्लिकेशन
+The apps you choose start sideways in your car and fill its screen, even if they're made for a phone held upright. Needs Any app in your car.	आपके चुने ऐप्लिकेशन कार में आड़े खुलते हैं और स्क्रीन भर देते हैं, भले ही वे सीधे पकड़े फ़ोन के लिए बने हों। "कार में कोई भी ऐप्लिकेशन" ज़रूरी है।
+Saved. It counts the next time you open the app in your car.	सेव हो गया। अगली बार कार में ऐप्लिकेशन खोलने पर लागू होगा।
+Pin apps	ऐप्लिकेशन पिन करें
+Choose the small apps on your car's bar and put them in any order.	कार की पट्टी पर छोटे ऐप्लिकेशन: उन्हें चुनें और अपने क्रम में रखें।
+Split view	स्प्लिट व्यू
+Two apps side by side on your car's screen, with one tap. In your car you also make a pair by dropping one app on another. Needs Any app in your car.	एक टैप में कार की स्क्रीन पर दो ऐप्लिकेशन साथ-साथ। कार में एक ऐप्लिकेशन को दूसरे पर छोड़कर भी जोड़ी बनती है। "कार में कोई भी ऐप्लिकेशन" ज़रूरी है।
+Map card	मैप कार्ड
+Video while driving	चलाते समय वीडियो
+In the car	कार में
+Hotspot in your car	कार में हॉटस्पॉट
+Turns on your phone's hotspot when Android Auto connects, and turns it off again when it disconnects.	Android Auto जुड़ने पर फ़ोन का हॉटस्पॉट चालू होता है, और हटने पर फिर बंद।
+Calls with Gemini	Gemini से कॉल
+Say "Call" and a name, and your own phone app calls.	"कॉल करो" और नाम बोलें, और आपका अपना फ़ोन ऐप्लिकेशन कॉल करता है।
+YouTube	YouTube
+No corner, only its button or draggers	कोना नहीं, सिर्फ़ उसका बटन या हैंडल
+Side draggers	किनारों के हैंडल
+They light up when you touch them. Pull one out, or just tap it, to open the Workspace.	छूने पर वे चमकते हैं। एक को खींचें और वर्कस्पेस आपकी उंगली के साथ बाहर आता है, या बस टैप करें।
+Side dragger position	किनारों के हैंडल की ऊंचाई
+Curved draggers	घुमावदार हैंडल
+They follow the round bottom corners of your screen. Pull one out, or just tap it, to open the Workspace.	ये स्क्रीन के नीचे के गोल कोनों के साथ चलते हैं। एक को खींचें और वर्कस्पेस अपने कोने से बढ़ता है, या बस टैप करें।
+Dragger length	हैंडल की लंबाई
+Dragger transparency	पारदर्शी हैंडल
+Time left, or how long it's been running. Works with your Clock app.	बचा हुआ समय, या कितनी देर से चल रहा है। सिर्फ़ आपके घड़ी ऐप्लिकेशन से।
+Drag with the same fingers	उन्हीं उंगलियों से खींचें
+After holding, keep your fingers down and drag up or down to mark the full width, as short or as tall as you like. Lift them when it fits.	दबाए रखने के बाद उंगलियां न उठाएं: ऊपर या नीचे खींचें और पूरी चौड़ाई चुनी जाती है, जितनी कम या ज़्यादा ऊंची चाहें। सही लगे तो उठाएं।
+Saves the picture as soon as you let go. Share, edit or delete it from the corner.	छोड़ने पर तस्वीर अपने आप सेव हो जाती है। कोने से शेयर करें, बदलें या मिटाएं।
+Drag your fingers up or down	उंगलियां ऊपर या नीचे खींचें
+Turn on The NEW Android Auto first.	पहले "नया Android Auto" चालू करें।
+Set up Android Auto on your phone first.	पहले अपने फ़ोन पर Android Auto सेट अप करें।
+Approve it in LSPosed	LSPosed में मंज़ूरी दें
+It asks in a notification. Tap here if you don't see it.	यह सूचना में पूछता है। न दिखे तो यहां टैप करें।
+Approve it in LSPosed's notification	LSPosed की सूचना में मंज़ूरी दें
+Android Auto isn't on this phone	इस फ़ोन पर Android Auto नहीं है
+Tap to get it from the Play Store.	Play Store से पाने के लिए टैप करें।
+The Play Store isn't on this phone.	इस फ़ोन पर Play Store नहीं है।
+Waiting for you	आपका इंतज़ार है
+Not needed now	अभी ज़रूरत नहीं
+Contacts and calls for the Google app	Google ऐप्लिकेशन के लिए संपर्क और कॉल
+That's all. No developer mode, no unknown sources, and nothing on your car changes.	बस इतना ही। न डेवलपर मोड, न अनजान सोर्स, और आपकी कार में कुछ नहीं बदलता।
+Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.	दोनों ऐप्लिकेशन लाइव हैं और छूने पर काम करते हैं। गाड़ी खड़ी होने पर खुलते हैं और चलने पर बंद हो जाते हैं। दो नेविगेशन ऐप्लिकेशन खुले रहते हैं।
+An app only runs there while you're parked. When you drive off, the card shows what it plays instead.	ऐप्लिकेशन वहां सिर्फ़ गाड़ी खड़ी होने पर चलता है। चलने पर कार्ड उसकी जगह वह दिखाता है जो वह बजा रहा है।
+The NEW look is there the next time your phone connects to your car.	अगली बार फ़ोन के कार से जुड़ने पर नया रूप दिखेगा।
+Car widgets	कार विजेट
+Pick up to 6 widgets for your car's screen	कार की स्क्रीन के लिए 6 तक विजेट चुनें
+Android Auto settings	Android Auto की सेटिंग
+Your cars, wireless and what shows on the screen	आपकी कारें, वायरलेस और स्क्रीन पर क्या दिखे
+The first time, connect your phone to your car and follow the steps on both screens.	पहली बार फ़ोन को कार से जोड़ें और दोनों स्क्रीन पर दिए चरणों का पालन करें।
+Android Auto	Android Auto
+Your phone on your car's screen	आपका फ़ोन कार की स्क्रीन पर
+The small apps on your car's bar, in your order.	कार की पट्टी पर छोटे ऐप्लिकेशन, आपके क्रम में।
+Two apps side by side. Drag the divider, or tap the arrows to swap them.	दो ऐप्लिकेशन साथ-साथ। विभाजक खींचें, या उन्हें बदलने के लिए तीरों पर टैप करें।
+The card next to the map, with what you want in it.	मैप के बगल का कार्ड, जिसमें वही हो जो आप चाहें।
+Get the NEW Android Auto! Google's all-new look for your car, on your phone today.	नया Android Auto पाएं! आपकी कार के लिए Google का बिल्कुल नया रूप, आज ही आपके फ़ोन पर।
+Drop it on another app to open them side by side	साथ-साथ खोलने के लिए इसे दूसरे ऐप्लिकेशन पर छोड़ें
+Twelve of them fit. Remove one in Pixel Suite first.	बारह आ सकते हैं। पहले Pixel Suite में एक हटाएं।
+That didn't work. Try again.	यह काम नहीं किया। फिर कोशिश करें।
+It's in My apps	यह "मेरे ऐप्लिकेशन" में है
+New pair	नई जोड़ी
+Your pinned apps. Hold one to move it, tap an app below to pin it.	आपके पिन किए ऐप्लिकेशन। हटाने के लिए एक को दबाए रखें, पिन करने के लिए नीचे किसी ऐप्लिकेशन पर टैप करें।
+Tap an app below to pin it	पिन करने के लिए नीचे किसी ऐप्लिकेशन पर टैप करें
+Car apps	कार के ऐप्लिकेशन
+Your phone's apps	आपके फ़ोन के ऐप्लिकेशन
+Turn on Any app in your car first	पहले "कार में कोई भी ऐप्लिकेशन" चालू करें
+Two apps	दो ऐप्लिकेशन
+Phone app	फ़ोन ऐप्लिकेशन
+Car app	कार ऐप्लिकेशन
+Six apps fit on the bar. Take one off first.	पट्टी पर छह ऐप्लिकेशन आते हैं। पहले एक हटाएं।
+Your car's screen. Every option below shows on it.	आपकी कार की स्क्रीन। नीचे का हर विकल्प इस पर दिखता है।
+Your car's screen	आपकी कार की स्क्रीन
+Android Auto is off	Android Auto बंद है
+Pick an app	ऐप्लिकेशन चुनें
+No favorite contacts yet	अभी कोई पसंदीदा संपर्क नहीं
+Parked	खड़ी
+Driving	चलती हुई
+My phone	मेरा फ़ोन
+The hotspot turns on with your car	हॉटस्पॉट आपकी कार के साथ चालू होता है
+The hotspot stays as it is	हॉटस्पॉट जैसा है वैसा रहता है
+You have these two already	ये दोनों आपके पास पहले से हैं
+Twelve pairs fit. Remove one first.	बारह जोड़ियां आ सकती हैं। पहले एक हटाएं।
+Recents	हाल के
+Turn on Android Auto to start.	शुरू करने के लिए Android Auto चालू करें।
+The first tab is what the dots open.	बिंदु पहला टैब खोलते हैं।
+The keyboard keeps this size in your car.	कीबोर्ड कार में इसी आकार में रहता है।
+Drop it where you want it.	जहां चाहें वहां छोड़ें।
+Let go to open them side by side.	साथ-साथ खोलने के लिए छोड़ें।
+Drop it on the screen to bring it back.	वापस लाने के लिए स्क्रीन पर छोड़ें।
+Drop it on the screen to add it.	जोड़ने के लिए स्क्रीन पर छोड़ें।
+Drop it down here to add it to My apps.	"मेरे ऐप्लिकेशन" में जोड़ने के लिए यहां नीचे छोड़ें।
+Drop it anywhere, or down here to hide it.	कहीं भी छोड़ें, या छिपाने के लिए यहां नीचे।
+Drop it anywhere, or down here to remove it.	कहीं भी छोड़ें, या हटाने के लिए यहां नीचे।
+Let go to hide it from your car.	कार से छिपाने के लिए छोड़ें।
+Let go to remove it.	हटाने के लिए छोड़ें।
+Let go to bring it back.	वापस लाने के लिए छोड़ें।
+Let go to add it.	जोड़ने के लिए छोड़ें।
+Drag the divider, or tap the arrows to swap the two.	विभाजक खींचें, या दोनों को बदलने के लिए तीरों पर टैप करें।
+Your favorite contacts. Hold one to move it.	आपके पसंदीदा संपर्क। हटाने के लिए एक को दबाए रखें।
+Drag the keyboard's upper corners to resize it.	आकार बदलने के लिए कीबोर्ड के ऊपरी कोने खींचें।
+Tap the app to see the keyboard.	कीबोर्ड देखने के लिए ऐप्लिकेशन पर टैप करें।
+Apps close when you drive off. Navigation stays open.	गाड़ी चलने पर ऐप्लिकेशन बंद हो जाते हैं। नेविगेशन खुला रहता है।
+Hold an app or a tab to move it. Drop an app down here to hide it.	हटाने के लिए ऐप्लिकेशन या टैब को दबाए रखें। छिपाने के लिए ऐप्लिकेशन यहां नीचे छोड़ें।
+Hidden from your car. Tap an app to bring it back.	आपकी कार से छिपे हुए। वापस लाने के लिए ऐप्लिकेशन पर टैप करें।
+Tap an app to add it, or hold it and drag it where you want it.	जोड़ने के लिए ऐप्लिकेशन पर टैप करें, या दबाए रखकर जहां चाहें खींचें।
+Hold an app on the screen and drop it here to add it to My apps.	"मेरे ऐप्लिकेशन" में जोड़ने के लिए स्क्रीन पर ऐप्लिकेशन दबाए रखें और यहां छोड़ें।
+Your apps. Hold one on the screen and drop it here to add it.	आपके ऐप्लिकेशन। जोड़ने के लिए स्क्रीन पर एक को दबाए रखें और यहां छोड़ें।
+Car apps opens first	पहले "कार के ऐप्लिकेशन" खुलता है
+My apps opens first	पहले "मेरे ऐप्लिकेशन" खुलता है
+All apps opens first	पहले "सभी ऐप्लिकेशन" खुलता है
+Opens when you're parked	गाड़ी खड़ी होने पर खुलता है
+Closed while you drive	गाड़ी चलाते समय बंद
+Nothing is playing	कुछ नहीं चल रहा
+New	नई
+Text	टेक्स्ट
+On your car's bar	आपकी कार की पट्टी पर
+One tap away, on the left side	बाईं ओर, एक टैप की दूरी पर
+Remove this pair	यह जोड़ी हटाएं
+Tap again to remove it	हटाने के लिए फिर टैप करें
+Two apps side by side in your car. Pick a pair, or make a new one.	कार में दो ऐप्लिकेशन साथ-साथ। कोई जोड़ी चुनें, या नई बनाएं।
+Your pairs	आपकी जोड़ियां
+Pick two apps	दो ऐप्लिकेशन चुनें
+Change an app	ऐप्लिकेशन बदलें
+This pair	यह जोड़ी
+Open My phone on your car's screen.	कार की स्क्रीन पर "मेरा फ़ोन" खोलें।
+Turn on My phone in Pixel Suite.	Pixel Suite में "मेरा फ़ोन" चालू करें।
+These two apps aren't together anymore.	ये दोनों ऐप्लिकेशन अब साथ नहीं हैं।
+Open it on your car's screen.	इसे कार की स्क्रीन पर खोलें।
+Open again	फिर खोलें
+Android Auto's own	Android Auto का अपना
+Your music app, as always	आपका संगीत ऐप्लिकेशन, हमेशा की तरह
+What's playing on your phone	आपके फ़ोन पर जो चल रहा है
+Its picture, title and buttons, from any app	किसी भी ऐप्लिकेशन से उसकी तस्वीर, शीर्षक और बटन
+An app	एक ऐप्लिकेशन
+Runs in the card while you're parked	गाड़ी खड़ी होने पर कार्ड में चलता है
+What the card next to the map shows.	मैप के बगल का कार्ड क्या दिखाए।
+From which app	किस ऐप्लिकेशन से
+Which app	कौन सा ऐप्लिकेशन
+Any app	कोई भी ऐप्लिकेशन
+Gemini no longer opens with a swipe from the corner you use here. Everywhere else it works as usual.	आप यहां जो कोना इस्तेमाल करते हैं, वहां से स्वाइप करने पर Gemini अब नहीं खुलता। बाकी हर जगह यह पहले जैसा काम करता है।
+Sets	सेट
+Set 2	सेट 2
+Set 3	सेट 3
+Set 4	सेट 4
+Set 5	सेट 5
+Set 6	सेट 6
+Your sets	आपके सेट
+Opens from	यहां से खुलता है
+Draggers	हैंडल
+Swipe from a corner	कोने से स्वाइप
+Work	काम
+Different apps for work, home or anything else	काम, घर या किसी और चीज़ के लिए अलग ऐप्लिकेशन
+Your apps side by side, in sets with their own name	आपके ऐप्लिकेशन साथ-साथ, अपने नाम वाले सेट में
+Your apps side by side, one swipe away.	आपके ऐप्लिकेशन साथ-साथ, बस एक स्वाइप दूर।
+A name and apps for each one, and what opens it.	हर एक का नाम और ऐप्लिकेशन, और वह किससे खुलता है।
+Tap an app to open it large. Hold it to move it.	बड़ा खोलने के लिए ऐप्लिकेशन पर टैप करें। जगह बदलने के लिए दबाकर रखें।
+Add an app below	नीचे से ऐप्लिकेशन जोड़ें
+The app you tap opens here	आप जिस पर टैप करें, वह यहां खुलता है
+Remove this set	यह सेट हटाएं
+Four apps fit. Take one out first.	चार ऐप्लिकेशन आते हैं। पहले एक निकालें।
+Six sets fit. Remove one first.	छह सेट बन सकते हैं। पहले एक हटाएं।
+Left dragger	बायां हैंडल
+Right dragger	दायां हैंडल
+Left curve	बायां घुमाव
+Right curve	दायां घुमाव
+Quick settings button	क्विक सेटिंग बटन
+The sets of your Workspace. Pick one, or make a new one.	आपके वर्कस्पेस के सेट। एक चुनें या नया बनाएं।
+Name of this set. Tap to change it.	इस सेट का नाम। बदलने के लिए टैप करें।
+New set	नया सेट
+Pick your favorites and they get their own tab in your car.	आपके चुने ऐप्लिकेशन को कार में अपना टैब मिलता है।
+Use your whole phone on your car's screen, by touch. You'll find it next to your apps as My phone.	आपका पूरा फ़ोन कार की स्क्रीन पर, और वहीं छूकर इस्तेमाल करें। इसका नाम "मेरा फ़ोन" है, आपके ऐप्लिकेशन के बगल में।
+The apps you pick open sideways and fill your car's screen, even ones made for upright phones.	आपके चुने ऐप्लिकेशन कार में आड़े खुलते हैं और स्क्रीन भर देते हैं, भले ही वे सीधे पकड़े फ़ोन के लिए बने हों।
+Open two apps side by side with one tap. You can also make a pair in your car: just drop one app on another.	एक टैप में कार की स्क्रीन पर दो ऐप्लिकेशन साथ-साथ। कार में एक ऐप्लिकेशन को दूसरे पर छोड़कर भी जोड़ी बनती है।
+Show more than your music app next to the map: whatever's playing on your phone, or any app you like.	मैप के बगल का कार्ड संगीत ऐप्लिकेशन की जगह आपकी पसंद दिखाता है: फ़ोन पर जो चल रहा है, या कोई भी ऐप्लिकेशन।
+Open any app from your phone on your car's screen while you're parked. It closes when you drive off and comes back when you park again. Swipe left or right to switch tabs.	गाड़ी खड़ी होने पर फ़ोन का हर ऐप्लिकेशन कार की स्क्रीन पर अपने फ़ोन वाले लेआउट में खुलता है। गाड़ी चलाने पर, जो खुला था वह दोबारा गाड़ी खड़ी करने पर वापस आ जाता है। टैब बदलने के लिए बाएँ या दाएँ स्वाइप करें।
+Apps in your car	आपकी कार में ऐप्स
+Turned on for you	आपके लिए अपने आप चालू
+Nothing to set here. These turn on by themselves when an option above needs them.	यहाँ कुछ सेट नहीं करना है। ऊपर के किसी विकल्प को ज़रूरत होने पर ये अपने आप चालू हो जाते हैं।
+LSPosed asks you once. Tap Approve.	LSPosed एक बार पूछता है। Approve पर टैप करें।
+So you can say "Call" and a name to Gemini.	ताकि आप Gemini से "कॉल करो" और नाम कह सकें।
+Only with Hotspot in your car.	सिर्फ़ "कार में हॉटस्पॉट" के साथ।
+Use it at your own risk	अपने जोखिम पर इस्तेमाल करें
+RovianDev isn't responsible for any damage, accident or fine it may cause. If you turn it on, you're responsible.	इससे होने वाले किसी भी नुकसान, दुर्घटना या जुर्माने के लिए RovianDev ज़िम्मेदार नहीं है। इसे चालू करने पर ज़िम्मेदारी आपकी है।
+Turn on Video while driving?	"चलाते समय वीडियो" चालू करें?
+Apps on your car's screen stay on while you drive, videos too. Please drive safely.	गाड़ी चलाते समय भी कार की स्क्रीन पर ऐप्स चालू रहती हैं, वीडियो भी। कृपया सुरक्षित गाड़ी चलाएँ।
+Back button above the dots	बिंदुओं के ऊपर वापस बटन
+Adds a Back button to your car's bar, right above the dots. It works like Back on your phone.	आपकी कार के बार में बिंदुओं के ठीक ऊपर वापस जाने का बटन, आपके फ़ोन के ऐप्स के लिए। यह फ़ोन के वापस बटन की तरह काम करता है।
+Maps next to another app	दूसरे ऐप के बगल में Maps
+While you navigate, Maps keeps its map on your car's screen.	नेविगेशन के दौरान Maps अपना मैप आपकी कार की स्क्रीन पर बनाए रखता है।
+So it keeps its map next to another app.	ताकि दूसरे ऐप के बगल में भी उसका मैप बना रहे।
+Fast app list in your car	आपकी कार में तेज़ ऐप सूची
+Steady picture in your car	आपकी कार में स्थिर तस्वीर
+Always show the buttons	बटन हमेशा दिखें
+Back and the dots stay on your car's screen, even over full-screen videos.	वीडियो फ़ुल स्क्रीन में हो तब भी बैक बटन और डॉट्स आपकी कार की स्क्रीन से कभी नहीं हटते।
+They stay, in full screen too	ये रहते हैं, फ़ुल स्क्रीन में भी
+In full screen they go away	फ़ुल स्क्रीन में ये हट जाते हैं
+Drop on another app to pair, or on the bin to remove	जोड़ने के लिए किसी अन्य ऐप पर छोड़ें, या हटाने के लिए बिन में डालें
+Could not remove this shortcut	यह शॉर्टकट हटाया नहीं जा सका
+Drag either corner for width or the middle handle for height.	चौड़ाई के लिए कोई कोना या ऊँचाई के लिए बीच का हैंडल खींचें।
+Car keyboard	कार कीबोर्ड
+A keyboard made for your car, with your Gboard languages and colors	आपकी Gboard भाषाओं, थीम और मुक्त ड्रैगर के साथ समर्पित कार कीबोर्ड
+A keyboard made for your car's screen, with your Gboard languages, and the size and look you like.	आपकी कार स्क्रीन के लिए समर्पित कीबोर्ड, आपकी Gboard भाषाओं, थीम और मुक्त ड्रैगर के साथ।
+Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.	केवल आपकी कार स्क्रीन पर दिखता है। आपका फ़ोन कीबोर्ड नहीं बदलता, और आपकी Gboard भाषाएँ अपने आप सिंक होती हैं।
+Choose how your car keyboard looks and works.	अपने समर्पित Android Auto कार कीबोर्ड को कस्टमाइज़ करें।
+Appearance	रूप-रंग
+System accent color	सिस्टम एक्सेंट रंग
+Uses your phone's colors	आपके फ़ोन की डायनामिक थीम का पालन करता है
+Background	बैकग्राउंड
+Glass	ग्लास
+Key shape	की का आकार
+Sharp	शार्प
+Pill	पिल
+Key borders	की बॉर्डर
+Size and draggers	आकार और ड्रैगर
+Letters and icons	अक्षर और आइकन
+Corners	कोने
+Free position	मुक्त स्थिति
+Drag the keyboard anywhere on your car screen	कीबोर्ड को अपनी कार स्क्रीन पर कहीं भी खींचें
+Reset size and position	आकार और स्थिति रीसेट करें
+Keyboard size and position reset	कीबोर्ड आकार और स्थिति रीसेट हो गई
+Typing and layout	टाइपिंग और लेआउट
+Number row	नंबर पंक्ति
+Always show 1–0 above the letters	हमेशा अक्षरों के ऊपर 1–0 दिखाएँ
+Key pop-ups	की पॉप-अप
+Haptic feedback	हैप्टिक फ़ीडबैक
+Languages from Gboard	Gboard की भाषाएँ
+Manage languages in Gboard	Gboard में भाषाएँ प्रबंधित करें
+Your car keyboard uses every language you turn on in Gboard	आपका कार कीबोर्ड Gboard में सक्षम हर भाषा को फ़ॉलो करता है
+Open Gboard settings to manage languages.	भाषाएँ प्रबंधित करने के लिए Gboard सेटिंग्स खोलें।
+Tap keys to test	परीक्षण के लिए की दबाएँ
+Tap to open keyboard	कीबोर्ड खोलने के लिए टैप करें
+Type on the keys to test	परीक्षण के लिए की पर टाइप करें
+Drag any corner or handle to resize, or type to test.	आकार बदलने के लिए किसी भी कोने या हैंडल को खींचें, या परीक्षण के लिए टाइप करें।
+Patreon sign-in	Patreon साइन-इन
+No favorites in your dialer yet. Hold the search bar to add contacts	आपके डायलर में अभी कोई पसंदीदा नहीं है। संपर्क जोड़ने के लिए खोज बार को दबाकर रखें
+No junk on YouTube	YouTube पर फ़ालतू चीज़ें नहीं
+Hides Shorts and community posts with their photos, polls and comments, so only videos and playlists are left. YouTube restarts when you change this. Supports both YouTube & Morphe YouTube.	Shorts और कम्यूनिटी पोस्ट को उनकी फ़ोटो, पोल और टिप्पणियों के साथ छिपाता है, ताकि सिर्फ़ वीडियो और प्लेलिस्ट बचें। इसे बदलने पर YouTube फिर से शुरू होता है। YouTube और Morphe YouTube दोनों के साथ काम करता है।
+Only with No junk on YouTube. Supports both YouTube & Morphe YouTube.	सिर्फ़ "YouTube पर फ़ालतू चीज़ें नहीं" के साथ। YouTube और Morphe YouTube दोनों के साथ काम करता है।
+Lock the slider	स्लाइडर लॉक करें
+Unlock Pixel Suite	Pixel Suite अनलॉक करें
+Where did you join?	आप कहाँ से जुड़े थे?
+Sign in the same way, and everything unlocks.	उसी तरह साइन इन करें, और सब कुछ अनलॉक हो जाएगा।
+Both unlock everything. Choose where you'd like to join.	दोनों से सब कुछ अनलॉक होता है। चुनें कि आप कहाँ जुड़ना चाहते हैं।
+Already a member? Unlock	पहले से सदस्य हैं? अनलॉक करें
+Choose your plan	अपना प्लान चुनें
+On the page, tap Join and choose Pay annually or Pay monthly.	पेज पर Join पर टैप करें और सालाना या मासिक भुगतान चुनें।
+Unlock your membership	अपनी सदस्यता अनलॉक करें
+Enter your code	अपना कोड डालें
+Check your inbox and Junk/Spam folder. No code? Make sure it's the address you joined with.	इनबॉक्स और स्पैम फ़ोल्डर देखें। कोड नहीं मिला? जाँचें कि यह वही पता है जिससे आप जुड़े थे।
+Send code	कोड भेजें
+Send a new code	नया कोड भेजें
+1 month free	1 महीना मुफ़्त
+{0} months free	{0} महीने मुफ़्त
+Save {0}%	{0}% बचाएँ
+Yearly	सालाना
+Monthly	मासिक
+a year	प्रति वर्ष
+a month	प्रति माह
+Only {0} a month	सिर्फ़ {0} प्रति माह
+Cancel anytime	कभी भी रद्द करें
+Join or sign in	जुड़ें या साइन इन करें
+See the plans	प्लान देखें
+Sign in with Buy Me a Coffee	Buy Me a Coffee से साइन इन करें
+Member ✓	सदस्य ✓
+Member verified	सदस्यता की पुष्टि हुई
+Account	खाता
+Thank you for supporting Pixel Suite. Everything is unlocked.	Pixel Suite का साथ देने के लिए धन्यवाद। सब कुछ अनलॉक है।
+Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙	सब कुछ अनलॉक करने के लिए Patreon या Buy Me a Coffee पर जुड़ें, और प्रोजेक्ट को ज़िंदा रखने के लिए धन्यवाद। 💙
+Sign-in expired. Please sign in again.	साइन-इन की अवधि समाप्त हो गई। कृपया फिर से साइन इन करें।
+The code is incorrect or expired. Request a new code.	कोड गलत है या उसकी अवधि समाप्त हो गई। नया कोड माँगें।
+This membership is no longer active.	यह सदस्यता अब सक्रिय नहीं है।
+Couldn’t send the email. Please try again in a minute.	ईमेल नहीं भेजा जा सका। एक मिनट बाद फिर कोशिश करें।
+Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.	सदस्य कार में किसी भी ऐप के साथ नया Android Auto, Widgets feed, Pixel search, Chrome+ और Gboard+, विज्ञापन ब्लॉकर और VPN, कॉल रिकॉर्डिंग वाला Pixel dialer और बिना विज्ञापन वाला Google फ़ीड अनलॉक करते हैं। हर सहयोग सीधे ऐप में लगता है: Android और Google ऐप के अपडेट के साथ चलना, जो टूटे उसे ठीक करना और नए फ़ीचर बनाना।
+Unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+, Gboard+, the Ad Blocker, VPN, call recording and an ad-free Google feed.	कार में किसी भी ऐप के साथ नया Android Auto, Widgets feed, Pixel search, Chrome+, Gboard+, विज्ञापन ब्लॉकर, VPN, कॉल रिकॉर्डिंग और बिना विज्ञापन वाला Google फ़ीड अनलॉक करें।
+Upgrade to yearly	सालाना प्लान में अपग्रेड करें
+Only for members: pay for {0} months, get {1}.	सिर्फ़ सदस्यों के लिए: {0} महीने का भुगतान करें, {1} महीने पाएँ।
+On Patreon, choose Annual and confirm. We add the extra month for you.	Patreon पर सालाना भुगतान चुनें और पुष्टि करें। अतिरिक्त महीना हम जोड़ देंगे।
+for {0} months	{0} महीनों के लिए
+Yearly member ✓	सालाना सदस्य ✓
+Unsafe versions	असुरक्षित वर्शन
+Some features may not work with these versions. Tap the green one to get the version that was tested.	इन वर्शन के साथ कुछ सुविधाएँ शायद काम न करें। जाँचा हुआ वर्शन पाने के लिए हरे वाले पर टैप करें।
+Join the members' Telegram	सदस्यों के टेलीग्राम से जुड़ें
+Opening Telegram…	टेलीग्राम खुल रहा है…
+Install Telegram first.	पहले टेलीग्राम इंस्टॉल करें।
+The members' Telegram opens soon.	सदस्यों का टेलीग्राम जल्द खुलेगा।
+This group is for members.	यह ग्रुप सदस्यों के लिए है।
+Sign in again, then try once more.	फिर से साइन इन करें और दोबारा कोशिश करें।
+Your membership couldn't be checked. Try again shortly.	आपकी सदस्यता जाँची नहीं जा सकी। थोड़ी देर में फिर कोशिश करें।
+Try again in an hour.	एक घंटे बाद फिर कोशिश करें।
+Member since {0}	{0} से सदस्य
+Renews on {0}	{0} को नवीनीकरण होगा
+Paid until {0}	{0} तक भुगतान किया गया
+If you stop, you get 1 more month for free.	बंद करने पर आपको 1 महीना और मुफ़्त मिलता है।
+Monthly or yearly	मासिक या वार्षिक
+One plan, everything unlocked	एक प्लान, सब कुछ अनलॉक
+Prefer to pay yearly? {0} a year on Buy Me a Coffee	सालाना भुगतान करना चाहते हैं? Buy Me a Coffee पर साल का {0}
+Don't share your code with anyone. It also works on a new phone, and using it signs you out on your other phones.	अपना कोड किसी के साथ शेयर न करें। यह नए फ़ोन पर भी काम करता है, और इसे इस्तेमाल करने पर आप बाकी फ़ोन से साइन आउट हो जाते हैं।
+Use an email address instead	इसके बजाय ईमेल पता इस्तेमाल करें
+Enter the email address you joined with on Buy Me a Coffee, or your exclusive code.	वह ईमेल पता डालें जिससे आप Buy Me a Coffee पर जुड़े थे, या अपना खास कोड।
+Check your exclusive code and try again.	अपना खास कोड जाँचें और फिर कोशिश करें।
+Code found	कोड मिल गया
+Do you want to sign in?	क्या आप साइन इन करना चाहते हैं?
+Sign in	साइन इन करें

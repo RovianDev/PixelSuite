@@ -22,7 +22,7 @@ final class StoreBlockerPage {
     private final Executor io;
     private final int text,secondary,accent,onAccent;
     private final Handler main=new Handler(Looper.getMainLooper());
-    private final Set<String> core=new HashSet<String>(Arrays.asList(StoreBlocker.CORE));
+    private volatile Set<String> core=StoreBlocker.core();
 
     private final Map<String,String> kept=new HashMap<String,String>();
     private boolean locked(String pkg){return !unlock&&(core.contains(pkg)||kept.containsKey(pkg));}
@@ -104,7 +104,7 @@ final class StoreBlockerPage {
         if(!live())return;if(loading||saving){reload=true;return;}loading=true;
         io.execute(new Runnable(){public void run(){
             try{
-                List<String> values=Root.run("settings get secure "+StoreBlocker.KEY+"; settings get secure "+StoreBlocker.UNLOCK_KEY+"; settings get secure pixelsuite_store_scope_defaults_cleaned; settings get secure "+StoreBlocker.RELEASED_KEY);
+                core=StoreBlocker.core();List<String> values=Root.run("settings get secure "+StoreBlocker.KEY+"; settings get secure "+StoreBlocker.UNLOCK_KEY+"; settings get secure pixelsuite_store_scope_defaults_cleaned; settings get secure "+StoreBlocker.RELEASED_KEY);
                 if(values==null||values.size()<4)throw new IllegalStateException("Root unavailable");
                 final Set<String> releasedNow="null".equals(values.get(3))?new TreeSet<String>():MiscOptions.parse(values.get(3));
                 final boolean unlocked="1".equals(values.get(1));
@@ -171,7 +171,7 @@ final class StoreBlockerPage {
         content.addView(header,new LinearLayout.LayoutParams(-1,-2));
         search=new EditText(activity);search.setSingleLine(true);search.setHint(I18n.cs("Search apps"));search.setContentDescription(I18n.cs("Search installed apps"));search.setTextColor(text);search.setHintTextColor(secondary);search.setBackground(new ThemeGlass(activity,24,ThemeGlass.FIELD));search.setLayerType(View.LAYER_TYPE_SOFTWARE,null);search.setPadding(dp(16),dp(10),dp(16),dp(10));content.addView(search,new LinearLayout.LayoutParams(-1,dp(48)));
         status=label(loaded?"":"Loading apps…",12,secondary);status.setPadding(dp(4),dp(8),dp(4),dp(8));content.addView(status);
-        list=new ListView(activity);ToastMotion.watchScroll(list);list.setDivider(null);list.setBackgroundColor(Color.TRANSPARENT);createFolder();list.addHeaderView(folder,null,false);folderAttached=true;adapter=new AppsAdapter();list.setAdapter(adapter);content.addView(list,new LinearLayout.LayoutParams(-1,0,1));
+        list=new SpringList(activity);ToastMotion.watchScroll(list);list.setDivider(null);list.setBackgroundColor(Color.TRANSPARENT);createFolder();list.addHeaderView(folder,null,false);folderAttached=true;adapter=new AppsAdapter();list.setAdapter(adapter);content.addView(list,new LinearLayout.LayoutParams(-1,0,1));
         TextView note=label("Tick Play Store in LSPosed for Pixel Suite.",12,secondary);note.setGravity(Gravity.CENTER);note.setPadding(0,dp(8),0,dp(8));content.addView(note,new LinearLayout.LayoutParams(-1,-2));
         final View footer=new View(activity);content.addView(footer,new LinearLayout.LayoutParams(-1,dp(80)));
         pill=new RestartPill(activity,root,accent,onAccent,true);pill.setSecondary(new Runnable(){public void run(){chooseBackupAll();}},"Unticked apps can get updates","Back up 99","Backing up…","Saved");pill.setApplyAction(new Runnable(){public void run(){apply();}});
@@ -344,7 +344,7 @@ final class StoreBlockerPage {
             main.postDelayed(new Runnable(){public void run(){if(!live())return;saving=false;unlockSwitch.setEnabled(true);if(ok){saved=new TreeSet<String>(next);releasedSaved=new TreeSet<String>(nextReleased);refresh(false);if(pill!=null)pill.applied();}else if(pill!=null)pill.applyFailed();if(search!=null)search.setEnabled(true);if(adapter!=null)adapter.notifyDataSetChanged();refreshCount();if(reload){reload=false;load();}}},Math.max(0,650-(SystemClock.uptimeMillis()-start)));
         }});
     }
-    private void refreshCount(){int held=0;for(String pkg:selected)if(installedPackages.contains(pkg))held++;count.setText(I18n.cs(held+" apps protected from updates"));}
+    private void refreshCount(){int held=0;Set<String> all=new HashSet<String>(selected);for(String pkg:kept.keySet())if(heldByFeature(pkg))all.add(pkg);for(String pkg:all)if(installedPackages.contains(pkg))held++;count.setText(I18n.cs(held+" apps protected from updates"));}
     private final class AppsAdapter extends BaseAdapter {
         public int getCount(){return shown.size();}public Object getItem(int p){return shown.get(p);}public long getItemId(int p){return shown.get(p).info.packageName.hashCode();}
         public View getView(int pos,View reuse,ViewGroup parent){return appRow(shown.get(pos),reuse);}
@@ -377,17 +377,17 @@ final class StoreBlockerPage {
     }
     private StoreUpdates.Available newer(Entry e){StoreUpdates.Available a=updates.get(e.info.packageName);return a!=null&&a.code>e.code&&(heldApplied(e.info.packageName))?a:null;}
     private int safeFrom,safeTo;
+
     private CharSequence versionLine(Entry e){
-        String base=e.info.packageName+"  ·  ";StoreUpdates.Available a=newer(e);safeFrom=safeTo=0;if(a==null)return base+e.version;
-        String safe=e.version+" ("+I18n.t("Safe")+")";
-        String next=(a.name!=null?a.name:I18n.t("Build {0}").equals("Build {0}")?"build "+a.code:I18n.t("Build "+a.code))+" ("+I18n.t("Unsafe")+")";
-        SpannableString t=new SpannableString(base+safe+"  ·  "+next);
-        boolean dark=FrostedSurface.dark(activity);
-        int red=dark?0xFFFF8A80:0xFFC62828,green=dark?0xFF81C995:0xFF1E8E3E;
-        safeFrom=base.length();safeTo=safeFrom+safe.length();
+        String base=e.info.packageName+"  ·  ";StoreUpdates.Available a=newer(e);safeFrom=safeTo=0;String[] tested=SafeApps.instead(e.info.packageName,e.version,e.code);
+        if(tested==null&&(a==null||!inSelectedFolder(e.info.packageName)))return base+e.version;
+        boolean dark=FrostedSurface.dark(activity);int red=dark?0xFFFF8A80:0xFFC62828,green=dark?0xFF81C995:0xFF1E8E3E;String good=tested!=null?SafeApps.plain(tested[1]):e.version,safe=good+" ("+I18n.t("Safe")+")";
+        String bad=(tested!=null?e.version:a.name!=null?a.name:I18n.t("Build {0}").equals("Build {0}")?"build "+a.code:I18n.t("Build "+a.code))+" ("+I18n.t("Unsafe")+")";
+        SpannableString t=new SpannableString(tested!=null?base+bad+"  ·  "+safe:base+safe+"  ·  "+bad);int badFrom=tested!=null?base.length():t.length()-bad.length();
+        safeFrom=tested!=null?t.length()-safe.length():base.length();safeTo=safeFrom+safe.length();
         t.setSpan(new android.text.style.ForegroundColorSpan(green),safeFrom,safeTo,0);
-        t.setSpan(new android.text.style.UnderlineSpan(),safeFrom,safeFrom+e.version.length(),0);
-        t.setSpan(new android.text.style.ForegroundColorSpan(red),t.length()-next.length(),t.length(),0);
+        t.setSpan(new android.text.style.UnderlineSpan(),safeFrom,safeFrom+good.length(),0);
+        t.setSpan(new android.text.style.ForegroundColorSpan(red),badFrom,badFrom+bad.length(),0);
         return t;
     }
     private void bindSafe(final Entry e,final TextView line){
@@ -409,8 +409,7 @@ final class StoreBlockerPage {
     }
     private void openSafe(Entry e){
         try{
-            String q=e.info.packageName+" "+e.version;
-            android.net.Uri link=android.net.Uri.parse("https://www.apkmirror.com/").buildUpon().appendQueryParameter("post_type","app_release").appendQueryParameter("searchtype","apk").appendQueryParameter("s",q).build();
+            String[] tested=SafeApps.instead(e.info.packageName,e.version,e.code);android.net.Uri link=SafeApps.link(e.info.packageName,tested!=null?tested[1]:e.version);
             activity.startActivity(new android.content.Intent(android.content.Intent.ACTION_VIEW,link).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK));
         }catch(Throwable failure){say("Couldn't open it");}
     }
@@ -451,7 +450,7 @@ final class StoreBlockerPage {
         say(backup?"Saving "+e.name+" "+e.version+"…":"Opening Play Store…");
         io.execute(new Runnable(){public void run(){
             final boolean kept=!backup||save(e,BackupChooser.withData(activity));
-            final boolean opened=kept&&StoreBackup.openUpdate(e.info.packageName,e.code);
+            if(kept)StoreLock.mine(activity,e.info.packageName);final boolean opened=kept&&StoreBackup.openUpdate(e.info.packageName,e.code);
             main.post(new Runnable(){public void run(){
                 if(!live())return;
                 if(!kept)say("Couldn't save "+e.name+", so it wasn't updated. Check root and free space.");
@@ -522,12 +521,13 @@ final class StoreBlockerPage {
         if(x.data&&!activity.getPackageName().equals(pkg)){BackupChooser.restore(activity,"Restore "+e.name+" "+(x.version.isEmpty()?"build "+x.code:x.version),true,text,secondary,accent,data->doRestore(e,x,data));return;}
         doRestore(e,x,false);
     }
-    private void doRestore(final Entry e,final StoreBackup.Saved x,final boolean data){
+    private void doRestore(final Entry e,final StoreBackup.Saved x,final boolean data){doRestore(e,x,data,false);}
+    private void doRestore(final Entry e,final StoreBackup.Saved x,final boolean data,final boolean replace){
         final String pkg=e.info.packageName;if(restoring.containsKey(pkg)||saving)return;
         final String label=x.version.isEmpty()?"build "+x.code:x.version;
         restoring.put(pkg,0f);restoreFailed.remove(pkg);showProgress(pkg);
         io.execute(new Runnable(){public void run(){
-            final String error=AppDataBackup.restore(pkg,x.code,data,f->main.post(()->{if(restoring.containsKey(pkg)&&live()){Float now=restoring.get(pkg);if(now==null||f>now){restoring.put(pkg,f);showProgress(pkg);}}}));
+            final String error=AppDataBackup.restore(pkg,x.code,data,replace,f->main.post(()->{if(restoring.containsKey(pkg)&&live()){Float now=restoring.get(pkg);if(now==null||f>now){restoring.put(pkg,f);showProgress(pkg);}}}));
             main.post(new Runnable(){public void run(){
                 if(!live()){restoring.remove(pkg);return;}
                 final float from=restoring.containsKey(pkg)?restoring.get(pkg):0f;
@@ -536,6 +536,7 @@ final class StoreBlockerPage {
                 fill.addUpdateListener(a->{restoring.put(pkg,(Float)a.getAnimatedValue());showProgress(pkg);});
                 fill.addListener(new android.animation.AnimatorListenerAdapter(){public void onAnimationEnd(android.animation.Animator a){
                     main.postDelayed(new Runnable(){public void run(){restoring.remove(pkg);restoreFailed.remove(pkg);if(!live())return;showProgress(pkg);
+                        if(error!=null&&!replace&&error.contains(StoreBackup.SIGNED_DIFFERENTLY)){load();BackupChooser.replace(activity,text,secondary,accent,()->doRestore(e,x,data,true));return;}
                         say(error==null?e.name+" is back to "+label+(data?", with everything as it was":""):"Couldn't restore "+e.name+": "+error);load();}},error==null?500:900);
                 }});
                 fill.start();

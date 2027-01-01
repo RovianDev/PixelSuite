@@ -27,8 +27,9 @@ final class AppFrost extends Drawable {
     private int launcherColor(String name,int fallback){return FrostedSurface.resourceColor(host.getContext(),name,fallback);}
     private int frostTint(){boolean dark=FrostedSurface.dark(host.getContext());if(pillSurface&&dark)return (LauncherFeatures.surface(host.getContext(),"system_surface_container_high_dark",0xff303137)&0xffffff)|(darkOpacity<<24);int tone=FrostedSurface.composite(launcherColor("blur_shade_panel_fg",dark?0x522c303d:0x66dedee8),launcherColor("blur_shade_panel_bg",dark?0x520e0e0f:0x66f9f9fe));return (tone&0xffffff)|((dark?darkOpacity:lightOpacity)<<24);}
     private int radiusPx(){return preferredBlur;}
+    private static Method sBlurOn;
     private boolean blurAllowed(){
-        Context c=host.getContext();try{Object manager=c.getSystemService(Context.WINDOW_SERVICE);return Boolean.TRUE.equals(manager.getClass().getMethod("isCrossWindowBlurEnabled").invoke(manager));}
+        Context c=host.getContext();try{Object manager=c.getSystemService(Context.WINDOW_SERVICE);if(sBlurOn==null)sBlurOn=manager.getClass().getMethod("isCrossWindowBlurEnabled");return Boolean.TRUE.equals(sBlurOn.invoke(manager));}
         catch(Throwable older){return android.provider.Settings.Global.getInt(c.getContentResolver(),"disable_window_blurs",0)==0;}
     }
     private Integer solid(){

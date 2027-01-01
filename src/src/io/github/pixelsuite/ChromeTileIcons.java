@@ -45,11 +45,11 @@ final class ChromeTileIcons {
 
     static final int REQUEST = 0x5053;
     private static final Handler MAIN = new Handler(Looper.getMainLooper());
-    private static final HashMap<String, Bitmap> sCache = new HashMap<String, Bitmap>();
+    private static final HashMap<String, Bitmap> sCache = new Keep<String, Bitmap>(96);
     private static Header sWaiting;
     private static boolean sInstalled;
     private static final WeakHashMap<Dialog, Header> sDialogs = new WeakHashMap<Dialog, Header>();
-    private static final WeakHashMap<View, Header> sSaveButtons = new WeakHashMap<View, Header>();
+    private static final OwnMap<View, Header> sSaveButtons = new OwnMap<View, Header>();
     private static final WeakHashMap<ImageView, Drawable[]> sOriginal = new WeakHashMap<ImageView, Drawable[]>();
     private static final WeakHashMap<ImageView, Drawable> sMine = new WeakHashMap<ImageView, Drawable>();
     private static final WeakHashMap<ImageView, ColorStateList> sTint = new WeakHashMap<ImageView, ColorStateList>();
@@ -102,11 +102,21 @@ final class ChromeTileIcons {
         synchronized (sCache) { sCache.put(k, b); }
     }
 
+    static boolean reset(Context c, String url, View near) {
+        if (c == null || url == null || custom(c, url) == null) return false;
+        store(c, url, null);
+        try { if (file(c, url).isFile()) Health.problem("ChromeTileIcons", "reset icon", "the picture's file couldn't be removed, so it comes back after Chrome restarts"); } catch (Throwable t) { Health.caught(t); }
+        try { Activity a = activity(near != null ? near.getContext() : c); if (a != null) refresh(a.getWindow().getDecorView()); else if (near != null) refresh(near.getRootView()); } catch (Throwable t) { Health.caught(t); }
+        try { android.widget.Toast.makeText(c, I18n.cs("Icon reset"), android.widget.Toast.LENGTH_SHORT).show(); } catch (Throwable ignored) { }
+        return true;
+    }
+
     static void apply(View tile, ImageView icon) {
         try {
             String url = urlOf(tile);
             if (url == null) return;
             Bitmap b = custom(tile.getContext(), url);
+            if (b == null) b = ChromeTileHq.get(tile, url);
             Drawable now = icon.getDrawable();
             Drawable mine = sMine.get(icon);
             if (b == null) {
@@ -178,6 +188,7 @@ final class ChromeTileIcons {
         if (root.getClass().getName().endsWith("SuggestionsTileView") && key(url).equals(key(urlOf(root)))) {
             ImageView ic = ChromeFolders.icon(root);
             Drawable d = ic == null ? null : ic.getDrawable();
+            if (d != null && d == sMine.get(ic)) { Drawable[] o = sOriginal.get(ic); d = o == null ? null : o[0]; }
             if (d != null && d.getConstantState() != null) {
                 Drawable c = d.getConstantState().newDrawable(root.getResources()).mutate();
                 if (ic.getImageTintList() != null) c.setTintList(ic.getImageTintList());
@@ -213,11 +224,28 @@ final class ChromeTileIcons {
             preview.setContentDescription(I18n.cs("Change the picture"));
             preview.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { pick(Header.this); } });
             reset = new TextView(c);
-            reset.setText(I18n.cs("Use the website's icon"));
-            reset.setTextColor((textColor & 0x00FFFFFF) | 0xB3000000);
-            reset.setTextSize(TypedValue.COMPLEX_UNIT_SP, 13);
-            reset.setPadding(Math.round(8 * d), Math.round(6 * d), Math.round(8 * d), Math.round(6 * d));
-            reset.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { picked = null; cleared = true; show(); } });
+            reset.setText(I18n.cs("Reset icon"));
+            reset.setTextColor(textColor);
+            reset.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+            reset.setGravity(Gravity.CENTER);
+            reset.setMinHeight(Math.round(40 * d));
+            reset.setPadding(Math.round(18 * d), Math.round(8 * d), Math.round(18 * d), Math.round(8 * d));
+            GradientDrawable pill = new GradientDrawable();
+            pill.setCornerRadius(20 * d);
+            pill.setColor(ChromeFolders.dark(c) ? 0xFF303134 : 0xFFE8EAED);
+            reset.setBackground(pill);
+            reset.setOnClickListener(new View.OnClickListener() { public void onClick(View v) {
+                final Bitmap custom = oldUrl == null ? null : round(custom(v.getContext(), oldUrl));
+                picked = null; cleared = true;
+                if (oldUrl != null) {
+                    ChromeTileIcons.reset(v.getContext().getApplicationContext(), oldUrl, v);
+                    Activity a = act.get();
+                    Drawable web = a == null ? null : tileIcon(a.getWindow().getDecorView(), oldUrl);
+                    if (web != null) website = web;
+                    else if (website instanceof BitmapDrawable && custom == ((BitmapDrawable) website).getBitmap()) website = null;
+                }
+                show();
+            } });
             show();
         }
 
@@ -235,7 +263,8 @@ final class ChromeTileIcons {
             hint.setTextSize(TypedValue.COMPLEX_UNIT_SP, 12);
             hint.setPadding(0, Math.round(6 * d), 0, 0);
             box.addView(hint, new LinearLayout.LayoutParams(-2, -2));
-            box.addView(reset, new LinearLayout.LayoutParams(-2, -2));
+            LinearLayout.LayoutParams rl = new LinearLayout.LayoutParams(-2, -2); rl.topMargin = Math.round(8 * d);
+            box.addView(reset, rl);
             return box;
         }
 
@@ -460,7 +489,7 @@ final class ChromeTileIcons {
         Header h = new Header(a != null ? a : d.getContext(), old.isEmpty() ? null : old, web, tc);
         if (old.isEmpty()) h.preview.setImageDrawable(letter(d.getContext(), "+"));
         box.addView(h.view(d.getContext(), tc), 0, new LinearLayout.LayoutParams(-1, -2));
-        sDialogs.put(d, h);
+        sDialogs.put(d, null);
         View save = button(root, new String[]{"save", "done", "add", "ok"});
         if (save != null) sSaveButtons.put(save, h);
             }

@@ -21,7 +21,8 @@ final class SearchCalc {
             else if (c == '٫') c = '.';
             else if (c == '×' || c == '✕') c = '*';
             else if (c == '÷') c = '/';
-            else if (c == '−') c = '-';
+            else if (c == '−' || c == '–' || c == '—' || c == '‐' || c == '‑' || c == '‒' || c == '－' || c == '﹣') c = '-';
+            else if (c == '＋') c = '+';
             b.append(c);
         }
         return b.toString();
@@ -29,19 +30,31 @@ final class SearchCalc {
 
     static String calculate(String raw) {
         String s = digits(raw).trim().toLowerCase(Locale.ROOT).replace(" ", "");
-        if (s.endsWith("=")) s = s.substring(0, s.length() - 1);
+        boolean asked = s.endsWith("=");
+        if (asked) s = s.substring(0, s.length() - 1);
+
+        while (s.length() > 1 && "+-*/^(".indexOf(s.charAt(s.length() - 1)) >= 0) s = s.substring(0, s.length() - 1);
         if (s.isEmpty() || !s.matches("[0-9.,+\\-*/^%()a-z√π]+")) return null;
         boolean op = false;
         for (int i = 1; i < s.length(); i++) { char c = s.charAt(i); if ("+-*/^%".indexOf(c) >= 0) op = true; }
         if (s.matches(".*(sqrt|sin|cos|tan|log|ln|√|π).*")) op = true;
         if (!op) return null;
-        if (s.matches("[0-9]+(-[0-9]+)+") && (s.matches("[0-9]+(-0[0-9]+)+") || s.matches("[0-9]+(-[0-9]+){2,}") && s.matches(".*([0-9]{4}|(^|-)0[0-9]).*"))) return null;
+
+        if (!asked && s.matches("[0-9]+(-[0-9]+)+") && (s.matches("(.*-)?0[0-9]+(-.*)?") || s.matches("([0-9]-)?[0-9]{3}-[0-9]{3}-[0-9]{4}"))) return null;
         try {
             Parser p = new Parser(s.replace(",", ""));
             double v = p.expr();
             if (p.pos != p.s.length() || Double.isNaN(v) || Double.isInfinite(v)) return null;
             return format(v);
         } catch (Throwable t) { return null; }
+    }
+
+    private static boolean sChecked;
+
+    static void check() {
+        if (sChecked) return; sChecked = true;
+        String[][] t = {{"100-12-32-20-10", "26"}, {"2500-120-35-15-10", "2,320"}, {"1000 - 12 - 32", "956"}, {"100-12-", "88"}, {"5000-1200+300-50*2", "4,000"}};
+        for (String[] x : t) { String r = calculate(x[0]); if (!x[1].equals(r)) { Health.problem("Pixel search", "Calculator", x[0] + " gives " + r + " instead of " + x[1]); return; } }
     }
 
     static String format(double v) {

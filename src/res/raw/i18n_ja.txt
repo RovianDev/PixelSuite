@@ -5,7 +5,7 @@ Blocks ads in Chrome, Google News and other apps. The lists update daily.	Chrome
 Fewer ads.\nFaster pages.	広告を少なく。\nページをもっと速く。
 Preparing ad protection…	広告ブロックを準備中…
 Restart the phone once to start blocking.	ブロックを始めるにはスマートフォンを 1 回再起動してください。
-Unlock with Patreon	パトレオン でロック解除
+Unlock with a membership	メンバーシップでロック解除
 Update lists	リストを更新
 Updating…	更新中…
 Works in every app and browser, also with Private DNS.	すべてのアプリとブラウザで動作します。プライベート DNS 使用時も OK。
@@ -26,7 +26,7 @@ Couldn't save site settings. Try again.	サイト設定を保存できません�
 Default for all websites	すべてのサイトのデフォルト
 Enter a domain or an http/https URL	ドメインまたは http/https の URL を入力
 Filtering level	フィルタ レベル
-Included with your Patreon unlock	パトレオン のロック解除に含まれます
+Included with your membership	メンバーシップに含まれます
 Loading site settings…	サイト設定を読み込み中…
 No allowed websites	許可したウェブサイトはありません
 No filtering	フィルタなし
@@ -41,7 +41,7 @@ Reset all site settings	すべてのサイト設定をリセット
 Reset all site settings?	すべてのサイト設定をリセットしますか？
 Saving…	保存中…
 Tap a website to change its level or use the default.	サイトをタップすると、レベルを変更するかデフォルトを使用できます。
-Unlock ad blocking with Patreon	パトレオン で広告ブロックのロックを解除
+Unlock ad blocking with a membership	メンバーシップで広告ブロックのロックを解除
 \nDefault for all websites	\nすべてのサイトのデフォルト
 Close	閉じる
 Clear search	検索をクリア
@@ -242,7 +242,7 @@ This purchase pass is not valid for this phone.	この購入パスはこのス�
 This purchase was revoked or moved to another phone.	この購入は取り消されたか、別のスマートフォンに移されました。
 Unlock	ロック解除
 Unlocking…	ロック解除中…
-Yours to keep on this phone. Patreon is not required.	このスマートフォンでずっと使えます。パトレオン は不要です。
+Yours to keep on this phone. No membership needed.	このスマートフォンでずっと使えます。メンバーシップは不要です。
 • **Chrome** (com.android.chrome) — Dark pages\n\nRestart Chrome after adding its scope.	• **Chrome** (com.android.chrome) — ダークページ\n\nスコープを追加したら Chrome を再起動してください。
 • **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.	• **Chrome** (com.android.chrome) — Chrome で開いた記事の広告枠の除去\n\nGoogle ニュース（com.google.android.apps.magazines）にスコープは不要です。広告ドメインのブロックはシステム全体のブロッカーを使います。
 • **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.	• **Chrome** (com.android.chrome) — 空の広告枠の除去\n\nスコープを追加したら Chrome を再起動してください。広告ドメインのブロックにスコープは不要です。
@@ -450,8 +450,8 @@ Welcome back!	おかえりなさい！
 ✨ Quest Complete!	✨ クエスト達成！
 📜 A Quest for the Kind-Hearted	📜 心優しき者たちのクエスト
 Google apps	Google アプリ
-Patreon feature	パトレオン 機能
-Unlock this feature with Patreon	パトレオン でこの機能のロックを解除
+Membership feature	メンバーシップ機能
+Unlock this feature with a membership	メンバーシップでこの機能のロックを解除
 Android didn't allow the VPN. Open the VPN page and tap Connect.	Android で VPN が許可されませんでした。VPN ページを開いて「接続」をタップしてください。
 Another VPN took over	別の VPN に切り替わりました
 Checking that websites open…	ウェブサイトが開けるか確認中…
@@ -467,7 +467,7 @@ Open-source volunteer server	オープンソースのボランティアサーバ
 No server answered	応答したサーバーはありません
 Server stopped answering	サーバーが応答しなくなりました
 Trying the faster UDP connection (up to 30 s)…	より高速な UDP 接続を試しています（最大 30 秒）…
-VPN is a Patreon feature	VPN は パトレオン 機能です
+VPN is a membership feature	VPN はメンバーシップ機能です
 connections refused	接続を拒否されました
 no answer	応答なし
 Circle to Search isn't available	かこって検索を利用できません
@@ -515,17 +515,14 @@ Call ended	通話終了
 Call log: Alex · Blocked	通話履歴：Alex · ブロック済み
 Call recording	通話録音
 Camera (stock)	カメラ（標準）
-Centered labels. Clearer view.	中央揃えのラベル。見やすい表示。
 Change icon → Icon pack	アイコンを変更 → アイコンパック
 Change icons	アイコンを変更
 Choose Icon pack	アイコンパックを選択
 Choose a pack	パックを選択
-Choose an image	画像を選択
 Cleaner articles in Chrome	Chrome の記事をすっきり
 Clear all	すべてクリア
 Collections	コレクション
 Connected	接続済み
-Controls within reach	操作を手の届く位置に
 Create	作成
 Crop	切り抜き
 Crop freely	自由に切り抜き
@@ -536,7 +533,6 @@ Discover	Discover
 Display & touch	ディスプレイとタップ
 Do Not Disturb	サイレント モード
 Done	完了
-Dot cleared	ドットを消去しました
 Downloads	ダウンロード
 Drag to make a folder	ドラッグしてフォルダを作成
 Edit photo	写真を編集
@@ -547,12 +543,10 @@ Erase all data	すべてのデータを消去
 Every tab in view	すべてのタブを一覧
 Example app	サンプルアプリ
 Example pack	サンプルパック
-Factory reset locked	出荷時設定へのリセットはロック中
 Father	父
 Fill	塗りつぶし
 Flashlight	ライト
 Folder	フォルダ
-For you	おすすめ
 Fri, Oct 16	10月16日(金)
 Friday, Oct 16	10月16日 金曜日
 Friend	友だち
@@ -566,35 +560,25 @@ Hide several apps	複数のアプリを非表示
 Hold	保留
 Hold and drag pinned apps	固定したアプリを長押ししてドラッグ
 Hold to unhide	長押しで再表示
-How about this spot?	この場所はどうですか？
 Incoming call declined	着信を拒否しました
 Incoming call deflected	着信を転送しました
-Incoming calls quiet	着信を消音
 Internet	インターネット
-Keep Notes	Keep メモ
-Let's find a new place.	新しい場所を探しましょう。
 Lock	ロック
 Manage suggested contacts	おすすめの連絡先を管理
 Message	メッセージ
 Minus hides the contacts row	マイナスで連絡先の行を非表示
-Mobile bookmarks	モバイルのブックマーク
 Mobile network	モバイル ネットワーク
 More of your feed	フィードの続き
 My folder	マイフォルダ
 New tab	新しいタブ
 Newest first	新しい順
 News article	ニュース記事
-No empty ad boxes	空の広告枠なし
 No recent apps	最近のアプリはありません
-No sponsored gaps	スポンサーの隙間なし
 Notifications	通知
 OTA blocker	OTA ブロッカー
 Oct 12, 10:20	10月12日 10:20
 Oct 8, 08:10	10月8日 08:10
-One app. Your choice.	アプリは 1 つ。選ぶのはあなた。
 Open. Swipe. Close.	開く。スワイプ。閉じる。
-Order saved	並び順を保存しました
-Other bookmarks	その他のブックマーク
 Packages blocked	ブロックしたパッケージ
 Perfect. See you there!	ばっちり。そこで会いましょう！
 Phone	電話
@@ -615,18 +599,15 @@ Recorded	録音済み
 Recording	録音中
 Recording saved	録音を保存しました
 Recordings / Calls	Recordings / Calls
-Restricted packages	制限されたパッケージ
 Scan QR code	QR コードをスキャン
 Scan your carrier's code	携帯通信会社のコードをスキャン
 Screenshot	スクリーンショット
 Screenshot saved	スクリーンショットを保存しました
-Scroll to continue	スクロールして続行
 Search the web	ウェブを検索
 Select	選択
 Select apps	アプリを選択
 Sep 30, 21:00	9月30日 21:00
 Share or restore hidden apps	非表示のアプリを共有・復元
-Show touches	タップを表示
 Sites	サイト
 Software updates	ソフトウェア アップデート
 Sort  ⌄	並べ替え  ⌄
@@ -658,7 +639,6 @@ Yes! A coffee sounds good.	いいね！コーヒーにしよう。
 Yesterday	昨日
 Yesterday 18:30	昨日 18:30
 Your Pixel. Your way.	あなたの Pixel を、あなた流に。
-Your tabs	あなたのタブ
 ‹ Back	‹ 戻る
 ↓ Move to bottom	↓ 一番下に移動
 Lock folder	フォルダをロック
@@ -767,12 +747,12 @@ Ad blocker	広告ブロッカー
 Ad blocking for news browsing	ニュース閲覧中の広告ブロック
 Add-ons for Chrome+.	Chrome+ のアドオン。
 Adds Scan QR code to Mobile network when your carrier isn't listed	携帯通信会社が一覧にないとき、モバイル ネットワークに「QR コードをスキャン」を追加します
-All of Gboard+ at once. Your choices are kept while it's off	Gboard+ をまとめてオン・オフ。オフの間も選択内容は保持されます
+Turns all of Gboard+ on or off. Your choices are kept	Gboard+ をまとめてオン・オフ。オフの間も選択内容は保持されます
 Allow screenshots of secure screens	保護された画面のスクリーンショットを許可
 Allow update notifications	アップデート通知を許可
 Always show Clear all	「すべてクリア」を常に表示
 Always-on display	常に表示状態のディスプレイ
-Always-on display while plugged in	充電中は常に表示状態のディスプレイ
+Keeps the always-on display on while your phone is plugged in	充電中は常に表示状態のディスプレイ
 Apps & folders lock	アプリとフォルダのロック
 App drawer	アプリドロワー
 App drawer folders	アプリドロワーのフォルダ
@@ -792,7 +772,7 @@ Backup & Restore keeps every saved version, also of uninstalled apps.	バック�
 Backup restored	バックアップを復元しました
 Backup saved	バックアップを保存しました
 Battery saver can still turn it off.	バッテリー セーバーでオフになることがあります。
-Block ads, with filtering per site	サイトごとのフィルタで広告をブロック
+Blocks ads, with its own level for each site	サイトごとのフィルタで広告をブロック
 Blocks ads while you read the news.	ニュースを読んでいる間、広告をブロックします。
 Blur Off	ぼかしなし
 Blur Off\nNo blur, solid surfaces.\n\nStock\nThe system's own look.\n\nFrosted Glass (Default)\nBlurs what's behind folders, menus and messages.	ぼかしなし\nぼかしなし、不透明な面。\n\n標準\nシステム標準の見た目。\n\nすりガラス（デフォルト）\nフォルダ、メニュー、メッセージの背後をぼかします。
@@ -866,7 +846,7 @@ Draw on screenshots and photos.	スクリーンショットと写真に描画。
 Draw shapes and arrows on screenshots.	スクリーンショットに図形や矢印を描画。
 Draw shapes on photos: Edit → Doodles. They stay editable.	写真に図形を描画：編集 → 落書き。後から編集できます。
 Ends	終了
-Erase all data is greyed out in Settings while OTA blocker is on.	OTA ブロッカーがオンの間、設定の「すべてのデータを消去」はグレー表示になります。
+Greys out Erase all data in Settings while OTA blocker is on.	OTA ブロッカーがオンの間、設定の「すべてのデータを消去」はグレー表示になります。
 Every feature, fix and release	すべての機能、修正、リリース
 Feature preview	機能のプレビュー
 Features preview	機能のプレビュー
@@ -880,13 +860,13 @@ Folder grid	フォルダのグリッド
 Folder sorting	フォルダの並べ替え
 Folders	フォルダ
 Folders first, then your newest files.	フォルダが先、次に新しいファイル。
-Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu.	フォルダは中のアプリの数に合わせて大きくなります。各フォルダのその他メニューからグリッドを選べます。
+Folders grow as you add apps. Pick a grid from each folder's three-dot menu.	フォルダは中のアプリの数に合わせて大きくなります。各フォルダのその他メニューからグリッドを選べます。
 Folders, dragging and app shortcuts	フォルダ、ドラッグ、アプリのショートカット
 Folders, dragging and app shortcuts.	フォルダ、ドラッグ、アプリのショートカット。
 Folders, drawer, names, search bar and recents	フォルダ、ドロワー、名前、検索バー、最近のアプリ
 Folders, names, search bar and recents.	フォルダ、名前、検索バー、最近のアプリ。
 Follows your dark theme schedule. In light theme, normal colors and blur come back.	ダークテーマのスケジュールに従います。ライトテーマでは通常の色とぼかしに戻ります。
-For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.	独自のモバイルプランを持つ Pixel Watch 用：Watch のネットワークもオフになります。Pixel Suite の Watch アプリが必要です。
+If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.	独自のモバイルプランを持つ Pixel Watch 用：Watch のネットワークもオフになります。Pixel Suite の Watch アプリが必要です。
 For fingerprint or PIN protection, use Privacy & Security.	指紋や PIN で保護するには「プライバシーとセキュリティ」を使います。
 Free screenshot crop	スクリーンショットの自由な切り抜き
 From Chrome to Chrome+	Chrome から Chrome+ へ
@@ -1006,10 +986,10 @@ Quick actions from your phone's buttons.	スマートフォンのボタンから
 Recent	最近
 Record and save calls	通話を録音して保存
 Record calls in the Phone app, in any country, without the announcement	電話アプリで、どの国でも、アナウンスなしで通話を録音
-Reduce screenshot delay	スクリーンショットの遅延を短縮
+Faster screenshots	スクリーンショットの遅延を短縮
 Refresh rate slider	リフレッシュ レートのスライダー
 Removes sponsored cards from your feed, with no gaps left	フィードからスポンサー カードを取り除き、隙間も残しません
-Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space.	ホーム画面下部の検索バーを取り除きます。ドックが下に移動し、アプリがその場所を使います。
+Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space.	ホーム画面下部の検索バーを取り除きます。ドックが下に移動し、アプリがその場所を使います。
 Removing apps from the home screen doesn't uninstall them.	ホーム画面からアプリを削除してもアンインストールはされません。
 Rename apps	アプリ名を変更
 Reopen Settings to see the change.	変更を確認するには設定を開き直してください。
@@ -1047,8 +1027,8 @@ Show toasts	トーストを表示
 Shows right away everywhere. Tap the reset arrow for the original icon.	すぐにどこでも反映されます。リセットの矢印をタップすると元のアイコンに戻ります。
 Shows right away everywhere. Work profile and Private Space apps keep their names.	すぐにどこでも反映されます。仕事用プロファイルとプライベート スペースのアプリは名前が変わりません。
 Silence	消音
-Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.	消音、サイレント モード、迷惑ブロック は長押しでオン、次の長押しでオフになります。迷惑なし は 3 つをまとめて行います。
-Silences calls and keeps you connected. Add its Quick Settings tile.	着信を消音し、接続は維持します。クイック設定のタイルを追加してください。
+Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.	消音、サイレント モード、迷惑ブロック は長押しでオン、次の長押しでオフになります。迷惑なし は 3 つをまとめて行い、メディアを含むほかの音もすべて消します。鳴るのはアラームだけです。もう一度長押しすると、音は元の状態に戻り、サイレント モードと 迷惑ブロック はオフになります。
+Silences calls and keeps you connected. Add its Quick settings tile.	着信を消音し、接続は維持します。クイック設定のタイルを追加してください。
 Single tap	シングルタップ
 Small fixes, simple controls.	ちょっとした修正、シンプルな操作。
 Smoother hand-crafted animations, built-in extensions, bottom controls and a custom speed dial.	よりなめらかな手作りアニメーション、内蔵の拡張機能、下部の操作部、カスタム スピードダイヤル。
@@ -1075,7 +1055,7 @@ Take a screenshot	スクリーンショットを撮る
 Tap Extensions on Chrome's new tab page to use them. Tap one for its settings, or hold it to pin it to the toolbar.	Chrome の新しいタブページで「拡張機能」をタップして使います。タップで設定、長押しでツールバーに固定できます。
 Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.	新しいタブページで「拡張機能」をタップして使います。長押しでツールバーに固定できます。
 Tap an app to see its saved versions.	アプリをタップすると保存したバージョンが表示されます。
-Tap or Double-tap to wake	タップまたはダブルタップでスリープ解除
+Tap or double tap to wake	タップまたはダブルタップでスリープ解除
 Text size	テキストサイズ
 That isn't a Pixel Suite backup	Pixel Suite のバックアップではありません
 The 3 newest versions of each app are kept.	各アプリの最新 3 バージョンが保持されます。
@@ -1174,7 +1154,7 @@ Unexpected APK size	APK のサイズが想定と異なります
 Update could not be downloaded or verified. Check your connection and try again.	アップデートをダウンロードまたは検証できませんでした。接続を確認してもう一度お試しください。
 Verified. Opening Android installer…	検証しました。Android のインストーラを開いています…
 Verifying the official releases…	公式リリースを検証中…
-Add the VPN tile to Quick Settings to connect with one tap.	クイック設定に VPN タイルを追加すると、ワンタップで接続できます。
+Add the VPN tile to Quick settings to connect with one tap.	クイック設定に VPN タイルを追加すると、ワンタップで接続できます。
 Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.	Chrome のみ：Chrome の拡張機能から VPN をオンにします。Chrome だけが使い、ウェブサイトにはその国が表示されます。
 Connect	接続
 Couldn't connect	接続できませんでした
@@ -1194,7 +1174,7 @@ Refresh servers	サーバーを更新
 Tap Refresh servers	「サーバーを更新」をタップしてください
 Turn off	オフにする
 Use for all apps	すべてのアプリで使用
-VPN is part of Patreon premium	VPN は パトレオン プレミアムの機能です
+VPN is part of the membership	VPN はメンバーシップに含まれます
 Couldn't ask for VPN permission	VPN の権限をリクエストできませんでした
 VPN permission is needed to connect	接続には VPN の権限が必要です
 Russia	ロシア
@@ -1229,7 +1209,7 @@ just now	たった今
 1 hour ago	1 時間前
 1 day ago	1 日前
 Ad lists: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite's own blocker.	広告リスト：<a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0)。Pixel Suite 独自のブロッカーです。
-The Ad blocker is part of Pixel Suite's Patreon features	広告ブロッカーは Pixel Suite の パトレオン 機能です
+The Ad blocker is part of the Pixel Suite membership	広告ブロッカーは Pixel Suite のメンバーシップに含まれます
 Root access is needed	root 権限が必要です
 Off: ads are no longer blocked	オフ：広告はブロックされなくなりました
 Couldn't download the ad lists (no connection?). The current list stays.	広告リストをダウンロードできません（接続なし？）。現在のリストを使い続けます。
@@ -1388,7 +1368,7 @@ Reboot to finish updating. Long-press to hide.	再起動すると更新が完了
 Couldn't reboot: root access needed	再起動できません：root 権限が必要です
 Search in Chrome	Chrome で検索
 Couldn't refresh: root access needed	リフレッシュできません：root 権限が必要です
-See-through keyboard background, with rims	縁取り付きの透けるキーボード背景
+A see-through keyboard with glowing edges	縁取り付きの透けるキーボード背景
 The keyboard's background turns to frosted glass: what's behind it shows through, blurred, with the rims. The keys stay as they are.	キーボードの背景がすりガラスになり、後ろにあるものがぼやけて透けて見えます。縁取り付きです。キーはそのままです。
 Frosted Gboard	すりガラス Gboard
 Follows the phone language	スマートフォンの言語に合わせる
@@ -1607,7 +1587,6 @@ Extra life	残機アップ
 Bigger blast	爆発が大きく
 Speed up	スピードアップ
 Portal open!	ポータルが開いた！
-Weapon upgrade!	武器がパワーアップ！
 Rockets!	ロケット！
 Double points	ポイント2倍
 Poison bombs!	毒の爆弾！
@@ -1682,7 +1661,7 @@ Shown	表示
 Hidden	非表示
 Swipe gestures still work, also with the gesture bar hidden.	ジェスチャー バーを非表示にしても、スワイプ操作は引き続き使えます。
 Hide At a Glance	スナップショットを非表示
-Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets.	ホーム画面上部のスナップショットを取り除きます。その行はアプリ、フォルダ、ウィジェットに使えます。
+Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets.	ホーム画面上部のスナップショットを取り除きます。その行はアプリ、フォルダ、ウィジェットに使えます。
 Hold an app, folder or widget and drop it in the free row.	アプリ、フォルダ、ウィジェットを長押しして、空いた行にドロップします。
 For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.	Android 16 以前向けです。新しいバージョンでは、ホーム画面からスナップショットを削除できます。
 Code autofill	コードの自動入力
@@ -1710,8 +1689,6 @@ Invisible	透明
 Solid	不透明
 How much of the feed's background shows. The status bar and home bar follow it.	フィードの背景をどのくらい表示するかを決めます。ステータスバーとホームバーもそれに合わせて変わります。
 Hold a widget to move, resize or remove widgets, then tap the check mark.	ウィジェットを長押しして移動、サイズ変更、削除をし、チェックマークをタップします。
-Ditch the Google feed. Build your own.	Google フィードはもう不要。自分だけのフィードを作ろう。
-Strip out the Google feed completely and replace it with a fully customizable page of your own widgets.	Google フィードを完全に取り除き、自由にカスタマイズできる自分だけのウィジェット ページに置き換えます。
 Home screen	ホーム画面
 Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.	ロック画面からスワイプひとつで、あなたのウィジェットへ。どのアプリも、どのサイズも、ロックを解除せずに使えます。
 How much of the feed's background shows.	フィードの背景をどのくらい表示するかを決めます。
@@ -1721,22 +1698,16 @@ Couldn't add that widget	そのウィジェットを追加できませんでし�
 Open apps without unlocking	ロックを解除せずにアプリを開く
 Saved.	保存しました。
 Pixel Suite and Settings always ask to unlock.	Pixel Suite と設定は常にロック解除を求めます。
-Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.	選んだアプリは、指紋認証なしでロック画面上に直接開くので、慎重に選んでください。アプリを閉じるとロック画面に戻ります。
+The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.	選んだアプリは、指紋認証なしでロック画面上に直接開くので、慎重に選んでください。アプリを閉じるとロック画面に戻ります。
 Apps that open without unlocking	ロックを解除せずに開くアプリ
 Choose which apps open from the lock screen	ロック画面から開くアプリを選択します
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking. Swipe right to go back.	ロック画面では、「ロックを解除せずにアプリを開く」で選んだアプリ以外は、先にロック解除を求めます。右にスワイプすると戻ります。
 Your widgets, the weather and the date, one swipe from your home screen.	ウィジェット、天気、日付を、ホーム画面からひとスワイプで。
 Side	位置
-The feed comes in from this side of your home screen.	ホーム画面のこちら側からフィードが表示されます。
-The feed comes in from this side of the lock screen.	ロック画面のこちら側からフィードが表示されます。
 Keep the Google feed	Google フィードを残す
 Swipe the other way for the Google feed.	反対側にスワイプすると Google フィードが表示されます。
-Choose the side for each feed. On the home screen, the Google feed can stay on the other side.	フィードごとに表示する側を選べます。ホーム画面では、Google フィードを反対側に残せます。
 Tap the date for your calendar and the weather for the forecast.	日付をタップするとカレンダー、天気をタップすると予報が開きます。
-To close a feed, swipe it back the way it came.	フィードを閉じるには、来た方向へスワイプして戻します。
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.	ロック画面では、「ロックを解除せずにアプリを開く」で選んだアプリ以外は、先にロック解除を求めます。
-A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.	自由にカスタマイズできる自分だけのウィジェット ページを、好きな側に。Google フィードは反対側に残すことも、なくすこともできます。
-Your own widgets, left or right.	自分だけのウィジェットを左右どちらにでも。
 Left	左
 Right	右
 Google feed	Google フィード
@@ -1748,7 +1719,7 @@ Quick USB modes	USB モードをすばやく切り替え
 Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.	スマートフォンのロックが解除されている間は、指紋や PIN なしでファイル転送、USB テザリングなどの USB モードに切り替えられます。
 More USB options	その他の USB オプション
 Block WhatsApp calls	WhatsApp の通話をブロック
-While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.	迷惑ブロックがオンの間、WhatsApp の着信は届かず、発信者には「通話できません」と表示されます。メッセージや自分からの通話はいつもどおり使えます。
+WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.	迷惑ブロックがオンの間、WhatsApp の着信は届かず、発信者には「通話できません」と表示されます。メッセージや自分からの通話はいつもどおり使えます。
 WhatsApp call turned away by Do Not Annoy	迷惑ブロックが WhatsApp の着信を断りました
 Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.	迷惑ブロックがオンで「WhatsApp の通話をブロック」もオンのとき、WhatsApp の着信を断ります。このスコープを追加したら WhatsApp を再起動してください。
 Opens folders with thousands of files quickly, in every app, without empty folders after going back. Reboot after adding this scope.	何千ものファイルがあるフォルダを、どのアプリでもすばやく開きます。戻ったあとにフォルダが空になることもありません。このスコープを追加したら再起動してください。
@@ -1802,7 +1773,6 @@ Demon Twins	デーモンツインズ
 Glitch Emperor	グリッチエンペラー
 What each extension does	各拡張機能でできること
 Kept from updates while {0} is on, so an update can't break it. Turn that off to let it update.	{0} がオンの間は更新されません（更新で動かなくなるのを防ぐため）。更新するにはオフにしてください。
-Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.	アプリの中で動くオプション（「WhatsApp の通話をブロック」など）がオンの間、そのアプリは更新されません。ここではロック表示になります。
 Its data wasn't found	データが見つかりませんでした
 Its saved data is incomplete	保存されたデータが不完全です
 The app isn't installed	アプリがインストールされていません
@@ -1818,10 +1788,7 @@ A new search bar on your home screen. Find apps, contacts, files, settings and m
 Look	外観
 Color	色
 Blurs what's behind the bar, with glowing edges.	バーの背後をぼかし、縁を光らせます。
-How much of the outer bar shows.	外側のバーの見え方。
-How much of the search box and side buttons shows.	検索ボックスと横のボタンの見え方。
 Voice search, Google Lens, Song search	音声検索、Google レンズ、曲を検索
-Choose and order what shows up	表示する項目と順番を選択
 Web search	ウェブ検索
 What to search	検索する対象
 Search inside files	ファイル内を検索
@@ -1851,9 +1818,7 @@ Shortcut	ショートカット
 Add a button	ボタンを追加
 Choose an app	アプリを選択
 Couldn't open your contacts	連絡先を開けませんでした
-Getting the app's shortcuts…	アプリのショートカットを取得しています…
 Go to your home screen once, then try again.	一度ホーム画面に戻ってから、もう一度お試しください。
-In the search box	検索ボックス内
 Left side	左側
 Right side	右側
 Looking through your files…	ファイルを読み込んでいます…
@@ -1864,8 +1829,6 @@ Move right	右へ移動
 Move up	上へ移動
 No buttons	ボタンなし
 Preview	プレビュー
-Results show in this order. Turn off what you don't need.	結果はこの順番で表示されます。不要なものはオフにしてください。
-That side is full	その側はいっぱいです
 This app has no shortcuts	このアプリにはショートカットがありません
 This contact has no phone number	この連絡先には電話番号がありません
 Turn Pixel search off and on again to allow searching your files.	ファイルの検索を許可するには、Pixel 検索をオフにしてから再度オンにしてください。
@@ -1957,7 +1920,7 @@ Added to favorite contacts	お気に入りの連絡先に追加しました
 Hold the search bar and add contacts first	先に検索バーを長押しして連絡先を追加してください
 No favorites in your dialer yet	電話アプリにお気に入りがまだありません
 Hide swipe-up hint	上スワイプのヒントを非表示
-Stops the hint that plays after a few short swipes that don't open the drawer.	ドロワーが開かない短いスワイプが続いたあとに出るヒントを止めます。
+Stops the hint that shows after a few short swipes that don't open the drawer.	ドロワーが開かない短いスワイプが続いたあとに出るヒントを止めます。
 Closing animation	閉じるアニメーション
 Shutter	シャッター
 Glide	グライド
@@ -2014,13 +1977,9 @@ Calls, contacts, favorites and call recording.	通話、連絡先、お気に入
 Calls, favorites, contacts and recordings	通話、お気に入り、連絡先、録音
 Dialer settings	電話の設定
 Theme, sounds and call recording	テーマ、サウンド、通話録音
-Install the Pixel Suite apps module in your root manager, then restart your phone.	root マネージャーに Pixel Suite Apps モジュールをインストールしてから、スマートフォンを再起動してください。
 Look for new pages	新しいページのルック
 Open Image to PDF	画像を PDF に を開く
 Open Pixel dialer	Pixel 電話を開く
-Photograph pages or pick photos	ページを撮影するか写真を選択
-Photograph pages or pick photos, straighten and tidy them, then save or share them as one PDF.	ページを撮影するか写真を選び、まっすぐに整えてから、1 つの PDF として保存または共有できます。
-Shows Image to PDF with your apps, with its own icon.	画像を PDF に を専用アイコン付きでアプリ一覧に表示します。
 The Scan to PDF button on the search bar is set in Pixel search.	検索バーの「PDF にスキャン」ボタンは「Pixel 検索」で設定します。
 Turn Pixel dialer on first	先に Pixel 電話をオンにしてください
 Turn each app on or off and change its settings.	各アプリのオン / オフと設定の変更ができます。
@@ -2116,7 +2075,7 @@ Delete these files?	これらのファイルを削除しますか？
 Pinned	固定済み
 Up to 5 apps that always come first in Featured apps. Tap an app to unpin it.	おすすめのアプリで常に先頭に表示されるアプリを 5 個まで。アプリをタップすると固定を解除します。
 Seconds in the status bar	ステータスバーに秒を表示
-The clock at the top shows seconds. Uses a little more battery.	上の時計に秒を表示します。バッテリーを少し多く使います。
+Shows seconds on the clock. Uses a little more battery.	上の時計に秒を表示します。バッテリーを少し多く使います。
 Pull down at the top of the feed to search. Works even with the search bar off.	フィードの一番上で下に引くと検索できます。検索バーがオフでも使えます。
 Use Pixel search on the lock screen?	ロック画面で Pixel 検索を使いますか？
 Touch the fingerprint sensor to turn it on. Opening apps and other results still asks you to unlock.	指紋センサーに触れるとオンになります。アプリやその他の結果を開くには、引き続きロック解除が必要です。
@@ -2186,24 +2145,18 @@ Clear badge clears the notifications that can be dismissed, and the dot goes awa
 • **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel ランチャー** (com.google.android.apps.nexuslauncher) — 長押しメニュー\n• **システム フレームワーク** (system) — 強制停止
 Hold the home screen and choose Pixel Suite settings.	ホーム画面を長押しして「Pixel Suite の設定」を選びます。
 One panel	1 つのパネル
-Show hold menus as one panel instead of Pixel launcher's separate cards.	長押しメニューを Pixel ランチャーの別々のカードではなく、1 つのパネルで表示します。
-With One panel off, an app's shortcuts get their own card when they aren't hidden.	「1 つのパネル」がオフのとき、アプリのショートカットは非表示でなければ専用のカードに表示されます。
 Shortcut order	ショートカットの順序
 Pixel launcher's own shortcuts	Pixel ランチャーのショートカット
 Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	ショートカットの順序では、アプリを長押ししたときに Pixel Suite のショートカットを Pixel ランチャーのショートカットの上と下のどちらに表示するかを決めます。
 Pixel Suite section	Pixel Suite セクション
-Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Pixel Suite のショートカットを専用のセクションにまとめます。タップすると開閉できます。
 Open both at once	両方同時に開く
-Keep the Pixel Suite section open when you open Shortcuts or Actions.	[ショートカット] や [操作] を開いても Pixel Suite セクションを開いたままにします。
 Show Pixel Suite shortcuts	Pixel Suite のショートカットを表示
 Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Pixel ランチャーのショートカットはオフにすると非表示になります。すべてオフにすると [操作] が消えます。
 Feature health	機能の状態
 What an update broke, the moment it does	アップデートで壊れたものをすぐに表示
 Something stopped working	動かなくなった機能があります
 Everything works	すべて正常です
-Not marked as good yet	まだ正常としてマークされていません
 No checks yet	まだチェックがありません
-Mark everything as good	すべて正常としてマーク
 Chrome	Chrome
 Pixel Suite	Pixel Suite
 Crash	クラッシュ
@@ -2228,8 +2181,7 @@ Share report	レポートを共有
 Working	正常
 Errors	エラー
 Normal features	通常の機能
-Patreon features	Patreon の機能
-Collecting logs…	ログを収集しています…
+Membership features	メンバーシップの機能
 Analyzes every feature and finds what needs fixing	すべての機能を分析し、修正が必要な点を見つけます
 Health check	ヘルスチェック
 Pixel Suite health check	Pixel Suite ヘルスチェック
@@ -2245,7 +2197,6 @@ Wallet (stock) opens Google Wallet.	ウォレット（標準）は Google ウォ
 Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	ライトのオン/オフ、カメラまたは Google ウォレット（標準）を開く、または何もしない。
 Share the app APK	アプリの APK を共有
 No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	個人データや個人情報は一切取り出されません。共有されるのはアプリのベース APK だけで、ほかには何も含まれません。非互換の箇所を見つけて修正するのに役立ちます。
-For Android system features, Android's own system file is shared instead.	Android のシステム機能の場合は、代わりに Android 自体のシステムファイルが共有されます。
 Android (system)	Android（システム）
 Share the Android system file	Android のシステムファイルを共有
 No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	個人データや個人情報は一切取り出されません。共有されるのは Android 自体のシステムファイル（services.jar）だけで、ほかには何も含まれません。非互換の箇所を見つけて修正するのに役立ちます。
@@ -2281,8 +2232,8 @@ Shutter speed, ISO, focus and your other manual settings stay as you set them wh
 Shutter speed shortcut	シャッター スピードのショートカット
 Your Pixel camera version ({0}) isn't supported yet.	お使いの Pixel カメラのバージョン（{0}）にはまだ対応していません。
 To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	設定を忘れさせるには、カメラでその設定を自動に戻します。カメラですべてリセットすると、すべて忘れます。
-The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	ショートカットはシャッター スピードのコントロールの横に表示され、1 回タップするとその速度に設定されます。+ と − のボタンはより細かい刻みで動きます。
 While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	オンの間は、アップデートで動かなくならないよう、Play ストア ブロッカーが Pixel カメラをアップデートさせません。
+The Play Store blocker keeps Android Auto from updating, so an update can't break these features.	アップデートでこれらの機能が動かなくならないよう、Play ストア ブロッカーが Android Auto をアップデートさせません。
 Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	1/ の後の数字を入力してください（1〜100000）。60 は 1/60 秒です。
 Enter a number from 1 to 100000	1〜100000 の数字を入力してください
 • **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Pixel カメラ** (com.google.android.GoogleCamera)\n\nスコープを追加したらカメラを開き直してください。
@@ -2309,3 +2260,862 @@ Shortcut speed	ショートカットのスピード
 Finer steps	細かいステップ
 The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	+ と − のボタンで、1/50、1/60、1/100 など、より多くのスピードを選べます。
 Turning a setting off here forgets it, so the camera uses its own again.	ここで設定をオフにすると忘れられ、カメラは元の設定に戻ります。
+Replace the installed app?	インストール済みのアプリを置き換えますか？
+This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good.	この保存したコピーはスマートフォンのアプリと署名が異なるため、上書きできません。置き換えると、インストール済みのアプリを先に削除してから保存したコピーを戻します。インストール済みのアプリの今の中身はすべて完全に削除されます。
+Share APK	APKを共有
+Getting the APK ready…	APKを準備中…
+This app isn't installed	このアプリはインストールされていません
+Couldn't share this APK	このAPKを共有できませんでした
+Hold an app and choose Share APK to send it to someone.	アプリを長押しして「APKを共有」を選ぶと、誰かに送れます。
+Share APK sends an app to someone. Apps made of several parts go out as one .apks file.	「APKを共有」はアプリを誰かに送ります。複数のパーツでできたアプリは1つの.apksファイルで送られます。
+Root	ルート
+Keep root	ルートを維持
+Updating anyway? Turn on {0} first.	それでも更新しますか？先に{0}をオンにしてください。
+Keep root through system updates.	システムアップデート後もルートを維持します。
+Keep root through system updates	システムアップデート後もルートを維持
+{0} kept through system updates	{0}はシステムアップデート後も維持されます
+Keep root through updates	アップデート後もルートを維持
+Keep {0} through updates	アップデート後も{0}を維持
+After a system update, root is put back on the new system before you restart.	システムアップデート後、再起動する前に新しいシステムへルートを戻します。
+APatch isn't supported yet	APatchはまだ対応していません
+No supported root app found	対応するルートアプリが見つかりません
+Couldn't set this up	設定できませんでした
+Off. An update will remove root	オフ。アップデートするとルートが消えます
+Testing…	テスト中…
+Installing to the inactive slot…	非アクティブスロットにインストール中…
+Patching the new system…	新しいシステムにパッチを適用中…
+Finishing the update…	アップデートを仕上げ中…
+Getting ready for the update…	アップデートの準備中…
+Test passed	テスト成功
+Test failed. Nothing was changed on your system	テスト失敗。システムは何も変更されていません
+Done. Restart to finish	完了。再起動して仕上げてください
+Couldn't finish. Open {0} before restarting	完了できませんでした。再起動の前に{0}を開いてください
+Update stopped. Root kept on this system	アップデートを中止しました。このシステムのルートは維持されています
+Installing the update…	アップデートをインストール中…
+{0} isn't installed the usual way, so it can't be kept	{0}は通常の方法でインストールされていないため、維持できません
+This system's original image wasn't found	このシステムの元のイメージが見つかりません
+Updated with root kept	ルートを維持して更新しました
+Keep root after the update	アップデート後もルートを維持
+Show or hide details	詳細を表示または非表示
+Prepare root for the update	アップデートに向けてルートを準備
+Install the update	アップデートをインストール
+Patch the new system with {0}	{0}で新しいシステムにパッチを適用
+Install to the inactive slot	非アクティブスロットにインストール
+Check it and arm the bootloop guard	確認してブートループガードを有効化
+your root app	お使いのルートアプリ
+Root app	ルートアプリ
+Found on this phone	このスマートフォンにあります
+Not on this phone	このスマートフォンにはありません
+Last update	前回のアップデート
+Updated to {0} with root kept.	ルートを維持して{0}に更新しました。
+The update didn't start, so the phone went back to the previous system. Root was kept.	アップデートが起動しなかったため、前のシステムに戻りました。ルートは維持されています。
+Updated to {0} with root. Some modules were paused to get past a stuck start. Turn them back on in your root app when they support this system.	ルート付きで{0}に更新しました。起動が止まるのを避けるため、一部のモジュールを一時停止しました。このシステムに対応したら、ルートアプリで再度オンにしてください。
+The new system didn't finish starting, even with modules paused.	モジュールを一時停止しても、新しいシステムは起動を完了しませんでした。
+No system update since this was turned on	オンにしてからシステムアップデートはありません
+Pixel Suite finds your root app by itself. When a system update installs, it patches the new system the same way that app does, before you restart.	Pixel Suiteはルートアプリを自動で見つけます。システムアップデートのインストール時、再起動の前に、そのアプリと同じ方法で新しいシステムにパッチを適用します。
+Your current system keeps its root, so the phone can always go back to it. The bootloader is never touched.	現在のシステムのルートはそのまま残るので、いつでもそこに戻れます。ブートローダーには一切触れません。
+Hold the card to run a test. It patches the other slot, checks it and puts the original back.	カードを長押しするとテストを実行します。もう一方のスロットにパッチを適用して確認し、元に戻します。
+• **System Framework** (system), so a restart waits until root is on the new system	• **System Framework** (system)：新しいシステムにルートが入るまで再起動を待たせるため
+System report	システムレポート
+On all your phones	すべてのスマートフォンで
+Your speed dial is the same on every phone with Chrome+, with sharp, full icons.	Chrome+のあるすべてのスマートフォンでスピードダイヤルが同じになり、アイコンも鮮明に表示されます。
+The other slot can't be tested right now. Nothing was changed	もう一方のスロットは今はテストできません。何も変更されていません
+Icon reset	アイコンをリセットしました
+Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.	サイトに自分の画像を設定しましたか？長押しして「編集」をタップし、「アイコンをリセット」でサイトのアイコンに戻せます。
+Date next to the clock	時計の横に日付
+Shows the day or the date next to the time.	ステータスバーの時刻の横に曜日や日付を表示します。
+Battery power next to the clock	時計の横にバッテリーの電力
+Shows how many watts your phone is using or charging with, the battery temperature, or both.	スマートフォンの消費電力や充電電力（ワット）、バッテリーの温度、またはその両方。
+Clock size	時計のサイズ
+Make the clock smaller or larger.	ステータスバーの時計を小さくしたり大きくしたりします。
+Bold clock	太字の時計
+Makes the clock's numbers thicker.	ステータスバーの時計の数字を太くします。
+Battery line	バッテリーライン
+A thin line along the top of the screen shows your battery level: green while charging, orange and then red when it's low.	画面上端のラインで残量を表示します。充電中は緑、少なくなるとオレンジや赤になります。
+Network speed	通信速度
+Shows your download and upload speed in the status bar.	現在のダウンロードとアップロードの速度をステータスバーに表示します。
+Hide low speeds	遅い通信速度を隠す
+Shows the speed only when it's faster than this.	通信速度がこの値を超えたときだけ表示します。
+Touches	タッチ操作
+Double tap to turn off the screen	ダブルタップで画面をオフ
+Double tap the status bar to turn off the screen.	ステータスバーをダブルタップすると画面がオフになります。
+Swipe for brightness	スライドで明るさ調整
+Swipe along the status bar to change the brightness.	ステータスバーを指でなぞって明るさを変えます。
+Notification icons	通知アイコン
+How many notification icons show before the dot.	ステータスバーに点の前まで表示する通知アイコンの数。
+Icons to hide	隠すアイコン
+Hides the Bluetooth icon.	Bluetooth のアイコンを隠します。
+Hides the Wi-Fi icon.	Wi-Fi のアイコンを隠します。
+Mobile signal	モバイル信号
+Hides the signal bars.	電波のバーを隠します。
+5G and 4G label	5G と 4G の表示
+Hides the network type next to the signal bars.	電波のバーの横にあるネットワークの種類を隠します。
+Roaming	ローミング
+Hides the R shown while you're roaming.	ローミング中に表示される R を隠します。
+Hides the airplane icon.	飛行機のアイコンを隠します。
+Hides the VPN icon.	VPN のアイコンを隠します。
+Hotspot	アクセス ポイント
+Hides the hotspot icon.	アクセス ポイントのアイコンを隠します。
+Modes and Do Not Disturb	モードとサイレント モード
+Hides the icon of the mode that's on.	オンになっているモードのアイコンを隠します。
+Silent and vibrate	消音とバイブレーション
+Hides the silent and vibrate icon.	消音とバイブレーションのアイコンを隠します。
+Data Saver	データセーバー
+Hides the Data Saver icon.	データセーバーのアイコンを隠します。
+Headphones	ヘッドホン
+Hides the icon for wired headphones.	有線ヘッドホンのアイコンを隠します。
+Connected display	接続中のディスプレイ
+Hides the icon for a connected screen.	接続中の画面のアイコンを隠します。
+Work profile	仕事用プロファイル
+Hides the briefcase shown in work apps.	仕事用アプリで表示されるカバンを隠します。
+Alarm icon until it's close	アラームは近づいてから
+Shows the alarm icon only when your next alarm is this close.	次のアラームまでこの時間以内になったときだけアイコンを表示します。
+Quick settings	クイック設定
+Picture at the top	上部の画像
+A picture behind the clock and buttons that fades into the panel.	時計とボタンの後ろに置く画像で、パネルになじみます。
+Picture strength	画像の濃さ
+How clear the picture is.	画像をどのくらいはっきり見せるか。
+Mobile data usage	使用したモバイルデータ
+Shows how much mobile data you've used, under the buttons.	ボタンの下に使用したモバイルデータを 1 行で表示します。
+Buttons per row	1 行のボタン数
+How many small buttons fit side by side.	小さなボタンを横に何個並べるか。
+Rows per page	ボタンの行数
+How many rows of buttons one page shows.	クイック設定の 1 ページに表示する行数。
+Button shape	ボタンの形
+Choose one shape for every button in Quick settings.	クイック設定のすべてのボタンがこの形になります。
+Show percentages	スライダーに割合を表示
+Shows the percentage on the brightness and volume sliders.	明るさと音量のスライダーにパーセントを表示します。
+Close after tapping a button	ボタンをタップしたら閉じる
+Quick settings closes by itself after you tap a button.	ボタンをタップするとクイック設定が自動で閉じます。
+Media player	メディア プレーヤー
+Straight progress bar	まっすぐな進行バー
+Replaces the wavy progress bar with a straight one while music plays.	音楽の再生中も進行バーが波打ちません。
+Hide the speaker's name	スピーカーのアイコンのみ
+Shows only the icon of your speaker or headphones, so long song names fit better.	スピーカーやヘッドホンの名前を隠し、長い曲名を見やすくします。
+How long pop-ups stay	ポップアップの表示時間
+How long a new notification stays at the top of the screen.	画面上部の新しい通知が自動で消えるまでの時間。
+Expanded notifications	通知を全文表示
+Shows the whole text of every notification, so you don't have to pull them down one by one.	1 件ずつ引き下げなくても通知の全文が表示されます。
+Quiet while you use your phone	使用中は静かに
+Notifications stay silent while you're using your phone. Calls and alarms still ring.	画面がオンでロック解除されている間は、通知の音も振動もありません。着信とアラームは鳴ります。
+Charging power and temperature	充電電力と温度
+Shows the watts and battery temperature next to the charging text.	ロック画面の充電表示の横にワット数とバッテリーの温度を表示します。
+Double tap an empty spot on the lock screen.	ロック画面の何もない場所をダブルタップします。
+Hide the status bar	ステータスバーを隠す
+Removes the carrier, icons and battery from the top of the lock screen.	ロック画面の上部に通信事業者、アイコン、バッテリーを表示しません。
+Hide the unlock hint	ロック解除のヒントを隠す
+Hides "Swipe up to open" at the bottom of the lock screen.	ロック画面の下にある「上にスワイプして開く」を隠します。
+No PIN every 72 hours	72 時間ごとの PIN なしで指紋
+Your fingerprint keeps working, without the PIN Android asks for every 3 days. It still asks after a restart.	指紋がずっと使えます。3 日ごとに PIN を求められることはありません。再起動後は求められます。
+Volume keys	音量ボタン
+Volume keys control media	音量ボタンでメディアを調整
+The volume keys always change the media volume, even when nothing's playing. Calls keep their own volume.	何も再生していなくても、音量ボタンは常にメディアの音量を変えます。通話の音量はそのままです。
+First press changes the volume	1 回目から音量を変更
+The first press changes the volume right away, instead of only showing the slider.	スライダーを表示するだけでなく、1 回目の押下から音量が変わります。
+Media volume steps	メディア音量の段階
+More steps change the volume less with each press. Restart your phone after you change it.	段階が多いほど 1 回の変化が小さくなります。変更後はスマートフォンを再起動してください。
+Hold to change songs	長押しで曲を変更
+While music plays with the screen off, hold volume up for the next song and volume down for the previous one.	画面オフで音楽を再生中に、音量を上げるボタンの長押しで次の曲、下げるボタンの長押しで前の曲になります。
+Screenshots	スクリーンショット
+Silent screenshots	無音のスクリーンショット
+No camera sound when you take a screenshot.	スクリーンショットの撮影時にカメラ音が鳴りません。
+No wave when you plug in	充電開始時の波をなくす
+Hides the light that spreads over the screen when your phone starts charging.	充電が始まるときに画面に広がる光を隠します。
+No loud volume warning	大音量の警告をなくす
+Turn your headphones up without the warning. Loud sound over a long time can damage your hearing.	聴力の警告なしでヘッドホンの音量を上げられます。大きな音を長時間聞くと聴力を損なうおそれがあります。
+Screen	画面
+Rotate upside down	上下逆さまに回転
+With auto-rotate on, the screen also turns when your phone is upside down.	自動回転がオンのとき、スマートフォンを逆さに持っても画面が回転します。
+Hide the rotate button	回転ボタンを隠す
+Hides the round button that shows up when you turn your phone while rotation is locked.	回転をロック中に向きを変えても、丸いボタンが表示されません。
+Size of the gesture bar	ジェスチャーバーのサイズ
+Changes the line at the bottom of the screen. Gestures still work.	画面下部の線です。ジェスチャーはそのまま使えます。
+Color of the gesture bar	ジェスチャーバーの色
+Colors the line at the bottom of the screen, in every app.	画面下部の線がすべてのアプリでこの色になります。
+Animation speed	すべてのアニメーションの速度
+How fast windows and pages move, in every app.	すべてのアプリでウィンドウやページが動く速さ。
+Battery Saver keeps your theme	バッテリー セーバーでもテーマを維持
+Battery Saver won't switch your phone to the dark theme.	バッテリー セーバーがダークモードをオンにしなくなります。
+Touch through overlays	オーバーレイ越しにタッチ
+Buttons still work under see-through overlays like screen filters. Android normally blocks those touches.	画面フィルタなどの透明なオーバーレイの下でもボタンが使えます。Android は通常このタッチをブロックします。
+Screenshots without the status bar	ステータスバーなしのスクリーンショット
+Leaves the time and icons at the top out of your screenshots.	上部の時刻とアイコンがスクリーンショットに入りません。
+Pop-ups	ポップアップ
+No low battery message	バッテリー残量低下のメッセージなし
+Hides the pop-up when your battery is low. The battery icon still turns red.	残量が少ないときのメッセージを隠します。バッテリーのアイコンは赤くなります。
+Skip the device log question	デバイスログの確認なし
+Apps you've given log access can read logs without asking every time.	ログへのアクセスを許可したアプリは、毎回の確認なしでログを読み取ります。
+No clipboard message	クリップボードのメッセージなし
+Hides the message that says an app pasted from your clipboard.	アプリがクリップボードから貼り付けたというメッセージを隠します。
+Links and menus	リンクとメニュー
+Open links in any app	リンクをアプリで開く
+Links offer every app that can open them, not just the ones the website approved.	サイトが承認したアプリだけでなく、開けるすべてのアプリが候補に出ます。
+Hide apps from every share menu	すべての共有メニューからアプリを隠す
+Leave out the apps you never share to.	共有に使わないアプリを選びます。
+Hide apps from Open with	「アプリで開く」からアプリを隠す
+Leave out the apps you never open files or links with. They still show if nothing else can open a file.	ファイルやリンクを開くのに使わないアプリを選びます。ほかに開けるアプリがない場合は表示されます。
+Hide apps from the text menu	テキストメニューからアプリを隠す
+Leave out the apps that add buttons you don't use when you select text.	テキストを選択したときに不要なボタンを追加するアプリを選びます。
+Workspace	ワークスペース
+Swipe diagonally from a bottom corner and your last apps open together: a large one and up to four small ones, all live. Tap a small one to swap it, pull it down to close it, swipe up from the bottom to leave. The assistant then uses the other corner.	下の角から斜めにスワイプすると、最近のアプリがまとめて開きます。大きい画面が 1 つ、小さい画面が最大 4 つで、すべて動作中です。小さい画面をタップすると入れ替わり、下に引くと閉じます。下から上にスワイプすると終了します。アシスタントは反対側の角を使います。
+Bubbles	バブル
+Always open in a bubble	常にバブルで開く
+The apps you choose open in a bubble over whatever you're doing.	選んだアプリが、使用中のアプリの上にバブルで開きます。
+Links open in a bubble	リンクをバブルで開く
+Links you tap open in a bubble, so you never leave the app you're in.	アプリ内のリンクをタップするとバブルで開くので、元の画面のままです。
+Share in a bubble	バブルで共有
+The app you share to opens in a bubble, so you never leave the app you're in.	共有先のアプリがバブルで開くので、元の画面のままです。
+Private apps	非公開のアプリ
+Hide apps from recents	最近使ったアプリから隠す
+The apps you choose disappear from recents when you leave them.	選んだアプリは、離れると最近使ったアプリに表示されません。
+Settings app	設定アプリ
+Never turn off the screen	画面を常にオン
+Adds Never to the screen timeout list in Settings.	設定の画面自動消灯のリストに「なし」を追加します。
+More details in App info	アプリ情報に詳細を追加
+Adds the exact version, the Android it was made for, when it was installed and which app installed it.	アプリ情報の下部に、正確なバージョン、対象の Android、インストール日時とインストール元を表示します。
+Straight to the app's permission	アプリの権限へ直接移動
+When an app asks to show over other apps, Settings opens its switch instead of the whole list.	アプリが他のアプリの上に表示する許可を求めると、一覧ではなくそのアプリのスイッチが開きます。
+Straight to the accessibility switch	ユーザー補助のスイッチへ直接移動
+When an app asks for accessibility access, Settings opens its page instead of the whole list.	アプリがユーザー補助の許可を求めると、一覧ではなくそのアプリのページが開きます。
+Turn off by itself	自動でオフ
+Private DNS with a VPN	VPN 使用中のプライベート DNS
+Turns off while a VPN is connected and comes back afterwards.	VPN の接続中はオフになり、切断後に元に戻ります。
+Turns off after this long with nothing connected.	この時間何も接続されていないとオフになります。
+Turns off after this long without a connection.	この時間接続されていないとオフになります。
+Turns off after nobody was connected for this long.	この時間誰も接続していないとオフになります。
+Movements	動作
+Shake twice for the flashlight	2 回振ってライト
+Two quick chops with your phone in hand turn the flashlight on or off. With the screen off, pick up your phone first.	手に持って素早く 2 回振ると、ライトがオンまたはオフになります。画面がオフのときは、まず持ち上げてください。
+Twist twice for the camera	2 回ひねってカメラ
+Turn your wrist quickly, twice, and the camera opens, also when your phone is locked.	手首を素早く 2 回ひねるとカメラが開きます。ロック中でも使えます。
+Movement strength	動作の強さ
+Lighter reacts sooner. Stronger avoids accidents.	軽いとすぐに反応します。強いと誤作動を防げます。
+Touch lock	タッチロック
+Add its Quick settings tile. One tap and the screen ignores touches, for children, videos and wet hands. Press the power button to unlock it.	クイック設定にタイルを追加してください。1 回タップすると画面がタッチを無視します。お子様、動画、濡れた手に便利です。電源ボタンを押すと解除されます。
+Day	曜日
+Date	日付
+Day and date	曜日と日付
+Watts	ワット
+Temperature	温度
+Watts and temperature	ワットと温度
+Together	まとめて表示
+Upload and download	アップロードとダウンロード
+Always shown	常に表示
+Only a dot	点のみ
+1 hour	1 時間
+3 hours	3 時間
+6 hours	6 時間
+12 hours	12 時間
+24 hours	24 時間
+Your wallpaper	壁紙
+Your own picture	自分の画像
+Soft	控えめ
+This week	今週
+This month	今月
+Rounded	角丸
+Squares	四角
+Round	丸
+2 seconds	2 秒
+8 seconds	8 秒
+1 minute	1 分
+15 steps	15 段階
+30 steps	30 段階
+50 steps	50 段階
+75 steps	75 段階
+Short	短い
+Long	長い
+Faster	速い
+Much faster	かなり速い
+Fastest	最速
+Slower	遅い
+Right corner	右の角
+Left corner	左の角
+Both corners	両方の角
+Only from its Quick settings button	クイック設定のボタンのみ
+Lighter	軽め
+Stronger	強め
+Teal	ティール
+5 minutes	5 分
+10 minutes	10 分
+30 minutes	30 分
+2 hours	2 時間
+Saved. The share menu is shorter now.	保存しました。共有メニューが短くなりました。
+Saved. Open with is shorter now.	保存しました。「アプリで開く」が短くなりました。
+Saved. The menu changes the next time an app opens.	保存しました。次にアプリを開くとメニューが変わります。
+Saved. These apps open in a bubble now.	保存しました。これらのアプリはバブルで開きます。
+Saved. These apps no longer show up in recents.	保存しました。これらのアプリは最近使ったアプリに表示されません。
+Privacy & Security stayed empty without a screen lock	画面ロックがないと「プライバシーとセキュリティ」が空のままだった問題
+Status bar	ステータスバー
+Hide icons	アイコンを隠す
+Quick settings and notifications	クイック設定と通知
+Sound	音
+System	システム
+Movements and Touch lock	動作とタッチロック
+The clock, network speed, icons and touches at the top.	上部の時計、通信速度、アイコン、タッチ操作。
+Choose what the status bar doesn't show.	ステータスバーに表示しないものを選びます。
+Your picture at the top, data used, extra buttons and pop-ups.	上部の画像、使用データ量、追加のボタン、ポップアップ。
+Charging info, double tap and your fingerprint.	充電情報、ダブルタップ、指紋。
+Volume keys and headphones.	音量ボタンとヘッドホン。
+Rotation, gesture bar, animations, pop-ups and menus.	回転、ジェスチャーバー、アニメーション、ポップアップ、メニュー。
+Shake, twist, and a screen that ignores touches.	振る、ひねる、タッチを無視する画面。
+Icons	アイコン
+Choose what the status bar doesn't show	ステータスバーに表示しないものを選びます
+Seconds	秒
+Your picture	画像
+Choose a picture	画像を選択
+For the top of Quick settings	クイック設定の上部用
+More buttons	その他のボタン
+Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.	クイック設定を引き下げ、鉛筆をタップして追加してください: タッチロック、常に表示状態のディスプレイ、画面をオンのままにする、画面をオフにする、音量スライダー、スクリーンショット、プライベート DNS、モバイルデータ、Wi-Fi、ポップアップ、自動同期、アプリの音量、5G、バブルで開く、ワークスペース。
+Press the power button. It also ends by itself when a call or an alarm rings.	電源ボタンを押します。着信やアラームが鳴ったときも自動で終わります。
+Switch (,.) with (<>) on ?123	?123 で (,.) を (<>) に変更
+After tapping ?123, the keys beside space type < and >	?123 をタップすると、スペースの横のキーで < と > を入力できます
+Shake for the flashlight, twist for the camera	振ってライト、ひねってカメラ
+Clock, network speed, icons and touches	時計、通信速度、アイコン、タッチ操作
+A picture at the top, data used and pop-ups	上部の画像、使用データ量、ポップアップ
+Charging info, double tap and fingerprint	充電情報、ダブルタップ、指紋
+Volume keys and headphones	音量ボタンとヘッドホン
+Rotation, animations, pop-ups and menus	回転、アニメーション、ポップアップ、メニュー
+Saved. Pull down Quick settings to see it.	保存しました。クイック設定を引き下げると表示されます。
+This picture couldn't be opened	この画像を開けませんでした
+Not available on this Android version.	この Android バージョンでは利用できません。
+Turn it on in Pixel Suite	Pixel Suite でオンにしてください
+Keep screen on	画面をオンのままにする
+Until you lock your phone	スマートフォンをロックするまで
+Volume panel	音量パネル
+Private DNS	プライベート DNS
+Your provider	プロバイダ
+Mobile data	モバイルデータ
+Notifications stay quiet	通知は鳴りません
+Turn off the screen	画面をオフにする
+Open in a bubble	バブルで開く
+Touch is locked. Press the power button to unlock it	タッチがロックされています。電源ボタンを押すと解除されます
+Touch works again	タッチが使えるようになりました
+Never	なし
+Version code {0}	バージョン コード {0}
+Made for Android {0}, needs {1} or newer	Android {0} 向け、{1} 以降が必要
+Installed {0}	インストール: {0}
+Updated {0}	更新: {0}
+Installed by {0}	インストール元: {0}
+Pixel Suite options	Pixel Suite のオプション
+Share, open and text menus	共有、開く、テキストのメニュー
+WhatsApp calls from dialer	電話アプリからの WhatsApp 通話
+Gboard+ after a restart	再起動後の Gboard+
+Night filter	夜間フィルタ
+Nothing happens: the filter blocks the tap	何も起こりません: フィルタがタップをブロックしています
+PIN required after 72 hours	72 時間後に PIN が必要
+Use this app	このアプリを使用
+Display over other apps	他のアプリの上に表示
+Select some text here	ここでテキストを選択
+Your music	音楽
+Swipe up to open	上にスワイプして開く
+Listening loudly may damage your hearing	大音量で聞くと聴力を損なうおそれがあります
+Evening drive	夕方のドライブ
+Day {0}	{0} 日目
+Opened	開きました
+{0} used this week	今週の使用量 {0}
+Media	メディア
+First press	1 回目
+Battery saver	バッテリー セーバー
+Meeting moved to 4 pm	会議は午後 4 時に変更
+Open with	アプリで開く
+{0} used this month	今月の使用量 {0}
+Ringtone	着信音
+Second press	2 回目
+Don't allow	許可しない
+Allow once	今回のみ許可
+Allow access to all device logs?	すべてのデバイスログへのアクセスを許可しますか？
+pasted from your clipboard	がクリップボードから貼り付けました
+Battery low: 20% left	バッテリー残量低下: 残り 20%
+Morning light	朝の光
+Add an app	アプリを追加
+Full screen	全画面
+Close this app	このアプリを閉じる
+Hide icon: Bluetooth	アイコンを隠す: Bluetooth
+Hide icon: Wi-Fi	アイコンを隠す: Wi-Fi
+Hide icon: Mobile signal	アイコンを隠す: モバイル信号
+Hide icon: Airplane mode	アイコンを隠す: 機内モード
+Hide icon: VPN	アイコンを隠す: VPN
+Hide icon: Hotspot	アイコンを隠す: アクセス ポイント
+Hide icon: Modes and Do Not Disturb	アイコンを隠す: モードとサイレント モード
+Hide icon: Silent and vibrate	アイコンを隠す: 消音とバイブレーション
+Hide icon: Data Saver	アイコンを隠す: データセーバー
+Hide icon: Headphones	アイコンを隠す: ヘッドホン
+Hide icon: Connected display	アイコンを隠す: 接続中のディスプレイ
+Hide icon: Work profile	アイコンを隠す: 仕事用プロファイル
+Side spacing	左右の余白
+Move the clock and icons closer to the edges of the screen, or further in.	時計とアイコンを画面の端に近づけるか、内側に寄せます。
+Closer to the edges	端に近づける
+Further in	内側に寄せる
+Even further in	さらに内側に寄せる
+Around the camera	カメラの周り
+Camera island	カメラアイランド
+Calls, timers, music, the flashlight and charging show around the camera. Tap it for the controls.	通話、タイマー、音楽、ライト、充電がカメラの周りに表示されます。タップすると操作できます。
+Hides the battery icon. Quick settings still shows it.	電池のアイコンを隠します。クイック設定には表示されます。
+Active button color	オンのボタンの色
+Buttons you turned on in Quick settings get this color.	クイック設定でオンにしたボタンがこの色になります。
+Edge light	画面の縁の光
+Lights up the edge of your screen when a notification arrives.	通知がポップアップすると画面の縁が光ります。
+The app's color	アプリの色
+Start recordings instantly	画面の録画をすぐに開始
+Skips the countdown before a screen recording.	録画前のカウントダウンがなくなります。
+Each app	アプリごと
+Volume for each app	アプリごとの音量
+Set how loud every app plays. Add the App volume button to Quick settings, then tap it while something is playing.	アプリごとに音の大きさを決めます。クイック設定に「アプリの音量」ボタンを追加し、何かを再生中にタップしてください。
+Back swipe	戻るスワイプ
+Back swipe area	戻るときにスワイプする場所
+Swipes on the rest of the edge go to the app, for example to open its menu.	それ以外の部分のスワイプはアプリに渡ります。メニューを開くときなどに便利です。
+The whole side	端全体
+Lower two thirds	下の 3 分の 2
+Lower half	下半分
+Upper two thirds	上の 3 分の 2
+Upper half	上半分
+Back without vibration	振動なしで戻る
+Turns off the vibration when you swipe back.	スワイプで戻っても振動しなくなります。
+App volume	アプリの音量
+Play something first. Every app with sound shows up here.	先に何かを再生してください。音の出るアプリがここに表示されます。
+4G is used	4G を使用中
+Hang up	通話を終了
+Hide icon: Battery	アイコンを隠す: バッテリー
+Hotspot with USB and files	USB とファイルも使えるアクセス ポイント
+While your hotspot is on, a USB cable can share your internet and your files at the same time.	アクセス ポイントがオンの間、USB ケーブルでインターネットとファイルを同時に共有します。
+Battery style	電池のスタイル
+Choose how the battery looks in the status bar.	ステータスバーでの電池の見た目です。
+Circle and percentage	円とパーセント
+Percentage	パーセント
+{0} (Default)	{0}（デフォルト）
+Pick your own color	好きな色を選ぶ
+Color code	カラーコード
+Use this color	この色を使う
+Color wheel	カラーホイール
+Brightness	明るさ
+Wallet	ウォレット
+Hold three fingers to crop	3 本指長押しで切り抜き
+Draw the area with your finger	指で範囲を囲んでください
+Share without saving	保存せずに共有
+The picture couldn't be saved	画像を保存できませんでした
+Open picture	画像を開く
+Colors the buttons that are on, and the brightness slider.	オンにしたボタンと明るさのスライダーがこの色になります。
+Volume slider color	音量スライダーの色
+Colors the volume slider and every slider in the volume panel.	音量スライダーと音量パネルのすべてのスライダーがこの色になります。
+Hides the wave of light on the lock screen and home screen when you start charging.	充電が始まるときに画面に広がる光を隠します（ロック画面/ホーム画面）。
+Every app that's playing gets its own slider. Press a volume key and tap the button above the slider, or tap App volume in Quick settings.	音量キーを押してスライダーの上のボタンをタップするか、クイック設定の「アプリの音量」をタップします。音を出しているアプリごとにスライダーが表示されます。
+Bluetooth button turns it off completely	Bluetooth ボタンで完全にオフにする
+Tapping Bluetooth in Quick settings turns it off in Settings too, not just until tomorrow.	クイック設定で Bluetooth をタップすると、明日までではなく、設定のスイッチもオフになります。
+Wi-Fi button turns it off completely	Wi-Fi ボタンで完全にオフにする
+Tapping Wi-Fi in Quick settings turns it off in Settings too, instead of just leaving the network.	クイック設定で Wi-Fi をタップすると、ネットワークから離れるだけでなく、設定のスイッチもオフになります。
+Bluetooth button	Bluetooth ボタン
+Wi-Fi button	Wi-Fi ボタン
+Open camera	カメラを開く
+Open Wallet	ウォレットを開く
+Shake twice	2 回振る
+Make two quick chops with your phone in hand. Shake again to turn it off or close it.	スマートフォンを持って素早く 2 回振ります。もう一度振るとオフになるか閉じます。
+Twist twice	2 回ひねる
+Turn your wrist twice, quickly. Twist again to turn it off or close it.	手首を素早く 2 回ひねります。もう一度ひねるとオフになるか閉じます。
+The screen ignores every touch, for kids, videos or wet hands. Add its Quick settings tile to turn it on, and choose below how to end it.	クイック設定にタイルを追加します。1 回タップすると画面がタッチに反応しなくなります。お子さま、動画、濡れた手に便利です。解除方法は下で選べます。
+Power button	電源ボタン
+One press ends Touch lock.	1 回押すとタッチロックが終わります。
+Power button twice	電源ボタンを 2 回
+The screen stays on. A single press turns it off as usual, and touch stays locked.	画面はついたままです。1 回だけ押すといつものように消え、タッチはロックされたままです。
+Volume up twice	音量大を 2 回
+Press volume up twice quickly.	音量大ボタンを素早く 2 回押します。
+Volume down twice	音量小を 2 回
+Press volume down twice quickly.	音量小ボタンを素早く 2 回押します。
+Hold three fingers on the screen, pick an area, then save or share just that part.	画面を 3 本指で長押しして範囲を選び、その部分だけを保存または共有します。
+Save without tapping	タップせずに撮る
+Draw the area with your finger. A second and a half after you let go, it's saved by itself.	指で範囲を囲みます。指を離して 1 秒半後に自動で保存されます。
+Google feed on the lock screen	ロック画面の Google フィード
+Open stories without unlocking	ロックを解除せずに記事を開く
+Volume slider	音量スライダー
+Run a test	テストを実行
+Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.	速くてもゆっくりでも、2 回振るかひねってください。続けるとオンとオフが繰り返されます。
+Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.	もう一度振るかひねると、カメラやウォレットが閉じます。ロック画面でも元の場所に戻ります。
+With the screen off, pick up your phone first.	画面が消えているときは、先にスマートフォンを持ち上げてください。
+Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.	着信やアラームが鳴ると、タッチロックは自動で終わります。すべての方法をオフにしても、電源ボタンで解除できます。
+Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.	ライト: 電源ボタンを 2 回押すとオンまたはオフになります（ロック中も可）。カメラはカメラを開きます。
+Wallet opens Google Wallet.	ウォレットは Google ウォレットを開きます。
+Hide apps	アプリを隠す
+Always loaded, one swipe from your home screen.	いつも準備完了、ホーム画面からスワイプ 1 回。
+The same feed, one swipe from your lock screen.	同じフィードをロック画面からスワイプ 1 回で。
+Stories on the lock screen	ロック画面の記事
+Stories and apps from the feed open right on the lock screen, in your default browser. Your Google account picture needs unlocking first.	フィードの記事やアプリは、既定のブラウザでロック画面の上にそのまま開きます。Google アカウントの画像は先にロック解除が必要です。
+Leaving a story you opened on the lock screen brings you back to the feed.	ロック画面で開いた記事を閉じると、フィードに戻ります。
+Choose the side for each feed. The Google feed takes the other side.	各フィードの側を選びます。Google フィードは反対側になります。
+Shake or twist for the flashlight, camera or Wallet	振るかひねってライト、カメラ、ウォレット
+Always ready, on the home and lock screen	ホーム画面とロック画面でいつでも準備完了
+More options	その他のオプション
+The same picture as your home screen.	ホーム画面と同じ画像です。
+Remove your picture	画像を削除
+Touch is locked. Press the power button twice to unlock it	タッチがロックされています。電源ボタンを 2 回押すと解除されます
+Touch is locked. Press volume up twice to unlock it	タッチがロックされています。音量大ボタンを 2 回押すと解除されます
+Touch is locked. Press volume down twice to unlock it	タッチがロックされています。音量小ボタンを 2 回押すと解除されます
+Drag handles	ドラッグ ハンドル
+Side of the handle	ハンドルの位置
+Both sides	両側
+Height of the handle	ハンドルの高さ
+Bottom	下
+Barely visible	ほとんど見えない
+Sensitivity	感度
+Longer swipe	長めのスワイプ
+Shorter swipe	短めのスワイプ
+Size of the corner	角の大きさ
+Along the bottom	下端に沿って
+Corner only	角だけ
+To the middle	中央まで
+Up the side	端に沿って上へ
+Past the middle	中央より上まで
+Pull a dragger from the edge and your apps open side by side, all running. Tap the plus to add one, and it keeps the place you give it. Tap a small app to make it large, pull it down to remove it, or hold it to pin it. Swipe the same way, press Back or swipe up to close.	ハンドルのひとつを引くと、アプリが並んで開き、すべて動作中です。プラスで追加すると、それぞれ決めた場所にとどまります。小さい画面をタップするか、その上で指をすべらせると飛び出し、下に引くと外れ、長押しすると固定できます。同じスワイプでまた閉じます。「戻る」や上へのスワイプでも閉じ、元の画面に戻ります。
+No app found	アプリが見つかりません
+Calls	通話
+Who you're talking to and for how long.	通話の相手と通話時間。
+Timers and stopwatches	タイマーとストップウォッチ
+Music and videos	音楽と動画
+What's playing, with its picture.	再生中の内容を画像付きで表示します。
+While your flashlight is on.	ライトがついている間。
+Charging	充電
+Your battery level for a moment when you plug in.	充電器をつないだとき、しばらくバッテリー残量を表示します。
+Shows calls, timers, music, the flashlight and charging around the camera. Tap it for controls, and choose below what it shows.	通話、タイマー、音楽、ライト、充電がカメラの周りに表示されます。タップすると操作できます。表示する内容は下で選べます。
+Hold three fingers still until the screen dims, drag them over the area and lift them. Then save or share just that part.	画面が暗くなるまで 3 本の指を止めておき、範囲の上をドラッグして離します。その部分だけを保存または共有できます。
+Drag your fingers over the area	指を範囲の上でドラッグ
+More steps mean smaller changes with each press. Works right away.	段階が多いほど 1 回の変化が小さくなります。すぐに反映されます。
+Never turn off	オフにしない
+Turns off after this long with nobody connected. Choose Never turn off to keep it on until you turn it off.	この時間誰も接続していないとオフになります。「オフにしない」では、自分でオフにするまでオンのままです。
+Feeds	フィード
+Your widgets and the Google feed, left and right	ウィジェットと Google フィードを左右に
+A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.	自分のウィジェットのページと Google フィードを、ホーム画面とロック画面からスワイプ 1 回で開けます。両方でも、片方でも、なしでも使えます。
+Enable Widgets feed	ウィジェット フィードを有効にする
+Enable Google feed	Google フィードを有効にする
+Without unlocking	ロック解除なし
+With both feeds on, they sit on opposite sides. Move one and the other changes sides too.	両方のフィードをオンにすると左右に分かれます。片方を動かすと、もう片方も反対側に移ります。
+The Google feed takes the other side.	Google フィードは反対側になります。
+The Google feed comes in from this side.	Google フィードはこちら側から出てきます。
+The Widgets feed comes in from this side.	ウィジェット フィードはこちら側から出てきます。
+The Widgets feed comes in from this side, the Google feed from the other.	ウィジェット フィードはこちら側から、Google フィードは反対側から出てきます。
+To close a feed, swipe it back the way it came, go back or swipe up.	フィードを閉じるには、来た方向にスワイプするか、戻るか、上にスワイプします。
+The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.	Google フィードはバックグラウンドで待機しているので、壁紙の上に何も表示せずにすぐ出てきます。
+Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.	Google フィードの記事やアプリは、ロック画面のまま既定のブラウザで開きます。Google アカウントの写真は、先にロック解除が必要です。
+Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.	フィードの一番上で下に引くと検索できます。計算、単位変換、通話はすぐに使えます。アプリを開くときは指紋が必要です。
+Tap an app to open it	アプリをタップして開く
+Keep widgets up to date	ウィジェットを最新に保つ
+Widgets follow light and dark mode, stay visible while their app updates, and refresh when they're empty.	すべてのウィジェットがライトモードとダークモードに合わせて変わり、アプリの更新中も表示を保ち、空のときは再度読み込まれます。
+Widgets	ウィジェット
+Light mode	ライトモード
+Dark mode, widget too	ダークモード、ウィジェットも
+Dark mode, widget stuck	ダークモード、ウィジェットはそのまま
+Lights	照明
+Door	ドア
+Heating	暖房
+All new	新しくなりました
+The NEW Android Auto	新しい Android Auto
+Google's new look for your car: edge-to-edge maps, widgets, light and dark themes, quick settings and a new Gemini.	Google の新しいデザイン: 画面いっぱいの地図、ウィジェット、ライトとダーク、クイック設定、そして新しい Gemini。
+Every app	すべてのアプリ
+Any app in your car	車でどのアプリも
+Every app on your phone opens on your car's screen while you're parked, with its phone layout. Your phone stays free for something else. If you drive off, what you had open comes back when you park again.	駐車中は、スマートフォンのどのアプリもスマートフォンと同じ配置で車の画面に開きます。スマートフォンは別のことに使えます。走り出しても、もう一度駐車すると開いていたものが戻ります。
+My apps	マイアプリ
+The apps you choose get their own tab in your car. Needs Any app in your car.	選んだアプリが車の専用タブに並びます。「車でどのアプリも」が必要です。
+Saved. Your car shows them right away.	保存しました。車にすぐ表示されます。
+My phone in your car	車でマイスマートフォン
+Your whole phone on your car's screen, and you use it there by touch. It's called My phone, next to your apps. Needs Any app in your car.	スマートフォン全体を車の画面に表示し、そこでタッチ操作できます。「マイスマートフォン」という名前でアプリの隣にあります。「車でどのアプリも」が必要です。
+Hide car apps	車のアプリを隠す
+Choose which apps to leave out of your car's app list, even Google's own.	車のアプリ一覧に出さないものを選びます。Google の項目も選べます。
+Saved. Your car shows it right away.	保存しました。車にすぐ反映されます。
+Landscape apps	横向きアプリ
+The apps you choose start sideways in your car and fill its screen, even if they're made for a phone held upright. Needs Any app in your car.	選んだアプリは、縦向き用でも車では横向きで起動して画面いっぱいに表示されます。「車でどのアプリも」が必要です。
+Saved. It counts the next time you open the app in your car.	保存しました。次に車でそのアプリを開いたときに有効になります。
+Pin apps	アプリを固定
+Choose the small apps on your car's bar and put them in any order.	車のバーにある小さなアプリを選び、好きな順に並べます。
+Split view	分割表示
+Two apps side by side on your car's screen, with one tap. In your car you also make a pair by dropping one app on another. Needs Any app in your car.	ワンタップで 2 つのアプリを車の画面に並べて表示します。車ではアプリを別のアプリに重ねてもペアを作れます。「車でどのアプリも」が必要です。
+Map card	地図のカード
+Video while driving	運転中の動画
+In the car	車内
+Hotspot in your car	車でアクセス ポイント
+Turns on your phone's hotspot when Android Auto connects, and turns it off again when it disconnects.	Android Auto が接続するとスマートフォンのアクセス ポイントがオンになり、切断するとオフに戻ります。
+Calls with Gemini	Gemini で電話
+Say "Call" and a name, and your own phone app calls.	「電話して」と名前を言うと、いつもの電話アプリが発信します。
+YouTube	YouTube
+No corner, only its button or draggers	コーナーなし、ボタンかハンドルのみ
+Side draggers	左右のハンドル
+They light up when you touch them. Pull one out, or just tap it, to open the Workspace.	触れると光ります。引くとワークスペースが指についてきます。タップだけでも開きます。
+Side dragger position	左右のハンドルの高さ
+Curved draggers	曲線のハンドル
+They follow the round bottom corners of your screen. Pull one out, or just tap it, to open the Workspace.	画面下の丸い角に沿っています。引くとワークスペースが角から広がります。タップだけでも開きます。
+Dragger length	ハンドルの長さ
+Dragger transparency	ハンドルの透明度
+Time left, or how long it's been running. Works with your Clock app.	残り時間、または経過時間。時計アプリのものだけです。
+Drag with the same fingers	同じ指でドラッグ
+After holding, keep your fingers down and drag up or down to mark the full width, as short or as tall as you like. Lift them when it fits.	長押しのあと指を離さずに上下へドラッグすると、横幅いっぱいが好きな高さで選択されます。ちょうどよいところで離します。
+Saves the picture as soon as you let go. Share, edit or delete it from the corner.	指を離すと画像は自動で保存されます。隅から共有、編集、削除できます。
+Drag your fingers up or down	指を上下にドラッグ
+Turn on The NEW Android Auto first.	先に「新しい Android Auto」をオンにしてください。
+Set up Android Auto on your phone first.	先にスマートフォンで Android Auto を設定してください。
+Approve it in LSPosed	LSPosed で承認
+It asks in a notification. Tap here if you don't see it.	通知で確認が届きます。見当たらないときはここをタップしてください。
+Approve it in LSPosed's notification	LSPosed の通知で承認してください
+Android Auto isn't on this phone	このスマートフォンに Android Auto がありません
+Tap to get it from the Play Store.	タップして Play ストアから入手します。
+The Play Store isn't on this phone.	このスマートフォンに Play ストアがありません。
+Waiting for you	承認待ち
+Not needed now	今は不要
+Contacts and calls for the Google app	Google アプリの連絡先と通話
+That's all. No developer mode, no unknown sources, and nothing on your car changes.	これだけです。開発者モードも提供元不明のアプリも不要で、車側は何も変わりません。
+Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.	どちらのアプリも動作中でタッチできます。駐車中に開き、走り出すと閉じます。2 つのナビアプリは開いたままです。
+An app only runs there while you're parked. When you drive off, the card shows what it plays instead.	アプリが動くのは駐車中だけです。走り出すと、カードには再生中の内容が表示されます。
+The NEW look is there the next time your phone connects to your car.	次にスマートフォンが車に接続したとき、新しいデザインになります。
+Car widgets	車のウィジェット
+Pick up to 6 widgets for your car's screen	車の画面に置くウィジェットを 6 個まで選択
+Android Auto settings	Android Auto の設定
+Your cars, wireless and what shows on the screen	車、ワイヤレス、画面に表示するもの
+The first time, connect your phone to your car and follow the steps on both screens.	初回はスマートフォンを車に接続し、両方の画面の手順に沿って進めてください。
+Android Auto	Android Auto
+Your phone on your car's screen	スマートフォンを車の画面に
+The small apps on your car's bar, in your order.	車のバーの小さなアプリを、好きな順に。
+Two apps side by side. Drag the divider, or tap the arrows to swap them.	2 つのアプリを並べて表示。区切りをドラッグするか、矢印をタップして入れ替えます。
+The card next to the map, with what you want in it.	地図の隣のカードに、好きなものを。
+Get the NEW Android Auto! Google's all-new look for your car, on your phone today.	新しい Android Auto を手に入れましょう！Google の新しいデザインを、今日からスマートフォンで車に。
+Drop it on another app to open them side by side	別のアプリに重ねると並べて開きます
+Twelve of them fit. Remove one in Pixel Suite first.	12 個まで入ります。先に Pixel Suite で 1 つ外してください。
+That didn't work. Try again.	うまくいきませんでした。もう一度お試しください。
+It's in My apps	マイアプリにあります
+New pair	新しいペア
+Your pinned apps. Hold one to move it, tap an app below to pin it.	固定したアプリです。長押しで移動、下のアプリをタップで固定します。
+Tap an app below to pin it	下のアプリをタップして固定
+Car apps	車のアプリ
+Your phone's apps	スマートフォンのアプリ
+Turn on Any app in your car first	先に「車でどのアプリも」をオンにしてください
+Two apps	2 つのアプリ
+Phone app	スマートフォンのアプリ版
+Car app	車用アプリ
+Six apps fit on the bar. Take one off first.	バーには 6 個まで入ります。先に 1 つ外してください。
+Your car's screen. Every option below shows on it.	車の画面です。下の設定はすべてここに表示されます。
+Your car's screen	車の画面
+Android Auto is off	Android Auto はオフです
+Pick an app	アプリを選択
+No favorite contacts yet	お気に入りの連絡先はまだありません
+Parked	駐車中
+Driving	走行中
+My phone	マイスマートフォン
+The hotspot turns on with your car	車と一緒にアクセス ポイントがオンになります
+The hotspot stays as it is	アクセス ポイントはそのままです
+You have these two already	この 2 つはすでにあります
+Twelve pairs fit. Remove one first.	ペアは 12 組まで入ります。先に 1 つ外してください。
+Recents	最近
+Turn on Android Auto to start.	Android Auto をオンにして始めましょう。
+The first tab is what the dots open.	点のボタンは最初のタブを開きます。
+The keyboard keeps this size in your car.	車でもキーボードはこの大きさになります。
+Drop it where you want it.	好きな場所で離してください。
+Let go to open them side by side.	離すと並べて開きます。
+Drop it on the screen to bring it back.	画面に落とすと元に戻ります。
+Drop it on the screen to add it.	画面に落とすと追加されます。
+Drop it down here to add it to My apps.	ここに落とすとマイアプリに追加されます。
+Drop it anywhere, or down here to hide it.	好きな場所に、または隠すにはここに落とします。
+Drop it anywhere, or down here to remove it.	好きな場所に、または外すにはここに落とします。
+Let go to hide it from your car.	離すと車で非表示になります。
+Let go to remove it.	離すと外れます。
+Let go to bring it back.	離すと元に戻ります。
+Let go to add it.	離すと追加されます。
+Drag the divider, or tap the arrows to swap the two.	区切りをドラッグするか、矢印をタップして 2 つを入れ替えます。
+Your favorite contacts. Hold one to move it.	お気に入りの連絡先です。長押しで移動します。
+Drag the keyboard's upper corners to resize it.	キーボードの上の角をドラッグして大きさを変えます。
+Tap the app to see the keyboard.	アプリをタップするとキーボードが出ます。
+Apps close when you drive off. Navigation stays open.	走り出すとアプリは閉じます。ナビは開いたままです。
+Hold an app or a tab to move it. Drop an app down here to hide it.	アプリやタブを長押しして移動します。アプリをここに落とすと隠れます。
+Hidden from your car. Tap an app to bring it back.	車では非表示です。アプリをタップすると元に戻ります。
+Tap an app to add it, or hold it and drag it where you want it.	アプリをタップして追加するか、長押しして好きな場所へドラッグします。
+Hold an app on the screen and drop it here to add it to My apps.	画面のアプリを長押ししてここに落とすと、マイアプリに追加されます。
+Your apps. Hold one on the screen and drop it here to add it.	あなたのアプリです。画面のアプリを長押ししてここに落とすと追加されます。
+Car apps opens first	最初に「車のアプリ」が開きます
+My apps opens first	最初に「マイアプリ」が開きます
+All apps opens first	最初に「すべてのアプリ」が開きます
+Opens when you're parked	駐車すると開きます
+Closed while you drive	走行中は閉じています
+Nothing is playing	再生中のものはありません
+New	新規
+Text	文字
+On your car's bar	車のバーに表示
+One tap away, on the left side	左側からワンタップ
+Remove this pair	このペアを外す
+Tap again to remove it	もう一度タップすると外れます
+Two apps side by side in your car. Pick a pair, or make a new one.	車で 2 つのアプリを並べて表示します。ペアを選ぶか、新しく作ります。
+Your pairs	あなたのペア
+Pick two apps	アプリを 2 つ選択
+Change an app	アプリを変更
+This pair	このペア
+Open My phone on your car's screen.	車の画面で「マイスマートフォン」を開いてください。
+Turn on My phone in Pixel Suite.	Pixel Suite で「マイスマートフォン」をオンにしてください。
+These two apps aren't together anymore.	この 2 つのアプリはもうペアではありません。
+Open it on your car's screen.	車の画面で開いてください。
+Open again	もう一度開く
+Android Auto's own	Android Auto のもの
+Your music app, as always	いつもの音楽アプリ
+What's playing on your phone	スマートフォンで再生中の内容
+Its picture, title and buttons, from any app	どのアプリの画像、タイトル、ボタンも
+An app	アプリ
+Runs in the card while you're parked	駐車中はカードの中で動きます
+What the card next to the map shows.	地図の隣のカードに表示するもの。
+From which app	どのアプリから
+Which app	どのアプリ
+Any app	好きなアプリ
+Gemini no longer opens with a swipe from the corner you use here. Everywhere else it works as usual.	ここで使うコーナーからスワイプしても Gemini は開かなくなります。ほかの場所ではこれまでどおり使えます。
+Sets	セット
+Set 2	セット 2
+Set 3	セット 3
+Set 4	セット 4
+Set 5	セット 5
+Set 6	セット 6
+Your sets	あなたのセット
+Opens from	開く方法
+Draggers	ハンドル
+Swipe from a corner	角からスワイプ
+Work	仕事
+Different apps for work, home or anything else	仕事、家、そのほか用途ごとに別のアプリ
+Your apps side by side, in sets with their own name	アプリを並べて、名前付きのセットで
+Your apps side by side, one swipe away.	アプリを並べて、スワイプひとつで。
+A name and apps for each one, and what opens it.	それぞれの名前とアプリ、そして開く方法。
+Tap an app to open it large. Hold it to move it.	タップすると大きく開きます。長押しで移動できます。
+Add an app below	下からアプリを追加
+The app you tap opens here	タップしたアプリがここで開きます
+Remove this set	このセットを削除
+Four apps fit. Take one out first.	アプリは 4 個まで入ります。先に 1 つ外してください。
+Six sets fit. Remove one first.	セットは 6 個まで作れます。先に 1 つ削除してください。
+Left dragger	左のハンドル
+Right dragger	右のハンドル
+Left curve	左の曲線
+Right curve	右の曲線
+Quick settings button	クイック設定のボタン
+The sets of your Workspace. Pick one, or make a new one.	ワークスペースのセットです。1 つ選ぶか、新しく作れます。
+Name of this set. Tap to change it.	このセットの名前。タップして変更できます。
+New set	新しいセット
+Pick your favorites and they get their own tab in your car.	選んだアプリが車の専用タブに並びます。
+Use your whole phone on your car's screen, by touch. You'll find it next to your apps as My phone.	スマートフォン全体を車の画面に表示し、そこでタッチ操作できます。「マイスマートフォン」という名前でアプリの隣にあります。
+The apps you pick open sideways and fill your car's screen, even ones made for upright phones.	選んだアプリは、縦向き用でも車では横向きで起動して画面いっぱいに表示されます。
+Open two apps side by side with one tap. You can also make a pair in your car: just drop one app on another.	ワンタップで 2 つのアプリを車の画面に並べて表示します。車ではアプリを別のアプリに重ねてもペアを作れます。
+Show more than your music app next to the map: whatever's playing on your phone, or any app you like.	地図の隣のカードに、音楽アプリの代わりに好きなものを表示します。スマートフォンで再生中の内容や、好きなアプリです。
+Open any app from your phone on your car's screen while you're parked. It closes when you drive off and comes back when you park again. Swipe left or right to switch tabs.	駐車中は、スマートフォンのどのアプリもスマートフォンと同じ配置で車の画面に開きます。走り出しても、もう一度駐車すると開いていたものが戻ります。左右にスワイプするとタブが切り替わります。
+Apps in your car	車の中のアプリ
+Turned on for you	自動でオンになるもの
+Nothing to set here. These turn on by themselves when an option above needs them.	ここで設定するものはありません。上のオプションに必要なときに自動でオンになります。
+LSPosed asks you once. Tap Approve.	LSPosedが一度だけ確認します。「Approve」をタップしてください。
+So you can say "Call" and a name to Gemini.	Geminiに「電話して」と名前を言えるようにします。
+Only with Hotspot in your car.	「車でアクセス ポイント」がオンのときだけ。
+Use it at your own risk	自己責任でお使いください
+RovianDev isn't responsible for any damage, accident or fine it may cause. If you turn it on, you're responsible.	これによって生じるいかなる損害、事故、罰金についても、RovianDevは責任を負いません。オンにした場合の責任はご自身にあります。
+Turn on Video while driving?	「運転中の動画」をオンにしますか？
+Apps on your car's screen stay on while you drive, videos too. Please drive safely.	運転中も車の画面のアプリはオンのままです。動画も同じです。安全運転をお願いします。
+Back button above the dots	ドットの上の戻るボタン
+Adds a Back button to your car's bar, right above the dots. It works like Back on your phone.	車のバーにあるドットのすぐ上に、スマートフォンのアプリ用の戻るボタンが付きます。スマートフォンの「戻る」と同じように動きます。
+Maps next to another app	ほかのアプリの隣のマップ
+While you navigate, Maps keeps its map on your car's screen.	ナビ中も、マップの地図が車の画面に表示されたままになります。
+So it keeps its map next to another app.	ほかのアプリの隣でも地図が表示されたままになります。
+Fast app list in your car	車のアプリ一覧をすばやく表示
+Steady picture in your car	車での安定した表示
+Always show the buttons	ボタンを常に表示
+Back and the dots stay on your car's screen, even over full-screen videos.	動画を全画面で見ているときも、戻るボタンと点は車の画面から消えません。
+They stay, in full screen too	全画面でも残ります
+In full screen they go away	全画面では消えます
+Drop on another app to pair, or on the bin to remove	別のアプリに重ねてペア作成、ゴミ箱に落として削除
+Could not remove this shortcut	このショートカットを削除できませんでした
+Drag either corner for width or the middle handle for height.	幅は左右の角、高さは中央のハンドルをドラッグします。
+Car keyboard	車載キーボード
+A keyboard made for your car, with your Gboard languages and colors	Gboardの言語・テーマ・自由なサイズ調整ハンドルを備えた車載専用キーボード
+A keyboard made for your car's screen, with your Gboard languages, and the size and look you like.	Gboardの言語・テーマ・自由な調整ハンドルを備えた車載画面専用キーボードです。
+Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.	車載画面にのみ表示されます。スマホのキーボードは変わらず、有効なGboard言語が自動同期されます。
+Choose how your car keyboard looks and works.	Android Auto専用の車載キーボードをカスタマイズします。
+Appearance	外観
+System accent color	システムのアクセントカラー
+Uses your phone's colors	スマホのダイナミックテーマに連動
+Background	背景
+Glass	ガラス
+Key shape	キーの形状
+Sharp	シャープ
+Pill	ピル
+Key borders	キーの枠線
+Size and draggers	サイズと調整ハンドル
+Letters and icons	文字とアイコン
+Corners	四隅のみ
+Free position	自由配置
+Drag the keyboard anywhere on your car screen	キーボードを車載画面の好きな位置へドラッグ
+Reset size and position	サイズと位置をリセット
+Keyboard size and position reset	キーボードのサイズと位置をリセットしました
+Typing and layout	入力とレイアウト
+Number row	数字行
+Always show 1–0 above the letters	文字の上に常に 1–0 を表示
+Key pop-ups	キーポップアップ
+Haptic feedback	触覚フィードバック
+Languages from Gboard	Gboard の言語
+Manage languages in Gboard	Gboard で言語を管理
+Your car keyboard uses every language you turn on in Gboard	Gboard で有効にしたすべての言語に自動対応します
+Open Gboard settings to manage languages.	言語を管理するには Gboard の設定を開いてください。
+Tap keys to test	キーをタップしてテスト
+Tap to open keyboard	タップしてキーボードを開く
+Type on the keys to test	キーで入力してテストしてください
+Drag any corner or handle to resize, or type to test.	角やハンドルをドラッグしてサイズ変更するか、入力してテストできます。
+Patreon sign-in	Patreonへのログイン
+No favorites in your dialer yet. Hold the search bar to add contacts	電話アプリにお気に入りがまだありません。検索バーを長押しして連絡先を追加してください
+No junk on YouTube	YouTubeをすっきり
+Hides Shorts and community posts with their photos, polls and comments, so only videos and playlists are left. YouTube restarts when you change this. Supports both YouTube & Morphe YouTube.	ショートと、写真・アンケート・コメント付きのコミュニティ投稿を非表示にし、動画と再生リストだけを残します。変更するとYouTubeが再起動します。YouTube と Morphe YouTube の両方に対応しています。
+Only with No junk on YouTube. Supports both YouTube & Morphe YouTube.	「YouTubeをすっきり」がオンのときのみ。YouTube と Morphe YouTube の両方に対応しています。
+Lock the slider	スライダーをロック
+Unlock Pixel Suite	Pixel Suite のロックを解除
+Where did you join?	どこで参加しましたか？
+Sign in the same way, and everything unlocks.	同じ方法でログインすると、すべて使えるようになります。
+Both unlock everything. Choose where you'd like to join.	どちらでもすべて使えます。参加する場所を選んでください。
+Already a member? Unlock	すでにメンバーですか？解除する
+Choose your plan	プランを選ぶ
+On the page, tap Join and choose Pay annually or Pay monthly.	ページで Join をタップし、年払いか月払いを選んでください。
+Unlock your membership	メンバーシップを有効にする
+Enter your code	コードを入力
+Check your inbox and Junk/Spam folder. No code? Make sure it's the address you joined with.	受信トレイと迷惑メールを確認してください。届かない場合は、参加時のアドレスか確認してください。
+Send code	コードを送信
+Send a new code	新しいコードを送信
+1 month free	1か月無料
+{0} months free	{0}か月無料
+Save {0}%	{0}% お得
+Yearly	年払い
+Monthly	月払い
+a year	／年
+a month	／月
+Only {0} a month	月あたりわずか {0}
+Cancel anytime	いつでも解約可能
+Join or sign in	参加またはログイン
+See the plans	プランを見る
+Sign in with Buy Me a Coffee	Buy Me a Coffee でログイン
+Member ✓	メンバー ✓
+Member verified	メンバーシップを確認しました
+Account	アカウント
+Thank you for supporting Pixel Suite. Everything is unlocked.	Pixel Suite を支援していただきありがとうございます。すべて使えます。
+Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙	Patreon または Buy Me a Coffee で参加すると、すべて使えるようになります。プロジェクトを支えてくれてありがとう。💙
+Sign-in expired. Please sign in again.	ログインの期限が切れました。もう一度ログインしてください。
+The code is incorrect or expired. Request a new code.	コードが違うか、期限切れです。新しいコードを取得してください。
+This membership is no longer active.	このメンバーシップは無効になっています。
+Couldn’t send the email. Please try again in a minute.	メールを送信できませんでした。1分後にもう一度お試しください。
+Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.	メンバーは、車でどのアプリも使える新しい Android Auto、Widgets feed、Pixel search、Chrome+ と Gboard+、広告ブロッカーと VPN、通話録音付きの Pixel dialer、広告のない Google フィードを使えます。いただいた支援はすべてアプリに使われます。Android や Google アプリの更新への対応、壊れた機能の修正、新機能の開発です。
+Unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+, Gboard+, the Ad Blocker, VPN, call recording and an ad-free Google feed.	車でどのアプリも使える新しい Android Auto、Widgets feed、Pixel search、Chrome+、Gboard+、広告ブロッカー、VPN、通話録音、広告のない Google フィードを使えるようにします。
+Upgrade to yearly	年払いにアップグレード
+Only for members: pay for {0} months, get {1}.	メンバー限定: {0}か月分の料金で{1}か月使えます。
+On Patreon, choose Annual and confirm. We add the extra month for you.	Patreon で年払いを選んで確定してください。追加の1か月はこちらで付けます。
+for {0} months	{0}か月分
+Yearly member ✓	年間メンバー ✓
+Unsafe versions	安全でないバージョン
+Some features may not work with these versions. Tap the green one to get the version that was tested.	これらのバージョンでは一部の機能が動かないことがあります。緑のバージョンをタップすると、テスト済みのものを入手できます。
+Join the members' Telegram	メンバー用Telegramに参加
+Opening Telegram…	Telegramを開いています…
+Install Telegram first.	先にTelegramをインストールしてください。
+The members' Telegram opens soon.	メンバー用Telegramは近日公開です。
+This group is for members.	このグループはメンバー専用です。
+Sign in again, then try once more.	もう一度ログインしてからお試しください。
+Your membership couldn't be checked. Try again shortly.	メンバーシップを確認できませんでした。しばらくしてからもう一度お試しください。
+Try again in an hour.	1時間後にもう一度お試しください。
+Member since {0}	{0}からメンバー
+Renews on {0}	{0}に更新
+Paid until {0}	{0}まで支払い済み
+If you stop, you get 1 more month for free.	やめた場合は、さらに1か月無料で使えます。
+Monthly or yearly	月額または年額
+One plan, everything unlocked	1つのプランですべて解放
+Prefer to pay yearly? {0} a year on Buy Me a Coffee	年払いがよい場合は、Buy Me a Coffeeで年額{0}
+Don't share your code with anyone. It also works on a new phone, and using it signs you out on your other phones.	コードは誰にも教えないでください。新しいスマートフォンでも使え、使うとほかのスマートフォンからはログアウトされます。
+Use an email address instead	代わりにメールアドレスを使う
+Enter the email address you joined with on Buy Me a Coffee, or your exclusive code.	Buy Me a Coffee の登録に使ったメールアドレスか、専用コードを入力してください。
+Check your exclusive code and try again.	専用コードを確認して、もう一度お試しください。
+Code found	コードが見つかりました
+Do you want to sign in?	ログインしますか？
+Sign in	ログイン

@@ -66,6 +66,8 @@ final class ChromeCosmetic {
         Xp.hookAllMethods(proxy, "documentLoadedInPrimaryMainFrame", cb);
         try { ChromeLayout.navInstall(l, proxy, sWebContents); } catch (Throwable ignored) { }
         sInstalled = true;
+        ChromeOwnBar.install(l);
+        ChromeFace.install(l);
         try { ChromeShield.install(l); } catch (Throwable ignored) { }
         try { ChromeDarkPages.install(l); } catch (Throwable ignored) { }
     }

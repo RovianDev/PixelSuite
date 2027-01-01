@@ -385,8 +385,8 @@ final class ChromeFolders {
         return sIconTop >= 0 ? sIconTop : 11 * v.getResources().getDisplayMetrics().density;
     }
 
-    private static final HashMap<String, Bitmap> sIcons = new HashMap<String, Bitmap>();
-    private static final HashMap<String, Boolean> sFull = new HashMap<String, Boolean>();
+    private static final HashMap<String, Bitmap> sIcons = new Keep<String, Bitmap>(96);
+    private static final HashMap<String, Boolean> sFull = new Keep<String, Boolean>(400);
 
     private static String hash(String s) {
         try {
@@ -444,9 +444,10 @@ final class ChromeFolders {
         p.setStyle(Paint.Style.FILL);
         c.drawOval(r, p);
         Bitmap mine = ChromeTileIcons.custom(ctx, s.url);
-        Bitmap b = mine != null ? mine : iconOf(ctx, s.url);
+        Bitmap hq = mine == null ? ChromeTileHq.get(ctx, s.url) : null;
+        Bitmap b = mine != null ? mine : hq != null ? hq : iconOf(ctx, s.url);
         if (b != null) {
-            boolean full = mine != null || Boolean.TRUE.equals(sFull.get(s.url));
+            boolean full = mine != null || (hq != null ? ChromeTileHq.isFull(s.url) : Boolean.TRUE.equals(sFull.get(s.url)));
             int save = c.save();
             Path clip = new Path();
             clip.addOval(r, Path.Direction.CW);
@@ -587,7 +588,7 @@ final class ChromeFolders {
         return f == null ? Integer.MAX_VALUE : f.pos;
     }
 
-    private static final WeakHashMap<ViewGroup, HashMap<Integer, FolderTile>> sViews = new WeakHashMap<ViewGroup, HashMap<Integer, FolderTile>>();
+    private static final OwnMap<ViewGroup, HashMap<Integer, FolderTile>> sViews = new OwnMap<ViewGroup, HashMap<Integer, FolderTile>>();
 
     static void ensure(ViewGroup grid) {
         if (!ChromeSpeedDial.on(grid, true)) return;
@@ -635,7 +636,9 @@ final class ChromeFolders {
 
     private static final WeakHashMap<View, WeakReference<Object>> sGroups = new WeakHashMap<View, WeakReference<Object>>();
 
+    private static final WeakHashMap<Object, Boolean> sBridges = new WeakHashMap<Object, Boolean>();
     static void group(Object bridge) {
+        sBridges.put(bridge, true);
         try {
             Object group = null;
             for (Field f : fields(bridge.getClass())) { Object o = f.get(bridge); if (o != null && !(o instanceof Number)) { group = o; break; } }
@@ -654,8 +657,14 @@ final class ChromeFolders {
     }
 
     private static Object groupOf(View grid) {
-        WeakReference<Object> r = sGroups.get(grid);
-        return r == null ? null : r.get();
+        Object g = known(grid); if (g != null) return g;
+        for (Object bridge : new ArrayList<Object>(sBridges.keySet())) if (bridge != null) group(bridge);
+        return known(grid);
+    }
+
+    private static Object known(View grid) {
+        for (Object v = grid; v instanceof View; v = ((View) v).getParent()) { WeakReference<Object> r = sGroups.get(v); Object g = r == null ? null : r.get(); if (g != null) return g; }
+        return null;
     }
 
     private static Object sites(Object group) throws Exception {
@@ -672,8 +681,7 @@ final class ChromeFolders {
             if (!g.getType().getName().endsWith("MostVisitedSitesBridge")) continue;
             Object bridge = g.get(sites);
             if (bridge == null) return 0;
-            for (Class<?> k = bridge.getClass(); k != null && k != Object.class; k = k.getSuperclass())
-                for (Field f : k.getDeclaredFields()) if (f.getType() == long.class && !Modifier.isStatic(f.getModifiers())) { f.setAccessible(true); return f.getLong(bridge); }
+            return ChromeDialBookmarks.pointerOf(bridge);
         }
         return 0;
     }
@@ -814,7 +822,8 @@ final class ChromeFolders {
                     if (app != null) prefs(app).edit().putInt("sd_delete_" + version(app) + "_" + h.getClass().getName(), sDeleteId).apply();
                 }
             }
-            if (sDeleteId < 0) return false;
+            int deleteId = sDeleteId >= 0 ? sDeleteId : ChromeDialBookmarks.deleteId();
+            if (deleteId < 0) return false;
             Object group = groupOf(grid);
             Object sites = group == null ? null : sites(group);
             long ptr = sites == null ? 0 : bridgePointer(sites);
@@ -823,7 +832,7 @@ final class ChromeFolders {
             if (ptr == 0 || url == null) return false;
             Method m = Class.forName("J.N", false, tile.getClass().getClassLoader()).getDeclaredMethod("ZJO", int.class, long.class, Object.class);
             m.setAccessible(true);
-            Object ok = m.invoke(null, sDeleteId, ptr, url);
+            Object ok = m.invoke(null, deleteId, ptr, url);
             return Boolean.TRUE.equals(ok);
         } catch (Throwable t) {
             return false;
@@ -835,9 +844,9 @@ final class ChromeFolders {
         try {
             Object group = groupOf(grid);
             Object sites = group == null ? null : sites(group);
+            ClassLoader l = grid.getClass().getClassLoader();
+            if (loadInTab(grid, l, s.url, newTab)) { opened(null); return; }
             if (sites != null) {
-                ClassLoader l = grid.getClass().getClassLoader();
-                if (loadInTab(sites, l, s.url, newTab)) return;
                 Class<?> bridge = Class.forName("org.chromium.chrome.browser.suggestions.mostvisited.MostVisitedSitesBridge", false, l);
                 Class<?> gurlClass = Class.forName("org.chromium.url.GURL", false, l);
                 Method make = bridge.getDeclaredMethod("makeSiteSuggestion", String.class, gurlClass, int.class, int.class, int.class);
@@ -855,38 +864,63 @@ final class ChromeFolders {
                         sf.set(tile, suggestion);
                         m.setAccessible(true);
                         m.invoke(sites, newTab ? 4 : 1, tile);
-                        return;
+                        opened(null); return;
                     }
                 }
             }
-        } catch (Throwable t) { }
+        } catch (Throwable t) { if (sWhy == null) sWhy = t.getClass().getSimpleName() + ": " + t.getMessage(); }
+        opened(sWhy != null ? sWhy : groupOf(grid) == null ? "the page's own list wasn't found (" + grid.getClass().getSimpleName() + ", " + sBridges.size() + " lists, " + sGroups.size() + " grids)" : sWhy == null ? "the list of sites wasn't found" : sWhy);
         try {
             Context c = grid.getContext();
             c.startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(s.url)).setPackage(c.getPackageName()).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
         } catch (Throwable ignored) { }
     }
 
-    private static boolean loadInTab(Object sites, ClassLoader l, String url, boolean newTab) {
+    private static boolean loadInTab(View grid, ClassLoader l, String url, boolean newTab) {
         try {
             Class<?> params = Class.forName("org.chromium.content_public.browser.LoadUrlParams", false, l);
             Class<?> tab = Class.forName("org.chromium.chrome.browser.tab.Tab", false, l);
             Constructor<?> make = params.getDeclaredConstructor(String.class, int.class);
             make.setAccessible(true);
-            for (Field f : fields(sites.getClass())) {
-                Object d = f.get(sites);
-                if (d == null) continue;
-                for (Class<?> k = d.getClass(); k != null && k != Object.class; k = k.getSuperclass()) {
-                    for (Method m : k.getDeclaredMethods()) {
+            ArrayList<Object> places = null;
+            for (Object bridge : new ArrayList<Object>(sBridges.keySet())) if (bridge != null) { boolean[] here = {false}; ArrayList<Object> some = around(bridge, 4, grid, here); if (here[0]) { places = some; break; } if (sBridges.size() == 1) places = some; }
+            if (places == null) { sWhy = "none of " + sBridges.size() + " lists belongs to this page"; return false; }
+            java.util.HashSet<Class<?>> seen = new java.util.HashSet<Class<?>>();
+            for (Object d : places) {
+                for (Class<?> k = d.getClass(); k != null && k != Object.class && seen.add(k); k = k.getSuperclass()) {
+                    Method[] ms;
+                    try { ms = k.getDeclaredMethods(); } catch (Throwable missing) { continue; }
+                    for (Method m : ms) {
                         Class<?>[] p = m.getParameterTypes();
-                        if (p.length != 2 || p[0] != int.class || p[1] != params || Modifier.isStatic(m.getModifiers()) || !tab.isAssignableFrom(m.getReturnType())) continue;
+                        if (p.length != 2 || p[0] != int.class || p[1] != params || Modifier.isStatic(m.getModifiers()) || Modifier.isAbstract(m.getModifiers()) || !tab.isAssignableFrom(m.getReturnType())) continue;
                         m.setAccessible(true);
                         m.invoke(d, newTab ? 4 : 1, make.newInstance(url, 2));
                         return true;
                     }
                 }
             }
-        } catch (Throwable ignored) { }
+            sWhy = "nothing that opens a site in " + places.size() + " parts";
+        } catch (Throwable t) { Throwable c = t.getCause() == null ? t : t.getCause(); sWhy = c.getClass().getSimpleName() + ": " + c.getMessage(); }
         return false;
+    }
+
+    private static ArrayList<Object> around(Object from, int steps, View grid, boolean[] here) {
+        ArrayList<Object> all = new ArrayList<Object>(); java.util.IdentityHashMap<Object, Boolean> seen = new java.util.IdentityHashMap<Object, Boolean>(); all.add(from); seen.put(from, true); int at = 0;
+        for (int s = 0; s < steps; s++) for (int end = all.size(); at < end && all.size() < 900; at++) {
+            Object o = all.get(at); for (Field f : fields(o.getClass())) { Object d; try { d = f.get(o); } catch (Throwable closed) { continue; } if (d == grid) here[0] = true; if (part(d) && seen.put(d, true) == null) all.add(d); }
+        }
+        return all;
+    }
+
+    private static volatile String sWhy;
+
+    private static void opened(String bad) {
+        if (bad == null) Health.solved("ChromeFolders", "Opening"); else Health.problem("ChromeFolders", "Opening", "A site from a folder opened in a tab of its own, so Back leaves Chrome: " + bad); sWhy = null;
+    }
+
+    private static boolean part(Object o) {
+        if (o == null || o instanceof Context || o instanceof View || o instanceof CharSequence || o.getClass().isArray()) return false;
+        String n = o.getClass().getName(); return !n.startsWith("java.") && !n.startsWith("android.") && !n.startsWith("androidx.");
     }
 
     private static boolean addBack(ViewGroup grid, Site s, Integer pos) {
@@ -1035,9 +1069,11 @@ final class ChromeFolders {
         v.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);
         if (f.single && !f.sites.isEmpty()) {
             final Site site = f.sites.get(0);
-            menuAbove(v, new String[]{"Open in new tab", "Edit", "Remove"}, new Pick() {
+            final boolean own = ChromeTileIcons.custom(v.getContext(), site.url) != null;
+            menuAbove(v, own ? new String[]{"Open in new tab", "Edit", "Remove", "Reset icon"} : new String[]{"Open in new tab", "Edit", "Remove"}, new Pick() {
                 public void picked(int item) {
                     if (!folderAllowed(v.getContext())) return;
+                    if (item == 3) { ChromeTileIcons.reset(v.getContext(), site.url, v); v.invalidate(); return; }
                     if (item == 0) openSite(grid, site, true);
                     else if (item == 1) edit(v.getContext(), site, new Runnable() { public void run() { save(v.getContext()); v.invalidate(); } });
                     else { drop(v.getContext(), f, 0); ensure(grid); grid.requestLayout(); TileAdd.ensure(grid); }
@@ -1748,9 +1784,11 @@ final class ChromeFolders {
             performHapticFeedback(HapticFeedbackConstants.LONG_PRESS);
             setElevation(6 * getResources().getDisplayMetrics().density);
             animate().scaleX(1.1f).scaleY(1.1f).setDuration(160).setInterpolator(ChromeTabTransition.DECELERATE).start();
-            menu = menuAbove(this, new String[]{"Open in new tab", "Edit", "Move to speed dial", "Remove"}, new Pick() {
+            final boolean own = ChromeTileIcons.custom(panel.a, site.url) != null;
+            menu = menuAbove(this, own ? new String[]{"Open in new tab", "Edit", "Move to speed dial", "Remove", "Reset icon"} : new String[]{"Open in new tab", "Edit", "Move to speed dial", "Remove"}, new Pick() {
                 public void picked(int item) {
                     if (!folderAllowed(panel.a)) return;
+                    if (item == 4) { ChromeTileIcons.reset(panel.a, site.url, panel.a.getWindow().getDecorView()); invalidate(); return; }
                     if (item == 0) panel.openSite(site, true);
                     else if (item == 1) edit(panel.a, site, new Runnable() { public void run() { panel.changed(); invalidate(); } });
                     else if (item == 2) panel.takeOut(site);
@@ -1886,7 +1924,8 @@ final class ChromeFolders {
     private static List<Field> fields(Class<?> c) {
         List<Field> out = new ArrayList<Field>();
         for (Class<?> k = c; k != null && k != Object.class; k = k.getSuperclass()) {
-            for (Field f : k.getDeclaredFields()) {
+            Field[] all; try { all = k.getDeclaredFields(); } catch (Throwable missing) { continue; }
+            for (Field f : all) {
                 if (Modifier.isStatic(f.getModifiers()) || f.getType().isPrimitive()) continue;
                 try { f.setAccessible(true); out.add(f); } catch (Throwable ignored) { }
             }

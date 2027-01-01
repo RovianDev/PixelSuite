@@ -81,7 +81,7 @@ final class GameMenu extends View {
         m.dialog.setOnDismissListener(x -> PixelStack.arcadeOpen(null, null));
         m.dialog.show();
         PixelStack.arcadeOpen(m.dialog, a);
-        PixelStack.handOff(logo, mark, left, right);
+        PixelStack.glideTo(logo, mark, left, right);
     }
 
     long since() { return SystemClock.uptimeMillis() - stateAt; }

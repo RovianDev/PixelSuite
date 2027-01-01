@@ -142,7 +142,7 @@ final class ChromeSpeedDial {
                         for (Object o : all) if (source(o) == 3) mine.add(o);
                         java.util.ArrayList<ChromeFolders.Site> sites = new java.util.ArrayList<ChromeFolders.Site>();
                         for (Object o : mine) { ChromeFolders.Site x = ChromeFolders.siteOf(o); if (x != null) sites.add(x); }
-                        ChromeDialBookmarks.tiles(sites);
+                        ChromeDialBookmarks.tiles(sites, p.thisObject);
                         if (mine.size() != all.size()) {
                             p.args[i] = mine;
                             if (sLeftOut != all.size() - mine.size()) { sLeftOut = all.size() - mine.size(); }

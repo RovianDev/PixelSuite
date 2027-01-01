@@ -392,7 +392,7 @@ final class PixelStack {
         sOwner = a == null ? null : new java.lang.ref.WeakReference<Activity>(a);
     }
 
-    static void handOff(final View logo, final ImageView mark, final View left, final View right) {
+    static void glideTo(final View logo, final ImageView mark, final View left, final View right) {
         Object mk = logo.getTag(TAG_MARK);
         if (mk instanceof HoldMark) { ((HoldMark) mk).e = 0f; try { logo.getRootView().getOverlay().remove((HoldMark) mk); } catch (Throwable ignored) { } logo.setTag(TAG_MARK, null); }
         logo.setAlpha(0f);

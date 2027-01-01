@@ -85,6 +85,8 @@ final class Flashlight {
     private static boolean handleIfTorch(Object gls) {
         final Context ctx = context(gls);
         if (ctx == null) return false;
+        if (TouchLock.ended()) return true;
+        PowerKeys.sLaunched = SystemClock.uptimeMillis();
         ensureInit(gls);
         if (!sTorchSelected) return false;
 

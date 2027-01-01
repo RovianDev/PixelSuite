@@ -12,7 +12,7 @@ final class SettingsText {
    int close=raw.indexOf("**",open+2);if(close<0){out.append(raw.substring(at));break;}
    out.append(raw.substring(at,open));int start=out.length();out.append(raw.substring(open+2,close));out.setSpan(new StyleSpan(Typeface.BOLD),start,out.length(),Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);at=close+2;
   }
-  for(int i=0;i<out.length();i++)if(out.charAt(i)=='→'||out.charAt(i)=='>')out.setSpan(new Arrow(),i,i+1,Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+  boolean keys=out.toString().indexOf('<')>=0;   for(int i=0;i<out.length();i++)if(out.charAt(i)=='→'||out.charAt(i)=='>'&&!keys)out.setSpan(new Arrow(),i,i+1,Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
   return out;
  }
  private static final class Arrow extends ReplacementSpan {

@@ -44,13 +44,16 @@ final class HealthPage {
         n("Widgets feed", true, "WidgetPanel", "FeedPreview", "WidgetGrid", "WidgetStore");
         n("Pixel search", true, "PixelSearch", "SearchOverlay", "SearchIndex", "SearchAction", "SearchWidget");
         n("Call recording", true, "CallRecording");
+        n("Patreon sign-in", false, "PatronAccess", "PatronKeep", "HomePlaces", "PatronUi");
+        n("Join and sign in", false, "JoinBloom");
+        n("Three YouTube videos in a row at half of the car's screen", false, "TubeWide");
         n("Watch eSIM", true, "WatchEsim");
         n("Ad blocker", true, "AdBlock", "ChromeShield", "ChromeCosmetic", "ChromeExtensions");
         n("Dark pages", true, "DarkPages", "ChromeDarkPages");
         n("VPN for Chrome", true, "ChromeVpn");
         n("Gboard", true, "GboardPlus", "GboardMain", "GboardAutoCorrect", "GboardToolbar");
         n("Search in Chrome", false, "ChromeTextSearch");
-        n("Chrome", true, "ChromeLayout", "ChromeFolders", "ChromeDialBookmarks", "ChromeFeedSpinner", "ChromeSpeedDial", "ChromeScrollCapture");
+        n("Chrome", true, "ChromeLayout", "ChromeFolders", "ChromeDialBookmarks", "ChromeFeedSpinner", "ChromeSpeedDial", "ChromeScrollCapture", "ChromeFace");
         n("Super Dark-Mode", false, "SuperDark", "SuperDarkApps", "SuperDarkDialogs", "ChromeSuperDark", "ScrimTint");
         n("Frosted Glass", false, "ComposeFrost", "PromptStyle", "FrostedSurface");
         n("Frosted Gboard", false, "GboardFrost");
@@ -64,20 +67,57 @@ final class HealthPage {
         n("Files (system)", false, "DocumentsSort", "FolderSpeed");
         n("Files by Google", false, "FilesSort");
         n("Double tap to sleep", false, "DoubleTapSleep");
-        n("Tap or Double-tap to wake", false, "DoubleTapWake", "LockPinGuard");
-        n("Play Store blocker", false, "StoreBlocker", "Downgrade");
+        n("Tap or double tap to wake", false, "DoubleTapWake", "LockPinGuard");
+        n("Play Store blocker", false, "StoreBlocker", "StoreLock", "Downgrade");
         n("App drawer folders", false, "DrawerFolders", "DrawerFolderDots", "DrawerSectionLabel", "DrawerScrollEdges");
         n("Folder options", false, "FolderRules", "OneAppFolders", "FolderSort");
         n("Flashlight and camera shortcuts", false, "Flashlight", "VolumeCamera");
         n("Hold power button when locked", false, "PowerHold");
         n("Force stop", false, "ForceStop");
+        n("Share APK", false, "ShareApk", "BloomCard");
+        n("Keep root through updates", false, "RootKeep", "RootKeepSystem", "RootPanel", "RootKeepProvider");
+        n("System report", false, "SystemReport");
         n("Rename apps", false, "GoogleAliases");
         n("Pixel launcher", false, "LauncherFeatures", "ScatterEffect", "SearchDock", "HomeOptions", "HoldMenu");
         n("Clipboard on the lock screen", false, "LockClipboard");
         n("Open apps without unlocking", false, "LockOpen");
         n("Lock screen", false, "LockChipTap", "LockTapHistory");
-        n("Miscellaneous", false, "MiscSystem", "RefreshRate90", "StatusBarFade", "StatusBarRegions", "SettingsActivity", "ProfileHeader", "Backup", "HealthPage", "CtsWatch", "UnlockRippleGuard");
+        n("Miscellaneous", false, "AppBars", "MiscSystem", "RefreshRate90", "StatusBarFade", "StatusBarRegions", "SettingsActivity", "SliderLock", "ProfileHeader", "Backup", "HealthPage", "CtsWatch", "UnlockRippleGuard");
         n("Navigation buttons", false, "NavStrip", "NavButtons");
+        n("Pixel Suite options", false, "PixelKit", "PixelKitList", "PixelScene", "PixelScenes", "OwnWall", "CarStudio");
+        n("Status bar", false, "PixelBar", "PixelMore", "PixelExtra", "PixelIsland", "PixelReal");
+        n("Quick settings", false, "PixelShade", "HeaderPicture", "QuickTiles", "OwnTiles", "ColorNames", "ColorSheet", "Always");
+        n("Movements", false, "PixelMotion", "Front");
+        n("Double-press power button", false, "PowerKeys");
+        n("Hold three fingers to crop", false, "PixelCrop");
+        n("Google feed", true, "SideFeed", "FeedHome", "FeedBar", "FeedLinks", "FeedAccount", "FeedCards", "LockAwake");
+        n("Keep widgets up to date", false, "WidgetKeep");
+        n("Order and resolution in your car", true, "AutoOrder");
+        n("Keyboard in your car", true, "AutoKeys");
+        n("Same app on your phone and in your car", true, "AutoBoth");
+        n("Split screen in your car", true, "AutoSplit");
+        n("Sound and picture in your car", true, "CarSound");
+        n("Fast app list in your car", true, "AutoFast"); n("Steady picture in your car", true, "AutoCalm");
+        n("Card next to the map in your car", true, "AutoCard");
+        n("Video on the car's screen while you drive", true, "kit_auto_drive");
+        n("Android Auto watch", true, "AutoGuard");
+        n("Touch lock", false, "TouchLock");
+        n("Bubbles", false, "PixelBubbles");
+        n("Media volume steps", false, "PixelSteps");
+        n("Readable notifications", false, "NoteText");
+        n("Workspace", false, "PixelDesk", "DeskArea", "DeskBack", "DeskFly", "DeskGrip", "DeskPick", "DeskSets", "DeskStudio");
+        n("Share, open and text menus", false, "PixelMenus");
+        n("WhatsApp calls from dialer", false, "WhatsAppCallFix");
+        n("WhatsApp call recording", false, "WaRecord");
+        n("Recordings folder in Pixel dialer", false, "DialerLibrary");
+        n("Two lines on the call button", false, "DialerLines", "DialerSaid");
+        n("WhatsApp Calls in the gallery", false, "DialerGallery");
+        n("Recordings play in Pixel dialer", false, "DialerPlay");
+        n("Speaker button in Pixel dialer", false, "DialerSound");
+        n("Call screen in Pixel dialer", false, "DialerScreen");
+        n("Names in Pixel dialer's calls", false, "DialerNames");
+        n("Gboard+ after a restart", true, "GboardFreshStart");
+        n("Switch (,.) with (<>) on ?123", true, "GboardAngles");
         n("OTA blocker", false, "OtaBlocker");
         n("Autofill OTP", false, "OtpFill");
         n("Google Photos", false, "PhotosDarkPanel", "PhotosEditor", "PhotosShareColors", "PhotosToasts");
@@ -88,7 +128,7 @@ final class HealthPage {
         n("Landscape recent apps", false, "RecentsLandscape");
         n("Screen recording sheet", false, "ScreenRecordTidy");
         n("Free screenshot crop", false, "ScreenshotEditor");
-        n("Reduce screenshot delay", false, "ScreenshotWarm");
+        n("Faster screenshots", false, "ScreenshotWarm");
         n("Settings", false, "SettingsScrollEdges", "SettingsSearchTone");
         n("Share menu", false, "ShareSheet");
         n("Show FPS", false, "ShowFps");
@@ -100,19 +140,19 @@ final class HealthPage {
         n("Pixel Suite", false, "Defaults", "SystemRev", "Health", "?");
 
         n("Hold menu", false, "ComposeMenu", "MenuSection", "MenuFont", "MenuOrder", "MenuOrderList", "MenuCheck", "PopupAbove", "DrawerPopupLayout", "DrawerFolderMenu",
-                "FolderOptions", "HeldIcon", "PausedShortcuts", "BadgeClear", "OptionsLook");
+                "FolderOptions", "MenuWindow", "HeldIcon", "PausedShortcuts", "BadgeClear", "OptionsLook");
         n("Pixel launcher", false, "KeepSyncBadge", "LauncherHideSearch", "LauncherHideGlance", "LauncherHideMotion", "LauncherIcon", "LauncherIconPack", "LauncherLabelSizing",
                 "LauncherSearchAliases", "LauncherData", "LauncherGlyph", "MultiDrag", "ShapeWatch", "FolderDrag", "FolderCloseClip", "FolderGridSizing", "FolderPush",
                 "FolderReorder", "ThemeFolderRestore", "Balloon", "ThemedIconEdges", "SnackbarPlace", "FullBleedEdges", "IconEditor", "IconLabelScale", "IconPacks",
                 "HomeFolderApps", "HomeLayout", "DropIndicator", "DropThud", "SearchEditor", "RestartPill");
         n("App drawer folders", false, "DrawerDrag", "DrawerHomeTarget", "DrawerFolderAlignment", "DrawerIconColors", "DrawerOrder", "DrawerPlace");
         n("Frosted Glass", false, "BackdropSurface", "GlassRim", "PillFrost", "HoleFrost", "AppFrost", "WindowFrost", "FrostedDialog", "SurfaceStyle", "AppSurfaces",
-                "ThemeGlass", "LookCheck", "SoftScrollEdges");
+                "MenuGlass", "ThemeGlass", "LookCheck", "SoftScrollEdges");
         n("Super Dark-Mode", false, "SuperDarkPalette", "DarkChips");
         n("Free screenshot crop", false, "TextTool", "StudioToolbar", "StudioItems", "StudioNames", "StudioSupport", "StudioZoom", "CropKeep", "CropLook", "CropGrab",
                 "CropHit", "CropRemember", "TopBarKeep", "PenOnTop", "Doodle", "DoodleOverlay", "InkZoom", "StrokeFence", "CaptionDeselect");
         n("Chrome", true, "ChromeGeo", "ChromeUrlBar", "ChromeTileIcons", "ChromeTabTransition", "ChromeTabGrid", "ChromeCutout", "ChromeBarIcons",
-                "ChromeIncognitoPlus", "ChromeSheetMotion", "ChromeSiteSettings", "TileAdd", "TileDrag");
+                "ChromeOwnBar", "ChromeIncognitoPlus", "ChromeSheetMotion", "ChromeSiteSettings", "TileAdd", "TileDrag");
         n("Gboard", true, "GboardClipAll", "GboardToasts", "GboardSelectMenu", "GboardBarEditor", "GboardResizer");
         n("Google Photos", false, "PhotosTabs", "PhotosSave", "PhotosNames");
         n("Rename apps", false, "GoogleAppCards", "AliasBridgeAccess", "AliasProvider");
@@ -125,6 +165,7 @@ final class HealthPage {
         String n = NAME.get(cls);
         if (n != null) return n;
         if (cls == null) return "Pixel Suite";
+        if (cls.startsWith(PixelKit.HEALTH)) return PixelKit.healthTitle(cls);
         String[][] byStart = {
                 {"ChromeTextSearch", "Search in Chrome"}, {"Chrome", "Chrome"}, {"Gboard", "Gboard"}, {"Photos", "Google Photos"}, {"Drawer", "App drawer folders"},
                 {"Menu", "Hold menu"}, {"Popup", "Hold menu"}, {"Launcher", "Pixel launcher"}, {"Folder", "Folder options"}, {"Home", "Pixel launcher"}, {"Icon", "Pixel launcher"},
@@ -167,6 +208,14 @@ final class HealthPage {
         return f;
     }
 
+    private static final String LEARNED = "pixelsuite_learned"; private static volatile HashSet<String> sMissing;
+    static java.util.Set<String> missing(Context c) {
+        HashSet<String> s = sMissing; if (s != null) return s; s = new HashSet<String>(c.getSharedPreferences(LEARNED, Context.MODE_PRIVATE).getStringSet("missing", new HashSet<String>())); return sMissing = s;
+    }
+    static void learn(Context c) {
+        try { HashSet<String> s = new HashSet<String>(); for (Feature f : read(c).features.values()) if (f.state == S_YELLOW) s.addAll(f.parts); if (s.equals(missing(c))) return; sMissing = s; c.getSharedPreferences(LEARNED, Context.MODE_PRIVATE).edit().putStringSet("missing", s).commit(); }
+        catch (Throwable t) { Health.caught(t); }
+    }
     static Model read(Context c) {
         Model m = new Model();
         try { m.installed = c.getPackageManager().getPackageInfo(c.getPackageName(), 0).lastUpdateTime; } catch (Throwable t) { m.installed = 0; }
@@ -266,7 +315,7 @@ final class HealthPage {
     static int color(int state) { return state == S_RED ? RED : state == S_YELLOW ? YELLOW : state == S_BLUE ? BLUE : GREEN; }
     static String word(int state) { return state == S_RED ? "Not working" : state == S_YELLOW ? "Incompatible" : state == S_BLUE ? "Premium" : "Working"; }
 
-    static final String[] GROUPS = {"Errors", "Normal features", "Patreon features", "Incompatible"};
+    static final String[] GROUPS = {"Errors", "Normal features", "Membership features", "Incompatible"};
 
     static int group(Feature f) { return f.state == S_RED ? 0 : f.state == S_YELLOW ? 3 : f.premium ? 2 : 1; }
     private static int rank(int s) { return s; }
@@ -374,6 +423,7 @@ final class HealthPage {
         top.addView(share, sl);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2); lp.bottomMargin = dp(a, 12);
         page.addView(top, lp);
+        unsafe(a, page, ink);
 
         int section = -1;
         for (final Feature f : sorted(m)) {
@@ -391,7 +441,7 @@ final class HealthPage {
             head.addView(dot, dl);
             LinearLayout titles = new LinearLayout(a); titles.setOrientation(LinearLayout.VERTICAL);
             titles.addView(line(a, I18n.cs(f.name).toString(), 16, f.premium ? BLUE : ink, true));
-            TextView st = line(a, f.locked ? t("Watch eSIM".equals(f.name) ? "Locked" : "Unlock with Patreon") : t(word(f.state)) + "  ·  " + join(f.scopes), 12, color(f.state), false);
+            TextView st = line(a, f.locked ? t("Watch eSIM".equals(f.name) ? "Locked" : "Unlock with a membership") : t(word(f.state)) + "  ·  " + join(f.scopes), 12, color(f.state), false);
             titles.addView(st);
             head.addView(titles, new LinearLayout.LayoutParams(0, -2, 1f));
             c.addView(head);
@@ -569,6 +619,7 @@ final class HealthPage {
         b.append("Made ").append(when.format(new Date())).append(m.marked ? " · last marked as working " + when.format(new Date(m.mark)) : " · never marked as working").append(m.installed > 0 ? " · this build installed " + when.format(new Date(m.installed)) : "").append("\n\n");
         int[] count = new int[4]; for (Feature f : m.features.values()) if (!f.locked) count[f.state]++;
         b.append("Not working ").append(count[S_RED]).append(" · Incompatible ").append(count[S_YELLOW]).append(" · Working ").append(count[S_GREEN]).append(" · Premium working ").append(count[S_BLUE]).append("\n\n");
+        for (String[] u : unsafeApps(c)) b.append("UNSAFE VERSION ").append(u[0]).append(' ').append(u[2]).append(", tested with ").append(u[3]).append('\n');
         int section = -1;
         for (Feature f : sorted(m)) {
             if (group(f) != section) { section = group(f); b.append("######## ").append(GROUPS[section].toUpperCase(Locale.US)).append(" ########\n\n"); }
@@ -1005,6 +1056,22 @@ final class HealthPage {
     private static String t(String en) { return I18n.cs(en).toString(); }
     private static String join(java.util.Collection<String> s) { StringBuilder b = new StringBuilder(); for (String x : s) b.append(b.length() > 0 ? ", " : "").append(x); return b.toString(); }
     private static String stamp(long t) { return new SimpleDateFormat("d MMM HH:mm", Locale.getDefault()).format(new Date(t)); }
+
+    private static ArrayList<String[]> unsafeApps(Context c) {
+        ArrayList<String[]> out = new ArrayList<String[]>(); android.content.pm.PackageManager pm = c.getPackageManager();
+        for (String[] s : SafeApps.LIST) try { android.content.pm.PackageInfo i = pm.getPackageInfo(s[0], 0); long code = ((Number) android.content.pm.PackageInfo.class.getMethod("getLongVersionCode").invoke(i)).longValue(); if (SafeApps.instead(s[0], i.versionName, code) != null) out.add(new String[]{s[0], String.valueOf(i.applicationInfo.loadLabel(pm)), i.versionName, s[1]}); } catch (Throwable gone) { }
+        return out;
+    }
+    private static void unsafe(final Activity a, LinearLayout page, int ink) {
+        ArrayList<String[]> all = unsafeApps(a); if (all.isEmpty()) return; LinearLayout c = card(a); boolean dark = FrostedSurface.dark(a); int red = dark ? 0xFFFF8A80 : 0xFFC62828, green = dark ? 0xFF81C995 : 0xFF1E8E3E;
+        c.addView(line(a, t("Unsafe versions"), 16, red, true)); TextView why = line(a, t("Some features may not work with these versions. Tap the green one to get the version that was tested."), 13, ink, false); why.setAlpha(0.8f); why.setPadding(0, dp(a, 4), 0, dp(a, 4)); c.addView(why);
+        for (final String[] s : all) {
+            TextView n = line(a, s[1], 14, ink, true); n.setPadding(0, dp(a, 10), 0, 0); c.addView(n); c.addView(line(a, s[2] + " (" + t("Unsafe") + ")", 13, red, false));
+            android.text.SpannableString g = new android.text.SpannableString(SafeApps.plain(s[3]) + " (" + t("Safe") + ")"); g.setSpan(new android.text.style.UnderlineSpan(), 0, SafeApps.plain(s[3]).length(), 0); TextView go = line(a, "", 14, green, true); go.setText(g); go.setPadding(0, dp(a, 6), 0, dp(a, 6));
+            go.setOnClickListener(v -> { try { a.startActivity(new Intent(Intent.ACTION_VIEW, SafeApps.link(s[0], s[3])).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); } catch (Throwable ignored) { } }); c.addView(go, new LinearLayout.LayoutParams(-2, -2));
+        }
+        LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2); lp.bottomMargin = dp(a, 12); page.addView(c, lp);
+    }
     private static LinearLayout card(Context a) {
         LinearLayout c = new LinearLayout(a); c.setOrientation(LinearLayout.VERTICAL);
         c.setPadding(dp(a, 18), dp(a, 16), dp(a, 18), dp(a, 16)); c.setBackground(AppSurfaces.card(a, 20));

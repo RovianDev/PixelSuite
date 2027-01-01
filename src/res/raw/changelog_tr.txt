@@ -1,3 +1,169 @@
+## v4.0.0
+🎆 **Mutlu Yıllar!** Harika bir yıl için teşekkürler. Bu, şimdiye kadarki en büyük güncellemem ve size yeni yıl hediyem.
+
+**💎 Patreon**
+
+🚗 Yeni Android Auto
+• **Yeni tasarım**: Google'ın yeni Android Auto tasarımını, tüm ekranı kaplayan haritalar ve widget'larla bugünden kullanın.
+• **Arabanızda istediğiniz uygulama**: Park halindeyken telefonunuzdaki herhangi bir uygulamayı arabanızın ekranında açın: YouTube, tarayıcı veya oyun gibi.
+• **Bölünmüş görünüm**: İki uygulamayı yan yana kullanın. Boyutlarını değiştirmek için aralarındaki çizgiyi sürükleyin. İki video aynı anda oynayabilir.
+• **Sürerken video**: Siz sürerken uygulamalar arabanın ekranında kalır. Varsayılan olarak kapalıdır ve risk size aittir. Lütfen dikkatli sürün.
+• **Telefonunuz arabanızda**: Telefonunuzun tamamını arabanın ekranında gösterir; o ekrana dokunarak kontrol edersiniz.
+• **Araç klavyesi**: Arabanın ekranı için yapılmış, Gboard dillerinizi içeren bir klavye. Boyutunu değiştirebilir ve taşıyabilirsiniz.
+• **Harita kartı**: Haritanın yanındaki kart, telefonunuzda çalanı veya bir uygulamanın tamamını gösterebilir.
+• **Uygulamalarım**: Yalnızca seçtiğiniz uygulamaların olduğu bir sekme; hepsini kaydırmak zorunda kalmazsınız.
+• **Uygulama sabitle**: Arabanın çubuğunda hangi uygulamaların kalacağını ve sıralarını seçin.
+• **Yeniden sırala**: Sekmeleri, uygulamaları ve favori kişileri istediğiniz yere taşıyın.
+• **Uygulamaları gizle**: Arabanızda görmek istemediğiniz uygulamaları kaldırın.
+• **Yatay uygulamalar**: Arabanın ekranını doldurması için yatay açılacak uygulamaları seçin.
+• **Sekmeler arasında kaydırma**: Uygulama listesinde ve telefon sayfasında sekme değiştirmek için sola veya sağa kaydırın.
+• **Arabanızda tuş takımı**: Telefon sayfasında tuş takımını hemen açan bir Çevir sekmesi var, yuvarlak tuşlara basmak daha kolay.
+• **Geri düğmesi**: Arabanın çubuğuna telefonunuzdaki gibi çalışan bir geri düğmesi ekler.
+• **Otomatik hotspot**: Telefonunuz arabaya bağlanınca hotspot açılır, siz ayrılınca kapanır.
+• **YouTube'da gereksiz şeyler yok**: Shorts'u ve topluluk gönderilerini kaldırır; yalnızca videoları ve oynatma listelerini görürsünüz. Arabada ve telefonda çalışır.
+• **Yan yana üç video**: YouTube, bölünmüş görünümde yan yana iki yerine üç video gösterir.
+• **Titreşim yok**: Arabanın ekranına her dokunduğunuzda telefonunuz titremez.
+• **Canlı önizleme**: Ayarlar sayfası arabanızın ekranını gösterir; her değişikliği yola çıkmadan görürsünüz.
+• **Sürpriz güncelleme yok**: Yeni bir sürüm bu özellikleri bozabileceği için Play Store, Android Auto'yu ve YouTube'u kendiliğinden güncelleyemez.
+
+🧩 Yeni akışlar, Chrome+, Gboard+ ve dahası
+• **Google akışı iki yanda**: Google akışını ana ekranda ve kilit ekranında soldan veya sağdan açın.
+• **Google akışını açmanın yeni yolu**: Google akışını açmak için yeni bir teknik geliştirdim. Google'ın kendisininkinden çok daha akıcı ve tutarlı.
+• **Akışlar sayfası**: Widget'larınızın ve Google akışının ayarları artık tek sayfada.
+• **Daha akıcı akışlar**: Ekranınız yalnızca Google akışına kaydırırken dinamik olarak 120 Hz'e kadar çıkar, sonra pil tasarrufu için geri iner. Widget'larınız da artık ilk kaydırmadan itibaren akıcı açılır.
+• **Chrome+ hızlı arama eşitlemesi**: Bir telefonda hızlı aramaya site ekleyin, diğer telefonlarınızda da görünsün.
+• **Chrome+ simgeleri**: Sitelerin simgeleri daha net ve yeni Simgeyi sıfırla düğmesi orijinalini geri getirir. Hesap resminiz de Chrome'da görünür.
+• **Gboard+**: Buzlu cam daha net, tuşlar saydam olabilir ve ?123 sayfasında < ile > işaretlerini boşluk çubuğunun yanına koyabilirsiniz.
+• **Pixel Arama**: Artık arka planını Buzlu Cam olmadan da saydam yapabilirsiniz.
+• **Pixel PDF**: Yakınlaştırın ve sayfayı iki parmakla her yöne taşıyın.
+
+📞 Yeni Pixel dialer 1.4
+• **İki hat**: İki SIM'iniz varsa hangisiyle arayacağınızı seçmek için arama düğmesini basılı tutun.
+• **Kopyalanan kayıtlar**: Eski kayıtları telefonunuza kopyalayın; uygulamada adı, tarihi ve süresiyle görünsün.
+• **WhatsApp Aramaları**: WhatsApp arama videolarınız galerinizde kendi albümüne kavuşur.
+• **Daha hızlı kayıtlar**: Binlerce kayıt olsa bile liste saniyeler içinde yüklenir.
+
+💛 Yeni üyelik
+• **Buy Me a Coffee**: Artık oradan da üye olabilirsiniz: aylık 5 $ veya yıllık 50 $. Patreon ile aynı özelliklerin kilidini açar.
+• **Otomatik kilit açma**: Buy Me a Coffee'de telefonunuzdaki bir Google hesabıyla ödeyin; Pixel Suite kendiliğinden açılır ve kilidi kalkar. Aynı anda tek telefonda çalışır.
+• **Özel kod**: Her Buy Me a Coffee üyesi hiç değişmeyen bir kod alır. Tek dokunuşla yeniden giriş yapmak veya yeni bir telefona geçmek için kullanın.
+• **Üyelik tarihleri**: Ne zaman katıldığınızı ve üyeliğinizin ne zaman yenileneceğini görün.
+• **Üyelere özel Telegram**: Uygulamadan katılabileceğiniz, üyelere özel bir grup.
+
+✨ Yeni özellikler
+• **Çalışma alanı**: Tek ekranda beş uygulama kullanın. Biri büyük, diğer dördü altında çalışır. Büyükle değiştirmek için küçük bir uygulamaya dokunun. Biri iş, biri oyun için olmak üzere altı uygulama grubuna kadar kaydedebilirsiniz.
+• **Kamera adası**: Aramalarınız, zamanlayıcılarınız, müziğiniz, el feneri ve şarj durumu ön kameranın çevresindeki küçük bir baloncukta görünür. Kontrol etmek için dokunun.
+• **Üç parmakla kırpma**: Üç parmağınızı ekranda tutun, istediğiniz bölümün çevresini çizin ve yalnızca o bölümü kaydedin veya paylaşın.
+• **Dokunma kilidi**: Video oynamaya devam ederken dokunmatik ekranı kilitler, böylece çocuklarınız veya ıslak eller bir şeye basamaz. Kilidi açmak için güç veya ses düğmesine basın.
+• **Sallama veya döndürme**: El fenerini açmak ya da kamerayı veya Wallet'ı başlatmak için telefonunuzu iki kez sallayın veya döndürün. Kapatmak için tekrar yapın.
+• **Uygulama sesi**: Ses çalan her uygulamanın kendi ses kaydırıcısı olur; oyunu kısıp müziği yüksek tutabilirsiniz.
+• **USB ile hotspot**: Telefonunuzu bilgisayara bağlayın; internetinizi paylaşırken aynı kabloyla dosya kopyalamaya devam edin.
+• **Kenar ışığı**: Bildirim geldiğinde ekranınızın kenarları parlar. Rengini siz seçersiniz.
+• **Root'u koru**: Root'u kaybetmeden sistem güncellemesi yükleyin. Pixel Suite, siz yeniden başlatmadan önce onu geri koyar.
+• **APK'yı paylaş**: Ana ekranda bir uygulamayı basılı tutun ve APK'sını bir arkadaşınıza gönderin.
+
+📶 Yeni durum çubuğu
+• **Saat**: Saatin yanında günü veya tarihi gösterin, boyutunu değiştirin ya da kalın yapın.
+• **Şarj gücü**: Telefonunuzun kaç watt ile şarj olduğunu veya kaç watt kullandığını ve sıcaklığını görün.
+• **Pil stili**: Pil simgesini daireye, yüzdeli daireye veya yalnızca yüzdeye çevirin.
+• **Pil çizgisi**: Ekranın üstündeki ince çizgi, piliniz azaldıkça kısalır.
+• **Ağ hızı**: İndirme ve yükleme hızınızı canlı görün.
+• **Parlaklık için kaydırma**: Parlaklığı değiştirmek için parmağınızı durum çubuğunda kaydırın.
+• **Ekranı kapatmak için çift dokunma**: Durum çubuğuna iki kez dokunun, telefonunuz kilitlensin.
+• **Yan boşluk**: Saati ve simgeleri kenarlara yaklaştırın veya uzaklaştırın.
+• **Bildirim simgeleri**: Noktaya dönüşmeden önce kaç simge gösterileceğini seçin.
+• **Simgeleri gizle**: Bluetooth, VPN veya dolaşım gibi görmek istemediğiniz simgeleri kaldırın. Alarm simgesi, alarm yaklaşana kadar gizli kalabilir.
+
+🎛️ Yeni Hızlı Ayarlar ve bildirimler
+• **Üstte resim**: Saatin ve düğmelerin arkasına duvar kâğıdınızı veya bir fotoğraf koyun.
+• **15 yeni düğme**: Dokunma kilidi, Çalışma alanı, Uygulama sesi, Ekran görüntüsü, 5G, Mobil veri ve Özel DNS gibi şeyleri panelden açıp kapatın.
+• **Düğme düzeni**: Kaç düğme ve satır göreceğinizi, şekillerini ve renklerini seçin.
+• **Ses kaydırıcısı rengi**: Ses kaydırıcılarına istediğiniz rengi verin.
+• **Yüzdeler**: Parlaklığın ve sesin tam değerini kaydırıcılarda sayı olarak görün.
+• **Mobil veri**: Ne kadar veri kullandığınızı düğmelerin hemen altında görün.
+• **Medya oynatıcı**: Dalgalı ilerleme çubuğunu düz bir çubukla değiştirir ve hoparlör düğmesini küçültür.
+• **Görünme süresi**: Bir bildirimin ekranda ne kadar kalacağını seçin: 2 saniyeden 1 dakikaya kadar.
+• **Genişletilmiş bildirimler**: Bildirimler kendiliğinden tamamen açılır; aşağı çekmeden okuyabilirsiniz.
+• **Telefonu kullanırken sessiz**: Telefonunuzu kullanırken bildirimler çalmaz ve titremez. Aramalar ve alarmlar yine çalar.
+
+🔒 Yeni kilit ekranı
+• **Şarj bilgisi**: Şarj yazısının yanında watt ve sıcaklığı gösterir.
+• **Daha sade kilit ekranı**: Durum çubuğunu ve kaydırarak kilit açma ipucunu gizleyin.
+• **72 saatte bir PIN yok**: Parmak izi kullansanız bile Android her 3 günde bir PIN ister. Bu, onu durdurur.
+• **Şarj animasyonu yok**: Fişe taktığınızda ekranda ilerleyen dalgayı kaldırır.
+
+🔊 Yeni ses seçenekleri
+• **Ses tuşları her zaman medyayı kontrol eder**: Hiçbir şey çalmasa bile medya sesini değiştirir.
+• **İlk basış sesi değiştirir**: Normalde ilk basış yalnızca kaydırıcıyı gösterir. Artık sesi hemen değiştirir.
+• **Ses adımları**: Daha hassas kontrol için sessizden sonuna kadar kaç basış gerektiğini seçin.
+• **Şarkı değiştirmek için basılı tutma**: Ekran kapalıyken sonraki şarkı için ses açmayı, önceki şarkı için ses kısmayı basılı tutun.
+• **Yüksek ses uyarısı yok**: Kulaklığın sesini açarken sizi durduran mesajı kaldırır.
+
+⚙️ Yeni sistem seçenekleri
+• **Geri kaydırma**: Geri gitmek için kenarın hangi bölümünün çalışacağını seçin ve titreşimini kapatın.
+• **Hareket çubuğu**: Ekranın altındaki çizginin boyutunu ve rengini değiştirin.
+• **Animasyon hızı**: Animasyonları hızlandırın veya yavaşlatın.
+• **Döndürme**: Ekranın baş aşağı dönmesine izin verin ve küçük döndürme düğmesini gizleyin.
+• **Ekran kaydı**: 3 saniyelik geri sayım olmadan hemen başlar.
+• **Ekran görüntüleri**: Ses çıkarmadan ve durum çubuğu görünmeden alın.
+• **Balonlar**: Her zaman kayan balonda açılacak uygulamaları seçin. Bağlantılar da balonda açılabilir.
+• **Bağlantıları istediğiniz uygulamada açın**: Bir bağlantıya dokunun ve onu açabilen tüm uygulamalar arasından seçin.
+• **Daha sade menüler**: Hiç kullanmadığınız uygulamaları paylaşma menüsünden, Birlikte aç menüsünden ve metin menüsünden kaldırın.
+• **Uygulamaları son kullanılanlardan gizle**: Seçtiğiniz uygulamalar son uygulamalarda görünmez.
+• **Otomatik kapanma**: Bir süre hiçbir şey bağlı olmadığında Bluetooth, Wi-Fi ve hotspot kendiliğinden kapanır.
+• **Wi-Fi ve Bluetooth düğmeleri**: Android onları ertesi gün yeniden açar. Artık kapalıysa kapalı kalır.
+• **Widget'ları güncel tut**: Widget'lar uygulama güncellemesinden sonra artık boş kalmaz, açık ve koyu moda uyar.
+• **Daha az açılır pencere**: Düşük pil, cihaz günlüğü ve pano mesajlarını gizler.
+• **Pil Tasarrufu temanızı korur**: Pil Tasarrufu açıldığında telefonunuz açık modda kalır.
+• **Katmanların arkasına dokunma**: Mavi ışık filtresi gibi bir uygulama ekranı kapladığında düğmeler çalışmaya devam eder.
+• **Ayarlar uygulaması**: Ekran zaman aşımına "Hiçbir zaman" seçeneğini ekler ve her uygulama hakkında daha çok ayrıntı gösterir.
+
+🔄 Değişenler
+• **Rahatsızlık Yok**: Artık medya dahil tüm telefonunuzu sessize alır. Yalnızca alarmlar çalar.
+• **Güvenli sürümler**: Bir uygulamanın sürümünü test etmediysem kırmızıyla Güvenli değil olarak işaretlenir ve yeşil renkli bir bağlantı güvenli sürüme götürür.
+• **Kaydırıcı kilidi**: Sayfayı kaydırırken yanlışlıkla oynatmamak için kaydırıcıdaki kilide dokunun.
+• **Daha basit ayarlar**: Yüzden fazla adı ve açıklamayı yeniden yazdım; bir özelliğin seçeneklerini görmek için artık oka dokunmanız gerekmiyor.
+
+🎨 Daha hızlı ve akıcı
+• **Pixel Suite**: Sayfalar neredeyse anında açılır ve uygulama daha az bellek kullanır.
+• **Yaylı sayfalar**: Her sayfa ve liste üstte ve altta esner, sonra yay gibi geri döner.
+• **Klasörler**: Menüleri uygulamalarınki kadar akıcı açılıp kapanır.
+• **Sağlık kontrolü**: Her yeni özelliği kontrol eder ve bir uygulama güncellemesi birini bozarsa size söyler.
+
+🛠️ Patreon düzeltmeleri
+• **Giriş**: Giriş yaptıktan sonra Pixel Suite'e kendinizin dönmesi gerekmesi sorunu düzeltildi.
+• **Giriş**: Giriş yaptıktan sonra özelliklerinizin nadiren kilitli kalması sorunu düzeltildi.
+• **Ana ekran**: Yeniden katıldığınızda Pixel dialer ve Pixel PDF'in yerlerini kaybetmesi sorunu düzeltildi.
+• **Gboard+**: Buzlu klavyenin açılırken veya kapanırken renk değiştirmesi sorunu düzeltildi.
+• **Gboard+**: Yeniden başlatmadan sonra bazı özelliklerinin kaybolması sorunu düzeltildi.
+• **Chrome+**: En yeni Chrome'un altta iki çubuk göstermesi sorunu düzeltildi.
+• **Chrome+**: Bir siteden geri dönünce Chrome'un kapanması sorunu düzeltildi.
+• **Chrome+**: Bir sitenin klasöre taşındıktan sonra hızlı aramada kalması sorunu düzeltildi.
+• **Pixel Arama**: 2500-120-35 gibi uzun hesapların sonuç vermemesi sorunu düzeltildi.
+• **Pixel Arama**: Favori kişilerin resimleri yerine harf göstermesi sorunu düzeltildi.
+• **Pixel dialer**: WhatsApp aramalarının WhatsApp'ı açıp hiç başlamaması sorunu düzeltildi.
+• **Pixel dialer**: Eski kayıtların oynatılamaması veya paylaşılamaması sorunu düzeltildi.
+• **Pixel dialer**: Başka klasörlerdeki kayıtların görünmemesi sorunu düzeltildi.
+• **Pixel dialer**: Saat veya kulaklık bağlıyken ses düğmesinin Telefon göstermesi sorunu düzeltildi.
+• **Pixel dialer**: Arama balonunun arama ekranının üstünde kalması sorunu düzeltildi.
+• **Pixel dialer**: Yeni bir kişinin adının aramalarınızda geç görünmesi sorunu düzeltildi.
+
+🛠️ Düzeltilenler
+• **Beni Rahatsız Etme**: Yeni WhatsApp sürümlerinde WhatsApp aramalarının hâlâ çalması sorunu düzeltildi.
+• **Beni Rahatsız Etme**: Engellenen bir numarayı geri ararken hangi uygulamanın kullanılacağının sorulması sorunu düzeltildi.
+• **Yedekle ve Geri Yükle**: Yedeğin imzası farklıysa uygulamanın geri yüklenememesi sorunu düzeltildi.
+• **Güç düğmesine iki kez basma**: İlk basışın ekranı kapatması sorunu düzeltildi.
+• **Play Store engelleyici**: Engellenen uygulama sayısının yanlış gösterilmesi sorunu düzeltildi.
+• **Klasörler**: Aralık güncellemesinden sonra klasörün ve menüsünün farklı renklerde olması sorunu düzeltildi.
+• **Ekran kaydedici**: "Video kaydedildi" yazısının bir an yanlış renkte görünmesi sorunu düzeltildi.
+• **Kısa mesajlar**: Küçük mesajların belirirken gri görünmesi sorunu düzeltildi.
+• **Ayarlar**: Kaydırırken "Bu SIM'i kullan" anahtarının titremesi sorunu düzeltildi.
+• **Gizlilik ve Güvenlik**: Ekran kilidi olmayan telefonlarda sayfanın kendiliğinden kapanması sorunu düzeltildi.
+• **Sağlık kontrolü**: Nadiren, yeniden başlatmadan sonra sorunları kaçırması sorunu düzeltildi.
+• **Arapça, Farsça ve İbranice**: Bazı metinlerde kelimelerin yanlış sırada olması sorunu düzeltildi.
+
+Yeni seçenekler siz açana kadar kapalıdır. Yükledikten sonra telefonunuzu yeniden başlatın.
+
 ## v3.2.8
 ✨ Yeni
 • **Pixel Kamera manuel ayarlarınızı korur**: kamerayı yeniden açtığınızda enstantane hızı, ISO, odak, beyaz dengesi, pozlama ve gölgeler ayarladığınız gibi kalır. Titreyen ışıklar altında her seferinde 1/60'ı yeniden ayarlamaya son. Bir ayarı unutturmak için kamerada onu yeniden Otomatik'e alın. (Çeşitli › Pixel Kamera)
@@ -33,248 +199,5 @@ Mevcut sürümün üzerine kurun ve yeniden başlatın.
 
 🧪 Düzeltme denemesi
 • **Kilitlemek için çift dokunun**, "Daha fazla güvenlik için PIN gerekli" ekranında PIN'inizi yazarken ekranı kapatıyordu (GitHub sorunu #5). (Hareketler › Uyandırmak için dokunun veya çift dokunun)
-
-Mevcut sürümün üzerine kurun ve yeniden başlatın.
-
-## v3.2.6
-🔄 Basılı tutma menüsü değişiklikleri
-• **İkisini birden aç** ve **Tek panel** kaldırıldı: bunları 3.2.5'te kaldırmayı planlamıştım ama o sürümden çıkarmayı unuttum. Artık her basılı tutma menüsü, seçtiğiniz görünümde Pixel Başlatıcı'nın ayrı kartlarını kullanıyor. (Pixel Başlatıcı › Basılı tutma menüsü içindeydiler)
-• **Pixel Suite bölümü**: anahtarı artık sayfanın üstünde **Pixel Suite kısayolları**'nın yanında ve herkes için açık. Kapatırsanız Pixel Suite kısayolları menüde liste halinde görünür. (Pixel Başlatıcı › Basılı tutma menüsü)
-
-🐞 Pixel Suite düzeltmeleri
-• **Play Store engelleyici**: **OEM uygulamalarının kilidini aç** açıkken WhatsApp'ın işaretini kaldırıp güncellenmesine izin verebilirsiniz. **WhatsApp aramalarını engelle** açıkken kilitli kalıyor ve işareti kaldırılamıyordu. (OTA ve Store engelleyici › Play Store engelleyici › Uygulama seçin)
-• **Farsça, Arapça, İbranice**: Pixel Suite sayfalarında her seçeneğin metni yeniden simgesinin yanında duruyor, altına kaymıyor.
-
-Mevcut sürümün üzerine kurun ve yeniden başlatın.
-
-## v3.2.5
-Sağlık kontrolü, kendi düzenlediğiniz bir basılı tutma menüsü, istediğiniz gibi Keep eşitlemesi ve Pixel çeviricide en üstte kalan bir arama kartı, güç düğmesinde Google Wallet ve birçok düzeltme.
-
-✨ Yeni
-• **Sağlık kontrolü** (Pixel Suite ana sayfasının en altında): artık her özellik kendini kontrol ediyor, böylece telefonunuzda neyin çalıştığını (yeşil), neyin çalışmadığını (kırmızı), uygulama sürümünüzün neyi desteklemediğini (sarı) ve Patreon özelliklerinizi (mavi) bir bakışta görürsünüz. Nerede çalıştığını görmek için bir özelliğe dokunun. Kendiniz denediniz ve sorun yok mu? Yanındaki **!** işaretine dokunun ve **Normal olarak işaretle**'yi seçin. Bir güncellemenin düzelttiği sorunlar, güncellemeyi kurduğunuz anda kendiliğinden kaybolur. LSPosed güvenli moddayken de size söyler.
-• **Raporu paylaş**: bir şey çalışmıyor mu? **Raporu paylaş**'a dokunun ve gönderin, o kadar. Düzeltmek için gereken her şeyi içeren tek bir dosyadır; LSPosed günlükleri ve sistem günlüğünün tamamı dahil, yani LSPosed'dan paylaşacak bir şey kalmaz ve dosya hazırlanırken ne yaptığını görürsünüz (Sistem günlüğü toplanıyor…, APK çıkarılıyor…).
-• **Hata mı buldunuz? Bana Telegram'da yazın**: sorunları ve hataları raporunuzla birlikte her zaman **[Bug reports](https://t.me/RovianDev/5)** bölümünde paylaşın, her türlü sorunuzu da **[Help](https://t.me/RovianDev/7)** bölümünde sorun.
-• **Yalnızca gereken**: rapor yalnızca düzeltmelerle ilgili günlükleri içerir ve hiçbir kişisel veri ya da bilgi toplanmaz. Bir özellik bir uygulamanın sizdeki sürümüyle bozulduğunda, düzeltilebilmesi için o uygulamanın APK'sı da gider; buna **Gerektiğinde uygulamanın APK'sını paylaş** anahtarı karar verir ve ilk raporunuz için açık kalır.
-• **Basılı tutma menünüzü düzenleyin**: iki liste, Pixel Suite kısayolları ve Pixel launcher kısayolları (Uygulama bilgileri, Uygulamayı duraklat, Widget'lar, Kaldır, Baloncuk). Her kısayolun gizlemek için bir anahtarı ve yerine sürüklemek için bir tutamacı var. (Pixel Başlatıcı › Basılı tutma menüsü)
-• **Pixel Suite bölümü**: Pixel Suite kısayollarını menüde kendi bölümlerinde tutun; açmak ya da kapatmak için dokunun ve Kısayollar ile birlikte açık kalıp kalamayacağını seçin. (Pixel Başlatıcı › Basılı tutma menüsü)
-• **Güç düğmesine iki kez basarak Google Wallet'ı açın**: **Cüzdan (stok)** seçeneğini seçmeniz yeterli. (Düğmeler › Güç düğmesine iki kez basma)
-
-💎 Patreon
-• **Pixel çevirici: istediğiniz gibi Keep eşitlemesi**: tek bir anahtar: açıkken not kendiliğinden Keep'e gider; kapalıyken yalnızca nottaki eşitleme simgesine dokunduğunuzda. Her notun bir eşitleme simgesi ve bir çöp kutusu var; çöp kutusu "Delete from Keep note?" diye sorar, böylece Keep'in kendi kopyasını tutup tutmayacağına siz karar verirsiniz. Notlarınız her zaman Pixel çeviricide kalır ve bir eşitleme 2 saniyeden kısa sürer. (Pixel çevirici › Settings › Sync to Keep automatically / manually)
-• **Keep eşitleme sırasında bunu gösterir**: Pixel çevirici bir not yazarken Keep simgesinde bir duraklatma işareti ve "Çevirici notları eşitleniyor" görünür, iş biter bitmez Keep yeniden açılır.
-• **Pixel çevirici: aramanız en üstte kalır**: gelen ya da devam eden bir arama, bildirim panelinde düğmeleriyle aynı kart olarak (hoparlörle yanıtla, reddet, yanıtla, ses, kapat) diğer tüm bildirimlerin üstünde görünür.
-• **Pixel çevirici: aramayı nereden duyacağınızı seçin**: ses düğmesini basılı tutun; Telefon, Hoparlör ve saatiniz ya da kulaklığınız ondan açılır; birine dokunun ya da üzerine kaydırın. Ya da saatinize Beklet yerine kendi düğmesini verin. (Pixel çevirici › Settings › Sound during calls)
-• **Pixel çevirici: hoparlörle yanıtlayın**: arama kartında Yanıtla'nın yanında bir hoparlör düğmesi var. Hoparlörle yanıtlamak için dokunun ya da saatinizi seçmek için basılı tutun.
-• **Pixel çevirici: arama düğmelerini düzenleyin**: Sessiz, Tuş takımı, Notlar, Beklet, Ses ve Kaydet düğmelerini istediğiniz yere taşıyın. (Pixel çevirici › Settings › In-call buttons)
-• **Widget akışı**: Pixel Arama için aşağı çekmek daha temiz hissettiriyor: menü düğmesi parmağınızı izler ve bıraktığınızda arama ondan tek ve akıcı bir hareketle açılır. Akışın her yerinden çalışır, tarih ya da hava durumunun üzerinden bile.
-• **Pixel çevirici**: arama ve tuş takımı düğmelerini kaydırıp gizlemek (ve geri getirmek) daha akıcı: ezilmeden parmağınızı izlerler ve bıraktığınızda tek ve temiz bir hareketle yerlerine çekilirler.
-• **Pixel çevirici**: 120 Hz ekranlarda akıcı, bir şeyler açılıp kapanırken küçük takılmalar yok.
-• **Pixel çevirici**: ses düğmesi, ne kadar hızlı dokunursanız dokunun, dokunduğunuz anda değişir.
-
-🪄 İnce ayarlar
-• **Stok yüzey stili**: klasör menüleri, Tek panel ve ana ekranın basılı tutma menüsü, Pixel Başlatıcı'nın kendi menüleriyle aynı kart rengini kullanır.
-• **Ana ekran menüsü**: diğer menüler gibi Buzlu Cam kenarı.
-• **Ana ekranın basılı tutma menüsünde Pixel Suite ayarları**: Pixel Başlatıcı sayfasının en üstünde, başlığın yanındaki yeni anahtarla açın ya da kapatın. (Pixel Başlatıcı)
-• **Basılı tutma menüsü sayfası** düzenlendi: seçenekleri, neyi basılı tuttuğunuza göre gruplandı (uygulamalar, uygulama kısayolları, klasörler, ana ekran). (Pixel Başlatıcı › Basılı tutma menüsü)
-• **Kısa bildirimler**: iki satıra taşan bir mesaj ortalanır.
-
-🛠️ Patreon düzeltmeleri
-• **Google akışı** (Google'ın kendi hataları, Patreon desteğinin bir parçası olarak düzeltildi): akışı açtıktan hemen sonra ana ekrana geri kaydırmak her zaman çalışır, akıcı ve akış yeniden yüklenmeden; sağdan sola dillerde geri kaydırma doğru yöne gider. Akışa kaydırmak artık ana ekranı karartmıyor ya da kartlar görünmeden önce beyaz bir panel göstermiyor ve akış Widget akışı gibi hareket ediyor: parmağınızı izliyor, bıraktığınızda aynı animasyonla. Pixel Suite'in Google akışındaki tüm değişiklikleri artık Patreon'un parçası; Patreon olmadan akış tam olarak Google'ın yaptığı gibi çalışır.
-• **Karanlık görünümlerde Google akışı**: Google uygulaması başladıktan hemen sonra açtığınızda artık boş siyah bir sayfa bir anlığına görünmüyor; kartlar yumuşakça beliriyor.
-• **Chrome+**: Chrome'da ekran görüntüsü alın, **kaydırmalı ekran görüntüsü** seçeneği her seferinde orada, Chrome arka planda kaldıktan sonra bile (Chrome'un kendi hatası, Patreon desteğinin bir parçası olarak düzeltildi).
-• **Gboard+**: bir şey kopyaladıktan ya da küre ile dil değiştirdikten sonra araç çubuğunun altındaki kısayollar artık kaybolmuyor; klavyenin üstünde kopyalanmış metin, bir şifre ya da başka bir öneri gösterilirken de pano simgesi panoyu açıyor.
-• **Kilit ekranında Widget akışı**: akış açıkken desenle kilit açma yeniden çalışıyor.
-• **Pixel Arama**: hesap makinesi çıkarma yapıyor (1318-896), Neler aransın'daki sekmeleri taşımak artık Pixel Suite'i kapatmıyor, arama kapanır kapanmaz durum çubuğu simgeleri ana ekranın rengine geçiyor ve Arama çubuğunu düzenle paneli artık yarısı kesik bir satırla açılmıyor.
-• **Pixel çevirici**: Telefon, Hoparlör ve saatiniz ya da kulaklığınız arasında geçiş her zaman dokunduğunuz yere varıyor, tuş takımı düğmesi kenarı fırlamadan kapanıyor, bir aramayı saate aktardıktan sonra telefona geri geçebiliyorsunuz, arama çubuğu ve iki düğme Siyah temada ve Süper Karanlık'ta siyah, Arapça bir isim aramak da artık harflerini birbirinden ayırmıyor.
-• **Pixel PDF**: Smart Scan hiçbir zaman boş bir PDF kaydetmiyor ya da paylaşmıyor, PDF listesi de artık büyük bir boşluğa kaymıyor.
-• **Reklam engelleyici**: "Tüm uygulamalarda reklamları engelle" açtığınızda açık kalıyor.
-• **Patreon**: oturumu kapatıp yeniden açtıktan sonra Arama kaydı ve Google akışındaki reklamları gizle sizin bıraktığınız gibi geri geliyor.
-
-🐞 Pixel Suite düzeltmeleri
-• **Buzlu Cam tema renklerinizi izliyor**: her buzlu yüzey (kısa bildirimler, arama çubukları, haplar, klasörler, menüler, paneller, uygulama çekmecesinin üstündeki şerit ve sayfaların üstünde ve altındaki yumuşak geçiş) sabit bir mavi ton yerine tema renginizi alıyor. Süper Karanlık saf siyah kalıyor.
-• **Durum çubuğu**: sayfadan sayfaya geçerken saat ve simgeler artık bir anlığına beyaz yanıp sönmüyor, hiçbir uygulamada.
-• **Play Store engelleyici**: güncellemesi bekleyen uygulamalar bunu yeniden gösteriyor (kurulu sürüm yeşil Güvenli, yenisi kırmızı Güvensiz).
-• **Ses kısma düğmesine iki kez basma**: kamera artık arada bir kilit ekranının arkasında gizli kalmıyor. (Düğmeler › Ses kısma düğmesine iki kez basma)
-• **Uygulama çekmecesi klasörleri**: ana ekrana sürüklenen bir klasör yeniden başlatmadan sonra uygulamalarını koruyor ve iptal edilen bir geri kaydırma artık açık klasörü kapatmıyor.
-• **Basılı tutma menüsü**: Tek panel açıkken, ana ekranda yukarıda duran bir uygulamanın menüsü durum çubuğunun altında değil uygulamanın altında açılıyor; bir arama sonucunda açılan menü artık klavyenin arkasında kalmıyor; her basılı tutma menüsü her görünümde aynı renkte, Süper Karanlık'ta saf siyah. Tek panel kapalıyken kartların arasındaki boşlukların arkasındaki simgelerin üzerinde artık koyu bir gölge yok ve biri açılıp kapanırken kartların kenarları artık titremiyor.
-• **Ekran kaydedici**: "Video kaydedildi" mesajı açık modda yeniden okunabiliyor ve görünümünüze uyuyor.
-• **Google Fotoğraflar**: açık temada düzenleyicideki "Video kaydediliyor…" mesajı açık renkli ve okunabilir (önceden siyah metinle koyuydu).
-• **Dil değişikliği**: ana ekrandaki ve uygulama çekmecesindeki uygulama adları yeni dili hemen izliyor.
-• **Arapça, Farsça, İbranice**: basılı tutma menüsünde Durmaya zorla, Simgeyi değiştir, Yeniden adlandır, Uygulamayı kilitle ve Klasör oluştur artık simgelerinin üstüne yazılmıyor, klasör menülerinin simgeleri sağda ve seçim listeleri sağdan sola diziliyor.
-• **Pixel Suite uygulaması**: açık temada bir seçim paneli açıkken saat ve durum çubuğu simgeleri artık beyaz ve okunmaz hale gelmiyor.
-
-Mevcut sürümün üzerine kurun ve yeniden başlatın.
-
-## v3.2.2
-Basılı tutma menüsünde ne görüneceğini seçin, Tek panel, Pixel çevirici ve Pixel PDF için kısayollar, uygulama çekmecesinde daha akıcı menüler ve birçok düzeltme.
-
-✨ Yeni
-• **Basılı tutma menüsü istediğiniz gibi**: bir uygulamayı, klasörü veya ana ekranı basılı tuttuğunuzda ne görüneceğini seçin. Rozeti temizle, Durmaya zorla, Klasörleri yeniden adlandır, Klasörleri sırala veya Pixel Suite ayarları'nı açmanız yeterli. (Pixel Başlatıcı › Basılı tutma menüsü)
-• **Tek panel**: Pixel Başlatıcı'nın orijinal menüsünü mü tercih edersiniz? Tek panel'i kapatmanız yeterli: Uygulama bilgileri, Uygulamayı duraklat ve Baloncuk yeniden ayrı satırlar olur, bir uygulamanın kısayolları da Google'daki gibi kendi kartını alır, hepsi sizin görünümünüzde. (Pixel Başlatıcı › Basılı tutma menüsü)
-• **Hepsi tek yerde**: uygulama kısayollarını gizleme (ana ekranda veya uygulama çekmecesinde) ve Uygulama listesini gizle artık Basılı tutma menüsü sayfasında, menünün seçenekleri ve Tek panel'in yanında. (Pixel Başlatıcı › Basılı tutma menüsü)
-
-💎 Patreon
-• **Pixel çevirici kısayolları**: Pixel çevirici simgesini basılı tutarak bir favoriyi hemen arayın ya da tuş takımını, Kayıtlar'ı, Aramalar'ı veya Kişiler'i açın. Favorileriniz başlatıcının aramasında da görünür.
-• **Pixel PDF kısayolları**: Pixel PDF simgesini basılı tutarak doğrudan Akıllı Tarama, Görüntüden PDF'ye, PDF birleştir veya dosyalarınıza gidin.
-
-🪄 İnce ayarlar
-• **Uygulama çekmecesinde daha akıcı menüler**: Buzlu Cam açıkken uygulama çekmecesinde bir uygulamayı basılı tutmak çok daha akıcı.
-• **Parmak izi istemi**: bir uygulamayı veya klasörü kilitlediğinizde ya da kilidini açtığınızda istem görünümünüze uyar: çerçeveli buzlu cam, Süper Karanlık Mod'da siyah. (Gizlilik ve Güvenlik › Uygulama ve klasör kilidi)
-• **Klasör menüsü**: her simge menünün renklerine uyuyor.
-
-🐞 Pixel Suite düzeltmeleri
-• **Ses kısma düğmesine iki kez basma (güvenlik)**: telefon kilitliyken her zaman kilitli kamerayı açar ve Geri kilit ekranına döner. Önceden ekranı kapattıktan hemen sonra normal kamera açılabiliyor, Geri de PIN'iniz olmadan ana ekrana gidiyordu. (Düğmeler › Ses kısma düğmesine iki kez basma)
-• **Geri önce menüyü kapatır**: ana ekranda, bir klasörde veya uygulama çekmecesinde bir uygulamanın menüsü açıkken Geri yalnızca menüyü kapatır, bir Geri daha klasörü veya çekmeceyi kapatır.
-• **Menüler artık basılı tuttuğunuz uygulamayı örtmüyor**, bir klasörün ikinci satırında bile.
-• **Arama çubuğunu gizle** yalnızca Google'ın arama çubuğunu gizler ve Pixel Arama, başlatıcı yeniden başladıktan sonra bile kalır. (Pixel Başlatıcı › Arama çubuğunu gizle)
-• **Pixel Arama** seçtiğiniz temayı korur: Karanlık, Süper Karanlık Mod açıkken bile karanlık kalır. (Pixel Suite uygulamaları › Pixel Arama)
-• **Kilit ekranı**: telefon kilitliyken saate, alarma, hava durumuna veya tarihe dokunmak hiçbir şey yapmaz, çift dokunma ekranı kapatır. (Hareketler › Uyandırmak için dokunun veya çift dokunun › Kilit ekranı davranışı › Pixel Suite)
-• **Uyandırmak için çift dokunma**: her zaman açık ekranda saate, alarma veya hava durumuna dokunmak artık onları açmıyor ve ekranı çift dokunarak kapattıktan hemen sonra dokunarak uyandırma çalışıyor.
-• **Uyutmak için çift dokunma**, parmak izi simgesine iki kez dokunduğunuzda artık ekranı kapatmıyor.
-• **Ekran kaydı**: panel açılırken X ve Başlat düğmeleri artık zıplamıyor ve tüm metinler ortalanmış.
-• **Uygulamayı kilitle** ve **Klasörü kilitle**, menülerde yalnızca Uygulama ve klasör kilidi açıkken görünür. (Gizlilik ve Güvenlik › Uygulama ve klasör kilidi)
-
-Mevcut sürümün üzerine kurun ve yeniden başlatın.
-
-
-## v3.2.1
-Kasım güncellemesine tam destek, Pixel Arama, Pixel çevirici, Pixel PDF, ana ekranda klasör menüsü, Durmaya zorla, Telefon kontrolü ve birçok düzeltme.
-
-📱 Kasım güncellemesi
-• **Android 17 QPR2 (Kasım güncellemesi)**: Pixel Suite yeni sürümde çalışıyor, eski sürümler de eskisi gibi çalışmaya devam ediyor. Güncelleme bunları bozmuştu, hepsi yeniden çalışıyor:
-• **Süper Karanlık Mod**: bildirim panelinde, uygulama çekmecesinde, klasörlerde ve uygulandığı her yerde yeniden gerçek siyah, yeniden başlattıktan sonra da, kilit açılırken gri ekran olmadan. (Temalar › Süper Karanlık Mod)
-• **Uygulama menüleri**: ana ekranda veya uygulama çekmecesinde bir uygulamaya basılı tutmak her seferinde menüsünü açar; kenarlıklı tek bir buzlu panel, kısayolları ve Pixel Suite seçenekleriyle.
-• **Klasörler**: ana ekran klasörleri uygulama çekmecesindekilerle aynı buzlu görünüm, bulanıklık ve kenarlıkla açılır, bir klasörü kaldırırken görülen efekt de geri döndü.
-• **Aynı anda birden çok simge**: seçilen birkaç simgeyi Kaldır'a bırakınca hepsi kaldırılır (Geri al hepsini geri getirir), başka bir sayfaya taşıyınca da asılları geride kalmaz.
-• **Ekran görüntüleri**: deklanşör sesi geri geldi, zil sesi düzeyine göre çalar.
-• **Uygulama ve klasör kilidi**: kilitli bir uygulama açılmadan önce parmak izinizi ister, sonra değil, kilitli bir uygulamayı veya klasörü ana ekrandan kaldırmak da yeniden parmak izi ister.
-• **Kilitlemek için çift dokunun**: kilit ekranındaki alarma, hava durumuna veya tarihe çift dokunmak onları açmak yerine ekranı kapatır, PIN'inize dokunmak da artık ekranı kapatmaz. (Hareketler › Uyandırmak için dokunun veya çift dokunun › Kilit ekranı davranışı › Pixel Suite)
-• **Ekran kaydı paneli**: arkasından Hızlı Ayarlar görünmeden, parlama veya soluk kart olmadan temiz açılır ve düğmeleri yerinde durur.
-• **Paylaşım menüsü**: gizlenen paylaşım uygulamaları yeniden gizli kalıyor ve Google Fotoğraflar'dan paylaşırken Düzenle düğmesi geri geldi.
-• **Bildirim baloncukları**: "Video kaydedildi", "Video silindi" ve diğer sistem mesajları yeniden tek bir hap; Super Dark dahil temanıza uyar.
-• **Bunlar da geri döndü**: ana ekranın basılı tutma menüsündeki Pixel Suite satırı ve simgesi, parmak izi isteminin görünümü, simge şekilleri, uygulama çiftleri için Tümünü temizle ve uygulama çekmecesi menülerinde kısayolları gizleme.
-
-✨ Yeni
-• **Pixel Suite için yeni animasyon**: sayfalar, iletişim kutuları ve menüler tamamen yeni bir animasyonla açılıp kapanır; çok daha akıcı ve yeni tekniklerle yapıldı.
-• **Telefon kontrolü**: telefonunuzu, Android sürümünü ve güvenlik güncellemesini, Pixel Suite'in onda **Güvenli**, **Test edilmedi** veya **Güvenli değil** olduğunu görmek için ana sayfanın sol üstündeki **!** işaretine dokunun; OTA engelleyici ve Telegram'a hızlı bağlantılar da var.
-• **Ana ekranda klasör menüsü**: bir klasörü yeniden adlandırmak, sıralamak (A–Z veya kendi sıranız), kilitlemek veya kaldırmak için basılı tutun; uygulama çekmecesindeki klasörlerle aynı menü.
-• **Durmaya zorla**: herhangi bir uygulamaya basılı tutup Durmaya zorla'yı seçerek tamamen kapatın.
-• **Uygulama kısayollarını ana ekranda, uygulama çekmecesinde veya ikisinde birden gizleyin**. (Pixel Başlatıcı › Uygulama kısayolları)
-• **Duraklatılmış uygulamalar**: duraklattığınız bir uygulamaya basılı tutmak menüsünü kısayollarıyla açar.
-• **Güvenli ve güvenli olmayan sürümler**: bir uygulamanın bekleyen güncellemesi varsa yüklü sürümünüz yeşil Güvenli, bekleyen sürüm kırmızı Güvenli değil olarak görünür. Tam o sürümü indirmek için güvenli sürüme dokunun. (OTA ve Store engelleyici › Play Store engelleyici)
-• **Uygulama listesini gizle**: ana ekranda boş bir yere basılı tutunca açılan menüden. (Pixel Başlatıcı › Uygulama listesini gizle)
-• **Yukarı kaydırma ipucunu gizle**: uygulama çekmecesini açmak için birkaç başarısız kaydırmadan sonra ipucu çıkmaz. (Uygulama çekmecesi › Yukarı kaydırma ipucunu gizle)
-• **Durum çubuğu saatinde saniye**. (Çeşitli › Durum çubuğunda saniye)
-• **Temiz başlangıç**: yeni kurulumda tüm özellikler kapalı başlar, siz yalnızca istediğinizi açarsınız. Güncelleme ayarlarınızı olduğu gibi korur.
-
-💎 Patreon
-• **Pixel Suite uygulamaları**: Uzun zamandır üzerinde çalıştığım Pixel Arama, Pixel çevirici ve Pixel PDF sonunda burada, hepsi tek bir yerde. (Pixel Suite uygulamaları)
-• **Pixel Arama**: işe yaramaz Google arama çubuğunu telefonunuzda gerçekten arama yapan bir çubukla tamamen değiştirin. Uygulamalar, kişiler, ayarlar ve dosyalar, hepsi telefonun içinde bulunur (yalnızca web aramaları internete çıkar). PDF'lerinizin ve Word, Excel ve PowerPoint dosyalarınızın içindeki kelimeleri ve sayıları bile bulur. Boyutunu, renklerini, temasını ve düğmelerini değiştirmek için çubuğa basılı tutun. (Pixel Suite uygulamaları › Pixel Arama)
-• **Pixel Arama, her şey içinde**: Favoriler ve kalbin arkasındaki favori kişiler, bayraklı döviz çevirme, birim de çeviren hesap makinesi (5 km'yi mile çevirmek gibi), öne çıkan uygulamalar ve son aramalar, çubukta sabitlemeler ve arama motoru düğmesi, klavyenizin kelime önerileri, canlı önizlemeden seçtiğiniz kapanış animasyonları ve bir ana ekran widget'ı. Dosyalar en son ne zaman değiştiklerini gösterir ve eklendikleri anda görünür; bir dosyayı paylaşmak, klasöründe göstermek veya silmek için basılı tutun.
-• **Widget akışında Pixel Arama**: ikisi birlikte çalışır. Widget akışında aşağı çekin, Pixel Arama bulanık akışın üzerinde açılır. (Widget akışı › Pixel Arama) Kilit ekranında da çalışır; orada hesaplamalar ve döviz kilidi açmadan kullanılabilir. (Widget akışı › Pixel Arama'nın yanındaki ok › Kilit ekranında ara)
-• **Pixel çevirici**: Pixel Suite için yapılmış eksiksiz bir telefon uygulaması. Her aramayı otomatik olarak, iki taraflı ve seçtiğiniz kalitede kaydeder; **WhatsApp sesli ve görüntülü aramalarını da kaydeder**, iki tarafın sesiyle aramanın videosu olarak saklanır. Arama sırasında yazdığınız notlar Google Keep'e kaydedilir, her kişi için bir not. Favoriler, Aramalar, Kişiler ve Kayıtlar sekmeleri, dokunarak ya da kaydırarak yanıtlama ve Super Dark dahil Pixel Suite görünümü. (Pixel Suite uygulamaları › Pixel çevirici) ***(Birini haberi olmadan kaydetmek yaşadığınız yerde yasa dışı olabilir. Kayıtlarınızdan ve onları nasıl kullandığınızdan RovianDev değil, siz sorumlusunuz.)***
-• **Pixel PDF**: eksiksiz bir PDF uygulaması. Belgeleri ve kimlik kartlarını tarayın, resimleri, Word ve PowerPoint dosyalarını PDF'ye, PDF'leri de Word, PowerPoint veya JPG'ye dönüştürün. PDF'leri birleştirin, sıkıştırın, kilitleyin ve kilidini açın, metin ekleyin, imzalayın ve üzerine çizin, yazdırın ve diğer uygulamalardan PDF açın. (Pixel Suite uygulamaları › Pixel PDF)
-• **Kasım güncellemesinde kilit ekranı Widget akışı**: kilit ekranı bir sayfa gibi kayar, akışı neredeyse her yerden, bir bildirimin altından bile kaydırarak açabilirsiniz; bildirim paneli, PIN tuş takımı, geri oku veya parmak izi sensörü tetiklenmez. Yerine otururken ve widget'ların ötesine kaydırırken ana ekrandaki gibi esner. (Widget akışı)
-• **Kilit ekranı ve parmak izi**: Widget akışından çıkınca parmak izi simgesi hemen görünür (asla kilit simgesi değil) ve parmak iziniz hemen kilidi açar. Akışı kullandıktan hemen sonra parmak izi noktasına dokunmak yanlışlıkla kilidi açmaz.
-
-🛠️ Patreon düzeltmeleri
-• **Kilit ekranı Widget akışı**: PIN tuş takımı açıkken yana kaydırmak akışı arkasına kaydırmaz, akış da parmak iziyle kilidi açtıktan hemen sonra telefonu yeniden kilitlemez.
-• **Gboard+**: bir şey kopyaladıktan hemen sonra pano simgesine dokunmak yeniden çalışıyor, araç panelini kapatınca tuşlar geri geliyor, sesle yazma Arapça ve diğer dillerde çalışıyor ve araç çubuğunu boş ve mavi bırakmıyor, kaydırmalar araç çubuğu düğmelerine basmıyor ve geri hareketini engellemiyor, yüzen klavye de ekranın üstünde bile düzenini koruyor, köşeleri yuvarlak ve araç çubuğu onu dolduruyor.
-• **Chrome+**: sekmeler dokunduktan sonra beklemeden açılır, bir sekmenin resmi boş bir sayfanın üstüne solarak geçmez, uyuyan bir sekme de sayfa çizilene kadar resmini korur.
-
-🐞 Pixel Suite düzeltmeleri
-• **OTP otomatik doldurma**: kod, klavyenin öneri satırının başında durur; asla ekranın üstünde ya da Google'ın kendi kod önerisinin üzerinde değil. Yüzen klavyeyle de çalışır, kod yazılınca kaybolur ve yalnızca harflerden oluşan kodları da bulur.
-• **Telegram'da paylaşma** Pixel Stack, Pixel Blast ve Pixel Siege'e geri döndü: oyundan sonra skorunuzu Telegram grubunda paylaşın.
-• **Kilit ekranı**: yana veya çapraz kaydırma bildirim panelini bir anlığına aşağı çekmez.
-• **PIN tuş takımı**: bir rakamın üzerinden kaydırınca rakam vurgulu kalmaz.
-• **Uygulama çekmecesi klasörleri**: basılı tutma menüsü, çekmecenin altlarında bile klasörün hemen yanında durur.
-• **Beni Rahatsız Etme**: "Saatinize ulaşılamadı" mesajı LTE'li Pixel Watch olmadan veya o seçenek kapalıyken artık görünmez.
-
-Mevcut sürümün üzerine kurun ve yeniden başlatın.
-
-
-## v3.2.0
-Widget akışı, OTP otomatik doldurma, WhatsApp aramalarını engelleme, çok daha büyük bir Pixel Arcade, özellik videoları ve bir sürü düzeltme.
-
-✨ Yeni
-• **OTP otomatik doldurma**: SMS, sohbet uygulamaları ve e-postadan (Outlook dahil) gelen tek kullanımlık kodlar klavyenin üstünde görünür ve tek dokunuşla girilir, açarsanız kendiliğinden de girilir. Harf ve rakam karışık kodlar da çalışır. (OTP otomatik doldurma)
-• **WhatsApp aramalarını engelle**: Beni Rahatsız Etme açıkken WhatsApp aramaları hiç çalmaz ve arayan kişi Aranamıyor uyarısını görür. Bir bildirim kimin aradığını gösterir, geri aramak için Ara düğmesiyle. Engellenen aramalar WhatsApp'ın Aramalar sekmesinde görünmeye devam eder, mesajlar ve kendi aramalarınız her zamanki gibi çalışır. (Beni Rahatsız Etme)
-• **USB en üstte**: USB bildirimi en üstte sabitli kalır ve telefonun kilidi açıkken Dosya aktarımını seçer, USB hata ayıklaması hemen altında. (Çeşitli › USB en üstte)
-• **Hızlı USB modları**: telefonun kilidi açık olduğu sürece parmak izi veya PIN olmadan Dosya aktarımına geçin. (Çeşitli › USB en üstte)
-• **Güncellemelere karşı güvende**: bir uygulamanın içinde çalışan bir seçenek (WhatsApp aramalarını engelle gibi) açıkken o uygulamanın güncellenmesini engeller, böylece bir güncelleme onu bozamaz. (OTA ve Store engelleyici › Play Store engelleyici)
-• **Uygulama listeleri**: uygulama seçtiğiniz listelerde artık gerçek bir arama çubuğu ve Tümünü seç kutusu var.
-• **LSPosed kapsamı**: External Storage ve WhatsApp artık önerilen olarak görünüyor, çünkü Dosyalar ve WhatsApp aramalarını engelle bunlara ihtiyaç duyuyor.
-• **Yatay ekran**: Pixel Suite'in sayfaları artık telefon yan çevrildiğinde de düzgün görünüyor.
-• **Özellik videoları**: her özellik sayfası artık ne işe yaradığını gösteren kısa bir videoyla açılıyor.
-
-💎 Patreon
-• **Widget akışı**: ana ekranın ve kilit ekranının yanında size ait bir widget sayfası. Widget'ları alışık olduğunuz seçiciden ekleyin, taşıyın ve boyutlandırın, tarafını ve ne kadar saydam olacağını seçin. Google akışını diğer tarafta tutun ya da kaldırın. Kilit ekranında widget'lar seçtiğiniz uygulamaları kilidi açmadan açabilir, bu yüzden dikkatli seçin. (Widget akışı)
-• **Chrome+ sekmeleri**: sekme açmak artık her zaman solma yerine yumuşak bir yakınlaştırmayla oluyor, sekme ızgarasına dönerken de sekme yerine küçülürken tüm çerçevesini koruyor, tam kare hızında. Renkler sekmeyi izliyor ve geçerli sekmenizin kartı alt çubuk tarafından asla kesilmiyor. (Chrome+)
-• **Chrome+'ta geri ve ileri**: alt çubuktaki oklar sayfanın geçmişini izler, yani soluk bir ok gidilecek yer olmadığı anlamına gelir. (Chrome+)
-• **Chrome+ sekme değiştirici**: alt çubukta artı düğmeleriyle sekme grubu arasında daha fazla boşluk. (Chrome+)
-• **Gboard+ Arapça tuşlar**: bir Patreon üyesinin isteğiyle, üçüncü sıradaki ر ve ى harfleri daha kolay yazmak için artık yer değiştiriyor. (Gboard+)
-
-🛠️ Patreon düzeltmeleri
-• **Chrome+**: sabitlenmiş uzantı düğmesi sayfa kaydırılırken artık kaybolmuyor, yükleme halkası yeni sekme sayfasının akışında artık takılı kalmıyor ve etkin olmayan sekmeler sayfasında alt çubuk aşağıda kalıyor ve hızlı arama klasöründen açılan bir site yeniden aynı sekmede açılıyor; böylece geri gitmek sizi Chrome'dan çıkarmak yerine yeni sekme sayfasına döndürüyor.
-• **Gboard+**: Öneri çiplerini gizle açıkken kodlar, otomatik doldurma ve kopyalanan metin yeniden klavyenin üstünde görünüyor. Araç çubuğu kısayolları artık dokunuşlara yanıt vermeyi bırakmıyor, "Pano temizlensin mi?" artık Chrome'da klavyeyi kapatmıyor, kopyalanan metin çipi artık kenardan taşmıyor ve panodaki geri oku artık daha kolay dokunuluyor.
-
-🕹️ Pixel Arcade
-• **Yatay mod desteği**: üç oyunun hepsi yatay ekranda çalışıyor ve yanlardan kaydırmalar artık oyunu yanlışlıkla kapatmıyor.
-• **Küçük ekranlar**: oyun kartları artık daha küçük ekranlara ve büyük yazıyla da sığıyor.
-• **Melek ya da Şeytan** (Pixel Blast): sunaklarda bir taraf seçin ve onu 10. seviyeye kadar yükseltin. Meleğin lazer gözleri ve şeytanın ateş nefesi her seviyede daha fazla hayaleti tek vuruşta yok ediyor, 10. seviyede hepsini; patronlara sert vuruyor ve sütunları delip geçiyor (lazer onları parçalıyor, ateş eritiyor), ilerledikçe daha güçlü ve daha havalı oluyor.
-• **Yıldırım ya da Cehennem** (Pixel Siege): bir aşamadan sonra bir çekirdek takın ve onu 10. seviyeye kadar yükseltin. Yıldırımın şimşekleri ve Cehennemin roketleri her seviyede daha fazla tankı tek vuruşta yok ediyor, 10. seviyede hepsini (patronlar ve savaş lordları hariç); yardımcı drone ve aşırı kalkanınız da yolunuza göre değişiyor.
-• **100 aşama**: her 5 aşamada isimli yeni bir patron ve ilerledikçe daha özgün düşmanlar. Pixel Siege'e ayrıca aşamalar arası kapılar, yeniden çizilen düşman tankları ve yakıt varilli 14 harita geldi.
-• **Pixel Siege üssü**: seviyeniz arttıkça daha dayanıklı oluyor; can çubuğu, çelik köşeler ve vurulduğunda yanan bir polis ışığıyla.
-• **Tam ekran**: oynarken durum çubuğu ve gezinme çubuğu gizleniyor, yanlışlıkla çıkmamanız için çıkmak ikinci bir kaydırma gerektiriyor. Oyun menüsünde iki çubuk da kalıyor.
-• **Duraklat ve Çık düğmeleri**, her vuruşta hasar sayıları ve seviye atlama başlıkları. Sahaya dokunmak artık yalnızca güçlendirmeleri topluyor.
-• **Yeni menü**: oyun menüsü yaylı gibi esniyor ve parmağınız üzerinden geçerken her oyun kendi notasını çalıyor. Basılı tuttuğunuz baloncuk artık daha yuvarlak ve büyük, titriyor ve yeni sesleri var.
-• **Düzeltmeler**: bir can kaybettikten sonra geri dönebiliyorsunuz, duraklatılan oyunlar artık boş açılmıyor, her aşamada hayaletleri ve her patron aşamasında patronu var, ileri aşamalarda hayaletler artık hepsi aynı görünüp aynı hareket etmiyor, kontrollerde iki parmak da her zaman sayılıyor, bir patron artık üst üste binen her patlamadan aynı anda vuruş almıyor ve yeni bir aşama artık kendi kendinize hareket ederek ya da ateş ederek başlamıyor.
-
-🪄 İnce ayarlar
-• **Benzersiz simgeler**: bir simgeyi paylaşan satırların artık her birinin kendi simgesi var.
-
-🐞 Pixel Suite düzeltmeleri
-• **Gezinme düğmeleri**: klavye artık bazı uygulamalarda, örneğin Instagram yorumlarında, yazdıklarınızı kapatmıyor.
-• **Ekran görüntüsü gecikmesini azalt**: Pixel Suite'in kapsamında System UI işaretli değilken artık System UI'ın ekran görüntüsü işlemini çökertmiyor.
-• **Ses kısma düğmesine iki kez basma**: artık yalnızca gerçek bir arama onu durduruyor; telefonu arama modunda bırakan bir uygulama ya da duraklatılmış ses değil.
-• **Dosyalar › Önce en yeni**: bir klasöre geri dönünce artık boş görünmüyor.
-• **Arama**: uzun sonuçlar artık kelimenin ortasında kesilmek yerine tam bir kelimeyle bitiyor.
-
-🔧 Google düzeltmeleri
-• **Dosyalar**: binlerce dosya içeren klasörler (büyük bir Download veya Camera klasörü gibi) artık boş kalmak yerine yaklaşık bir saniyede açılıyor. Bunun için LSPosed'da Pixel Suite'in kapsamında External Storage'ı işaretleyin.
-• **Google akışı**: kapattıktan hemen sonra ona kaydırmak artık sonuçsuz kalmıyor. Açılıyor ve parmağınızı izliyor.
-• **Google akışı**: kenardan kaydırma artık onu geri hareketi olarak kapatmıyor ve kapandıktan hemen sonra geri oku artık hiçbir şey yapmadan belirmiyor.
-
-Mevcut sürümün üzerine kurun ve yeniden başlatın.
-
-## v3.1.2
-Pixel Arcade'e iki yeni oyun geldi! Ayrıca yenilenen Pixel Stack, Bir Bakışta'yı gizle, Gezinme düğmeleri için yeni seçenekler ve düzeltmeler.
-
-🕹️ Pixel Arcade: iki oyun daha eklendi!
-• Pixel Suite ana sayfasının üstündeki **logoyu basılı tutun** ve oyununuzu seçin. Her kart kendi oyununu canlı oynatır!
-• **Pixel Blast (yeni!)**: sandıkların ve hayaletlerin arasından bombalarla yol açın! Bombalara tekme atın, mücevher toplayın, her 5 seviyede bir patronu yenin ve Evil ya da Angelic olun; her birinin kendine özgü çılgın güçleri var.
-• **Pixel Siege (yeni!)**: logoyu tankınızla savunun! Tank beş seviye boyunca gelişir, her 5 seviyede bir patron gelir ve Airstrike, Shockwave ve Nuke gibi efsanevi ödüller kontrollerinizin üstündeki düğmelerde bekler.
-• **Pixel Stack, yenilendi!** Üç kalp, altın bloklar, her 100 puanda daha hızlı bir vites ve her blok bir piyano ezgisinin sıradaki notasını çalar.
-• **Duraklat ve devam et**: istediğiniz zaman çıkın ve yeniden başlatmadan sonra bile tam kaldığınız yerden sürdürün. Yedekler en iyi skorlarınızı ve duraklatılmış oyunlarınızı saklar.
-• **Skorunuzu gösterin!** Her oyunun Telegram topluluğumuz için kendi skor kartı var.
-
-✨ Yeni
-• 🧹 **Bir Bakışta'yı gizle** (Android 16 ve öncesi): Bir Bakışta'yı ana ekrandan kaldırır ve satırını uygulamalarınız, klasörleriniz ve widget'larınız için boşaltır. (Pixel Başlatıcı)
-• 🧭 **Gezinme düğmeleri**: düğmelerin hareket çubuğuna uzaklığını seçin ve hareket çubuğunu gizleyin; kaydırma hareketleri çalışmaya devam eder. (Hareketler › Gezinme düğmeleri)
-
-💎 Patreon
-• 🌙 **Koyu sayfalar**: koyu metni zorlayan ödeme sayfalarında kart numaraları artık okunuyor.
-
-🪄 İnce ayarlar
-• 🔠 **Farsça**: Pixel Suite artık Vazirmatn yazı tipini kullanıyor ve her yerde daha doğal bir dil var.
-• ✂️ **Serbest ekran görüntüsü kırpma ve Pixel Studio karalamaları**: ekran görüntüsü düzenleyicisi olmayan telefonlarda bir notla birlikte soluk gösterilir (Pixel 9 ve sonrasında bulunur).
-• 🏷️ **LSPosed kapsam satırları**: uygulama adları her dilde LSPosed'in gösterdiği gibi kalır.
-
-🐞 Hata düzeltmeleri
-• 🧭 **Gezinme düğmeleri**: düğmeler açıkken Pixel Launcher yeni sürümlerde çökebiliyordu ve düğmeler yatay tam ekran videoda ekranda kalıyordu.
-• 🗂️ **Uygulama çekmecesi**: açık bir klasörden sürüklenip çıkarılan uygulama eski klasörde görünmeye devam edebiliyordu.
-• 📦 **Android 16'nın Pixel Launcher'ı**: birkaç uygulamayı taşırken "Bu sayfada yer yok" diyordu ve uygulama çekmecesi klasörleri çalışmıyordu.
-• 🔢 **4 haneli PIN'i otomatik onayla**: artık yeni kilit ekranında da çalışıyor.
-• 🔍 **Arama çubuğunu gizle**: desteklenmediğini söyleyen daha fazla Pixel Launcher sürümünde çalışıyor.
 
 Mevcut sürümün üzerine kurun ve yeniden başlatın.

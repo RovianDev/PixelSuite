@@ -300,6 +300,7 @@ final class GboardPlus {
                 View now = null;
                 try { now = barOnScreen(ims.getWindow().getWindow().getDecorView(), sBarType); } catch (Throwable ignored) { }
                 android.util.Log.w("PixelSuite", "gboard bar: row " + (now != null && icons(now) > 0 ? "brought back" : "STILL missing") + " (" + w + ", refilled)");
+                if (now != null && icons(now) > 0) { sReviveFailed = 0; Health.solved("GboardPlus", "shortcuts row missing after switching the keyboard"); } else if (++sReviveFailed >= 2) Health.problem("GboardPlus", "shortcuts row missing after switching the keyboard", "the icons of the shortcuts row didn't come back after you switched the language, " + sReviveFailed + " times");
             } }, 50);
             return;
         }
@@ -1601,6 +1602,8 @@ final class GboardPlus {
                 color = !dark ? (v.isPressed() ? 0xFF4DA2FF : 0xFF007AFF) : black ? (v.isPressed() ? 0xFF3A93FF : 0xFF0A78F0) : (v.isPressed() ? 0xFF4DA3FF : 0xFF0A84FF);
                 whiteIcons(v);
             }
+            if (!action && !black && GboardFrost.on(v)) { GboardFrost.glassKey(c, r, radius, d, dark, function, v.isPressed(), face, shade); return; }
+            face.setShader(null);
             if (!dark) {
                 shade.setColor(0x59898A8D);
                 c.drawRoundRect(r.left, r.top + 1.2f * d, r.right, r.bottom + 1.2f * d, radius, radius, shade);
@@ -2872,7 +2875,7 @@ final class GboardPlus {
     private static boolean sPanelTrack, sPanelSwipe;
     private static float sPanelX, sPanelY;
     private static View sPager;
-    private static final Map<View, Object> sPagers = new WeakHashMap<View, Object>();
+    private static final OwnMap<View, Object> sPagers = new OwnMap<View, Object>();
 
     private static void installPanelSwipe(ClassLoader cl) throws Throwable {
         final Class<?> pagerClass = cl.loadClass("com.google.android.libraries.inputmethod.accesspoint.widget.AccessPointsPanelViewPager");
@@ -3063,7 +3066,7 @@ final class GboardPlus {
         if (v instanceof ViewGroup) for (int i = 0; i < ((ViewGroup) v).getChildCount(); i++) { View f = softKeyIn(((ViewGroup) v).getChildAt(i)); if (f != null) return f; }
         return null;
     }
-    private static final Map<View, View> sBars = new WeakHashMap<View, View>();
+    private static final OwnMap<View, View> sBars = new OwnMap<View, View>();
 
     private static void installBarTaps(ClassLoader cl) throws Throwable {
         final Class<?> barClass = cl.loadClass(BAR);
@@ -3647,7 +3650,7 @@ final class GboardPlus {
     }
 
     private static void refillAfterSwitch(final String by) {
-        if (sBarFill == null || !chipShowing() || !on(KEY_ROWS)) return;
+        if (sBarFill == null || !chipShowing() && !autofillShown(sIme.get()) || !on(KEY_ROWS)) return;
         if (sPoints == null) pointsFromBar();
         if (sPoints == null) { android.util.Log.w("PixelSuite", "gboard bar: no shortcuts remembered yet to put back after this switch"); return; }
         refillWatch("after a keyboard switch (" + by + ")");
@@ -3728,7 +3731,7 @@ final class GboardPlus {
         final InputMethodService ims = sIme.get();
         final Object pts = sPoints;
         if (ims == null || sBarFill == null || !(pts instanceof List) || ((List<?>) pts).isEmpty()) return false;
-        if (!on(KEY_ROWS) || sVoice || sCustomizing || sClosing || !ims.isInputViewShown() || !chipShowing()) return false;
+        if (!on(KEY_ROWS) || sVoice || sCustomizing || sClosing || !ims.isInputViewShown() || watching && !chipShowing() && !autofillShown(ims)) return false;
         if (ims.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE) return false;
         if (sBarType == null) sBarType = Class.forName(BAR, false, ims.getClassLoader());
         View decor = ims.getWindow().getWindow().getDecorView();
@@ -5144,6 +5147,7 @@ final class GboardPlus {
                 try { if (on(KEY_KEYS) && ("key_pos_del".equals(idName(view)) || actionKey(view))) ltrNow(view); } catch (Throwable t) { Log.w("ltr key", t); }
                 try { if (on(KEY_HIDE_MENU)) { Object c = menuKeys(view, p.args[0], p.args[1]); if (c != null) p.args[0] = c; } } catch (Throwable t) { Log.w("menu on comma", t); }
                 try { if (on(KEY_KEYS)) symbolKey(view, p.args[0]); } catch (Throwable t) { Log.w("symbols", t); }
+                try { if (on(KEY_ANGLES)) { Object c = angleKeys(view, p.args[0], p.args[1]); if (c != null) p.args[0] = c; } } catch (Throwable t) { Health.problem("GboardAngles", "Swap", String.valueOf(t)); }
             }
             @Override protected void afterHookedMethod(Xp.Param p) {
                 try { if (on(KEY_KEYS)) abcFace((View) p.thisObject); } catch (Throwable ignored) { }
@@ -5305,7 +5309,7 @@ final class GboardPlus {
     }
 
     private static Object raYa(View key, Object def) throws Throwable {
-        synchronized (sRaYaPair) { Object other = sRaYaPair.get(def); if (other != null) return other; }
+        synchronized (sRaYaPair) { Object other = sRaYaPair.get(def); other = other == null ? null : ((WeakReference<?>) other).get(); if (other != null) return other; }
         String press = pressOf(def);
         if (!"ر".equals(press) && !"ى".equals(press)) return null;
         final String want = "ر".equals(press) ? "ى" : "ر";
@@ -5318,7 +5322,7 @@ final class GboardPlus {
             if (partner == null || v.getParent() == key.getParent()) { partner = v; partnerDef = d; }
         }
         if (partner == null) return null;
-        synchronized (sRaYaPair) { sRaYaPair.put(def, partnerDef); sRaYaPair.put(partnerDef, def); }
+        synchronized (sRaYaPair) { sRaYaPair.put(def, new WeakReference<Object>(partnerDef)); sRaYaPair.put(partnerDef, new WeakReference<Object>(def)); }
 
         Object pf; synchronized (sLastFlags) { pf = sLastFlags.get(partner); }
         final View other = partner; final Object mine = def, flags = pf;
@@ -5551,7 +5555,7 @@ final class GboardPlus {
     }
 
     private static final Map<View, String> sKeyText = new WeakHashMap<View, String>();
-    private static final Map<ViewGroup, List<View>> sRowOrder = new WeakHashMap<ViewGroup, List<View>>();
+    private static final OwnMap<ViewGroup, List<View>> sRowOrder = new OwnMap<ViewGroup, List<View>>();
     private static final Map<ViewGroup, Boolean> sRowPosted = new WeakHashMap<ViewGroup, Boolean>();
 
     private static void symbolKey(View key, Object def) throws Throwable {
@@ -5592,6 +5596,114 @@ final class GboardPlus {
             row.addView(v, i, lp);
         }
             }
+
+    static final String KEY_ANGLES = "pixelsuite_gboard_symbol_angles";
+    private static final Map<Object, Object> sAngleCopies = new WeakHashMap<Object, Object>();
+    private static final Map<View, Object[]> sAnglePending = new WeakHashMap<View, Object[]>();
+    private static volatile int sAngleMade, sAngleFailed;
+
+    private static final Map<View, Boolean> sAngleSym = new WeakHashMap<View, Boolean>();
+
+    private static Object angleKeys(final View key, Object def, Object flags) throws Throwable {
+        String n = idName(key);
+        if (!n.equals("A02") && !n.equals("A08")) return null;
+        String press = pressOf(def);
+        if (!",".equals(press) && !".".equals(press)) return null;
+        Boolean known; synchronized (sAngleSym) { known = sAngleSym.get(key); }
+        if (known == null) {
+            synchronized (sAnglePending) { sAnglePending.put(key, new Object[] { def, flags }); }
+            MAIN.postDelayed(new Runnable() { public void run() { angleCheck(key, 0); } }, 120);
+            return null;
+        }
+        if (!known) return null;
+        Object c;
+        synchronized (sAngleCopies) { c = sAngleCopies.get(def); }
+        if (c != null) return c;
+        String want = ",".equals(press) ? "<" : ">";
+        c = swapText(def, press, want, 0, new java.util.IdentityHashMap<Object, Object>());
+        if (c == null || c == def || !want.equals(pressOf(c))) {
+            sAngleFailed++;
+            Health.problem("GboardAngles", "Swap", "The (" + press + ") key on the ?123 page couldn't be changed");
+            return null;
+        }
+        sAngleMade++;
+        synchronized (sAngleCopies) { sAngleCopies.put(def, c); }
+        return c;
+    }
+
+    private static void angleCheck(final View key, final int tries) {
+        try {
+            Boolean sym = key.isAttachedToWindow() ? symbolsPage(key) : null;
+            if (sym == null) {
+                if (tries < 15) MAIN.postDelayed(new Runnable() { public void run() { angleCheck(key, tries + 1); } }, 200);
+                return;
+            }
+            synchronized (sAngleSym) { sAngleSym.put(key, sym); }
+            Object[] p; synchronized (sAnglePending) { p = sAnglePending.remove(key); }
+            Object def, flags;
+            synchronized (sLastDef) { def = sLastDef.get(key); }
+            synchronized (sLastFlags) { flags = sLastFlags.get(key); }
+            if (sym && def != null && flags != null && sBind != null) {
+                sBind.invoke(key, def, flags);
+                MAIN.postDelayed(new Runnable() { public void run() {
+                    if (on(KEY_ANGLES) && sAngleMade == 0) Health.problem("GboardAngles", "Shown", "The ?123 page kept (,) and (.)");
+                }}, 2500);
+            }
+        } catch (Throwable t) { Health.problem("GboardAngles", "Swap", String.valueOf(t)); }
+    }
+
+    private static Boolean symbolsPage(View key) throws Throwable {
+        java.util.List<android.view.ViewParent> up = new java.util.ArrayList<android.view.ViewParent>();
+        for (android.view.ViewParent q = key.getParent(); q != null && up.size() < 6; q = q.getParent()) up.add(q);
+        Map<View, Object> defs; synchronized (sLastDef) { defs = new java.util.HashMap<View, Object>(sLastDef); }
+        int best = Integer.MAX_VALUE; Boolean out = null;
+        for (Map.Entry<View, Object> e : defs.entrySet()) {
+            View v = e.getKey();
+            if (v == null || e.getValue() == null || !"D01".equals(idName(v)) || !v.isAttachedToWindow()) continue;
+            for (android.view.ViewParent q = v.getParent(); q != null; q = q.getParent()) {
+                int at = up.indexOf(q);
+                if (at < 0) continue;
+                if (at < best) { best = at; out = "1".equals(pressOf(e.getValue())); }
+                break;
+            }
+        }
+        return out;
+    }
+
+    private static Object swapText(Object o, String from, String to, int depth, java.util.IdentityHashMap<Object, Object> seen) throws Throwable {
+        if (o == null) return null;
+        if (o instanceof CharSequence) return from.contentEquals((CharSequence) o) ? to : o;
+        if (depth > 4 || seen.containsKey(o)) return seen.containsKey(o) ? seen.get(o) : o;
+        Class<?> k = o.getClass();
+        if (k.isArray()) {
+            if (k.getComponentType().isPrimitive()) return o;
+            int len = java.lang.reflect.Array.getLength(o);
+            Object out = null;
+            for (int i = 0; i < len; i++) {
+                Object a = java.lang.reflect.Array.get(o, i), b = swapText(a, from, to, depth + 1, seen);
+                if (b != a) { if (out == null) { out = java.lang.reflect.Array.newInstance(k.getComponentType(), len); System.arraycopy(o, 0, out, 0, len); } java.lang.reflect.Array.set(out, i, b); }
+            }
+            return out == null ? o : out;
+        }
+        if (o instanceof List) {
+            Object[] in = ((List<?>) o).toArray(); boolean changed = false;
+            for (int i = 0; i < in.length; i++) { Object b = swapText(in[i], from, to, depth + 1, seen); if (b != in[i]) { in[i] = b; changed = true; } }
+            return changed ? (sListOf != null ? listOf(in) : java.util.Arrays.asList(in)) : o;
+        }
+        String name = k.getName();
+        if (name.startsWith("java.") || name.startsWith("android.") || k.isEnum() || o instanceof Number || o instanceof Boolean || o instanceof Class) return o;
+        seen.put(o, o);
+        Object out = null;
+        for (Class<?> c = k; c != null && c != Object.class; c = c.getSuperclass())
+            for (Field f : c.getDeclaredFields()) {
+                if (Modifier.isStatic(f.getModifiers()) || f.getType().isPrimitive()) continue;
+                f.setAccessible(true);
+                Object a = f.get(o), b = swapText(a, from, to, depth + 1, seen);
+                if (b != a) { if (out == null) { out = copy(o); seen.put(o, out); } f.set(out, b); }
+            }
+        if (out == null) { seen.remove(o); return o; }
+        return out;
+    }
 
     private static Object copy(Object o) throws Throwable {
         Class<?> u = Class.forName("sun.misc.Unsafe");

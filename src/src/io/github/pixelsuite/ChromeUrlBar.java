@@ -117,7 +117,8 @@ final class ChromeUrlBar {
         Xp.hookAllMethods(bar, "getLeftFadingEdgeStrength", new Xp.Callback() {
             @Override protected void beforeHookedMethod(Xp.Param p) {
                 St s = sState.get((View) p.thisObject);
-                if (s != null && s.holding) p.setResult(s.shownFade);
+                if (ChromeLayout.on() && ((View) p.thisObject).getScrollX() == 0) p.setResult(0f);
+                else if (s != null && s.holding) p.setResult(s.shownFade);
             }
         });
     }
@@ -179,6 +180,7 @@ final class ChromeUrlBar {
             }
             s.held = 0; s.copies = 0;
             s.shownText = text; s.shownSig = sig; s.shownFade = v.getScrollX() > 0 ? 1f : 0f;
+            if (s.holding) v.postInvalidateOnAnimation();
             s.holding = false;
         } else if (s.picture != null) {
             if (s.held == 0) s.heldFrom = s.shownText;

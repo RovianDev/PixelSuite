@@ -88,7 +88,7 @@ public final class PixelVpnService extends VpnService {
         String action=intent==null?null:intent.getAction();
         if(ACTION_STOP.equals(action)){disconnect("Disconnected",true);return START_NOT_STICKY;}
         if(intent!=null&&intent.hasExtra(EXTRA_CHROME))sChrome=intent.getStringExtra(EXTRA_CHROME);
-        if(!premium(this)){fail("VPN is a Patreon feature");stopSelf();return START_NOT_STICKY;}
+        if(!premium(this)){fail("VPN is a membership feature");stopSelf();return START_NOT_STICKY;}
         if(ACTION_SCOPE.equals(action)&&sState!=OFF){
             final int scope=intent.getIntExtra(EXTRA_SCOPE,PHONE);if(scope==sScope)return START_STICKY;
             sScope=scope;changed(this);note();
@@ -378,7 +378,7 @@ public final class PixelVpnService extends VpnService {
 
     private void stopWithoutPass(int id){
         if(!current(id)||sState==OFF)return;
-        fail("VPN is a Patreon feature");
+        fail("VPN is a membership feature");
         stopSelf();
     }
 

@@ -267,34 +267,6 @@ final class GoogleFeedSwipe {
 
     private static int sMonByName;
     private static final java.util.Set<String> sSeenReceivers = new java.util.HashSet<String>();
-    private static void monitorByDispatch(final String pkg) {
-        try {
-            Class<?> base = Class.forName("android.view.InputEventReceiver");
-            Xp.hookAllMethods(base, "dispatchInputEvent", new Xp.Callback() {
-                private java.lang.reflect.Method method(Object r) {
-                    for (Class<?> c = r.getClass(); c != null && c != Object.class; c = c.getSuperclass())
-                        try { java.lang.reflect.Method m = c.getDeclaredMethod("onInputEvent", android.view.InputEvent.class); m.setAccessible(true); return m; } catch (Throwable ignored) { }
-                    return null;
-                }
-                private boolean ours(Object r) {
-                    String n = r.getClass().getName();
-                    boolean yes = n.startsWith(pkg);
-                    synchronized (sSeenReceivers) { if (sSeenReceivers.size() < 12 && sSeenReceivers.add(n)) Log.w("PixelSuite", "feed monitor: input receiver " + n + (yes ? " (watching, found by dispatch)" : "")); }
-                    return yes;
-                }
-                @Override protected void beforeHookedMethod(Xp.Param p) {
-                    if (p.args.length < 2 || !(p.args[1] instanceof MotionEvent) || !ours(p.thisObject)) return;
-                    sMonBlock = false;
-                    java.lang.reflect.Method m = method(p.thisObject); if (m == null) return;
-                    try { monitorEvent(p.thisObject, m, (MotionEvent) p.args[1]); } catch (Throwable ignored) { }
-                }
-                @Override protected void afterHookedMethod(Xp.Param p) {
-                    if (p.args.length < 2 || !(p.args[1] instanceof MotionEvent) || !p.thisObject.getClass().getName().startsWith(pkg)) return;
-                    sMonBlock = false; ignoredReturn((MotionEvent) p.args[1]);
-                }
-            });
-        } catch (Throwable t) { Log.w("PixelSuite", "feed monitor: " + t); }
-    }
 
     private static void ignoredReturn(MotionEvent e) {
         if (!GoogleFeedGate.on()) return;

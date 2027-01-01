@@ -67,6 +67,10 @@ public final class SearchProvider extends ContentProvider {
         try {
             if ("token".equals(method)) { if (PixelSearch.active(c) && PatronGate.ok(c)) out.putString("token", token(c)); }
             else if ("refresh".equals(method)) { if (ready()) { SearchIndex.schedule(c); SearchIndex.refreshSoon(c, 20L * 60 * 1000); } }
+            else if ("contact".equals(method) && arg != null && extras != null) {
+                long was = -1; try { was = Long.parseLong(extras.getString("id", "-1")); } catch (NumberFormatException none) { }
+                if (ready() && granted(c, "android.permission.READ_CONTACTS")) { long now = contact(c, was, arg, extras.getString("name")); if (now >= 0) { out.putString("id", String.valueOf(now)); out.putBoolean("photo", pictured(c, now)); } }
+            }
             else if ("delete".equals(method) && arg != null) { if (ready()) out.putBoolean("ok", remove(c, arg)); }
             else if ("status".equals(method)) {
                 out.putBoolean("access", SearchIndex.access()); out.putBoolean("running", SearchIndex.running());
@@ -273,6 +277,42 @@ public final class SearchProvider extends ContentProvider {
         finally { Binder.restoreCallingIdentity(ident); }
     }
 
+    private static long contact(Context c, long id, String number, String name) {
+        if (number == null || number.trim().isEmpty()) return id;
+        long best = -1; int score = -1;
+        try (Cursor p = c.getContentResolver().query(Uri.withAppendedPath(ContactsContract.PhoneLookup.CONTENT_FILTER_URI, Uri.encode(number)), new String[]{ContactsContract.PhoneLookup._ID, ContactsContract.PhoneLookup.STARRED, ContactsContract.PhoneLookup.PHOTO_ID}, null, null, null)) {
+            while (p != null && p.moveToNext()) {
+                int s = (p.getLong(0) == id ? 4 : 0) + (p.getInt(1) == 1 ? 2 : 0) + (p.isNull(2) ? 0 : 1);
+                if (s > score) { score = s; best = p.getLong(0); }
+            }
+        } catch (Throwable t) { Health.problem("SearchHearts", "Pictures", "A favorite contact couldn't be looked up by number: " + t); return id; }
+        if (best >= 0 || name == null) return best;
+
+        try (Cursor p = c.getContentResolver().query(ContentUris.withAppendedId(ContactsContract.Contacts.CONTENT_URI, id), new String[]{ContactsContract.Contacts.DISPLAY_NAME}, null, null, null)) {
+            if (p != null && p.moveToFirst() && name.trim().equals(p.getString(0) == null ? "" : p.getString(0).trim())) return id;
+        } catch (Throwable ignored) { }
+        return -1;
+    }
+
+    private static boolean pictured(Context c, long id) {
+        try (Cursor p = c.getContentResolver().query(ContentUris.withAppendedId(ContactsContract.Contacts.CONTENT_URI, id), new String[]{ContactsContract.Contacts.PHOTO_ID}, null, null, null)) { return p != null && p.moveToFirst() && !p.isNull(0); }
+        catch (Throwable t) { return false; }
+    }
+
+    static boolean pictured(Context c, String id, String name, String number) {
+        try { Bundle b = new Bundle(); b.putString("id", id); b.putString("name", name); Bundle got = c.getContentResolver().call(Uri.parse("content://" + PixelSearch.AUTHORITY), "contact", number, b); return got != null && got.getBoolean("photo"); }
+        catch (Throwable t) { return false; }
+    }
+
+    static String current(Context c, String id, String name, String number) {
+        try {
+            Bundle b = new Bundle(); b.putString("id", id); b.putString("name", name);
+            Bundle got = c.getContentResolver().call(Uri.parse("content://" + PixelSearch.AUTHORITY), "contact", number, b);
+            String now = got == null ? null : got.getString("id");
+            return now == null ? id : now;
+        } catch (Throwable t) { return id; }
+    }
+
     @Override public ParcelFileDescriptor openFile(Uri uri, String mode) throws FileNotFoundException {
         if (!ready()) throw new FileNotFoundException();
         List<String> seg = uri.getPathSegments();
@@ -284,8 +324,15 @@ public final class SearchProvider extends ContentProvider {
         long ident = Binder.clearCallingIdentity();
         try {
             if (!granted(c, "android.permission.READ_CONTACTS")) throw new FileNotFoundException();
+            cid = contact(c, cid, uri.getQueryParameter("number"), uri.getQueryParameter("name"));
+            if (cid < 0) throw new FileNotFoundException();
             final InputStream in = ContactsContract.Contacts.openContactPhotoInputStream(c.getContentResolver(), ContentUris.withAppendedId(ContactsContract.Contacts.CONTENT_URI, cid), false);
-            if (in == null) throw new FileNotFoundException();
+            if (in == null) {
+                try (Cursor p = c.getContentResolver().query(ContentUris.withAppendedId(ContactsContract.Contacts.CONTENT_URI, cid), new String[]{ContactsContract.Contacts.PHOTO_ID}, null, null, null)) {
+                    if (p != null && p.moveToFirst() && !p.isNull(0)) Health.problem("SearchHearts", "Pictures", "A contact's picture couldn't be opened");
+                }
+                throw new FileNotFoundException();
+            }
             final ParcelFileDescriptor[] pipe = ParcelFileDescriptor.createPipe();
             new Thread(new Runnable() { public void run() {
                 OutputStream o = new ParcelFileDescriptor.AutoCloseOutputStream(pipe[1]);

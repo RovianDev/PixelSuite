@@ -31,6 +31,8 @@ final class PatronGate {
     private static final long MAX_LIFE = 35L * 86400L;
     private static final long MAX_OFFLINE = 7L * 86400L;
 
+    static final long WEEK = 7L * 86400L;
+
     private static String sPass;
     private static boolean sValid;
     private static long sExp, sOffline;
@@ -224,7 +226,7 @@ final class PatronGate {
         if (iat > now + SKEW) return null;
         if (exp <= iat || exp - iat > MAX_LIFE) return null;
         if (off < exp || off - exp > MAX_OFFLINE) return null;
-        return new Claims(exp, off, (String) p.opt("did"));
+        return new Claims(Math.min(exp, iat + WEEK), Math.min(off, iat + WEEK), (String) p.opt("did"));
     }
 
     private static byte[] der(byte[] raw) {

@@ -19,13 +19,17 @@ final class SearchSwatch extends Drawable {
         this.color = color | 0xff000000; this.second = second; this.on = on; this.ring = ring; this.density = density;
     }
 
+    private boolean rainbow;
+    static SearchSwatch rainbow(boolean on, int ring, float density) { SearchSwatch s = new SearchSwatch(0, 0, on, ring, density); s.rainbow = true; return s; }
     @Override public void draw(Canvas c) {
         Rect b = getBounds();
         float cx = b.exactCenterX(), cy = b.exactCenterY(), r = Math.min(b.width(), b.height()) / 2f;
         float disc = on ? r - 5 * density : r - 2.5f * density;
         paint.setStyle(Paint.Style.FILL);
         paint.setColor(color);
+        if (rainbow) paint.setShader(new android.graphics.SweepGradient(cx, cy, new int[]{0xffff0000, 0xffffff00, 0xff00ff00, 0xff00ffff, 0xff0000ff, 0xffff00ff, 0xffff0000}, null));
         c.drawCircle(cx, cy, disc, paint);
+        if (rainbow) { paint.setShader(new android.graphics.RadialGradient(cx, cy, disc, 0xffffffff, 0x00ffffff, android.graphics.Shader.TileMode.CLAMP)); c.drawCircle(cx, cy, disc, paint); paint.setShader(null); }
         if (second != 0) {
             int s = c.save();
             clip.reset(); clip.addCircle(cx, cy, disc, Path.Direction.CW);

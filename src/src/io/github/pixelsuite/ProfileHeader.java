@@ -14,7 +14,7 @@ final class ProfileHeader extends LinearLayout {
  ProfileHeader(Activity a){super(a);dark=FrostedSurface.dark(a);black=AppSurfaces.active(a);setOrientation(VERTICAL);setGravity(Gravity.CENTER_HORIZONTAL);setPadding(dp(4),dp(18+TITLE_DOWN_DP),dp(4),dp(32));
   int ink=dark||black?0xffe6e6ea:0xff1f1f1f,secondary=dark||black?0xffc8c8cf:0xff3f3f45;
   final int page=a instanceof SettingsActivity?((SettingsActivity)a).pageColor():(black?0xff000000:dark?0xff121212:0xfff2f0f5);
-  LinearLayout title=new LinearLayout(a);title.setGravity(Gravity.CENTER);title.setBaselineAligned(false);
+  LinearLayout title=new LinearLayout(a);title.setGravity(Gravity.CENTER);title.setBaselineAligned(false);title.setLayoutDirection(View.LAYOUT_DIRECTION_LTR);
   TextView pixel=label(a,"Pixel",TITLE_SP,ink,"sans-serif"),suite=label(a,"Suite",TITLE_SP,ink,"sans-serif");pixel.setLetterSpacing(-.015f);suite.setLetterSpacing(-.015f);title.addView(pixel);
 
   {android.text.TextPaint was=new android.text.TextPaint();was.setTypeface(Typeface.create("sans-serif",0));was.setTextSize(34*getResources().getDisplayMetrics().scaledDensity);Paint.FontMetricsInt fm=was.getFontMetricsInt();title.setMinimumHeight(fm.descent-fm.ascent);}

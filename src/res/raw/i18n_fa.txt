@@ -5,7 +5,7 @@ Blocks ads in Chrome, Google News and other apps. The lists update daily.	آگه
 Fewer ads.\nFaster pages.	آگهی کمتر.\nصفحه‌های سریع‌تر.
 Preparing ad protection…	درحال آماده‌سازی محافظت در برابر آگهی…
 Restart the phone once to start blocking.	برای شروع مسدودسازی، گوشی را یک بار راه‌اندازی مجدد کنید.
-Unlock with Patreon	باز کردن با پاتریون
+Unlock with a membership	باز کردن با عضویت
 Update lists	به‌روزرسانی فهرست‌ها
 Updating…	درحال به‌روزرسانی…
 Works in every app and browser, also with Private DNS.	در همه برنامه‌ها و مرورگرها کار می‌کند، حتی با DNS خصوصی.
@@ -26,7 +26,7 @@ Couldn't save site settings. Try again.	تنظیمات سایت ذخیره نش�
 Default for all websites	پیش‌فرض برای همه وب‌سایت‌ها
 Enter a domain or an http/https URL	یک دامنه یا نشانی http/https وارد کنید
 Filtering level	سطح فیلتر
-Included with your Patreon unlock	در باز کردن پاتریون شما گنجانده شده است
+Included with your membership	شامل عضویت شما
 Loading site settings…	درحال بار کردن تنظیمات سایت…
 No allowed websites	وب‌سایت مجازی نیست
 No filtering	بدون فیلتر
@@ -41,7 +41,7 @@ Reset all site settings	بازنشانی همه تنظیمات سایت
 Reset all site settings?	همه تنظیمات سایت بازنشانی شود؟
 Saving…	درحال ذخیره…
 Tap a website to change its level or use the default.	برای تغییر سطح یا استفاده از پیش‌فرض، روی وب‌سایتی ضربه بزنید.
-Unlock ad blocking with Patreon	باز کردن مسدود کردن آگهی با پاتریون
+Unlock ad blocking with a membership	باز کردن مسدود کردن آگهی با عضویت
 \nDefault for all websites	\nپیش‌فرض برای همه وب‌سایت‌ها
 Close	بستن
 Clear search	پاک کردن جستجو
@@ -242,7 +242,7 @@ This purchase pass is not valid for this phone.	این مجوز خرید برا�
 This purchase was revoked or moved to another phone.	این خرید لغو شده یا به گوشی دیگری منتقل شده است.
 Unlock	باز کردن
 Unlocking…	درحال باز کردن…
-Yours to keep on this phone. Patreon is not required.	برای همیشه روی این گوشی مال شماست. پاتریون لازم نیست.
+Yours to keep on this phone. No membership needed.	برای همیشه روی این گوشی مال شماست. عضویت لازم نیست.
 • **Chrome** (com.android.chrome) — Dark pages\n\nRestart Chrome after adding its scope.	• **Chrome** (com.android.chrome) — صفحه‌های تیره\n\nپس از افزودن دامنه Chrome، آن را راه‌اندازی مجدد کنید.
 • **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.	• **Chrome** (com.android.chrome) — پاک‌سازی کادر آگهی در مقاله‌هایی که با Chrome باز می‌شوند\n\nاخبار Google (com.google.android.apps.magazines) دامنه لازم ندارد. مسدود کردن دامنه‌های آگهی از مسدودکننده کل سیستم استفاده می‌کند.
 • **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.	• **Chrome** (com.android.chrome) — پاک‌سازی کادرهای آگهی خالی\n\nپس از افزودن دامنه Chrome، آن را راه‌اندازی مجدد کنید. مسدود کردن دامنه‌های آگهی دامنه لازم ندارد.
@@ -450,8 +450,8 @@ Welcome back!	خوش برگشتید!
 ✨ Quest Complete!	✨ مأموریت انجام شد!
 📜 A Quest for the Kind-Hearted	📜 مأموریتی برای مهربان‌دلان
 Google apps	برنامه‌های Google
-Patreon feature	ویژگی پاتریون
-Unlock this feature with Patreon	این ویژگی را با پاتریون باز کنید
+Membership feature	ویژگی عضویت
+Unlock this feature with a membership	این ویژگی را با عضویت باز کنید
 Android didn't allow the VPN. Open the VPN page and tap Connect.	Android اجازه VPN را نداد. صفحه VPN را باز کنید و روی «اتصال» ضربه بزنید.
 Another VPN took over	VPN دیگری کنترل را گرفت
 Checking that websites open…	درحال بررسی باز شدن وب‌سایت‌ها…
@@ -467,7 +467,7 @@ Open-source volunteer server	سرور داوطلبانه متن‌باز
 No server answered	هیچ سروری پاسخ نداد
 Server stopped answering	سرور دیگر پاسخ نمی‌دهد
 Trying the faster UDP connection (up to 30 s)…	درحال امتحان اتصال سریع‌تر UDP (تا ۳۰ ثانیه)…
-VPN is a Patreon feature	VPN یکی از ویژگی‌های پاتریون است
+VPN is a membership feature	VPN یکی از ویژگی‌های عضویت است
 connections refused	اتصال‌ها رد شد
 no answer	بدون پاسخ
 Circle to Search isn't available	Circle to Search دردسترس نیست
@@ -515,17 +515,14 @@ Call ended	تماس پایان یافت
 Call log: Alex · Blocked	گزارش تماس: Alex · مسدود
 Call recording	ضبط تماس
 Camera (stock)	دوربین (اصلی)
-Centered labels. Clearer view.	برچسب‌های وسط‌چین. نمای واضح‌تر.
 Change icon → Icon pack	تغییر نماد ← بسته نماد
 Change icons	تغییر نمادها
 Choose Icon pack	انتخاب بسته نماد
 Choose a pack	انتخاب بسته
-Choose an image	انتخاب تصویر
 Cleaner articles in Chrome	مقاله‌های تمیزتر در Chrome
 Clear all	پاک کردن همه
 Collections	مجموعه‌ها
 Connected	متصل
-Controls within reach	کنترل‌ها دم دست
 Create	ایجاد
 Crop	برش
 Crop freely	برش آزاد
@@ -536,7 +533,6 @@ Discover	Discover
 Display & touch	نمایشگر و لمس
 Do Not Disturb	مزاحم نشوید
 Done	تمام
-Dot cleared	نقطه پاک شد
 Downloads	بارگیری‌ها
 Drag to make a folder	برای ساختن پوشه بکشید
 Edit photo	ویرایش عکس
@@ -547,12 +543,10 @@ Erase all data	پاک کردن همه داده‌ها
 Every tab in view	همه برگه‌ها جلوی چشم
 Example app	برنامه نمونه
 Example pack	بسته نمونه
-Factory reset locked	بازنشانی کارخانه قفل است
 Father	پدر
 Fill	پر کردن
 Flashlight	چراغ‌قوه
 Folder	پوشه
-For you	برای شما
 Fri, Oct 16	جمعه، ۱۶ اکتبر
 Friday, Oct 16	جمعه، ۱۶ اکتبر
 Friend	دوست
@@ -566,35 +560,25 @@ Hide several apps	پنهان کردن چند برنامه
 Hold	نگه‌داشتن
 Hold and drag pinned apps	برنامه‌های سنجاق‌شده را نگه دارید و بکشید
 Hold to unhide	برای آشکار کردن نگه دارید
-How about this spot?	این جا چطور است؟
 Incoming call declined	تماس ورودی رد شد
 Incoming call deflected	تماس ورودی منتقل شد
-Incoming calls quiet	تماس‌های ورودی بی‌صدا
 Internet	اینترنت
-Keep Notes	Keep Notes
-Let's find a new place.	بیایید جای تازه‌ای پیدا کنیم.
 Lock	قفل
 Manage suggested contacts	مدیریت مخاطبین پیشنهادی
 Message	پیام
 Minus hides the contacts row	علامت منها ردیف مخاطبین را پنهان می‌کند
-Mobile bookmarks	بوک‌مارک‌های تلفن همراه
 Mobile network	شبکه تلفن همراه
 More of your feed	بیشتر از فید شما
 My folder	پوشه من
 New tab	برگه جدید
 Newest first	جدیدترین‌ها اول
 News article	مقاله خبری
-No empty ad boxes	بدون کادر آگهی خالی
 No recent apps	برنامه اخیری نیست
-No sponsored gaps	بدون فاصله‌های حمایت‌شده
 Notifications	اعلان‌ها
 OTA blocker	مسدودکننده OTA
 Oct 12, 10:20	۱۲ اکتبر، ۱۰:۲۰
 Oct 8, 08:10	۸ اکتبر، ۰۸:۱۰
-One app. Your choice.	یک برنامه. انتخاب شما.
 Open. Swipe. Close.	باز کن. بکش. ببند.
-Order saved	ترتیب ذخیره شد
-Other bookmarks	بوک‌مارک‌های دیگر
 Packages blocked	بسته‌ها مسدود شدند
 Perfect. See you there!	عالی. آنجا می‌بینمت!
 Phone	تلفن
@@ -615,18 +599,15 @@ Recorded	ضبط شد
 Recording	درحال ضبط
 Recording saved	ضبط ذخیره شد
 Recordings / Calls	Recordings / Calls
-Restricted packages	بسته‌های محدودشده
 Scan QR code	اسکن کد QR
 Scan your carrier's code	کد شرکت مخابراتی‌تان را اسکن کنید
 Screenshot	اسکرین‌شات
 Screenshot saved	اسکرین‌شات ذخیره شد
-Scroll to continue	برای ادامه پیمایش کنید
 Search the web	جستجو در وب
 Select	انتخاب
 Select apps	انتخاب برنامه‌ها
 Sep 30, 21:00	۳۰ سپتامبر، ۲۱:۰۰
 Share or restore hidden apps	اشتراک‌گذاری یا بازیابی برنامه‌های پنهان
-Show touches	نمایش ضربه‌ها
 Sites	سایت‌ها
 Software updates	به‌روزرسانی‌های نرم‌افزار
 Sort  ⌄	مرتب‌سازی  ⌄
@@ -658,7 +639,6 @@ Yes! A coffee sounds good.	آره! قهوه خوبه.
 Yesterday	دیروز
 Yesterday 18:30	دیروز ۱۸:۳۰
 Your Pixel. Your way.	پیکسل خودت، به روش خودت
-Your tabs	برگه‌های شما
 ‹ Back	‹ برگشت
 ↓ Move to bottom	↓ رفتن به پایین
 Lock folder	قفل کردن پوشه
@@ -767,12 +747,12 @@ Ad blocker	مسدودکننده آگهی
 Ad blocking for news browsing	مسدود کردن آگهی هنگام خواندن اخبار
 Add-ons for Chrome+.	افزونه‌هایی برای Chrome+.
 Adds Scan QR code to Mobile network when your carrier isn't listed	وقتی شرکت مخابراتی‌تان در فهرست نیست، «اسکن کد QR» را به «شبکه تلفن همراه» اضافه می‌کند
-All of Gboard+ at once. Your choices are kept while it's off	همه Gboard+ یک‌جا. انتخاب‌هایتان هنگام خاموش بودن حفظ می‌شود
+Turns all of Gboard+ on or off. Your choices are kept	همه Gboard+ یک‌جا. انتخاب‌هایتان هنگام خاموش بودن حفظ می‌شود
 Allow screenshots of secure screens	اجازه اسکرین‌شات از صفحه‌های امن
 Allow update notifications	اجازه اعلان‌های به‌روزرسانی
 Always show Clear all	همیشه نمایش «پاک کردن همه»
 Always-on display	نمایشگر همیشه روشن
-Always-on display while plugged in	نمایشگر همیشه روشن هنگام شارژ
+Keeps the always-on display on while your phone is plugged in	نمایشگر همیشه روشن هنگام شارژ
 Apps & folders lock	قفل برنامه‌ها و پوشه‌ها
 App drawer	کشوی برنامه
 App drawer folders	پوشه‌های کشوی برنامه
@@ -792,7 +772,7 @@ Backup & Restore keeps every saved version, also of uninstalled apps.	پشتیب
 Backup restored	پشتیبان بازیابی شد
 Backup saved	پشتیبان ذخیره شد
 Battery saver can still turn it off.	بهینه‌سازی باتری همچنان می‌تواند خاموشش کند.
-Block ads, with filtering per site	مسدود کردن آگهی، با فیلتر برای هر سایت
+Blocks ads, with its own level for each site	مسدود کردن آگهی، با فیلتر برای هر سایت
 Blocks ads while you read the news.	هنگام خواندن اخبار آگهی‌ها را مسدود می‌کند.
 Blur Off	بدون محوشدگی
 Blur Off\nNo blur, solid surfaces.\n\nStock\nThe system's own look.\n\nFrosted Glass (Default)\nBlurs what's behind folders, menus and messages.	بدون محوشدگی\nبدون محوی، سطح‌های یکدست.\n\nپیش‌فرض\nظاهر خود سیستم.\n\nشیشه مات (پیش‌فرض)\nپشت پوشه‌ها، منوها و پیام‌ها را محو می‌کند.
@@ -866,7 +846,7 @@ Draw on screenshots and photos.	روی اسکرین‌شات‌ها و عکس‌
 Draw shapes and arrows on screenshots.	روی اسکرین‌شات‌ها شکل و فلش بکشید.
 Draw shapes on photos: Edit → Doodles. They stay editable.	روی عکس‌ها شکل بکشید: ویرایش ← خط‌خطی. ویرایش‌پذیر می‌مانند.
 Ends	پایان
-Erase all data is greyed out in Settings while OTA blocker is on.	وقتی مسدودکننده OTA روشن است، «پاک کردن همه داده‌ها» در تنظیمات خاکستری است.
+Greys out Erase all data in Settings while OTA blocker is on.	وقتی مسدودکننده OTA روشن است، «پاک کردن همه داده‌ها» در تنظیمات خاکستری است.
 Every feature, fix and release	هر ویژگی، رفع اشکال و نسخه
 Feature preview	پیش‌نمایش ویژگی
 Features preview	پیش‌نمایش ویژگی‌ها
@@ -880,13 +860,13 @@ Folder grid	جدول پوشه
 Folder sorting	مرتب‌سازی پوشه
 Folders	پوشه‌ها
 Folders first, then your newest files.	اول پوشه‌ها، بعد جدیدترین فایل‌هایتان.
-Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu.	پوشه‌ها با تعداد برنامه‌های داخلشان بزرگ می‌شوند. از منوی سه‌نقطه هر پوشه جدولی انتخاب کنید.
+Folders grow as you add apps. Pick a grid from each folder's three-dot menu.	پوشه‌ها با تعداد برنامه‌های داخلشان بزرگ می‌شوند. از منوی سه‌نقطه هر پوشه جدولی انتخاب کنید.
 Folders, dragging and app shortcuts	پوشه‌ها، کشیدن و میان‌برهای برنامه
 Folders, dragging and app shortcuts.	پوشه‌ها، کشیدن و میان‌برهای برنامه.
 Folders, drawer, names, search bar and recents	پوشه‌ها، کشو، نام‌ها، نوار جستجو و برنامه‌های اخیر
 Folders, names, search bar and recents.	پوشه‌ها، نام‌ها، نوار جستجو و برنامه‌های اخیر.
 Follows your dark theme schedule. In light theme, normal colors and blur come back.	از زمان‌بندی زمینه تیره پیروی می‌کند. در زمینه روشن، رنگ‌های عادی و محوی برمی‌گردند.
-For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.	برای Pixel Watch با طرح تلفن همراه خودش: شبکه آن هم خاموش می‌شود. برنامه ساعت Pixel Suite لازم است.
+If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.	برای Pixel Watch با طرح تلفن همراه خودش: شبکه آن هم خاموش می‌شود. برنامه ساعت Pixel Suite لازم است.
 For fingerprint or PIN protection, use Privacy & Security.	برای محافظت با اثر انگشت یا پین، از «حریم خصوصی و امنیت» استفاده کنید.
 Free screenshot crop	برش آزاد اسکرین‌شات
 From Chrome to Chrome+	از Chrome تا Chrome+
@@ -1006,10 +986,10 @@ Quick actions from your phone's buttons.	میانبرهای سریع با دکم
 Recent	اخیر
 Record and save calls	ضبط و ذخیره تماس‌ها
 Record calls in the Phone app, in any country, without the announcement	تماس‌ها را در برنامه تلفن، در هر کشوری، بدون اعلام ضبط کنید
-Reduce screenshot delay	کاهش تأخیر اسکرین‌شات
+Faster screenshots	کاهش تأخیر اسکرین‌شات
 Refresh rate slider	لغزاننده سرعت بازخوانی
 Removes sponsored cards from your feed, with no gaps left	کارت‌های حمایت‌شده را بدون باقی گذاشتن فاصله از فیدتان برمی‌دارد
-Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space.	نوار جستجو را از پایین صفحه اصلی برمی‌دارد. Dock پایین می‌رود و برنامه‌ها از فضا استفاده می‌کنند.
+Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space.	نوار جستجو را از پایین صفحه اصلی برمی‌دارد. Dock پایین می‌رود و برنامه‌ها از فضا استفاده می‌کنند.
 Removing apps from the home screen doesn't uninstall them.	برداشتن برنامه‌ها از صفحه اصلی آن‌ها را حذف نصب نمی‌کند.
 Rename apps	تغییر نام برنامه‌ها
 Reopen Settings to see the change.	برای دیدن تغییر، تنظیمات را دوباره باز کنید.
@@ -1047,8 +1027,8 @@ Show toasts	نمایش پیام‌های کوتاه
 Shows right away everywhere. Tap the reset arrow for the original icon.	بلافاصله همه‌جا نشان داده می‌شود. برای نماد اصلی روی فلش بازنشانی ضربه بزنید.
 Shows right away everywhere. Work profile and Private Space apps keep their names.	بلافاصله همه‌جا نشان داده می‌شود. برنامه‌های نمایه کاری و فضای خصوصی نامشان را نگه می‌دارند.
 Silence	بی‌صدا
-Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.	بی‌صدا، مزاحم نشوید و مزاحم نشو با یک نگه‌داشتن روشن و با بعدی خاموش می‌شوند. بی‌مزاحمت هر سه را با هم انجام می‌دهد.
-Silences calls and keeps you connected. Add its Quick Settings tile.	تماس‌ها را بی‌صدا می‌کند و شما را متصل نگه می‌دارد. کاشی آن را در تنظیمات سریع اضافه کنید.
+Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.	بی‌صدا، مزاحم نشوید و مزاحم نشو با یک نگه‌داشتن روشن و با بعدی خاموش می‌شوند. بی‌مزاحمت هر سه را انجام می‌دهد و بقیهٔ صداها را هم بی‌صدا می‌کند، از جمله رسانه. فقط زنگ‌های هشدارتان به صدا درمی‌آیند. دوباره نگه دارید: صدا به حالت قبل برمی‌گردد و مزاحم نشوید و مزاحم نشو خاموش می‌شوند.
+Silences calls and keeps you connected. Add its Quick settings tile.	تماس‌ها را بی‌صدا می‌کند و شما را متصل نگه می‌دارد. کاشی آن را در تنظیمات سریع اضافه کنید.
 Single tap	یک ضربه
 Small fixes, simple controls.	اصلاحات کوچک، کنترل‌های ساده.
 Smoother hand-crafted animations, built-in extensions, bottom controls and a custom speed dial.	انیمیشن‌های دست‌ساز روان‌تر، افزونه‌های داخلی، کنترل‌های پایین و شماره‌گیری سریع سفارشی.
@@ -1075,7 +1055,7 @@ Take a screenshot	گرفتن اسکرین‌شات
 Tap Extensions on Chrome's new tab page to use them. Tap one for its settings, or hold it to pin it to the toolbar.	برای استفاده، در صفحه برگه جدید Chrome روی «افزونه‌ها» ضربه بزنید. برای تنظیمات روی یکی ضربه بزنید یا برای سنجاق کردن به نوار ابزار نگهش دارید.
 Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.	برای استفاده، در صفحه برگه جدید روی «افزونه‌ها» ضربه بزنید. برای سنجاق کردن به نوار ابزار یکی را نگه دارید.
 Tap an app to see its saved versions.	برای دیدن نسخه‌های ذخیره‌شده روی برنامه‌ای ضربه بزنید.
-Tap or Double-tap to wake	یک یا دو ضربه برای روشن کردن صفحه
+Tap or double tap to wake	یک یا دو ضربه برای روشن کردن صفحه
 Text size	اندازه متن
 That isn't a Pixel Suite backup	این پشتیبان Pixel Suite نیست
 The 3 newest versions of each app are kept.	۳ نسخه جدیدتر هر برنامه نگه داشته می‌شود.
@@ -1174,7 +1154,7 @@ Unexpected APK size	اندازه غیرمنتظره APK
 Update could not be downloaded or verified. Check your connection and try again.	به‌روزرسانی بارگیری یا تأیید نشد. اتصالتان را بررسی کنید و دوباره امتحان کنید.
 Verified. Opening Android installer…	تأیید شد. درحال باز کردن نصب‌کننده Android…
 Verifying the official releases…	درحال تأیید نسخه‌های رسمی…
-Add the VPN tile to Quick Settings to connect with one tap.	برای اتصال با یک ضربه، کاشی VPN را به تنظیمات سریع اضافه کنید.
+Add the VPN tile to Quick settings to connect with one tap.	برای اتصال با یک ضربه، کاشی VPN را به تنظیمات سریع اضافه کنید.
 Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.	فقط Chrome: VPN را از افزونه‌های Chrome روشن کنید. فقط Chrome از آن استفاده می‌کند و وب‌سایت‌ها آن کشور را می‌بینند.
 Connect	اتصال
 Couldn't connect	اتصال برقرار نشد
@@ -1194,7 +1174,7 @@ Refresh servers	به‌روزرسانی سرورها
 Tap Refresh servers	روی «به‌روزرسانی سرورها» ضربه بزنید
 Turn off	خاموش کردن
 Use for all apps	استفاده برای همه برنامه‌ها
-VPN is part of Patreon premium	VPN بخشی از پاتریون ویژه است
+VPN is part of the membership	VPN بخشی از عضویت است
 Couldn't ask for VPN permission	درخواست مجوز VPN ممکن نشد
 VPN permission is needed to connect	برای اتصال، مجوز VPN لازم است
 Russia	روسیه
@@ -1229,7 +1209,7 @@ just now	همین الان
 1 hour ago	۱ ساعت پیش
 1 day ago	۱ روز پیش
 Ad lists: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite's own blocker.	فهرست‌های تبلیغات: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). مسدودکننده خود Pixel Suite.
-The Ad blocker is part of Pixel Suite's Patreon features	مسدودکننده تبلیغات جزو قابلیت‌های پاتریون در Pixel Suite است
+The Ad blocker is part of the Pixel Suite membership	مسدودکننده تبلیغات بخشی از عضویت Pixel Suite است
 Root access is needed	دسترسی روت لازم است
 Off: ads are no longer blocked	خاموش: تبلیغات دیگر مسدود نمی‌شوند
 Couldn't download the ad lists (no connection?). The current list stays.	فهرست‌های تبلیغات دانلود نشد (اتصال ندارید؟). فهرست فعلی می‌ماند.
@@ -1388,7 +1368,7 @@ Reboot to finish updating. Long-press to hide.	برای تمام شدن به‌�
 Couldn't reboot: root access needed	راه‌اندازی مجدد نشد: دسترسی روت لازم است
 Search in Chrome	جستجو در Chrome
 Couldn't refresh: root access needed	تازه‌سازی نشد: دسترسی روت لازم است
-See-through keyboard background, with rims	پس‌زمینه شفاف صفحه‌کلید، با لبه
+A see-through keyboard with glowing edges	پس‌زمینه شفاف صفحه‌کلید، با لبه
 The keyboard's background turns to frosted glass: what's behind it shows through, blurred, with the rims. The keys stay as they are.	پس‌زمینه صفحه‌کلید به شیشه مات تبدیل می‌شود: آنچه پشت آن است، محو دیده می‌شود، با لبه. کلیدها همان‌طور می‌مانند.
 Frosted Gboard	Gboard مات
 Follows the phone language	مثل زبان گوشی
@@ -1607,7 +1587,6 @@ Extra life	جان اضافه
 Bigger blast	انفجار بزرگ‌تر
 Speed up	سرعت بیشتر
 Portal open!	دروازه باز شد!
-Weapon upgrade!	ارتقای سلاح!
 Rockets!	موشک!
 Double points	امتیاز دوبرابر
 Poison bombs!	بمب‌های سمی!
@@ -1682,7 +1661,7 @@ Shown	نمایان
 Hidden	پنهان
 Swipe gestures still work, also with the gesture bar hidden.	حرکات کشیدن همچنان کار می‌کنند، حتی وقتی نوار حرکتی پنهانه.
 Hide At a Glance	پنهان کردن «در یک نگاه»
-Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets.	«در یک نگاه» رو از بالای صفحه اصلی برمی‌داره. اون ردیف برای برنامه‌ها، پوشه‌ها و ابزارک‌هات آزاد می‌شه.
+Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets.	«در یک نگاه» رو از بالای صفحه اصلی برمی‌داره. اون ردیف برای برنامه‌ها، پوشه‌ها و ابزارک‌هات آزاد می‌شه.
 Hold an app, folder or widget and drop it in the free row.	یه برنامه، پوشه یا ابزارک رو نگه دار و توی ردیف خالی رها کن.
 For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.	برای Android 16 و قدیمی‌تر. نسخه‌های جدیدتر می‌تونن «در یک نگاه» رو از خود صفحه اصلی بردارن.
 Code autofill	تکمیل خودکار کد
@@ -1710,8 +1689,6 @@ Invisible	نامرئی
 Solid	کامل
 How much of the feed's background shows. The status bar and home bar follow it.	چقدر از پس‌زمینه فید دیده بشه. نوار وضعیت و نوار خانه هم باهاش هماهنگ می‌شن.
 Hold a widget to move, resize or remove widgets, then tap the check mark.	یه ویجت رو نگه دار تا ویجت‌ها رو جابه‌جا کنی، اندازه‌شون رو عوض کنی یا حذفشون کنی، بعد روی تیک بزن.
-Ditch the Google feed. Build your own.	فید Google رو کنار بذار. مال خودت رو بساز.
-Strip out the Google feed completely and replace it with a fully customizable page of your own widgets.	فید Google رو کامل حذف کن و به‌جاش یه صفحهٔ کاملاً قابل‌تنظیم از ویجت‌های خودت بذار.
 Home screen	صفحه اصلی
 Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.	ویجت‌هات، با یه سوایپ از صفحهٔ قفل. هر برنامه‌ای، هر اندازه‌ای، بدون باز کردن قفل گوشی.
 How much of the feed's background shows.	چقدر از پس‌زمینه فید دیده بشه.
@@ -1721,22 +1698,16 @@ Couldn't add that widget	افزودن این ویجت ممکن نشد
 Open apps without unlocking	باز کردن برنامه‌ها بدون باز کردن قفل
 Saved.	ذخیره شد.
 Pixel Suite and Settings always ask to unlock.	Pixel Suite و تنظیمات همیشه باز کردن قفل رو می‌خوان.
-Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.	برنامه‌هایی که انتخاب کنی همون روی صفحه قفل باز می‌شن، بدون اثر انگشت، پس با دقت انتخاب کن. با خروج از برنامه به صفحه قفل برمی‌گردی.
+The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.	برنامه‌هایی که انتخاب کنی همون روی صفحه قفل باز می‌شن، بدون اثر انگشت، پس با دقت انتخاب کن. با خروج از برنامه به صفحه قفل برمی‌گردی.
 Apps that open without unlocking	برنامه‌هایی که بدون باز کردن قفل باز می‌شن
 Choose which apps open from the lock screen	انتخاب کن کدوم برنامه‌ها از صفحه قفل باز بشن
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking. Swipe right to go back.	روی صفحه قفل، برنامه اول باز کردن قفل رو می‌خواد، مگر اینکه توی «باز کردن برنامه‌ها بدون باز کردن قفل» انتخابش کرده باشی. برای برگشتن به راست بکش.
 Your widgets, the weather and the date, one swipe from your home screen.	ویجت‌ها، آب‌وهوا و تاریخ، با یه کشیدن از صفحه اصلی‌ات.
 Side	سمت
-The feed comes in from this side of your home screen.	فید از این سمتِ صفحه اصلی‌ات میاد.
-The feed comes in from this side of the lock screen.	فید از این سمتِ صفحه قفل میاد.
 Keep the Google feed	نگه داشتن فید Google
 Swipe the other way for the Google feed.	برای فید Google به سمت مخالف بکش.
-Choose the side for each feed. On the home screen, the Google feed can stay on the other side.	سمت هر فید رو انتخاب کن. روی صفحه اصلی، فید Google می‌تونه سمت دیگه بمونه.
 Tap the date for your calendar and the weather for the forecast.	روی تاریخ بزن تا تقویم باز بشه و روی آب‌وهوا برای پیش‌بینی.
-To close a feed, swipe it back the way it came.	برای بستن فید، از همون سمتی که اومده برش گردون.
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.	روی صفحه قفل، برنامه اول باز کردن قفل رو می‌خواد، مگر اینکه توی «باز کردن برنامه‌ها بدون باز کردن قفل» انتخابش کرده باشی.
-A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.	یه صفحهٔ کاملاً قابل‌تنظیم از ویجت‌های خودت، هر سمتی که بخوای. فید Google رو سمت دیگه نگه دار یا کنارش بذار.
-Your own widgets, left or right.	ویجت‌های خودت، چپ یا راست.
 Left	چپ
 Right	راست
 Google feed	فید Google
@@ -1748,7 +1719,7 @@ Quick USB modes	حالت‌های سریع USB
 Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.	وقتی قفل گوشی بازه، بدون اثر انگشت یا پین بین انتقال فایل، اشتراک اینترنت با USB و بقیه حالت‌های USB جابه‌جا شو.
 More USB options	گزینه‌های بیشتر USB
 Block WhatsApp calls	مسدود کردن تماس‌های WhatsApp
-While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.	وقتی مزاحم نشو روشنه، تماس‌های WhatsApp بهت نمی‌رسه و تماس‌گیرنده «امکان تماس نیست» رو می‌بینه. پیام‌ها و تماس‌های خودت مثل همیشه کار می‌کنن.
+WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.	وقتی مزاحم نشو روشنه، تماس‌های WhatsApp بهت نمی‌رسه و تماس‌گیرنده «امکان تماس نیست» رو می‌بینه. پیام‌ها و تماس‌های خودت مثل همیشه کار می‌کنن.
 WhatsApp call turned away by Do Not Annoy	مزاحم نشو یک تماس WhatsApp رو رد کرد
 Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.	وقتی مزاحم نشو روشنه و مسدود کردن تماس‌های WhatsApp فعاله، تماس‌های WhatsApp رو رد می‌کنه. بعد از اضافه کردن این دامنه، WhatsApp رو دوباره باز کن.
 Opens folders with thousands of files quickly, in every app, without empty folders after going back. Reboot after adding this scope.	پوشه‌هایی با هزاران فایل رو در همه برنامه‌ها سریع باز می‌کنه، بدون پوشه خالی بعد از برگشتن. بعد از اضافه کردن این دامنه، گوشی رو ری‌استارت کن.
@@ -1802,7 +1773,6 @@ Demon Twins	دوقلوهای اهریمن
 Glitch Emperor	امپراتور گلیچ
 What each extension does	هر افزونه چه می‌کند
 Kept from updates while {0} is on, so an update can't break it. Turn that off to let it update.	تا وقتی {0} روشن است به‌روزرسانی نمی‌شود تا به‌روزرسانی آن را خراب نکند. برای اجازهٔ به‌روزرسانی آن را خاموش کنید.
-Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.	گزینه‌هایی که درون یک برنامه کار می‌کنند، مثل «مسدود کردن تماس‌های WhatsApp»، تا وقتی روشن‌اند نمی‌گذارند آن برنامه به‌روز شود. اینجا قفل‌شده نشان داده می‌شود.
 Its data wasn't found	داده‌های آن پیدا نشد
 Its saved data is incomplete	داده‌های ذخیره‌شده آن ناقص است
 The app isn't installed	برنامه نصب نیست
@@ -1818,10 +1788,7 @@ A new search bar on your home screen. Find apps, contacts, files, settings and m
 Look	ظاهر
 Color	رنگ
 Blurs what's behind the bar, with glowing edges.	پشت نوار رو مات می‌کنه، با لبه‌های درخشان.
-How much of the outer bar shows.	نوار بیرونی چقدر دیده بشه.
-How much of the search box and side buttons shows.	کادر جستجو و دکمه‌های کناری چقدر دیده بشن.
 Voice search, Google Lens, Song search	جستجوی صوتی، Google Lens، جستجوی آهنگ
-Choose and order what shows up	انتخاب کن چی نشون داده بشه و به چه ترتیبی
 Web search	جستجوی وب
 What to search	چه چیزهایی جستجو بشه
 Search inside files	جستجو داخل فایل‌ها
@@ -1851,9 +1818,7 @@ Shortcut	میان‌بر
 Add a button	افزودن دکمه
 Choose an app	یه برنامه انتخاب کن
 Couldn't open your contacts	مخاطب‌ها باز نشدن
-Getting the app's shortcuts…	در حال گرفتن میان‌برهای برنامه…
 Go to your home screen once, then try again.	یه بار برو صفحه اصلی، بعد دوباره امتحان کن.
-In the search box	داخل کادر جستجو
 Left side	سمت چپ
 Right side	سمت راست
 Looking through your files…	در حال بررسی فایل‌هات…
@@ -1864,8 +1829,6 @@ Move right	انتقال به راست
 Move up	انتقال به بالا
 No buttons	بدون دکمه
 Preview	پیش‌نمایش
-Results show in this order. Turn off what you don't need.	نتیجه‌ها به همین ترتیب نشون داده می‌شن. هرچی لازم نداری رو خاموش کن.
-That side is full	این سمت پره
 This app has no shortcuts	این برنامه میان‌بر نداره
 This contact has no phone number	این مخاطب شماره تلفن نداره
 Turn Pixel search off and on again to allow searching your files.	برای اجازهٔ جستجو تو فایل‌هات، جستجوی Pixel رو خاموش و دوباره روشن کن.
@@ -1957,7 +1920,7 @@ Added to favorite contacts	به مخاطب‌های محبوب اضافه شد
 Hold the search bar and add contacts first	اول نوار جستجو رو نگه دار و مخاطب اضافه کن
 No favorites in your dialer yet	هنوز محبوبی توی شماره‌گیر نیست
 Hide swipe-up hint	پنهان کردن راهنمای کشیدن به بالا
-Stops the hint that plays after a few short swipes that don't open the drawer.	راهنمایی که بعد از چند کشیدن کوتاه که کشو رو باز نمی‌کنه پخش می‌شه رو متوقف می‌کنه.
+Stops the hint that shows after a few short swipes that don't open the drawer.	راهنمایی که بعد از چند کشیدن کوتاه که کشو رو باز نمی‌کنه پخش می‌شه رو متوقف می‌کنه.
 Closing animation	انیمیشن بسته شدن
 Shutter	کرکره
 Glide	سُر خوردن
@@ -2014,13 +1977,9 @@ Calls, contacts, favorites and call recording.	تماس‌ها، مخاطب‌ه
 Calls, favorites, contacts and recordings	تماس‌ها، موردعلاقه‌ها، مخاطب‌ها و ضبط‌ها
 Dialer settings	تنظیمات شماره‌گیر
 Theme, sounds and call recording	پوسته، صداها و ضبط تماس
-Install the Pixel Suite apps module in your root manager, then restart your phone.	ماژول Pixel Suite Apps رو توی مدیر روتت نصب کن، بعد گوشی رو ری‌استارت کن.
 Look for new pages	ظاهر صفحه‌های جدید
 Open Image to PDF	باز کردن عکس به PDF
 Open Pixel dialer	باز کردن شماره‌گیر Pixel
-Photograph pages or pick photos	از صفحه‌ها عکس بگیر یا عکس انتخاب کن
-Photograph pages or pick photos, straighten and tidy them, then save or share them as one PDF.	از صفحه‌ها عکس بگیر یا عکس انتخاب کن، صاف و مرتبشون کن، بعد به‌صورت یک PDF ذخیره یا هم‌رسانی کن.
-Shows Image to PDF with your apps, with its own icon.	عکس به PDF رو با آیکون خودش بین برنامه‌هات نشون می‌ده.
 The Scan to PDF button on the search bar is set in Pixel search.	دکمه اسکن به PDF روی نوار جستجو توی جستجوی Pixel تنظیم می‌شه.
 Turn Pixel dialer on first	اول شماره‌گیر Pixel رو روشن کن
 Turn each app on or off and change its settings.	هر برنامه رو روشن یا خاموش کن و تنظیماتش رو عوض کن.
@@ -2116,7 +2075,7 @@ Delete these files?	این فایل‌ها پاک بشن؟
 Pinned	سنجاق شده
 Up to 5 apps that always come first in Featured apps. Tap an app to unpin it.	تا ۵ برنامه که همیشه اول برنامه‌های ویژه میان. برای برداشتن سنجاق روی برنامه بزن.
 Seconds in the status bar	ثانیه در نوار وضعیت
-The clock at the top shows seconds. Uses a little more battery.	ساعت بالای صفحه ثانیه رو نشون می‌ده. کمی باتری بیشتری مصرف می‌کنه.
+Shows seconds on the clock. Uses a little more battery.	ساعت بالای صفحه ثانیه رو نشون می‌ده. کمی باتری بیشتری مصرف می‌کنه.
 Pull down at the top of the feed to search. Works even with the search bar off.	بالای فید به پایین بکش تا جستجو کنی. حتی وقتی نوار جستجو خاموشه هم کار می‌کنه.
 Use Pixel search on the lock screen?	از جستجوی Pixel روی صفحه قفل استفاده کنی؟
 Touch the fingerprint sensor to turn it on. Opening apps and other results still asks you to unlock.	برای روشن کردنش حسگر اثر انگشت رو لمس کن. برای باز کردن برنامه‌ها و بقیه نتیجه‌ها هنوز باید قفل رو باز کنی.
@@ -2186,24 +2145,18 @@ Clear badge clears the notifications that can be dismissed, and the dot goes awa
 • **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **لانچر Pixel** (com.google.android.apps.nexuslauncher) — منوی نگه‌داشتن\n• **چارچوب سیستم** (system) — توقف اجباری
 Hold the home screen and choose Pixel Suite settings.	صفحه اصلی را نگه دارید و «تنظیمات Pixel Suite» را انتخاب کنید.
 One panel	یک پنل
-Show hold menus as one panel instead of Pixel launcher's separate cards.	منوهای نگه‌داشتن را به‌جای کارت‌های جداگانه لانچر Pixel در یک پنل نشان دهید.
-With One panel off, an app's shortcuts get their own card when they aren't hidden.	وقتی «یک پنل» خاموش است، میان‌برهای برنامه اگر پنهان نباشند در کارت جداگانه‌ای نشان داده می‌شوند.
 Shortcut order	ترتیب میان‌برها
 Pixel launcher's own shortcuts	میان‌برهای خود Pixel launcher
 Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	ترتیب میان‌برها تعیین می‌کند که وقتی برنامه‌ای را نگه می‌دارید، میان‌برهای Pixel Suite بالای میان‌برهای خود Pixel launcher باشند یا پایین آن‌ها.
 Pixel Suite section	بخش Pixel Suite
-Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	میان‌برهای Pixel Suite را در بخشی جداگانه قرار دهید. برای باز یا بسته کردن، روی آن ضربه بزنید.
 Open both at once	باز کردن هر دو با هم
-Keep the Pixel Suite section open when you open Shortcuts or Actions.	وقتی میان‌برها یا کنش‌ها را باز می‌کنید، بخش Pixel Suite باز می‌ماند.
 Show Pixel Suite shortcuts	نمایش میان‌برهای Pixel Suite
 Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	هر یک از میان‌برهای خود Pixel launcher را خاموش کنید تا پنهان شود. اگر همه خاموش باشند، کنش‌ها ناپدید می‌شود.
 Feature health	سلامت قابلیت‌ها
 What an update broke, the moment it does	هرچه به‌روزرسانی خراب کند، همان لحظه
 Something stopped working	چیزی از کار افتاده است
 Everything works	همه‌چیز کار می‌کند
-Not marked as good yet	هنوز به‌عنوان سالم علامت نخورده
 No checks yet	هنوز بررسی‌ای نیست
-Mark everything as good	علامت‌گذاری همه به‌عنوان سالم
 Chrome	Chrome
 Pixel Suite	Pixel Suite
 Crash	از کار افتادن
@@ -2228,8 +2181,7 @@ Share report	هم‌رسانی گزارش
 Working	کار می‌کند
 Errors	خطاها
 Normal features	قابلیت‌های عادی
-Patreon features	قابلیت‌های Patreon
-Collecting logs…	در حال جمع‌آوری گزارش‌ها…
+Membership features	ویژگی‌های عضویت
 Analyzes every feature and finds what needs fixing	همه قابلیت‌ها را بررسی می‌کند و آنچه نیاز به رفع دارد را پیدا می‌کند
 Health check	بررسی سلامت
 Pixel Suite health check	بررسی سلامت Pixel Suite
@@ -2245,7 +2197,6 @@ Wallet (stock) opens Google Wallet.	Wallet (پیش‌فرض) Google Wallet را 
 Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	چراغ‌قوه را روشن یا خاموش کنید، دوربین یا Google Wallet (پیش‌فرض) را باز کنید، یا کاری انجام ندهید.
 Share the app APK	اشتراک‌گذاری APK برنامه
 No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	هیچ داده یا اطلاعات شخصی استخراج نمی‌شود. فقط APK پایه برنامه به اشتراک گذاشته می‌شود و هیچ چیز دیگری همراه آن نیست. این کار به پیدا کردن و رفع ناسازگاری‌ها کمک می‌کند.
-For Android system features, Android's own system file is shared instead.	برای قابلیت‌های سیستمی Android، به‌جای آن فایل سیستمی خود Android به اشتراک گذاشته می‌شود.
 Android (system)	Android (سیستم)
 Share the Android system file	اشتراک‌گذاری فایل سیستمی Android
 No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	هیچ داده یا اطلاعات شخصی استخراج نمی‌شود. فقط فایل سیستمی خود Android (services.jar) به اشتراک گذاشته می‌شود و هیچ چیز دیگری همراه آن نیست. این کار به پیدا کردن و رفع ناسازگاری‌ها کمک می‌کند.
@@ -2281,8 +2232,8 @@ Shutter speed, ISO, focus and your other manual settings stay as you set them wh
 Shutter speed shortcut	میان‌بر سرعت شاتر
 Your Pixel camera version ({0}) isn't supported yet.	نسخه دوربین Pixel شما ({0}) هنوز پشتیبانی نمی‌شود.
 To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	برای فراموش شدن یک تنظیم، آن را در دوربین دوباره روی «خودکار» بگذارید. با بازنشانی همه در دوربین، همه فراموش می‌شوند.
-The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	میان‌بر کنار کنترل سرعت شاتر نشان داده می‌شود: با یک ضربه همان سرعت تنظیم می‌شود. دکمه‌های + و − آن با گام‌های کوچک‌تر تغییر می‌دهند.
 While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	تا وقتی این گزینه روشن است، مسدودکننده Play Store نمی‌گذارد دوربین Pixel به‌روز شود تا به‌روزرسانی آن را خراب نکند.
+The Play Store blocker keeps Android Auto from updating, so an update can't break these features.	مسدودکننده Play Store نمی‌گذارد Android Auto به‌روز شود تا به‌روزرسانی این قابلیت‌ها را خراب نکند.
 Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	عدد بعد از 1/ را وارد کنید (1 تا 100000). 60 یعنی 1/60 ثانیه.
 Enter a number from 1 to 100000	عددی از 1 تا 100000 وارد کنید
 • **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **دوربین Pixel** (com.google.android.GoogleCamera)\n\nپس از افزودن دامنه دوربین، آن را دوباره باز کنید.
@@ -2309,3 +2260,862 @@ Shortcut speed	سرعت میانبر
 Finer steps	گام‌های ریزتر
 The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	دکمه‌های + و − از سرعت‌های بیشتری عبور می‌کنند، مثل 1/50، 1/60 و 1/100.
 Turning a setting off here forgets it, so the camera uses its own again.	خاموش کردن یک تنظیم در اینجا آن را فراموش می‌کند و دوربین دوباره از تنظیم خودش استفاده می‌کند.
+Replace the installed app?	برنامه نصب‌شده جایگزین شود؟
+This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good.	این نسخه ذخیره‌شده با امضایی متفاوت از برنامه روی گوشی شما امضا شده، پس نمی‌توان آن را روی آن نصب کرد. «جایگزینی» اول برنامه نصب‌شده را حذف می‌کند و بعد نسخه ذخیره‌شده را برمی‌گرداند. هر چه برنامه نصب‌شده الان دارد برای همیشه پاک می‌شود.
+Share APK	اشتراک‌گذاری APK
+Getting the APK ready…	در حال آماده‌سازی APK…
+This app isn't installed	این برنامه نصب نیست
+Couldn't share this APK	اشتراک‌گذاری این APK ممکن نشد
+Hold an app and choose Share APK to send it to someone.	یک برنامه را نگه دارید و «اشتراک‌گذاری APK» را انتخاب کنید تا آن را برای کسی بفرستید.
+Share APK sends an app to someone. Apps made of several parts go out as one .apks file.	«اشتراک‌گذاری APK» یک برنامه را برای کسی می‌فرستد. برنامه‌های چندبخشی به‌صورت یک فایل ‎.apks فرستاده می‌شوند.
+Root	روت
+Keep root	حفظ روت
+Updating anyway? Turn on {0} first.	با این حال به‌روزرسانی می‌کنید؟ اول {0} را روشن کنید.
+Keep root through system updates.	حفظ روت در به‌روزرسانی‌های سیستم.
+Keep root through system updates	حفظ روت در به‌روزرسانی‌های سیستم
+{0} kept through system updates	{0} در به‌روزرسانی‌های سیستم حفظ می‌شود
+Keep root through updates	حفظ روت در به‌روزرسانی‌ها
+Keep {0} through updates	حفظ {0} در به‌روزرسانی‌ها
+After a system update, root is put back on the new system before you restart.	پس از به‌روزرسانی سیستم، روت پیش از راه‌اندازی مجدد روی سیستم جدید برمی‌گردد.
+APatch isn't supported yet	APatch هنوز پشتیبانی نمی‌شود
+No supported root app found	برنامهٔ روت پشتیبانی‌شده‌ای پیدا نشد
+Couldn't set this up	راه‌اندازی ممکن نشد
+Off. An update will remove root	خاموش. به‌روزرسانی روت را حذف می‌کند
+Testing…	در حال آزمایش…
+Installing to the inactive slot…	در حال نصب در اسلات غیرفعال…
+Patching the new system…	در حال پچ کردن سیستم جدید…
+Finishing the update…	در حال پایان دادن به به‌روزرسانی…
+Getting ready for the update…	در حال آماده شدن برای به‌روزرسانی…
+Test passed	آزمایش موفق بود
+Test failed. Nothing was changed on your system	آزمایش ناموفق بود. چیزی در سیستم شما تغییر نکرد
+Done. Restart to finish	انجام شد. برای پایان، راه‌اندازی مجدد کنید
+Couldn't finish. Open {0} before restarting	کامل نشد. پیش از راه‌اندازی مجدد {0} را باز کنید
+Update stopped. Root kept on this system	به‌روزرسانی متوقف شد. روت روی این سیستم ماند
+Installing the update…	در حال نصب به‌روزرسانی…
+{0} isn't installed the usual way, so it can't be kept	{0} به روش معمول نصب نشده، پس نمی‌توان آن را حفظ کرد
+This system's original image wasn't found	ایمیج اصلی این سیستم پیدا نشد
+Updated with root kept	به‌روزرسانی شد و روت حفظ شد
+Keep root after the update	حفظ روت پس از به‌روزرسانی
+Show or hide details	نمایش یا پنهان کردن جزئیات
+Prepare root for the update	آماده‌سازی روت برای به‌روزرسانی
+Install the update	نصب به‌روزرسانی
+Patch the new system with {0}	پچ کردن سیستم جدید با {0}
+Install to the inactive slot	نصب در اسلات غیرفعال
+Check it and arm the bootloop guard	بررسی آن و فعال کردن محافظ بوت‌لوپ
+your root app	برنامهٔ روت شما
+Root app	برنامهٔ روت
+Found on this phone	روی این گوشی پیدا شد
+Not on this phone	روی این گوشی نیست
+Last update	آخرین به‌روزرسانی
+Updated to {0} with root kept.	به {0} به‌روزرسانی شد و روت حفظ شد.
+The update didn't start, so the phone went back to the previous system. Root was kept.	به‌روزرسانی بالا نیامد، پس گوشی به سیستم قبلی برگشت. روت حفظ شد.
+Updated to {0} with root. Some modules were paused to get past a stuck start. Turn them back on in your root app when they support this system.	با روت به {0} به‌روزرسانی شد. برای رد شدن از گیر کردن هنگام بالا آمدن، چند ماژول متوقف شدند. وقتی از این سیستم پشتیبانی کردند، در برنامهٔ روت دوباره روشنشان کنید.
+The new system didn't finish starting, even with modules paused.	سیستم جدید حتی با ماژول‌های متوقف‌شده هم کامل بالا نیامد.
+No system update since this was turned on	از زمان روشن شدن این گزینه، به‌روزرسانی سیستمی نبوده
+Pixel Suite finds your root app by itself. When a system update installs, it patches the new system the same way that app does, before you restart.	Pixel Suite برنامهٔ روت شما را خودش پیدا می‌کند. هنگام نصب به‌روزرسانی سیستم، پیش از راه‌اندازی مجدد، سیستم جدید را همان‌طور که آن برنامه انجام می‌دهد پچ می‌کند.
+Your current system keeps its root, so the phone can always go back to it. The bootloader is never touched.	سیستم فعلی شما روت خود را نگه می‌دارد، پس گوشی همیشه می‌تواند به آن برگردد. به بوت‌لودر هرگز دست زده نمی‌شود.
+Hold the card to run a test. It patches the other slot, checks it and puts the original back.	برای اجرای آزمایش، کارت را نگه دارید. اسلات دیگر را پچ و بررسی می‌کند و نسخهٔ اصلی را برمی‌گرداند.
+• **System Framework** (system), so a restart waits until root is on the new system	• **System Framework** (system)، تا راه‌اندازی مجدد منتظر بماند تا روت روی سیستم جدید قرار گیرد
+System report	گزارش سیستم
+On all your phones	روی همهٔ گوشی‌های شما
+Your speed dial is the same on every phone with Chrome+, with sharp, full icons.	شماره‌گیری سریع شما در هر گوشی دارای Chrome+ یکسان است، با آیکون‌های واضح و کامل.
+The other slot can't be tested right now. Nothing was changed	اسلات دیگر الان قابل آزمایش نیست. چیزی تغییر نکرد
+Icon reset	آیکون بازنشانی شد
+Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.	برای وب‌سایتی تصویر خودتان را گذاشته‌اید؟ آن را نگه دارید، روی ویرایش بزنید، سپس بازنشانی آیکون را بزنید تا آیکون وب‌سایت برگردد.
+Date next to the clock	تاریخ کنار ساعت
+Shows the day or the date next to the time.	نوار وضعیت، روز یا تاریخ را کنار ساعت نشان می‌دهد.
+Battery power next to the clock	توان باتری کنار ساعت
+Shows how many watts your phone is using or charging with, the battery temperature, or both.	گوشی شما با چند وات کار می‌کند یا شارژ می‌شود، دمای باتری آن، یا هر دو.
+Clock size	اندازه ساعت
+Make the clock smaller or larger.	ساعت نوار وضعیت را کوچک‌تر یا بزرگ‌تر می‌کند.
+Bold clock	ساعت پررنگ
+Makes the clock's numbers thicker.	عددهای ضخیم‌تر برای ساعت نوار وضعیت.
+Battery line	خط باتری
+A thin line along the top of the screen shows your battery level: green while charging, orange and then red when it's low.	خطی در لبه بالا مقدار شارژ باتری را نشان می‌دهد. سبز هنگام شارژ، نارنجی و قرمز وقتی کم است.
+Network speed	سرعت شبکه
+Shows your download and upload speed in the status bar.	سرعت بارگیری و بارگذاری گوشی شما در همین لحظه، در نوار وضعیت.
+Hide low speeds	پنهان کردن سرعت پایین شبکه
+Shows the speed only when it's faster than this.	سرعت شبکه فقط وقتی نشان داده می‌شود که از این بیشتر باشد.
+Touches	لمس‌ها
+Double tap to turn off the screen	دو بار ضربه برای خاموش کردن صفحه
+Double tap the status bar to turn off the screen.	دو بار روی نوار وضعیت ضربه بزنید تا صفحه خاموش شود.
+Swipe for brightness	کشیدن برای روشنایی
+Swipe along the status bar to change the brightness.	انگشت خود را روی نوار وضعیت بکشید تا روشنایی تغییر کند.
+Notification icons	نمادهای اعلان
+How many notification icons show before the dot.	نوار وضعیت پیش از نقطه چند نماد اعلان نشان می‌دهد.
+Icons to hide	نمادهایی که پنهان می‌شوند
+Hides the Bluetooth icon.	نماد بلوتوث را پنهان می‌کند.
+Hides the Wi-Fi icon.	نماد Wi-Fi را پنهان می‌کند.
+Mobile signal	سیگنال تلفن همراه
+Hides the signal bars.	خط‌های سیگنال را پنهان می‌کند.
+5G and 4G label	برچسب 5G و 4G
+Hides the network type next to the signal bars.	نوع شبکه کنار خط‌های سیگنال را پنهان می‌کند.
+Roaming	رومینگ
+Hides the R shown while you're roaming.	حرف R را که هنگام رومینگ نشان داده می‌شود پنهان می‌کند.
+Hides the airplane icon.	نماد هواپیما را پنهان می‌کند.
+Hides the VPN icon.	نماد VPN را پنهان می‌کند.
+Hotspot	نقطه اتصال
+Hides the hotspot icon.	نماد نقطه اتصال را پنهان می‌کند.
+Modes and Do Not Disturb	حالت‌ها و مزاحم نشوید
+Hides the icon of the mode that's on.	نماد حالتی را که روشن است پنهان می‌کند.
+Silent and vibrate	بی‌صدا و لرزش
+Hides the silent and vibrate icon.	نماد بی‌صدا و لرزش را پنهان می‌کند.
+Data Saver	صرفه‌جویی داده
+Hides the Data Saver icon.	نماد صرفه‌جویی داده را پنهان می‌کند.
+Headphones	هدفون
+Hides the icon for wired headphones.	نماد هدفون سیمی را پنهان می‌کند.
+Connected display	نمایشگر متصل
+Hides the icon for a connected screen.	نماد صفحه متصل را پنهان می‌کند.
+Work profile	نمایه کاری
+Hides the briefcase shown in work apps.	کیفی را که در برنامه‌های کاری نشان داده می‌شود پنهان می‌کند.
+Alarm icon until it's close	زنگ ساعت، تا وقتی نزدیک شود
+Shows the alarm icon only when your next alarm is this close.	نماد زنگ ساعت فقط وقتی نشان داده می‌شود که زنگ بعدی این‌قدر نزدیک باشد.
+Quick settings	تنظیمات سریع
+Picture at the top	تصویر در بالا
+A picture behind the clock and buttons that fades into the panel.	تصویری پشت ساعت و دکمه‌ها که در پنل محو می‌شود.
+Picture strength	شدت تصویر
+How clear the picture is.	تصویر چقدر واضح است.
+Mobile data usage	داده همراه مصرف‌شده
+Shows how much mobile data you've used, under the buttons.	یک خط زیر دکمه‌ها با داده همراهی که مصرف کرده‌اید.
+Buttons per row	دکمه‌ها در هر ردیف
+How many small buttons fit side by side.	چند دکمه کوچک کنار هم جا می‌شوند.
+Rows per page	ردیف‌های دکمه
+How many rows of buttons one page shows.	یک صفحه از تنظیمات سریع چند ردیف نشان می‌دهد.
+Button shape	شکل دکمه‌ها
+Choose one shape for every button in Quick settings.	همه دکمه‌های تنظیمات سریع این شکل را می‌گیرند.
+Show percentages	درصد روی لغزنده‌ها
+Shows the percentage on the brightness and volume sliders.	لغزنده‌های روشنایی و صدا درصد خود را نشان می‌دهند.
+Close after tapping a button	بستن پس از ضربه روی دکمه
+Quick settings closes by itself after you tap a button.	تنظیمات سریع پس از ضربه روی یک دکمه خودش بسته می‌شود.
+Media player	پخش‌کننده رسانه
+Straight progress bar	نوار پیشرفت صاف
+Replaces the wavy progress bar with a straight one while music plays.	هنگام پخش موسیقی، نوار پیشرفت موج ندارد.
+Hide the speaker's name	فقط نماد بلندگو
+Shows only the icon of your speaker or headphones, so long song names fit better.	نام بلندگو یا هدفون را پنهان می‌کند تا نام آهنگ‌های طولانی بهتر جا شود.
+How long pop-ups stay	ماندن اعلان‌های بازشو
+How long a new notification stays at the top of the screen.	زمانی که طول می‌کشد اعلان جدید بالای صفحه خودش برود.
+Expanded notifications	باز شدن کامل اعلان‌ها
+Shows the whole text of every notification, so you don't have to pull them down one by one.	اعلان‌ها متن کامل خود را نشان می‌دهند، بدون اینکه یکی‌یکی پایین بکشید.
+Quiet while you use your phone	سکوت هنگام استفاده از گوشی
+Notifications stay silent while you're using your phone. Calls and alarms still ring.	وقتی صفحه روشن و باز است، اعلان‌ها زنگ نمی‌زنند و نمی‌لرزند. تماس‌ها و زنگ ساعت همچنان کار می‌کنند.
+Charging power and temperature	توان و دمای شارژ
+Shows the watts and battery temperature next to the charging text.	وات و دمای باتری کنار متن شارژ در صفحه قفل.
+Double tap an empty spot on the lock screen.	روی جای خالی صفحه قفل دو بار ضربه بزنید.
+Hide the status bar	پنهان کردن نوار وضعیت
+Removes the carrier, icons and battery from the top of the lock screen.	بدون نام اپراتور، نماد یا باتری در بالای صفحه قفل.
+Hide the unlock hint	پنهان کردن راهنمای باز کردن قفل
+Hides "Swipe up to open" at the bottom of the lock screen.	«برای باز کردن، تند بالا بکشید» را در پایین صفحه قفل پنهان می‌کند.
+No PIN every 72 hours	اثر انگشت بدون PIN هفتاد و دو ساعته
+Your fingerprint keeps working, without the PIN Android asks for every 3 days. It still asks after a restart.	اثر انگشت شما همچنان کار می‌کند. Android هر ۳ روز PIN نمی‌خواهد؛ ولی پس از راه‌اندازی مجدد می‌خواهد.
+Volume keys	دکمه‌های صدا
+Volume keys control media	دکمه‌های صدا رسانه را کنترل کنند
+The volume keys always change the media volume, even when nothing's playing. Calls keep their own volume.	دکمه‌های صدا همیشه صدای رسانه را تغییر می‌دهند، حتی وقتی چیزی پخش نمی‌شود. تماس‌ها صدای خودشان را دارند.
+First press changes the volume	فشار اول صدا را تغییر دهد
+The first press changes the volume right away, instead of only showing the slider.	همان فشار اول صدا را تغییر می‌دهد، نه اینکه فقط لغزنده را نشان دهد.
+Media volume steps	پله‌های صدای رسانه
+More steps change the volume less with each press. Restart your phone after you change it.	هرچه پله‌ها بیشتر باشند، هر فشار صدا را کمتر تغییر می‌دهد. پس از تغییر، گوشی را مجدداً راه‌اندازی کنید.
+Hold to change songs	نگه داشتن برای تغییر آهنگ
+While music plays with the screen off, hold volume up for the next song and volume down for the previous one.	با صفحه خاموش و هنگام پخش موسیقی، دکمه افزایش صدا را برای آهنگ بعدی و کاهش صدا را برای آهنگ قبلی نگه دارید.
+Screenshots	اسکرین‌شات‌ها
+Silent screenshots	اسکرین‌شات بی‌صدا
+No camera sound when you take a screenshot.	بدون صدای دوربین هنگام گرفتن اسکرین‌شات.
+No wave when you plug in	بدون موج هنگام اتصال شارژر
+Hides the light that spreads over the screen when your phone starts charging.	نوری را که با شروع شارژ روی صفحه پخش می‌شود پنهان می‌کند.
+No loud volume warning	بدون هشدار صدای بلند
+Turn your headphones up without the warning. Loud sound over a long time can damage your hearing.	صدای هدفون را بدون هشدار شنوایی بالا ببرید. صدای بلند در مدت طولانی می‌تواند به شنوایی آسیب بزند.
+Screen	صفحه‌نمایش
+Rotate upside down	چرخش وارونه
+With auto-rotate on, the screen also turns when your phone is upside down.	با چرخش خودکار روشن، وقتی گوشی را وارونه بگیرید صفحه هم می‌چرخد.
+Hide the rotate button	پنهان کردن دکمه چرخش
+Hides the round button that shows up when you turn your phone while rotation is locked.	وقتی چرخش قفل است و گوشی را می‌چرخانید، دکمه گردی ظاهر نمی‌شود.
+Size of the gesture bar	اندازه نوار اشاره
+Changes the line at the bottom of the screen. Gestures still work.	خط پایین صفحه. اشاره‌ها همچنان کار می‌کنند.
+Color of the gesture bar	رنگ نوار اشاره
+Colors the line at the bottom of the screen, in every app.	خط پایین صفحه در همه برنامه‌ها این رنگ را می‌گیرد.
+Animation speed	سرعت همه پویانمایی‌ها
+How fast windows and pages move, in every app.	سرعت حرکت پنجره‌ها و صفحه‌ها در همه برنامه‌ها.
+Battery Saver keeps your theme	بهینه‌سازی باتری طرح زمینه شما را نگه دارد
+Battery Saver won't switch your phone to the dark theme.	بهینه‌سازی باتری دیگر طرح زمینه تیره را روشن نمی‌کند.
+Touch through overlays	لمس از میان پوشش‌ها
+Buttons still work under see-through overlays like screen filters. Android normally blocks those touches.	دکمه‌ها زیر پوشش‌های شفاف مثل فیلترهای صفحه هم کار می‌کنند. Android به‌طور پیش‌فرض این لمس‌ها را مسدود می‌کند.
+Screenshots without the status bar	اسکرین‌شات بدون نوار وضعیت
+Leaves the time and icons at the top out of your screenshots.	ساعت و نمادهای بالا در اسکرین‌شات‌های شما نمی‌آیند.
+Pop-ups	پنجره‌های بازشو
+No low battery message	بدون پیام کمبود باتری
+Hides the pop-up when your battery is low. The battery icon still turns red.	پیام کم شدن باتری را پنهان می‌کند. نماد باتری همچنان قرمز می‌شود.
+Skip the device log question	بدون پرسش گزارش دستگاه
+Apps you've given log access can read logs without asking every time.	برنامه‌هایی که به آن‌ها دسترسی گزارش داده‌اید، بدون پرسش هر باره آن را می‌خوانند.
+No clipboard message	بدون پیام بریده‌دان
+Hides the message that says an app pasted from your clipboard.	این پیام را که برنامه‌ای از بریده‌دان شما جای‌گذاری کرده پنهان می‌کند.
+Links and menus	پیوندها و منوها
+Open links in any app	باز شدن پیوندها در برنامه‌های شما
+Links offer every app that can open them, not just the ones the website approved.	پیوندها همه برنامه‌هایی را که می‌توانند بازشان کنند پیشنهاد می‌دهند، نه فقط آن‌هایی که وب‌سایت تأیید کرده است.
+Hide apps from every share menu	پنهان کردن برنامه‌ها از همه منوهای هم‌رسانی
+Leave out the apps you never share to.	برنامه‌هایی را انتخاب کنید که هرگز با آن‌ها هم‌رسانی نمی‌کنید.
+Hide apps from Open with	پنهان کردن برنامه‌ها از «باز کردن با»
+Leave out the apps you never open files or links with. They still show if nothing else can open a file.	برنامه‌هایی را انتخاب کنید که هرگز فایل یا پیوند را با آن‌ها باز نمی‌کنید. اگر برنامه دیگری نتواند فایل را باز کند، باز هم نشان داده می‌شوند.
+Hide apps from the text menu	پنهان کردن برنامه‌ها از منوی متن
+Leave out the apps that add buttons you don't use when you select text.	برنامه‌هایی را انتخاب کنید که هنگام انتخاب متن دکمه‌هایی اضافه می‌کنند که استفاده نمی‌کنید.
+Workspace	فضای کار
+Swipe diagonally from a bottom corner and your last apps open together: a large one and up to four small ones, all live. Tap a small one to swap it, pull it down to close it, swipe up from the bottom to leave. The assistant then uses the other corner.	از گوشه پایین به‌صورت مورب بکشید تا آخرین برنامه‌ها با هم باز شوند: یکی بزرگ و تا چهار تا کوچک، همه زنده. برای جابه‌جایی روی یک کوچک ضربه بزنید و برای بستن آن را پایین بکشید. برای خروج از پایین به بالا بکشید. دستیار سپس از گوشه دیگر استفاده می‌کند.
+Bubbles	حباب‌ها
+Always open in a bubble	همیشه در حباب باز شود
+The apps you choose open in a bubble over whatever you're doing.	برنامه‌هایی که انتخاب می‌کنید در حبابی روی برنامه فعلی باز می‌شوند.
+Links open in a bubble	باز شدن پیوندها در حباب
+Links you tap open in a bubble, so you never leave the app you're in.	روی پیوندی در یک برنامه ضربه بزنید تا در حباب باز شود و همان‌جا که بودید بمانید.
+Share in a bubble	هم‌رسانی در حباب
+The app you share to opens in a bubble, so you never leave the app you're in.	برنامه‌ای که با آن هم‌رسانی می‌کنید در حباب باز می‌شود و همان‌جا که بودید می‌مانید.
+Private apps	برنامه‌های خصوصی
+Hide apps from recents	پنهان کردن برنامه‌ها از برنامه‌های اخیر
+The apps you choose disappear from recents when you leave them.	برنامه‌هایی که انتخاب می‌کنید پس از خروج دیگر در برنامه‌های اخیر دیده نمی‌شوند.
+Settings app	برنامه تنظیمات
+Never turn off the screen	هرگز خاموش نشدن صفحه
+Adds Never to the screen timeout list in Settings.	«هرگز» را به فهرست مهلت صفحه در تنظیمات اضافه می‌کند.
+More details in App info	جزئیات بیشتر در اطلاعات برنامه
+Adds the exact version, the Android it was made for, when it was installed and which app installed it.	در پایین اطلاعات برنامه: نسخه دقیق، برای کدام Android ساخته شده، کی و با کدام برنامه نصب شده است.
+Straight to the app's permission	مستقیم به مجوز برنامه
+When an app asks to show over other apps, Settings opens its switch instead of the whole list.	وقتی برنامه‌ای می‌خواهد روی برنامه‌های دیگر نشان داده شود، تنظیمات به‌جای کل فهرست، کلید همان برنامه را باز می‌کند.
+Straight to the accessibility switch	مستقیم به کلید دسترس‌پذیری
+When an app asks for accessibility access, Settings opens its page instead of the whole list.	وقتی برنامه‌ای دسترسی دسترس‌پذیری می‌خواهد، تنظیمات به‌جای کل فهرست، صفحه همان برنامه را باز می‌کند.
+Turn off by itself	خاموش شدن خودکار
+Private DNS with a VPN	DNS خصوصی با VPN
+Turns off while a VPN is connected and comes back afterwards.	تا وقتی VPN وصل است خاموش می‌شود و بعد برمی‌گردد.
+Turns off after this long with nothing connected.	پس از این مدت که چیزی وصل نباشد خاموش می‌شود.
+Turns off after this long without a connection.	پس از این مدت که وصل نباشد خاموش می‌شود.
+Turns off after nobody was connected for this long.	پس از این مدت که کسی وصل نباشد خاموش می‌شود.
+Movements	حرکت‌ها
+Shake twice for the flashlight	دو بار تکان برای چراغ‌قوه
+Two quick chops with your phone in hand turn the flashlight on or off. With the screen off, pick up your phone first.	دو تکان تند با گوشی در دست، چراغ‌قوه را روشن یا خاموش می‌کند. اگر صفحه خاموش است، اول گوشی را بردارید.
+Twist twice for the camera	دو بار چرخش برای دوربین
+Turn your wrist quickly, twice, and the camera opens, also when your phone is locked.	مچ خود را تند و دو بار بچرخانید تا دوربین باز شود، حتی وقتی گوشی قفل است.
+Movement strength	حرکت چقدر قوی باشد
+Lighter reacts sooner. Stronger avoids accidents.	سبک‌تر زودتر واکنش نشان می‌دهد. قوی‌تر جلوی واکنش اتفاقی را می‌گیرد.
+Touch lock	قفل لمس
+Add its Quick settings tile. One tap and the screen ignores touches, for children, videos and wet hands. Press the power button to unlock it.	کاشی آن را در تنظیمات سریع اضافه کنید. با یک ضربه، صفحه لمس‌ها را نادیده می‌گیرد؛ برای کودکان، ویدیو و دست‌های خیس. برای باز کردن، دکمه روشن/خاموش را فشار دهید.
+Day	روز
+Date	تاریخ
+Day and date	روز و تاریخ
+Watts	وات
+Temperature	دما
+Watts and temperature	وات و دما
+Together	با هم
+Upload and download	بارگذاری و بارگیری
+Always shown	همیشه نمایان
+Only a dot	فقط یک نقطه
+1 hour	۱ ساعت
+3 hours	۳ ساعت
+6 hours	۶ ساعت
+12 hours	۱۲ ساعت
+24 hours	۲۴ ساعت
+Your wallpaper	کاغذدیواری شما
+Your own picture	تصویر خودتان
+Soft	ملایم
+This week	این هفته
+This month	این ماه
+Rounded	گوشه‌گرد
+Squares	مربع
+Round	گرد
+2 seconds	۲ ثانیه
+8 seconds	۸ ثانیه
+1 minute	۱ دقیقه
+15 steps	۱۵ پله
+30 steps	۳۰ پله
+50 steps	۵۰ پله
+75 steps	۷۵ پله
+Short	کوتاه
+Long	بلند
+Faster	سریع‌تر
+Much faster	خیلی سریع‌تر
+Fastest	سریع‌ترین
+Slower	آهسته‌تر
+Right corner	گوشه راست
+Left corner	گوشه چپ
+Both corners	هر دو گوشه
+Only from its Quick settings button	فقط از دکمه آن در تنظیمات سریع
+Lighter	سبک‌تر
+Stronger	قوی‌تر
+Teal	سبزآبی
+5 minutes	۵ دقیقه
+10 minutes	۱۰ دقیقه
+30 minutes	۳۰ دقیقه
+2 hours	۲ ساعت
+Saved. The share menu is shorter now.	ذخیره شد. منوی هم‌رسانی حالا کوتاه‌تر است.
+Saved. Open with is shorter now.	ذخیره شد. «باز کردن با» حالا کوتاه‌تر است.
+Saved. The menu changes the next time an app opens.	ذخیره شد. دفعه بعد که برنامه‌ای باز شود منو تغییر می‌کند.
+Saved. These apps open in a bubble now.	ذخیره شد. این برنامه‌ها حالا در حباب باز می‌شوند.
+Saved. These apps no longer show up in recents.	ذخیره شد. این برنامه‌ها دیگر در برنامه‌های اخیر دیده نمی‌شوند.
+Privacy & Security stayed empty without a screen lock	«حریم خصوصی و امنیت» بدون قفل صفحه خالی می‌ماند
+Status bar	نوار وضعیت
+Hide icons	پنهان کردن نمادها
+Quick settings and notifications	تنظیمات سریع و اعلان‌ها
+Sound	صدا
+System	سیستم
+Movements and Touch lock	حرکت‌ها و قفل لمس
+The clock, network speed, icons and touches at the top.	ساعت، سرعت شبکه، نمادها و لمس‌های بالا.
+Choose what the status bar doesn't show.	انتخاب کنید نوار وضعیت چه چیزی را نشان ندهد.
+Your picture at the top, data used, extra buttons and pop-ups.	تصویر شما در بالا، داده مصرف‌شده، دکمه‌های بیشتر و اعلان‌های بازشو.
+Charging info, double tap and your fingerprint.	اطلاعات شارژ، دو بار ضربه و اثر انگشت شما.
+Volume keys and headphones.	دکمه‌های صدا و هدفون.
+Rotation, gesture bar, animations, pop-ups and menus.	چرخش، نوار اشاره، پویانمایی‌ها، پنجره‌های بازشو و منوها.
+Shake, twist, and a screen that ignores touches.	تکان، چرخش، و صفحه‌ای که لمس را نادیده می‌گیرد.
+Icons	نمادها
+Choose what the status bar doesn't show	انتخاب کنید نوار وضعیت چه چیزی را نشان ندهد
+Seconds	ثانیه‌ها
+Your picture	تصویر شما
+Choose a picture	انتخاب تصویر
+For the top of Quick settings	برای بالای تنظیمات سریع
+More buttons	دکمه‌های بیشتر
+Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.	تنظیمات سریع را پایین بکشید، روی مداد ضربه بزنید و این‌ها را اضافه کنید: قفل لمس، نمایشگر همیشه روشن، روشن نگه داشتن صفحه، خاموش کردن صفحه، نوار صدا، اسکرین‌شات، DNS خصوصی، داده همراه، Wi-Fi، اعلان‌های بازشو، همگام‌سازی خودکار، صدای برنامه‌ها، 5G، باز کردن در حباب و فضای کار.
+Press the power button. It also ends by itself when a call or an alarm rings.	دکمه روشن/خاموش را فشار دهید. با زنگ تماس یا زنگ ساعت هم خودش تمام می‌شود.
+Switch (,.) with (<>) on ?123	جایگزینی (,.) با (<>) در ?123
+After tapping ?123, the keys beside space type < and >	پس از ضربه روی ?123، کلیدهای کنار فاصله < و > می‌نویسند
+Shake for the flashlight, twist for the camera	تکان برای چراغ‌قوه، چرخش برای دوربین
+Clock, network speed, icons and touches	ساعت، سرعت شبکه، نمادها و لمس‌ها
+A picture at the top, data used and pop-ups	تصویری در بالا، داده مصرف‌شده و اعلان‌های بازشو
+Charging info, double tap and fingerprint	اطلاعات شارژ، دو بار ضربه و اثر انگشت
+Volume keys and headphones	دکمه‌های صدا و هدفون
+Rotation, animations, pop-ups and menus	چرخش، پویانمایی‌ها، پنجره‌های بازشو و منوها
+Saved. Pull down Quick settings to see it.	ذخیره شد. برای دیدن آن تنظیمات سریع را پایین بکشید.
+This picture couldn't be opened	این تصویر باز نشد
+Not available on this Android version.	در این نسخه Android در دسترس نیست.
+Turn it on in Pixel Suite	در Pixel Suite روشنش کنید
+Keep screen on	روشن نگه داشتن صفحه
+Until you lock your phone	تا وقتی گوشی را قفل کنید
+Volume panel	پنل صدا
+Private DNS	DNS خصوصی
+Your provider	ارائه‌دهنده شما
+Mobile data	داده همراه
+Notifications stay quiet	اعلان‌ها بی‌صدا می‌مانند
+Turn off the screen	خاموش کردن صفحه
+Open in a bubble	باز کردن در حباب
+Touch is locked. Press the power button to unlock it	لمس قفل است. برای باز کردن، دکمه روشن/خاموش را فشار دهید
+Touch works again	لمس دوباره کار می‌کند
+Never	هرگز
+Version code {0}	کد نسخه {0}
+Made for Android {0}, needs {1} or newer	برای Android {0} ساخته شده، به {1} یا جدیدتر نیاز دارد
+Installed {0}	نصب‌شده در {0}
+Updated {0}	به‌روزشده در {0}
+Installed by {0}	نصب‌شده با {0}
+Pixel Suite options	گزینه‌های Pixel Suite
+Share, open and text menus	منوهای هم‌رسانی، باز کردن و متن
+WhatsApp calls from dialer	تماس‌های WhatsApp از برنامه تلفن
+Gboard+ after a restart	Gboard+ پس از راه‌اندازی مجدد
+Night filter	فیلتر شب
+Nothing happens: the filter blocks the tap	اتفاقی نمی‌افتد: فیلتر ضربه را مسدود می‌کند
+PIN required after 72 hours	پس از ۷۲ ساعت PIN لازم است
+Use this app	استفاده از این برنامه
+Display over other apps	نمایش روی برنامه‌های دیگر
+Select some text here	اینجا متنی انتخاب کنید
+Your music	موسیقی شما
+Swipe up to open	برای باز کردن، تند بالا بکشید
+Listening loudly may damage your hearing	شنیدن با صدای بلند ممکن است به شنوایی آسیب بزند
+Evening drive	گردش عصر
+Day {0}	روز {0}
+Opened	باز شد
+{0} used this week	{0} در این هفته مصرف شده
+Media	رسانه
+First press	فشار اول
+Battery saver	بهینه‌سازی باتری
+Meeting moved to 4 pm	جلسه به ساعت ۱۶ منتقل شد
+Open with	باز کردن با
+{0} used this month	{0} در این ماه مصرف شده
+Ringtone	آهنگ زنگ
+Second press	فشار دوم
+Don't allow	مجاز نیست
+Allow once	یک بار مجاز است
+Allow access to all device logs?	دسترسی به همه گزارش‌های دستگاه مجاز باشد؟
+pasted from your clipboard	از بریده‌دان شما جای‌گذاری کرد
+Battery low: 20% left	باتری کم است: ۲۰٪ مانده
+Morning light	نور صبح
+Add an app	افزودن برنامه
+Full screen	تمام‌صفحه
+Close this app	بستن این برنامه
+Hide icon: Bluetooth	پنهان کردن نماد: بلوتوث
+Hide icon: Wi-Fi	پنهان کردن نماد: Wi-Fi
+Hide icon: Mobile signal	پنهان کردن نماد: سیگنال تلفن همراه
+Hide icon: Airplane mode	پنهان کردن نماد: حالت هواپیما
+Hide icon: VPN	پنهان کردن نماد: VPN
+Hide icon: Hotspot	پنهان کردن نماد: نقطه اتصال
+Hide icon: Modes and Do Not Disturb	پنهان کردن نماد: حالت‌ها و مزاحم نشوید
+Hide icon: Silent and vibrate	پنهان کردن نماد: بی‌صدا و لرزش
+Hide icon: Data Saver	پنهان کردن نماد: صرفه‌جویی داده
+Hide icon: Headphones	پنهان کردن نماد: هدفون
+Hide icon: Connected display	پنهان کردن نماد: نمایشگر متصل
+Hide icon: Work profile	پنهان کردن نماد: نمایه کاری
+Side spacing	فاصله از کناره‌ها
+Move the clock and icons closer to the edges of the screen, or further in.	ساعت و نمادها را به لبه‌های صفحه نزدیک‌تر می‌کند یا به داخل می‌برد.
+Closer to the edges	نزدیک‌تر به لبه‌ها
+Further in	داخل‌تر
+Even further in	باز هم داخل‌تر
+Around the camera	دور دوربین
+Camera island	جزیره دوربین
+Calls, timers, music, the flashlight and charging show around the camera. Tap it for the controls.	تماس‌ها، زمان‌سنج‌ها، موسیقی، چراغ‌قوه و شارژ دور دوربین نشان داده می‌شوند. برای کنترل‌ها روی آن ضربه بزنید.
+Hides the battery icon. Quick settings still shows it.	نماد باتری را پنهان می‌کند. تنظیمات سریع همچنان آن را نشان می‌دهد.
+Active button color	رنگ دکمه‌های روشن
+Buttons you turned on in Quick settings get this color.	دکمه‌هایی که در تنظیمات سریع روشن کرده‌اید این رنگ را می‌گیرند.
+Edge light	نور لبه
+Lights up the edge of your screen when a notification arrives.	وقتی اعلانی ظاهر می‌شود لبه صفحه روشن می‌شود.
+The app's color	رنگ برنامه
+Start recordings instantly	ضبط صفحه فوراً شروع می‌شود
+Skips the countdown before a screen recording.	بدون شمارش معکوس پیش از ضبط.
+Each app	هر برنامه
+Volume for each app	صدای هر برنامه
+Set how loud every app plays. Add the App volume button to Quick settings, then tap it while something is playing.	بلندی صدای هر برنامه را تعیین کنید. دکمه صدای برنامه‌ها را به تنظیمات سریع اضافه کنید و هنگام پخش روی آن ضربه بزنید.
+Back swipe	کشیدن برای برگشت
+Back swipe area	جایی که برای برگشت می‌کشید
+Swipes on the rest of the edge go to the app, for example to open its menu.	کشیدن روی بقیه کناره به برنامه می‌رسد، مثلاً برای باز کردن منوی آن.
+The whole side	کل کناره
+Lower two thirds	دوسوم پایینی
+Lower half	نیمه پایینی
+Upper two thirds	دوسوم بالایی
+Upper half	نیمه بالایی
+Back without vibration	برگشت بدون لرزش
+Turns off the vibration when you swipe back.	برگشت با کشیدن دیگر نمی‌لرزد.
+App volume	صدای برنامه‌ها
+Play something first. Every app with sound shows up here.	اول چیزی پخش کنید. هر برنامه‌ای که صدا دارد اینجا نشان داده می‌شود.
+4G is used	از 4G استفاده می‌شود
+Hang up	پایان تماس
+Hide icon: Battery	پنهان کردن نماد: باتری
+Hotspot with USB and files	نقطه اتصال با USB و فایل‌ها
+While your hotspot is on, a USB cable can share your internet and your files at the same time.	وقتی نقطه اتصال روشن است، کابل USB هم‌زمان اینترنت و فایل‌های شما را به اشتراک می‌گذارد.
+Battery style	سبک باتری
+Choose how the battery looks in the status bar.	ظاهر باتری در نوار وضعیت.
+Circle and percentage	دایره و درصد
+Percentage	درصد
+{0} (Default)	{0} (پیش‌فرض)
+Pick your own color	رنگ دلخواه خود را انتخاب کنید
+Color code	کد رنگ
+Use this color	استفاده از این رنگ
+Color wheel	چرخه رنگ
+Brightness	روشنایی
+Wallet	کیف پول
+Hold three fingers to crop	نگه داشتن سه انگشت برای برش
+Draw the area with your finger	ناحیه را با انگشت بکشید
+Share without saving	هم‌رسانی بدون ذخیره
+The picture couldn't be saved	تصویر ذخیره نشد
+Open picture	باز کردن تصویر
+Colors the buttons that are on, and the brightness slider.	دکمه‌های روشن و نوار روشنایی این رنگ را می‌گیرند.
+Volume slider color	رنگ نوارهای صدا
+Colors the volume slider and every slider in the volume panel.	نوار صدا و همه نوارهای پنل صدا این رنگ را می‌گیرند.
+Hides the wave of light on the lock screen and home screen when you start charging.	نوری را که هنگام شروع شارژ روی صفحه پخش می‌شود پنهان می‌کند (صفحه قفل/صفحه اصلی).
+Every app that's playing gets its own slider. Press a volume key and tap the button above the slider, or tap App volume in Quick settings.	یک دکمه صدا را فشار دهید و روی دکمه بالای نوار ضربه بزنید، یا در تنظیمات سریع روی «صدای برنامه‌ها» ضربه بزنید. هر برنامه‌ای که پخش می‌کند نوار خودش را دارد.
+Bluetooth button turns it off completely	دکمه بلوتوث واقعاً آن را خاموش می‌کند
+Tapping Bluetooth in Quick settings turns it off in Settings too, not just until tomorrow.	ضربه روی بلوتوث در تنظیمات سریع، کلید داخل تنظیمات را هم خاموش می‌کند، نه فقط تا فردا.
+Wi-Fi button turns it off completely	دکمه Wi-Fi واقعاً آن را خاموش می‌کند
+Tapping Wi-Fi in Quick settings turns it off in Settings too, instead of just leaving the network.	ضربه روی Wi-Fi در تنظیمات سریع، کلید داخل تنظیمات را هم خاموش می‌کند، نه اینکه فقط از شبکه خارج شود.
+Bluetooth button	دکمه بلوتوث
+Wi-Fi button	دکمه Wi-Fi
+Open camera	باز کردن دوربین
+Open Wallet	باز کردن کیف پول
+Shake twice	دو بار تکان دادن
+Make two quick chops with your phone in hand. Shake again to turn it off or close it.	دو تکان سریع با تلفن در دست. برای خاموش کردن یا بستن دوباره تکان دهید.
+Twist twice	دو بار چرخاندن
+Turn your wrist twice, quickly. Twist again to turn it off or close it.	مچ خود را سریع دو بار بچرخانید. برای خاموش کردن یا بستن دوباره بچرخانید.
+The screen ignores every touch, for kids, videos or wet hands. Add its Quick settings tile to turn it on, and choose below how to end it.	کاشی آن را به تنظیمات سریع اضافه کنید. با یک ضربه صفحه لمس‌ها را نادیده می‌گیرد، برای کودکان، ویدیو و دست‌های خیس. پایین انتخاب کنید چطور تمام شود.
+Power button	دکمه روشن/خاموش
+One press ends Touch lock.	یک بار فشار دهید تا قفل لمس تمام شود.
+Power button twice	دکمه روشن/خاموش دو بار
+The screen stays on. A single press turns it off as usual, and touch stays locked.	صفحه روشن می‌ماند. یک فشار مثل همیشه آن را خاموش می‌کند و لمس قفل می‌ماند.
+Volume up twice	افزایش صدا دو بار
+Press volume up twice quickly.	دکمه افزایش صدا را سریع دو بار فشار دهید.
+Volume down twice	کاهش صدا دو بار
+Press volume down twice quickly.	دکمه کاهش صدا را سریع دو بار فشار دهید.
+Hold three fingers on the screen, pick an area, then save or share just that part.	سه انگشت را روی صفحه نگه دارید، ناحیه‌ای را انتخاب کنید و فقط همان بخش را ذخیره یا هم‌رسانی کنید.
+Save without tapping	گرفتن بدون ضربه
+Draw the area with your finger. A second and a half after you let go, it's saved by itself.	ناحیه را با انگشت بکشید. یک و نیم ثانیه پس از برداشتن انگشت خودش ذخیره می‌شود.
+Google feed on the lock screen	فید Google در صفحه قفل
+Open stories without unlocking	باز کردن خبرها بدون باز کردن قفل
+Volume slider	نوار صدا
+Run a test	اجرای آزمایش
+Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.	دو بار تکان دهید یا بچرخانید، با هر سرعتی که می‌خواهید. ادامه دهید تا پشت سر هم روشن و خاموش شود.
+Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.	برای بستن دوربین یا کیف پول دوباره تکان دهید یا بچرخانید. به همان جایی که بودید برمی‌گردید، در صفحه قفل هم.
+With the screen off, pick up your phone first.	اگر صفحه خاموش است، اول تلفن را بردارید.
+Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.	قفل لمس با زنگ خوردن تماس یا هشدار هم خودش تمام می‌شود. اگر همه راه‌ها خاموش باشند، دکمه روشن/خاموش همچنان آن را تمام می‌کند.
+Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.	چراغ‌قوه: برای روشن یا خاموش کردن، دکمه روشن/خاموش را دو بار فشار دهید، حتی وقتی قفل است. «دوربین» دوربین را باز می‌کند.
+Wallet opens Google Wallet.	«کیف پول» کیف پول Google را باز می‌کند.
+Hide apps	پنهان کردن برنامه‌ها
+Always loaded, one swipe from your home screen.	همیشه آماده، با یک بار کشیدن از صفحه اصلی.
+The same feed, one swipe from your lock screen.	همان فید، با یک بار کشیدن از صفحه قفل.
+Stories on the lock screen	خبرها در صفحه قفل
+Stories and apps from the feed open right on the lock screen, in your default browser. Your Google account picture needs unlocking first.	خبرها و برنامه‌های فید همان‌جا روی صفحه قفل و در مرورگر پیش‌فرض شما باز می‌شوند. برای تصویر حساب Google باید اول قفل را باز کنید.
+Leaving a story you opened on the lock screen brings you back to the feed.	با خروج از خبری که در صفحه قفل باز کرده‌اید به فید برمی‌گردید.
+Choose the side for each feed. The Google feed takes the other side.	طرف هر فید را انتخاب کنید. فید Google طرف دیگر را می‌گیرد.
+Shake or twist for the flashlight, camera or Wallet	تکان یا چرخش برای چراغ‌قوه، دوربین یا کیف پول
+Always ready, on the home and lock screen	همیشه آماده، در صفحه اصلی و صفحه قفل
+More options	گزینه‌های بیشتر
+The same picture as your home screen.	همان تصویر صفحه اصلی شما.
+Remove your picture	حذف تصویر شما
+Touch is locked. Press the power button twice to unlock it	لمس قفل است. برای باز کردن، دکمه روشن/خاموش را دو بار فشار دهید
+Touch is locked. Press volume up twice to unlock it	لمس قفل است. برای باز کردن، دکمه افزایش صدا را دو بار فشار دهید
+Touch is locked. Press volume down twice to unlock it	لمس قفل است. برای باز کردن، دکمه کاهش صدا را دو بار فشار دهید
+Drag handles	دستگیره‌های کشیدن
+Side of the handle	سمت دستگیره
+Both sides	هر دو سمت
+Height of the handle	ارتفاع دستگیره
+Bottom	پایین
+Barely visible	به‌سختی دیده می‌شود
+Sensitivity	حساسیت
+Longer swipe	کشیدن بلندتر
+Shorter swipe	کشیدن کوتاه‌تر
+Size of the corner	اندازه گوشه
+Along the bottom	در امتداد پایین
+Corner only	فقط گوشه
+To the middle	تا وسط
+Up the side	رو به بالای کناره
+Past the middle	بالاتر از وسط
+Pull a dragger from the edge and your apps open side by side, all running. Tap the plus to add one, and it keeps the place you give it. Tap a small app to make it large, pull it down to remove it, or hold it to pin it. Swipe the same way, press Back or swipe up to close.	یکی از دستگیره‌هایش را بکشید تا برنامه‌هایتان کنار هم باز شوند، همه زنده. با علامت به‌علاوه اضافه‌شان کنید: هر کدام در جایی که به آن می‌دهید می‌ماند. روی یک کوچک ضربه بزنید یا انگشت را روی آن‌ها بکشید تا بیرون بپرد، برای برداشتن آن را پایین بکشید و برای سنجاق کردن نگه دارید. همان کشیدن دوباره آن را می‌بندد، و بازگشت و کشیدن به بالا هم همین‌طور. به همان جایی که بودید برمی‌گردید.
+No app found	برنامه‌ای پیدا نشد
+Calls	تماس‌ها
+Who you're talking to and for how long.	با چه کسی و چه مدت صحبت می‌کنید.
+Timers and stopwatches	زمان‌سنج و کرونومتر
+Music and videos	موسیقی و ویدیو
+What's playing, with its picture.	آنچه پخش می‌شود، همراه تصویرش.
+While your flashlight is on.	وقتی چراغ‌قوه روشن است.
+Charging	شارژ
+Your battery level for a moment when you plug in.	میزان باتری برای لحظه‌ای هنگام وصل کردن شارژر.
+Shows calls, timers, music, the flashlight and charging around the camera. Tap it for controls, and choose below what it shows.	تماس‌ها، زمان‌سنج‌ها، موسیقی، چراغ‌قوه و شارژ دور دوربین نشان داده می‌شوند. برای کنترل‌ها روی آن ضربه بزنید و در پایین انتخاب کنید چه نشان دهد.
+Hold three fingers still until the screen dims, drag them over the area and lift them. Then save or share just that part.	سه انگشت را بی‌حرکت نگه دارید تا صفحه کم‌نور شود، روی ناحیه بکشید و بردارید. سپس فقط همان بخش را ذخیره یا هم‌رسانی کنید.
+Drag your fingers over the area	انگشت‌ها را روی ناحیه بکشید
+More steps mean smaller changes with each press. Works right away.	هرچه پله‌ها بیشتر باشند، هر فشار صدا را کمتر تغییر می‌دهد. فوراً کار می‌کند.
+Never turn off	هرگز خاموش نشود
+Turns off after this long with nobody connected. Choose Never turn off to keep it on until you turn it off.	پس از این مدت که کسی وصل نباشد خاموش می‌شود. با «هرگز خاموش نشود» تا وقتی خودتان خاموشش نکنید روشن می‌ماند.
+Feeds	فیدها
+Your widgets and the Google feed, left and right	ویجت‌های شما و فید Google، چپ و راست
+A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.	صفحه‌ای از ویجت‌های خودتان و فید Google، تنها با یک کشیدن از صفحه اصلی و صفحه قفل. هر دو، یکی یا هیچ‌کدام را استفاده کنید.
+Enable Widgets feed	فعال کردن فید ویجت
+Enable Google feed	فعال کردن فید Google
+Without unlocking	بدون باز کردن قفل
+With both feeds on, they sit on opposite sides. Move one and the other changes sides too.	وقتی هر دو فید روشن باشند، در دو سمت مقابل هستند. با جابه‌جایی یکی، دیگری هم سمتش عوض می‌شود.
+The Google feed takes the other side.	فید Google سمت دیگر را می‌گیرد.
+The Google feed comes in from this side.	فید Google از این سمت می‌آید.
+The Widgets feed comes in from this side.	فید ویجت از این سمت می‌آید.
+The Widgets feed comes in from this side, the Google feed from the other.	فید ویجت از این سمت و فید Google از سمت دیگر می‌آید.
+To close a feed, swipe it back the way it came, go back or swipe up.	برای بستن فید، آن را به همان سمتی که آمده بکشید، برگردید یا به بالا بکشید.
+The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.	فید Google در پس‌زمینه آماده می‌ماند و فوراً بدون چیزی روی کاغذدیواری شما می‌آید.
+Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.	خبرها و برنامه‌های فید Google مستقیم روی صفحه قفل در مرورگر پیش‌فرض شما باز می‌شوند. تصویر حساب Google شما ابتدا باز کردن قفل می‌خواهد.
+Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.	برای جستجو از بالای فید به پایین بکشید. محاسبه، تبدیل واحد و تماس فوراً کار می‌کنند. باز کردن برنامه همچنان اثر انگشت می‌خواهد.
+Tap an app to open it	برای باز کردن روی یک برنامه ضربه بزنید
+Keep widgets up to date	ابزارک‌ها را به‌روز نگه دارید
+Widgets follow light and dark mode, stay visible while their app updates, and refresh when they're empty.	هر ابزارک از حالت روشن و تیره پیروی می‌کند، هنگام به‌روزرسانی برنامه‌اش محتوایش را نگه می‌دارد و اگر خالی باشد دوباره درخواست می‌شود.
+Widgets	ابزارک‌ها
+Light mode	حالت روشن
+Dark mode, widget too	حالت تیره، ابزارک هم
+Dark mode, widget stuck	حالت تیره، ابزارک گیر کرده
+Lights	چراغ‌ها
+Door	در
+Heating	گرمایش
+All new	کاملاً جدید
+The NEW Android Auto	Android Auto جدید
+Google's new look for your car: edge-to-edge maps, widgets, light and dark themes, quick settings and a new Gemini.	ظاهر کاملاً جدید Google: نقشه‌های لبه‌تا‌لبه، ابزارک‌ها، روشن و تیره، تنظیمات سریع و Gemini جدید.
+Every app	همهٔ برنامه‌ها
+Any app in your car	هر برنامه‌ای در خودروی شما
+Every app on your phone opens on your car's screen while you're parked, with its phone layout. Your phone stays free for something else. If you drive off, what you had open comes back when you park again.	وقتی پارک کرده‌اید، هر برنامهٔ گوشی با همان چیدمان گوشی روی صفحهٔ خودرو باز می‌شود. گوشی‌تان برای کار دیگری آزاد می‌ماند. اگر حرکت کنید، چیزی که باز بود با پارک دوباره برمی‌گردد.
+My apps	برنامه‌های من
+The apps you choose get their own tab in your car. Needs Any app in your car.	برنامه‌هایی که انتخاب می‌کنید در خودرو برگهٔ خودشان را دارند. به «هر برنامه‌ای در خودروی شما» نیاز دارد.
+Saved. Your car shows them right away.	ذخیره شد. خودروی شما فوراً آن‌ها را نشان می‌دهد.
+My phone in your car	گوشی من در خودرو
+Your whole phone on your car's screen, and you use it there by touch. It's called My phone, next to your apps. Needs Any app in your car.	کل گوشی شما روی صفحهٔ خودرو، و همان‌جا با لمس از آن استفاده می‌کنید. نامش «گوشی من» است، کنار برنامه‌هایتان. به «هر برنامه‌ای در خودروی شما» نیاز دارد.
+Hide car apps	پنهان کردن برنامه‌های خودرو
+Choose which apps to leave out of your car's app list, even Google's own.	انتخاب کنید فهرست برنامه‌های خودرو چه چیزهایی را نشان ندهد، حتی موارد خود Google.
+Saved. Your car shows it right away.	ذخیره شد. خودروی شما فوراً آن را نشان می‌دهد.
+Landscape apps	برنامه‌های افقی
+The apps you choose start sideways in your car and fill its screen, even if they're made for a phone held upright. Needs Any app in your car.	برنامه‌هایی که انتخاب می‌کنید در خودرو افقی شروع می‌شوند و صفحه را پر می‌کنند، حتی اگر برای گوشی عمودی ساخته شده باشند. به «هر برنامه‌ای در خودروی شما» نیاز دارد.
+Saved. It counts the next time you open the app in your car.	ذخیره شد. دفعهٔ بعد که برنامه را در خودرو باز کنید اعمال می‌شود.
+Pin apps	سنجاق کردن برنامه‌ها
+Choose the small apps on your car's bar and put them in any order.	برنامه‌های کوچک روی نوار خودرو: انتخابشان کنید و به ترتیب دلخواه بچینید.
+Split view	نمای دونیمه
+Two apps side by side on your car's screen, with one tap. In your car you also make a pair by dropping one app on another. Needs Any app in your car.	دو برنامه کنار هم روی صفحهٔ خودرو، با یک ضربه. در خودرو با رها کردن یک برنامه روی دیگری هم جفت می‌سازید. به «هر برنامه‌ای در خودروی شما» نیاز دارد.
+Map card	کارت نقشه
+Video while driving	ویدیو هنگام رانندگی
+In the car	در خودرو
+Hotspot in your car	نقطهٔ اتصال در خودرو
+Turns on your phone's hotspot when Android Auto connects, and turns it off again when it disconnects.	وقتی Android Auto وصل می‌شود نقطهٔ اتصال گوشی روشن می‌شود و با قطع شدنش دوباره خاموش می‌شود.
+Calls with Gemini	تماس با Gemini
+Say "Call" and a name, and your own phone app calls.	بگویید «تماس بگیر» و یک نام، تا برنامهٔ تلفن خودتان تماس بگیرد.
+YouTube	YouTube
+No corner, only its button or draggers	بدون گوشه، فقط دکمه یا دستگیره‌ها
+Side draggers	دستگیره‌های کناری
+They light up when you touch them. Pull one out, or just tap it, to open the Workspace.	وقتی لمسشان کنید روشن می‌شوند. یکی را بکشید تا فضای کار همراه انگشتتان بیرون بیاید، یا فقط روی آن ضربه بزنید.
+Side dragger position	ارتفاع دستگیره‌های کناری
+Curved draggers	دستگیره‌های خمیده
+They follow the round bottom corners of your screen. Pull one out, or just tap it, to open the Workspace.	گوشه‌های گرد پایین صفحه را دنبال می‌کنند. یکی را بکشید تا فضای کار از گوشه‌اش بزرگ شود، یا فقط روی آن ضربه بزنید.
+Dragger length	طول دستگیره‌ها
+Dragger transparency	دستگیره‌های شفاف
+Time left, or how long it's been running. Works with your Clock app.	زمان باقی‌مانده یا مدت گذشته. فقط از برنامهٔ ساعت.
+Drag with the same fingers	کشیدن با همان انگشت‌ها
+After holding, keep your fingers down and drag up or down to mark the full width, as short or as tall as you like. Lift them when it fits.	بعد از نگه داشتن برشان ندارید: به بالا یا پایین بکشید تا همهٔ عرض مشخص شود، هر قدر کوتاه یا بلند که بخواهید. وقتی مناسب بود بردارید.
+Saves the picture as soon as you let go. Share, edit or delete it from the corner.	با رها کردن، تصویر خودبه‌خود ذخیره می‌شود. از گوشه هم‌رسانی، ویرایش یا حذفش کنید.
+Drag your fingers up or down	انگشت‌ها را به بالا یا پایین بکشید
+Turn on The NEW Android Auto first.	اول «Android Auto جدید» را روشن کنید.
+Set up Android Auto on your phone first.	اول Android Auto را روی گوشی‌تان راه‌اندازی کنید.
+Approve it in LSPosed	در LSPosed تأیید کنید
+It asks in a notification. Tap here if you don't see it.	در یک اعلان می‌پرسد. اگر آن را نمی‌بینید اینجا ضربه بزنید.
+Approve it in LSPosed's notification	در اعلان LSPosed تأیید کنید
+Android Auto isn't on this phone	Android Auto روی این گوشی نیست
+Tap to get it from the Play Store.	برای گرفتن آن از فروشگاه Play ضربه بزنید.
+The Play Store isn't on this phone.	فروشگاه Play روی این گوشی نیست.
+Waiting for you	منتظر شما
+Not needed now	فعلاً لازم نیست
+Contacts and calls for the Google app	مخاطبین و تماس برای برنامهٔ Google
+That's all. No developer mode, no unknown sources, and nothing on your car changes.	همین. نه حالت توسعه‌دهنده، نه منابع ناشناس، و هیچ چیزی در خودروی شما تغییر نمی‌کند.
+Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.	هر دو برنامه زنده‌اند و به لمس پاسخ می‌دهند. وقتی پارک کرده‌اید باز می‌شوند و با حرکت بسته می‌شوند. دو برنامهٔ ناوبری باز می‌مانند.
+An app only runs there while you're parked. When you drive off, the card shows what it plays instead.	برنامه فقط وقتی پارک کرده‌اید آنجا اجرا می‌شود. با حرکت، کارت به‌جایش آنچه پخش می‌کند را نشان می‌دهد.
+The NEW look is there the next time your phone connects to your car.	ظاهر جدید دفعهٔ بعد که گوشی به خودرو وصل شود آنجاست.
+Car widgets	ابزارک‌های خودرو
+Pick up to 6 widgets for your car's screen	تا ۶ ابزارک برای صفحهٔ خودرو انتخاب کنید
+Android Auto settings	تنظیمات Android Auto
+Your cars, wireless and what shows on the screen	خودروها، اتصال بی‌سیم و آنچه روی صفحه دیده می‌شود
+The first time, connect your phone to your car and follow the steps on both screens.	بار اول گوشی را به خودرو وصل کنید و مراحل را روی هر دو صفحه دنبال کنید.
+Android Auto	Android Auto
+Your phone on your car's screen	گوشی شما روی صفحهٔ خودرو
+The small apps on your car's bar, in your order.	برنامه‌های کوچک روی نوار خودرو، به ترتیب شما.
+Two apps side by side. Drag the divider, or tap the arrows to swap them.	دو برنامه کنار هم. جداکننده را بکشید یا برای جابه‌جایی روی پیکان‌ها ضربه بزنید.
+The card next to the map, with what you want in it.	کارت کنار نقشه، با هرچه در آن می‌خواهید.
+Get the NEW Android Auto! Google's all-new look for your car, on your phone today.	Android Auto جدید را بگیرید! ظاهر کاملاً جدید Google برای خودروی شما، همین امروز روی گوشی.
+Drop it on another app to open them side by side	روی برنامهٔ دیگری رها کنید تا کنار هم باز شوند
+Twelve of them fit. Remove one in Pixel Suite first.	دوازده تا جا می‌شود. اول یکی را در Pixel Suite بردارید.
+That didn't work. Try again.	نشد. دوباره امتحان کنید.
+It's in My apps	در «برنامه‌های من» است
+New pair	جفت جدید
+Your pinned apps. Hold one to move it, tap an app below to pin it.	برنامه‌های سنجاق‌شده. برای جابه‌جایی یکی را نگه دارید، برای سنجاق کردن روی برنامه‌ای در پایین ضربه بزنید.
+Tap an app below to pin it	برای سنجاق کردن روی برنامه‌ای در پایین ضربه بزنید
+Car apps	برنامه‌های خودرو
+Your phone's apps	برنامه‌های گوشی شما
+Turn on Any app in your car first	اول «هر برنامه‌ای در خودروی شما» را روشن کنید
+Two apps	دو برنامه
+Phone app	برنامهٔ گوشی
+Car app	برنامهٔ خودرو
+Six apps fit on the bar. Take one off first.	شش برنامه روی نوار جا می‌شود. اول یکی را بردارید.
+Your car's screen. Every option below shows on it.	صفحهٔ خودروی شما. هر گزینهٔ پایین روی آن دیده می‌شود.
+Your car's screen	صفحهٔ خودروی شما
+Android Auto is off	Android Auto خاموش است
+Pick an app	یک برنامه انتخاب کنید
+No favorite contacts yet	هنوز مخاطب دلخواهی نیست
+Parked	پارک‌شده
+Driving	در حال رانندگی
+My phone	گوشی من
+The hotspot turns on with your car	نقطهٔ اتصال با خودرو روشن می‌شود
+The hotspot stays as it is	نقطهٔ اتصال همان‌طور می‌ماند
+You have these two already	این دو را از قبل دارید
+Twelve pairs fit. Remove one first.	دوازده جفت جا می‌شود. اول یکی را بردارید.
+Recents	اخیر
+Turn on Android Auto to start.	برای شروع Android Auto را روشن کنید.
+The first tab is what the dots open.	نقطه‌ها برگهٔ اول را باز می‌کنند.
+The keyboard keeps this size in your car.	صفحه‌کلید در خودرو همین اندازه می‌ماند.
+Drop it where you want it.	هر جا می‌خواهید رها کنید.
+Let go to open them side by side.	رها کنید تا کنار هم باز شوند.
+Drop it on the screen to bring it back.	برای برگرداندن روی صفحه رها کنید.
+Drop it on the screen to add it.	برای افزودن روی صفحه رها کنید.
+Drop it down here to add it to My apps.	برای افزودن به «برنامه‌های من» همین پایین رها کنید.
+Drop it anywhere, or down here to hide it.	هر جا رها کنید، یا برای پنهان کردن همین پایین.
+Drop it anywhere, or down here to remove it.	هر جا رها کنید، یا برای برداشتن همین پایین.
+Let go to hide it from your car.	رها کنید تا از خودرو پنهان شود.
+Let go to remove it.	رها کنید تا برداشته شود.
+Let go to bring it back.	رها کنید تا برگردد.
+Let go to add it.	رها کنید تا اضافه شود.
+Drag the divider, or tap the arrows to swap the two.	جداکننده را بکشید یا برای جابه‌جایی این دو روی پیکان‌ها ضربه بزنید.
+Your favorite contacts. Hold one to move it.	مخاطبین دلخواه شما. برای جابه‌جایی یکی را نگه دارید.
+Drag the keyboard's upper corners to resize it.	برای تغییر اندازه، گوشه‌های بالایی صفحه‌کلید را بکشید.
+Tap the app to see the keyboard.	برای دیدن صفحه‌کلید روی برنامه ضربه بزنید.
+Apps close when you drive off. Navigation stays open.	برنامه‌ها با حرکت بسته می‌شوند. ناوبری باز می‌ماند.
+Hold an app or a tab to move it. Drop an app down here to hide it.	برای جابه‌جایی، برنامه یا برگه را نگه دارید. برای پنهان کردن، برنامه را همین پایین رها کنید.
+Hidden from your car. Tap an app to bring it back.	از خودرو پنهان شده. برای برگرداندن روی برنامه ضربه بزنید.
+Tap an app to add it, or hold it and drag it where you want it.	برای افزودن روی برنامه ضربه بزنید، یا نگهش دارید و هر جا می‌خواهید بکشید.
+Hold an app on the screen and drop it here to add it to My apps.	برنامه‌ای روی صفحه را نگه دارید و اینجا رها کنید تا به «برنامه‌های من» اضافه شود.
+Your apps. Hold one on the screen and drop it here to add it.	برنامه‌های شما. یکی را روی صفحه نگه دارید و اینجا رها کنید تا اضافه شود.
+Car apps opens first	اول «برنامه‌های خودرو» باز می‌شود
+My apps opens first	اول «برنامه‌های من» باز می‌شود
+All apps opens first	اول «همهٔ برنامه‌ها» باز می‌شود
+Opens when you're parked	وقتی پارک کرده‌اید باز می‌شود
+Closed while you drive	هنگام رانندگی بسته است
+Nothing is playing	چیزی پخش نمی‌شود
+New	جدید
+Text	متن
+On your car's bar	روی نوار خودروی شما
+One tap away, on the left side	با یک ضربه، در سمت چپ
+Remove this pair	برداشتن این جفت
+Tap again to remove it	برای برداشتن دوباره ضربه بزنید
+Two apps side by side in your car. Pick a pair, or make a new one.	دو برنامه کنار هم در خودرو. یک جفت انتخاب کنید یا جفت تازه‌ای بسازید.
+Your pairs	جفت‌های شما
+Pick two apps	دو برنامه انتخاب کنید
+Change an app	تغییر برنامه
+This pair	این جفت
+Open My phone on your car's screen.	«گوشی من» را روی صفحهٔ خودرو باز کنید.
+Turn on My phone in Pixel Suite.	«گوشی من» را در Pixel Suite روشن کنید.
+These two apps aren't together anymore.	این دو برنامه دیگر با هم نیستند.
+Open it on your car's screen.	روی صفحهٔ خودرو بازش کنید.
+Open again	باز کردن دوباره
+Android Auto's own	مال خود Android Auto
+Your music app, as always	برنامهٔ موسیقی شما، مثل همیشه
+What's playing on your phone	آنچه روی گوشی پخش می‌شود
+Its picture, title and buttons, from any app	تصویر، عنوان و دکمه‌هایش، از هر برنامه‌ای
+An app	یک برنامه
+Runs in the card while you're parked	وقتی پارک کرده‌اید در کارت اجرا می‌شود
+What the card next to the map shows.	آنچه کارت کنار نقشه نشان می‌دهد.
+From which app	از کدام برنامه
+Which app	کدام برنامه
+Any app	هر برنامه‌ای
+Gemini no longer opens with a swipe from the corner you use here. Everywhere else it works as usual.	Gemini دیگر با کشیدن از گوشه‌ای که اینجا استفاده می‌کنید باز نمی‌شود. در هر جای دیگر مثل همیشه کار می‌کند.
+Sets	مجموعه‌ها
+Set 2	مجموعه ۲
+Set 3	مجموعه ۳
+Set 4	مجموعه ۴
+Set 5	مجموعه ۵
+Set 6	مجموعه ۶
+Your sets	مجموعه‌های شما
+Opens from	باز شدن از
+Draggers	دستگیره‌ها
+Swipe from a corner	کشیدن از گوشه
+Work	کار
+Different apps for work, home or anything else	برنامه‌های متفاوت برای کار، خانه یا هر چیز دیگر
+Your apps side by side, in sets with their own name	برنامه‌هایتان کنار هم، در مجموعه‌هایی با نام خودشان
+Your apps side by side, one swipe away.	برنامه‌هایتان کنار هم، با یک کشیدن.
+A name and apps for each one, and what opens it.	نام و برنامه‌های هرکدام، و چیزی که بازش می‌کند.
+Tap an app to open it large. Hold it to move it.	برای باز شدن بزرگ روی برنامه بزنید. برای جابه‌جایی نگهش دارید.
+Add an app below	از پایین برنامه اضافه کنید
+The app you tap opens here	برنامه‌ای که رویش می‌زنید اینجا باز می‌شود
+Remove this set	برداشتن این مجموعه
+Four apps fit. Take one out first.	چهار برنامه جا می‌شود. اول یکی را بردارید.
+Six sets fit. Remove one first.	شش مجموعه جا می‌شود. اول یکی را بردارید.
+Left dragger	دستگیره چپ
+Right dragger	دستگیره راست
+Left curve	خمیده چپ
+Right curve	خمیده راست
+Quick settings button	دکمه تنظیمات سریع
+The sets of your Workspace. Pick one, or make a new one.	مجموعه‌های فضای کار شما. یکی را انتخاب کنید یا مجموعه جدیدی بسازید.
+Name of this set. Tap to change it.	نام این مجموعه. برای تغییر ضربه بزنید.
+New set	مجموعهٔ جدید
+Pick your favorites and they get their own tab in your car.	برنامه‌هایی که انتخاب می‌کنید در خودرو برگهٔ خودشان را دارند.
+Use your whole phone on your car's screen, by touch. You'll find it next to your apps as My phone.	کل گوشی شما روی صفحهٔ خودرو، و همان‌جا با لمس از آن استفاده می‌کنید. نامش «گوشی من» است، کنار برنامه‌هایتان.
+The apps you pick open sideways and fill your car's screen, even ones made for upright phones.	برنامه‌هایی که انتخاب می‌کنید در خودرو افقی شروع می‌شوند و صفحه را پر می‌کنند، حتی اگر برای گوشی عمودی ساخته شده باشند.
+Open two apps side by side with one tap. You can also make a pair in your car: just drop one app on another.	دو برنامه کنار هم روی صفحهٔ خودرو، با یک ضربه. در خودرو با رها کردن یک برنامه روی دیگری هم جفت می‌سازید.
+Show more than your music app next to the map: whatever's playing on your phone, or any app you like.	کارت کنار نقشه به‌جای برنامهٔ موسیقی آنچه دوست دارید نشان می‌دهد: آنچه روی گوشی پخش می‌شود یا هر برنامه‌ای.
+Open any app from your phone on your car's screen while you're parked. It closes when you drive off and comes back when you park again. Swipe left or right to switch tabs.	وقتی پارک کرده‌اید، هر برنامهٔ گوشی با همان چیدمان گوشی روی صفحهٔ خودرو باز می‌شود. اگر حرکت کنید، چیزی که باز بود با پارک دوباره برمی‌گردد. برای رفتن به زبانهٔ دیگر، به چپ یا راست بکشید.
+Apps in your car	برنامه‌ها در خودروی شما
+Turned on for you	خودکار برای شما روشن می‌شود
+Nothing to set here. These turn on by themselves when an option above needs them.	اینجا چیزی برای تنظیم نیست. هر وقت گزینه‌ای در بالا لازمشان داشته باشد، خودشان روشن می‌شوند.
+LSPosed asks you once. Tap Approve.	LSPosed یک بار می‌پرسد. روی Approve بزنید.
+So you can say "Call" and a name to Gemini.	تا بتوانید به Gemini بگویید «تماس بگیر» و یک نام.
+Only with Hotspot in your car.	فقط با «نقطهٔ اتصال در خودرو».
+Use it at your own risk	با مسئولیت خودتان استفاده کنید
+RovianDev isn't responsible for any damage, accident or fine it may cause. If you turn it on, you're responsible.	RovianDev مسئول هیچ خسارت، تصادف یا جریمه‌ای که ممکن است پیش بیاید نیست. اگر آن را روشن کنید، مسئولیتش با خود شماست.
+Turn on Video while driving?	«ویدیو هنگام رانندگی» روشن شود؟
+Apps on your car's screen stay on while you drive, videos too. Please drive safely.	برنامه‌های روی نمایشگر خودرو هنگام رانندگی روشن می‌مانند، ویدیوها هم. لطفاً با احتیاط رانندگی کنید.
+Back button above the dots	دکمهٔ بازگشت بالای نقطه‌ها
+Adds a Back button to your car's bar, right above the dots. It works like Back on your phone.	یک دکمهٔ بازگشت درست بالای نقطه‌ها در نوار خودرو، برای برنامه‌های گوشی. مثل بازگشت در گوشی کار می‌کند.
+Maps next to another app	نقشه کنار یک برنامهٔ دیگر
+While you navigate, Maps keeps its map on your car's screen.	هنگام مسیریابی، نقشه روی صفحهٔ خودرو می‌ماند.
+So it keeps its map next to another app.	تا نقشه کنار یک برنامهٔ دیگر هم بماند.
+Fast app list in your car	فهرست سریع برنامه‌ها در خودرو
+Steady picture in your car	تصویر پایدار در خودروی شما
+Always show the buttons	دکمه‌ها همیشه هستند
+Back and the dots stay on your car's screen, even over full-screen videos.	دکمهٔ بازگشت و نقطه‌ها هیچ‌وقت از صفحهٔ ماشین نمی‌روند، حتی وقتی ویدیو تمام‌صفحه است.
+They stay, in full screen too	می‌مانند، در تمام‌صفحه هم
+In full screen they go away	در تمام‌صفحه می‌روند
+Drop on another app to pair, or on the bin to remove	برای جفت‌کردن روی برنامه دیگری رها کنید یا برای حذف روی سطل بیندازید
+Could not remove this shortcut	حذف این میان‌بُر ممکن نشد
+Drag either corner for width or the middle handle for height.	برای عرض هر یک از گوشه‌ها و برای ارتفاع دستگیره وسط را بکشید.
+Car keyboard	صفحه‌کلید خودرو
+A keyboard made for your car, with your Gboard languages and colors	صفحه‌کلید اختصاصی خودرو با زبان‌های Gboard، پوسته و دستگیره‌های آزاد
+A keyboard made for your car's screen, with your Gboard languages, and the size and look you like.	صفحه‌کلید اختصاصی برای نمایشگر خودرو با زبان‌های Gboard، پوسته و دستگیره‌های آزاد.
+Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.	فقط در نمایشگر خودرو ظاهر می‌شود. صفحه‌کلید گوشی شما دست‌نخورده می‌ماند و زبان‌های فعال Gboard به‌طور خودکار همگام می‌شوند.
+Choose how your car keyboard looks and works.	صفحه‌کلید اختصاصی خودرو در Android Auto را شخصی‌سازی کنید.
+Appearance	ظاهر
+System accent color	رنگ تاکیدی سیستم
+Uses your phone's colors	از پوسته پویای گوشی شما پیروی می‌کند
+Background	پس‌زمینه
+Glass	شیشه‌ای
+Key shape	شکل کلیدها
+Sharp	تیز
+Pill	کپسولی
+Key borders	حاشیه کلیدها
+Size and draggers	اندازه و دستگیره‌ها
+Letters and icons	حروف و آیکون‌ها
+Corners	گوشه‌ها
+Free position	موقعیت آزاد
+Drag the keyboard anywhere on your car screen	صفحه‌کلید را به هر کجای نمایشگر خودرو بکشید
+Reset size and position	بازنشانی اندازه و موقعیت
+Keyboard size and position reset	اندازه و موقعیت صفحه‌کلید بازنشانی شد
+Typing and layout	تایپ و چیدمان
+Number row	ردیف اعداد
+Always show 1–0 above the letters	همیشه ۱–۰ را بالای حروف نشان بده
+Key pop-ups	پنجره بازشو کلیدها
+Haptic feedback	بازخورد لمسی
+Languages from Gboard	زبان‌ها از Gboard
+Manage languages in Gboard	مدیریت زبان‌ها در Gboard
+Your car keyboard uses every language you turn on in Gboard	صفحه‌کلید خودروی شما از هر زبانی که در Gboard فعال کنید پیروی می‌کند
+Open Gboard settings to manage languages.	برای مدیریت زبان‌ها تنظیمات Gboard را باز کنید.
+Tap keys to test	برای آزمایش روی کلیدها بزنید
+Tap to open keyboard	برای باز کردن صفحه‌کلید بزنید
+Type on the keys to test	برای آزمایش با کلیدها تایپ کنید
+Drag any corner or handle to resize, or type to test.	برای تغییر اندازه هر گوشه یا دستگیره را بکشید، یا برای آزمایش تایپ کنید.
+Patreon sign-in	ورود به Patreon
+No favorites in your dialer yet. Hold the search bar to add contacts	هنوز مخاطب برگزیده‌ای در شماره‌گیر شما نیست. برای افزودن مخاطب، نوار جستجو را نگه دارید
+No junk on YouTube	یوتیوب بدون شلوغی
+Hides Shorts and community posts with their photos, polls and comments, so only videos and playlists are left. YouTube restarts when you change this. Supports both YouTube & Morphe YouTube.	Shorts و پست‌های انجمن را با عکس‌ها، نظرسنجی‌ها و نظرهایشان پنهان می‌کند تا فقط ویدیوها و فهرست‌های پخش بمانند. با تغییر این گزینه، YouTube دوباره اجرا می‌شود. هم از YouTube و هم از Morphe YouTube پشتیبانی می‌کند.
+Only with No junk on YouTube. Supports both YouTube & Morphe YouTube.	فقط با «یوتیوب بدون شلوغی». هم از YouTube و هم از Morphe YouTube پشتیبانی می‌کند.
+Lock the slider	قفل کردن لغزنده
+Unlock Pixel Suite	باز کردن Pixel Suite
+Where did you join?	کجا عضو شدی؟
+Sign in the same way, and everything unlocks.	به همان روش وارد شو تا همه‌چیز باز شود.
+Both unlock everything. Choose where you'd like to join.	هر دو همه‌چیز را باز می‌کنند. انتخاب کن کجا عضو شوی.
+Already a member? Unlock	از قبل عضوی؟ باز کن
+Choose your plan	پلنت را انتخاب کن
+On the page, tap Join and choose Pay annually or Pay monthly.	در صفحه روی Join بزن و پرداخت سالانه یا ماهانه را انتخاب کن.
+Unlock your membership	عضویتت را باز کن
+Enter your code	کدت را وارد کن
+Check your inbox and Junk/Spam folder. No code? Make sure it's the address you joined with.	صندوق ورودی و پوشهٔ هرزنامه را ببین. کد نیامد؟ مطمئن شو همان ایمیل عضویت است.
+Send code	ارسال کد
+Send a new code	ارسال کد جدید
+1 month free	۱ ماه رایگان
+{0} months free	{0} ماه رایگان
+Save {0}%	{0}٪ صرفه‌جویی
+Yearly	سالانه
+Monthly	ماهانه
+a year	در سال
+a month	در ماه
+Only {0} a month	فقط {0} در ماه
+Cancel anytime	هر وقت خواستی لغو کن
+Join or sign in	عضو شو یا وارد شو
+See the plans	دیدن پلن‌ها
+Sign in with Buy Me a Coffee	ورود با Buy Me a Coffee
+Member ✓	عضو ✓
+Member verified	عضویت تأیید شد
+Account	حساب
+Thank you for supporting Pixel Suite. Everything is unlocked.	ممنون که از Pixel Suite حمایت می‌کنی. همه‌چیز باز است.
+Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙	در Patreon یا Buy Me a Coffee عضو شو تا همه‌چیز باز شود، و ممنون که پروژه را زنده نگه می‌داری. 💙
+Sign-in expired. Please sign in again.	ورودت منقضی شده. دوباره وارد شو.
+The code is incorrect or expired. Request a new code.	کد اشتباه است یا منقضی شده. کد جدید بگیر.
+This membership is no longer active.	این عضویت دیگر فعال نیست.
+Couldn’t send the email. Please try again in a minute.	ایمیل ارسال نشد. یک دقیقهٔ دیگر دوباره امتحان کن.
+Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.	اعضا به Android Auto جدید با هر برنامه‌ای در ماشین، Widgets feed، Pixel search، Chrome+ و Gboard+، مسدودکنندهٔ تبلیغات و VPN، Pixel dialer با ضبط تماس و فید Google بدون تبلیغ دسترسی دارند. همهٔ حمایت‌ها به خود برنامه برمی‌گردد: همراه ماندن با به‌روزرسانی‌های Android و Google، درست کردن چیزهایی که خراب می‌شوند و ساختن قابلیت‌های جدید.
+Unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+, Gboard+, the Ad Blocker, VPN, call recording and an ad-free Google feed.	Android Auto جدید با هر برنامه‌ای در ماشین، Widgets feed، Pixel search، Chrome+، Gboard+، مسدودکنندهٔ تبلیغات، VPN، ضبط تماس و فید Google بدون تبلیغ را باز کن.
+Upgrade to yearly	ارتقا به طرح سالانه
+Only for members: pay for {0} months, get {1}.	فقط برای اعضا: هزینهٔ {0} ماه را بده و {1} ماه استفاده کن.
+On Patreon, choose Annual and confirm. We add the extra month for you.	در Patreon پرداخت سالانه را انتخاب و تأیید کن. ماه اضافه را ما برایت اضافه می‌کنیم.
+for {0} months	برای {0} ماه
+Yearly member ✓	عضو سالانه ✓
+Unsafe versions	نسخه‌های ناامن
+Some features may not work with these versions. Tap the green one to get the version that was tested.	ممکن است برخی ویژگی‌ها با این نسخه‌ها کار نکنند. روی نسخهٔ سبز بزنید تا نسخهٔ آزمایش‌شده را بگیرید.
+Join the members' Telegram	پیوستن به تلگرام اعضا
+Opening Telegram…	در حال باز کردن تلگرام…
+Install Telegram first.	ابتدا تلگرام را نصب کنید.
+The members' Telegram opens soon.	تلگرام اعضا به‌زودی باز می‌شود.
+This group is for members.	این گروه مخصوص اعضاست.
+Sign in again, then try once more.	دوباره وارد شوید و سپس امتحان کنید.
+Your membership couldn't be checked. Try again shortly.	عضویت شما بررسی نشد. کمی بعد دوباره امتحان کنید.
+Try again in an hour.	یک ساعت دیگر دوباره امتحان کنید.
+Member since {0}	عضو از {0}
+Renews on {0}	تمدید در {0}
+Paid until {0}	پرداخت‌شده تا {0}
+If you stop, you get 1 more month for free.	اگر متوقف کنید، ۱ ماه دیگر رایگان دارید.
+Monthly or yearly	ماهانه یا سالانه
+One plan, everything unlocked	یک طرح، همه‌چیز باز
+Prefer to pay yearly? {0} a year on Buy Me a Coffee	ترجیح می‌دهید سالانه بپردازید؟ سالی {0} در Buy Me a Coffee
+Don't share your code with anyone. It also works on a new phone, and using it signs you out on your other phones.	کدت را به هیچ‌کس نده. روی گوشی جدید هم کار می‌کند و با استفاده از آن از گوشی‌های دیگرت خارج می‌شوی.
+Use an email address instead	به‌جایش از ایمیل استفاده کن
+Enter the email address you joined with on Buy Me a Coffee, or your exclusive code.	ایمیلی را که با آن در Buy Me a Coffee عضو شدی یا کد اختصاصی‌ات را وارد کن.
+Check your exclusive code and try again.	کد اختصاصی‌ات را بررسی کن و دوباره امتحان کن.
+Code found	کد پیدا شد
+Do you want to sign in?	می‌خواهی وارد شوی؟
+Sign in	ورود

@@ -8,6 +8,10 @@ final class FeatureScopes {
   if(id==null||"home".equals(id))return null;
   if(PowerHold.KEY.equals(id))return "• **System Framework** (system) — the power button\n• **Pixel launcher** (com.google.android.apps.nexuslauncher) — Circle to Search";
   if(PinAuto.KEY.equals(id))return "• **System UI** (com.android.systemui) — the lock screen PIN";
+  if("statusbar".equals(id)||"statusbar_icons".equals(id))return "• **System UI** (com.android.systemui) — the status bar";
+  if("quick_settings".equals(id)||"lockscreen".equals(id)||"system_tweaks".equals(id))return "• **System UI** (com.android.systemui)\n• **System Framework** (system)";
+  if("workspace".equals(id)||"workspace_sets".equals(id))return "• **System UI** (com.android.systemui)\n• **Pixel launcher** (com.google.android.apps.nexuslauncher)";
+  if("sound".equals(id)||"motion".equals(id))return "• **System Framework** (system)";
   if("aod".equals(id)||AodPlus.KEY_CHARGING.equals(id)||AodPlus.KEY_AFTER.equals(id))return "• **System UI** (com.android.systemui) — always-on display\n• **System Framework** (system) — starts the always-on display even with the other lock screen display options off";
   if(Feature.TAP_CHECK.equals(id))return "• **System Framework** (system)\n• **System UI** (com.android.systemui) — the lock screen PIN";
   if(Feature.DOUBLE_TAP_SLEEP.equals(id)||Feature.FLASHLIGHT.equals(id)||Feature.THREE_FINGER.equals(id))return "• **System Framework** (system)";
@@ -23,6 +27,7 @@ final class FeatureScopes {
   if("recents".equals(id))return "• **Pixel launcher** (com.google.android.apps.nexuslauncher) — recent apps\n• **System UI** (com.android.systemui) — landscape status bar";
   if("launcher".equals(id))return "• **Pixel launcher** (com.google.android.apps.nexuslauncher) — launcher features\n• **Google** (com.google.android.googlequicksearchbox) — customized apps in Google search\n• **System UI** (com.android.systemui) — toast position";
   if("hold_menu".equals(id))return "• **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop";
+  if("root_keep".equals(id))return "• **System Framework** (system), so a restart waits until root is on the new system";
   if("clear_badge".equals(id)||"menu_order".equals(id)||HomeOptions.HIDE_APPS_KEY.equals(id)||"drawer".equals(id)||LauncherFeatures.GRID.equals(id)||LauncherFeatures.DRAWER.equals(id)||LauncherFeatures.DRAG_PILL.equals(id)||LauncherFeatures.HIDE_SHORTCUTS.equals(id)||LauncherFeatures.HIDE_HOME_SHORTCUTS.equals(id)||LauncherFeatures.LABEL_SIZE.equals(id)||FolderDrag.TWO_FINGER.equals(id)||MultiDrag.KEY.equals(id)||Feature.CLEAR_ALL.equals(id)||RecentsLock.KEY.equals(id))return "• **Pixel launcher** (com.google.android.apps.nexuslauncher)";
   if("files".equals(id)||Feature.FILES_SORT.equals(id))return "• **Files by Google** (com.google.android.apps.nbu.files) — file browser\n• **Files (system)** (com.google.android.documentsui / com.android.documentsui) — system file picker\n• **External Storage** (com.android.externalstorage) — big folders";
   if("share_menu".equals(id))return "• **Share sheet** (com.android.intentresolver)\n• **Google Photos** (com.google.android.apps.photos) — matching Photos share-page colors";
@@ -40,6 +45,7 @@ final class FeatureScopes {
   if("chrome".equals(id)||"ad_blocker".equals(id))return "• **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.";
   if("google_news".equals(id))return "• **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.";
   if("google_apps".equals(id))return null;
+  if(AutoApp.owns(id))return "• **Android Auto** (com.google.android.projection.gearhead)\n• **System Framework** (system) — your apps on the car's screen, the hotspot and calls\n• **YouTube** (com.google.android.youtube) — No Shorts\n• **Google Maps** (com.google.android.apps.maps) — its map next to another app\n\nLSPosed asks you when you turn an option on.";
   if("camera".equals(id)||PixelCamera.KEY.equals(id))return "• **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.";
   if(WidgetPanel.KEY.equals(id))return "• **Pixel launcher** (com.google.android.apps.nexuslauncher) — the Widgets feed on the home screen\n• **System UI** (com.android.systemui) — the Widgets feed on the lock screen\n• **System Framework** (android) — apps opened from the lock screen's feed";
   if("otp".equals(id))return "• **System Framework** (system) — reading codes as they arrive\n• **Gboard** (com.google.android.inputmethod.latin) — the code above your keyboard";

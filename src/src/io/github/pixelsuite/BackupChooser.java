@@ -75,6 +75,19 @@ final class BackupChooser {
         rows[0].size.setVisibility(View.GONE); rows[1].size.setVisibility(View.GONE);
     }
 
+    static void replace(Activity a, int ink, int muted, int accent, final Runnable yes) {
+        final AlertDialog dialog = new AlertDialog.Builder(a).setTitle(I18n.cs("Replace the installed app?"))
+                .setMessage(I18n.cs("This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good."))
+                .setNegativeButton(I18n.cs("Cancel"), null)
+                .setPositiveButton(I18n.cs("Replace"), (x, w) -> yes.run()).create();
+        dialog.show(); Rtl.dialog(dialog);
+        Window w = dialog.getWindow(); if (w != null) w.setBackgroundDrawable(AppSurfaces.dialog(a, 28));
+        for (int which : new int[]{AlertDialog.BUTTON_POSITIVE, AlertDialog.BUTTON_NEGATIVE}) { Button b = dialog.getButton(which); if (b != null) b.setTextColor(accent); }
+        int titleId = a.getResources().getIdentifier("alertTitle", "id", "android");
+        TextView t = titleId == 0 ? null : (TextView) dialog.findViewById(titleId); if (t != null) t.setTextColor(ink);
+        TextView m = (TextView) dialog.findViewById(android.R.id.message); if (m != null) m.setTextColor(muted);
+    }
+
     static String size(long kb) {
         if (kb >= 1024L * 1024L) return String.format(java.util.Locale.ROOT, "%.1f GB", kb / 1048576f);
         if (kb >= 1024) return Math.round(kb / 1024f) + " MB";

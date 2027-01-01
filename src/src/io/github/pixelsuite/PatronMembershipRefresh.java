@@ -16,7 +16,9 @@ final class PatronMembershipRefresh {
     void resume(boolean returnedFromJoin){
         active=true;
         if(!PatronAccess.loggedIn(activity)||PatronAccess.offline(activity))return;
-        if(!returnedFromJoin&&("paid".equals(PatronAccess.prefs(activity).getString("membership",""))||SystemClock.elapsedRealtime()-lastAttempt<30000))return;
+
+        if(!returnedFromJoin&&PatronAccess.coffee(activity)){if(System.currentTimeMillis()-PatronAccess.prefs(activity).getLong("checked",0)>60000&&SystemClock.elapsedRealtime()-lastAttempt>30000){lastAttempt=SystemClock.elapsedRealtime();PatronAccess.refresh(activity);}return;}
+        if(!returnedFromJoin&&("paid".equals(PatronAccess.prefs(activity).getString("membership",""))||PatronAccess.coffee(activity)||SystemClock.elapsedRealtime()-lastAttempt<30000))return;
         if(retry!=null)main.removeCallbacks(retry);
         joined=returnedFromJoin;attempts=0;int run=++generation;check(run);
     }

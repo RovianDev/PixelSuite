@@ -564,7 +564,7 @@ final class PixelSearchPage implements Choreographer.FrameCallback {
     private Drawable ghost;
     private String carryBase, carryHad, carryValue;
     private final float[] spot = new float[2];
-    private static final HashMap<String, Drawable> APP_ICONS = new HashMap<String, Drawable>();
+    private static final HashMap<String, Drawable> APP_ICONS = new Keep<String, Drawable>(48);
     private static List<ResolveInfo> sLaunchable;
     private static long sLaunchableAt;
 
@@ -1447,16 +1447,24 @@ final class PixelSearchPage implements Choreographer.FrameCallback {
         final String chosen = PixelSearch.colorChoice(a);
         float density = a.getResources().getDisplayMetrics().density;
         for (final String sys : PixelSearch.SYSTEM_COLORS) dot(colors, new SearchSwatch(PixelSearch.systemTone(a, sys), PixelSearch.systemShade(a, sys), sys.equals(chosen), text, density), "System colors", sys);
-        boolean fixed = false;
+        boolean fixed = PixelSearch.systemColor(a);
+        for (int color : PixelSearch.SWATCHES) fixed |= String.format(Locale.ROOT, "%06x", color & 0xffffff).equals(chosen);
+        View own = new View(a);
+        own.setBackground(SearchSwatch.rainbow(!fixed, text, density));
+        own.setContentDescription(I18n.cs(ColorSheet.OWN));
+        own.setOnClickListener(x -> {
+            x.performHapticFeedback(HapticFeedbackConstants.CLOCK_TICK);
+            final android.app.AlertDialog[] sheet = new android.app.AlertDialog[1];
+            sheet[0] = new android.app.AlertDialog.Builder(a).setTitle(I18n.cs(ColorSheet.OWN)).setView(ColorSheet.wheel(a, PixelSearch.color(a) == 0 ? 0xff3f5f91 : PixelSearch.color(a), text, text2, accent, value -> { sheet[0].dismiss(); apply(PixelSearch.COLOR_KEY, value.substring(1).toLowerCase(Locale.ROOT)); })).create();
+            ((SettingsActivity) a).showSettingsDialog(sheet[0]);
+        });
+        LinearLayout.LayoutParams op = new LinearLayout.LayoutParams(dp(42), dp(42));
+        op.setMarginEnd(dp(8));
+        colors.addView(own, op);
         for (int color : PixelSearch.SWATCHES) {
             String hex = String.format(Locale.ROOT, "%06x", color & 0xffffff);
-            fixed |= hex.equals(chosen);
             dot(colors, new SearchSwatch(color, 0, hex.equals(chosen), text, density), "Color", hex);
         }
-        heading(lookBox, "Any color", false);
-        final Hue hue = new Hue(a, PixelSearch.color(a), !fixed && !PixelSearch.systemColor(a));
-        hue.done = () -> apply(PixelSearch.COLOR_KEY, String.format(Locale.ROOT, "%06x", hue.color() & 0xffffff));
-        lookBox.addView(hue, new LinearLayout.LayoutParams(-1, dp(44)));
     }
 
     private void dot(LinearLayout line, Drawable d, String description, final String value) {
@@ -1467,51 +1475,6 @@ final class PixelSearchPage implements Choreographer.FrameCallback {
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(dp(42), dp(42));
         lp.setMarginEnd(dp(8));
         line.addView(v, lp);
-    }
-
-    static final class Hue extends View {
-        final Paint paint = new Paint(Paint.ANTI_ALIAS_FLAG), knob = new Paint(Paint.ANTI_ALIAS_FLAG), fill = new Paint(Paint.ANTI_ALIAS_FLAG);
-        final RectF bar = new RectF();
-        final boolean chosen;
-        float hue; Runnable done;
-        Hue(Context c, int start, boolean chosen) {
-            super(c);
-            this.chosen = chosen;
-            float[] hsv = new float[3];
-            Color.colorToHSV(start == 0 ? 0xff3f5f91 : start, hsv);
-            hue = hsv[0];
-            knob.setStyle(Paint.Style.STROKE);
-            setContentDescription(I18n.cs("Any color"));
-        }
-        int color() { return Color.HSVToColor(new float[]{hue, 0.55f, 0.58f}); }
-        @Override protected void onSizeChanged(int w, int h, int ow, int oh) {
-            float d = getResources().getDisplayMetrics().density;
-            bar.set(14 * d, h / 2f - 8 * d, w - 14 * d, h / 2f + 8 * d);
-            int[] colors = new int[13];
-            for (int i = 0; i < 13; i++) colors[i] = Color.HSVToColor(new float[]{i * 30f % 360f, 0.55f, 0.58f});
-            paint.setShader(new LinearGradient(bar.left, 0, bar.right, 0, colors, null, Shader.TileMode.CLAMP));
-        }
-        @Override protected void onDraw(Canvas c) {
-            float d = getResources().getDisplayMetrics().density;
-            c.drawRoundRect(bar, bar.height() / 2, bar.height() / 2, paint);
-            if (!chosen && !isPressed()) return;
-            float x = bar.left + bar.width() * hue / 360f;
-            knob.setColor(Color.WHITE); knob.setStrokeWidth(3 * d);
-            fill.setColor(color());
-            c.drawCircle(x, getHeight() / 2f, 13 * d, fill);
-            c.drawCircle(x, getHeight() / 2f, 13 * d, knob);
-        }
-        @Override public boolean onTouchEvent(MotionEvent e) {
-            if (bar.width() <= 0) return false;
-            getParent().requestDisallowInterceptTouchEvent(true);
-            int act = e.getActionMasked();
-            if (act == MotionEvent.ACTION_CANCEL) { setPressed(false); invalidate(); return true; }
-            hue = Math.max(0, Math.min(359.9f, (e.getX() - bar.left) / bar.width() * 360f));
-            setPressed(act != MotionEvent.ACTION_UP);
-            invalidate();
-            if (act == MotionEvent.ACTION_UP && done != null) done.run();
-            return true;
-        }
     }
 
     View sliders() {
@@ -1568,6 +1531,8 @@ final class PixelSearchPage implements Choreographer.FrameCallback {
         return scopeBox;
     }
 
+    void signed() { if (scopeBox != null && !ordering) fillScopes(); }
+
     private void fillScopes() {
         scopeBox.removeAllViews();
         heading(scopeBox, "What to search", true);
@@ -1595,7 +1560,7 @@ final class PixelSearchPage implements Choreographer.FrameCallback {
             TextView name = label(PixelSearch.scopeName(id), 16, on ? text : text2, false);
             row.addView(name, new LinearLayout.LayoutParams(0, -2, 1));
             Switch sw = new Switch(a);
-            sw.setChecked(on);
+            sw.setChecked(on && PatronAccess.allowed(a, PixelSearch.SCOPES_KEY));
             sw.setContentDescription(I18n.cs(PixelSearch.scopeName(id)));
             sw.setOnCheckedChangeListener((b, checked) -> {
                 int at = list.indexOf(raw);

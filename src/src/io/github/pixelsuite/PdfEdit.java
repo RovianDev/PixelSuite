@@ -189,8 +189,8 @@ public class PdfEdit extends Activity {
         tools = new LinearLayout(this); tools.setGravity(Gravity.CENTER_VERTICAL);
         tools.setBackground(PdfApp.round(card, dp(30))); tools.setElevation(dp(14)); tools.setPadding(dp(8), dp(6), dp(8), dp(6));
         tools.addView(tool(PdfApp.DOODLE, DOODLE));
-        tools.addView(tool(PdfApp.ADDTEXT, TEXT));
         tools.addView(tool(PdfApp.SIGN, SIGN));
+        tools.addView(tool(PdfApp.ADDTEXT, TEXT));
         View pr = tool(PdfApp.PRINT, -1);
         tools.addView(pr);
         root.addView(tools, new FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL));
@@ -203,50 +203,81 @@ public class PdfEdit extends Activity {
     private final HashMap<Integer, Integer> drawn = new HashMap<Integer, Integer>();
 
     private final class Zoom extends FrameLayout {
-        private float s = 1f, tx, lastX, lastY, downX, downY;
-        private boolean two, pan;
-        private final android.view.ScaleGestureDetector pinch;
-        Zoom() {
-            super(PdfEdit.this);
-            pinch = new android.view.ScaleGestureDetector(PdfEdit.this, new android.view.ScaleGestureDetector.SimpleOnScaleGestureListener() {
-                @Override public boolean onScale(android.view.ScaleGestureDetector g) {
-                    float next = Math.max(1f, Math.min(5f, s * g.getScaleFactor()));
-                    if (next == s) return true;
-                    float fx = g.getFocusX(), fy = g.getFocusY(), cx = (fx - tx) / s, cy = fy / s;
-                    s = next;
-                    tx = fx - cx * s;
-                    try { list.scrollListBy(Math.round(cy - fy / s)); } catch (Throwable ignored) { }
-                    apply();
-                    return true;
-                }
-            });
-        }
+        private float s = 1f, tx, ty, rest, lastX, lastY, downX, downY, span;
+        private int fingers;
+        private boolean pan;
+        private android.view.VelocityTracker speed;
+        private android.widget.OverScroller glide;
+        Zoom() { super(PdfEdit.this); }
         void apply() {
             float min = -getWidth() * (s - 1f);
             tx = Math.max(min, Math.min(0f, tx));
+
+            float high = list.getPaddingTop() * (1f - s), low = low(high);
+            if (ty > high) { roll((high - ty) / s); ty = high; } else if (ty < low) { roll((low - ty) / s); ty = low; } else rest = 0;
             list.setPivotX(0); list.setPivotY(0);
-            list.setScaleX(s); list.setScaleY(s); list.setTranslationX(tx);
+            list.setScaleX(s); list.setScaleY(s); list.setTranslationX(tx); list.setTranslationY(ty);
+        }
+
+        private float low(float high) {
+            float room = getHeight() - list.getPaddingBottom(), end = room; int n = list.getChildCount();
+            if (n > 0 && list.getFirstVisiblePosition() + n >= adapter.getCount()) end = Math.min(end, list.getChildAt(n - 1).getBottom());
+            return Math.min(high, room - end * s);
         }
         void settle() {
             int want = s > 1.25f ? 2 : 1;
             if (want != sharp) { sharp = want; if (want > 1) cache.resize(120 * 1024 * 1024); adapter.notifyDataSetChanged(); }
         }
+        private void stop() { if (glide != null) glide.abortAnimation(); glide = null; }
+
+        private void roll(float by) { rest += by; int whole = (int) rest; if (whole == 0) return; rest -= whole; try { list.scrollListBy(whole); } catch (Throwable ignored) { } }
+
+        private void read(MotionEvent e, boolean first) {
+            int gone = e.getActionMasked() == MotionEvent.ACTION_POINTER_UP ? e.getActionIndex() : -1, n = 0;
+            float x = 0, y = 0;
+            for (int i = 0; i < e.getPointerCount(); i++) if (i != gone) { x += e.getX(i); y += e.getY(i); n++; }
+            if (n == 0) return;
+            x /= n; y /= n; float w = 0;
+            for (int i = 0; i < e.getPointerCount(); i++) if (i != gone) w += Math.hypot(e.getX(i) - x, e.getY(i) - y);
+            w /= n;
+            if (first || n != fingers) { fingers = n; lastX = x; lastY = y; span = w; return; }
+
+            float next = n > 1 && span > dp(6) ? Math.max(1f, Math.min(5f, s * w / span)) : s;
+            float cx = (lastX - tx) / s, cy = (lastY - ty) / s;
+            s = next; tx = x - cx * s; ty = y - cy * s; apply();
+            lastX = x; lastY = y; span = w;
+        }
+        private void fling() {
+            if (speed == null || s <= 1.02f) return;
+            speed.computeCurrentVelocity(1000, dp(4200));
+            float vx = speed.getXVelocity(), vy = speed.getYVelocity(); if (Math.hypot(vx, vy) < dp(120)) return;
+            final android.widget.OverScroller go = glide = new android.widget.OverScroller(getContext()); final int far = 1 << 24;
+            go.fling(0, 0, Math.round(vx), Math.round(vy), -far, far, -far, far);
+            postOnAnimation(new Runnable() { private int x, y; @Override public void run() {
+                if (glide != go || !isAttachedToWindow()) return; boolean more = go.computeScrollOffset();
+                tx += go.getCurrX() - x; ty += go.getCurrY() - y; x = go.getCurrX(); y = go.getCurrY(); apply(); if (more) postOnAnimation(this); else glide = null;
+            } });
+        }
         @Override public boolean onInterceptTouchEvent(MotionEvent e) {
             int a = e.getActionMasked();
-            if (a == MotionEvent.ACTION_DOWN) { two = false; pan = false; downX = lastX = e.getX(); downY = lastY = e.getY(); return false; }
-            if (e.getPointerCount() >= 2) { two = true; return true; }
+            if (a == MotionEvent.ACTION_DOWN) { stop(); pan = false; fingers = 0; rest = 0; downX = e.getX(); downY = e.getY(); return false; }
+            if (e.getPointerCount() >= 2) { pan = true; read(e, true); return true; }
             if (a == MotionEvent.ACTION_MOVE && s > 1.02f && !pan) {
                 float dx = Math.abs(e.getX() - downX), dy = Math.abs(e.getY() - downY);
-                if (dx > dp(10) && dx > dy * 1.4f) { pan = true; lastX = e.getX(); return true; }
+                if (Math.hypot(dx, dy) > dp(5)) { pan = true; read(e, true); return true; }
             }
             return false;
         }
         @Override public boolean onTouchEvent(MotionEvent e) {
             int a = e.getActionMasked();
-            if (e.getPointerCount() >= 2 || two) pinch.onTouchEvent(e);
-            if (a == MotionEvent.ACTION_POINTER_DOWN) two = true;
-            if (pan && !two && a == MotionEvent.ACTION_MOVE) { tx += e.getX() - lastX; lastX = e.getX(); apply(); }
-            if (a == MotionEvent.ACTION_UP || a == MotionEvent.ACTION_CANCEL) { two = false; pan = false; settle(); }
+            if (speed == null) speed = android.view.VelocityTracker.obtain();
+            speed.addMovement(e);
+            if (a == MotionEvent.ACTION_POINTER_DOWN || a == MotionEvent.ACTION_POINTER_UP) { pan = true; read(e, true); if (a == MotionEvent.ACTION_POINTER_UP) speed.clear(); }
+            else if (a == MotionEvent.ACTION_MOVE && pan) read(e, false);
+            else if (a == MotionEvent.ACTION_UP || a == MotionEvent.ACTION_CANCEL) {
+                if (a == MotionEvent.ACTION_UP && pan) fling();
+                pan = false; fingers = 0; speed.recycle(); speed = null; settle();
+            }
             return true;
         }
     }
@@ -506,7 +537,7 @@ public class PdfEdit extends Activity {
             colors.addView(thick, tl);
             bar.addView(colors);
             modes = new LinearLayout(PdfEdit.this); modes.setGravity(Gravity.CENTER); modes.setPadding(0, dp(10), 0, 0);
-            modes.addView(modeChip(PdfApp.DOODLE, DOODLE)); modes.addView(modeChip(PdfApp.ADDTEXT, TEXT)); modes.addView(modeChip(PdfApp.SIGN, SIGN));
+            modes.addView(modeChip(PdfApp.DOODLE, DOODLE)); modes.addView(modeChip(PdfApp.SIGN, SIGN)); modes.addView(modeChip(PdfApp.ADDTEXT, TEXT));
             bar.addView(modes);
             page.addView(bar, new FrameLayout.LayoutParams(-2, -2, Gravity.BOTTOM | Gravity.CENTER_HORIZONTAL));
             paintDots(colors); paintThick(thick);
@@ -553,6 +584,7 @@ public class PdfEdit extends Activity {
             return b;
         }
         void setMode(int m, boolean act) {
+            if (act && signing != null) { Runnable close = signing; signing = null; close.run(); if (m == SIGN) return; }
             mode = m; board.picked = null; board.invalidate();
             for (int i = 0; i < modes.getChildCount(); i++) { View c = modes.getChildAt(i); boolean on = (Integer) c.getTag() == m; c.setBackground(PdfApp.round(on ? PdfApp.blend(card, accent, 0.2f) : 0, dp(18))); if (on && act) PdfApp.pop(c); }
             hint.setText(I18n.cs(m == DOODLE ? "Draw on the page with your finger." : m == TEXT ? "Tap where the text goes. Drag it to move it." : "Tap to place your signature. Drag the corner to resize it."));
@@ -930,9 +962,9 @@ public class PdfEdit extends Activity {
         int w = Math.min(getResources().getDisplayMetrics().widthPixels - dp(40), dp(420));
         LinearLayout.LayoutParams pl = new LinearLayout.LayoutParams(w, Math.round(w * 0.62f));
         pl.setMargins(-dp(24), 0, -dp(24), 0);
-        box.addView(pad, pl);
+        pad.setTag("pad"); box.addView(pad, pl);
         LinearLayout row = buttons(box);
-        final FrameLayout scrim = showCard(box, true);
+        final FrameLayout scrim = showCard(box, true, editor == null ? null : editor.bar); signing = () -> closeCard(scrim, box);
         addButton(row, "Clear", false, () -> { pad.clear(); });
         addButton(row, "Use", true, () -> {
             Bitmap b = pad.result();
@@ -1019,9 +1051,18 @@ public class PdfEdit extends Activity {
 
     private final ArrayList<View[]> cards = new ArrayList<View[]>();
 
-    private FrameLayout showCard(final LinearLayout box, boolean cancel) {
-        final FrameLayout scrim = new FrameLayout(this);
-        scrim.setBackgroundColor(dark ? 0x99000000 : 0x5a000000);
+    private Runnable signing;
+    private FrameLayout showCard(final LinearLayout box, boolean cancel) { return showCard(box, cancel, null); }
+
+    private FrameLayout showCard(final LinearLayout box, boolean cancel, final View free) {
+        final int shade = dark ? 0x99000000 : 0x5a000000;
+        final FrameLayout scrim = new FrameLayout(this) {
+            private final RectF hole = new RectF(); private final Path rest = new Path(); private final Paint dim = new Paint(Paint.ANTI_ALIAS_FLAG); private final int[] at = new int[2], me = new int[2];
+            private boolean hole() { if (free == null || !free.isAttachedToWindow() || free.getWidth() == 0) return false; free.getLocationInWindow(at); getLocationInWindow(me); hole.set(at[0] - me[0], at[1] - me[1], at[0] - me[0] + free.getWidth(), at[1] - me[1] + free.getHeight()); return true; }
+            @Override protected void onDraw(Canvas c) { if (free == null) return; dim.setColor(shade); rest.rewind(); rest.setFillType(Path.FillType.EVEN_ODD); rest.addRect(0, 0, getWidth(), getHeight(), Path.Direction.CW); if (hole()) rest.addRoundRect(hole, dp(28), dp(28), Path.Direction.CW); c.drawPath(rest, dim); }
+            @Override public boolean dispatchTouchEvent(MotionEvent e) { if (e.getActionMasked() == MotionEvent.ACTION_DOWN && isClickable() && hole() && hole.contains(e.getX(), e.getY())) return false; return super.dispatchTouchEvent(e); }
+        };
+        if (free == null) scrim.setBackgroundColor(shade); else scrim.setWillNotDraw(false);
         if (cancel) scrim.setOnClickListener(v -> closeCard(scrim, box)); else scrim.setClickable(true);
         scrim.addView(box, new FrameLayout.LayoutParams(Math.min(getResources().getDisplayMetrics().widthPixels - dp(40), dp(420)), -2, Gravity.CENTER));
         root.addView(scrim, new FrameLayout.LayoutParams(-1, -1));
@@ -1034,7 +1075,7 @@ public class PdfEdit extends Activity {
     private void closeCard(final FrameLayout scrim, View box) {
         for (int i = cards.size() - 1; i >= 0; i--) if (cards.get(i)[0] == scrim) cards.remove(i);
         try { ((InputMethodManager) getSystemService(INPUT_METHOD_SERVICE)).hideSoftInputFromWindow(box.getWindowToken(), 0); } catch (Throwable ignored) { }
-        scrim.setClickable(false);
+        scrim.setClickable(false); if (signing != null && box.findViewWithTag("pad") != null) signing = null;
         scrim.animate().alpha(0).setDuration(200).start();
         SearchOverlay.bloomOut(box, () -> root.removeView(scrim));
         scrim.postDelayed(() -> root.removeView(scrim), 420);

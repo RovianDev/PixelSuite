@@ -50,7 +50,7 @@ final class VolumeCamera {
                 protected void beforeHookedMethod(Xp.Param param) {
                     if (param.args.length == 0 || !(param.args[0] instanceof KeyEvent)) return;
                     KeyEvent ev = (KeyEvent) param.args[0];
-                    if (ev.getKeyCode() != KeyEvent.KEYCODE_VOLUME_DOWN) return;
+                    if (ev.getKeyCode() != KeyEvent.KEYCODE_VOLUME_DOWN || TouchLock.holds()) return;
                     try {
                         if (onVolumeDown(param.thisObject, ev)) param.setResult(RESULT_CONSUMED);
                     } catch (Throwable t) {
@@ -163,6 +163,21 @@ final class VolumeCamera {
                 Haptics.click(ctx);
             }
         });
+    }
+
+    static void wakeFor(Context ctx) { wake(ctx); }
+    static void open(final Object pwm, final Context ctx) {
+        Bg.handler().post(new Runnable() { @Override public void run() {
+            boolean locked = false;
+            try { locked = ((KeyguardManager) ctx.getSystemService(Context.KEYGUARD_SERVICE)).isKeyguardLocked(); } catch (Throwable ignored) { }
+            if (pwm != null && locked) { openAwake(ctx, pwm, true); return; }
+            wake(ctx);
+            try {
+                android.content.Intent i = new android.content.Intent("android.media.action.STILL_IMAGE_CAMERA").setPackage(PixelCamera.PACKAGE);
+                if (i.resolveActivity(ctx.getPackageManager()) == null) i.setPackage(null);
+                Context.class.getMethod("startActivityAsUser", android.content.Intent.class, android.os.UserHandle.class).invoke(ctx, i.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK), android.os.UserHandle.class.getField("CURRENT").get(null));
+            } catch (Throwable t) { trace("camera failed: " + t); startCamera(ctx); }
+        } });
     }
 
     private static void launchCamera(Object pwm, final Context ctx) {

@@ -16,7 +16,7 @@ final class AppToast {
  void show(){show(null);}
  void show(View parent){if(Looper.myLooper()!=Looper.getMainLooper()){handler.post(()->show(parent));return;}Activity a=owner(context);
   if(a==null||!"io.github.roviandev.pixelsuite".equals(a.getPackageName())){fallback=android.widget.Toast.makeText(context,I18n.cs(message),duration);fallback.show();return;}if(a.isFinishing()||a.isDestroyed())return;
-  View anchor=parent!=null?parent:a.getWindow().getDecorView();ToastMotion.dismissAll();ToastMotion.watchScroll(anchor);
+  View anchor=parent!=null?parent:a.getWindow().getDecorView();if(anchor.getWindowToken()==null){fallback=android.widget.Toast.makeText(context,I18n.cs(message),duration);fallback.show();return;}ToastMotion.dismissAll();ToastMotion.watchScroll(anchor);
   TypedValue value=new TypedValue();a.getTheme().resolveAttribute(android.R.attr.colorAccent,value,true);int accent=value.data;
   body=new TextView(a);body.setText(I18n.cs(message));body.setTextSize(14);body.setGravity(Gravity.CENTER);body.setTextColor(AppSurfaces.active(a)||FrostedSurface.dark(a)?Color.WHITE:0xff25242a);body.setPadding(dp(a,20),dp(a,15),dp(a,20),dp(a,15));body.setBackground(AppSurfaces.pill(a,new ScopePanel.SoftSurface(a,false,accent)));body.setLayerType(View.LAYER_TYPE_SOFTWARE,null);body.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
   popup=new PopupWindow(body,a.getResources().getDisplayMetrics().widthPixels-dp(a,40),-2,false);popup.setBackgroundDrawable(null);popup.setOutsideTouchable(false);popup.setClippingEnabled(true);popup.setElevation(dp(a,3));

@@ -51,7 +51,7 @@ final class Health {
             String t = text == null ? "" : text.length() > 900 ? text.substring(0, 900) : text;
             int n;
             synchronized (LOCK) {
-                String k = feature + "|check|" + key;
+                String k = feature + "|check|" + key; sSolved.remove(feature + "\t" + key);
                 Object[] e = sErr.get(k);
                 if (e == null) { if (sErr.size() >= MAX_ERR + MAX_HANDLED) return; sErr.put(k, e = new Object[]{feature, 0, 0L, ""}); }
                 e[1] = n = (Integer) e[1] + 1; e[2] = System.currentTimeMillis(); e[3] = "check: " + key + ": " + t;
@@ -61,6 +61,12 @@ final class Health {
             else { kick(); soon(); }
         } catch (Throwable ignored) { }
     }
+
+    static void solved(String feature, String key) {
+        synchronized (LOCK) { boolean had = sErr.remove(feature + "|check|" + key) != null; if (!sSolved.add(feature + "\t" + key) && !had) return; sDirty = true; }
+        kick(); soon();
+    }
+    private static final java.util.LinkedHashSet<String> sSolved = new java.util.LinkedHashSet<String>();
 
     static void caught(Throwable t) {
         try {
@@ -238,7 +244,7 @@ final class Health {
         return s.length() > 240 ? s.substring(0, 240) + "…" : s;
     }
 
-    private static String feature() { String f = feature(new Throwable().getStackTrace()); return f == null ? "?" : f; }
+    private static String feature() { String now = PixelKit.sNow.get(); if (now != null) return now; String f = feature(new Throwable().getStackTrace()); return f == null ? "?" : f; }
 
     private static String feature(StackTraceElement[] st) {
         for (StackTraceElement e : st) { String n = name(e.getClassName()); if (n != null) return n; }
@@ -345,12 +351,69 @@ final class Health {
         } catch (Throwable t) { c.sendBroadcast(i); }
     }
 
+    private static int sUnanswered;
+    private static boolean sGaveUp, sRetryQueued, sWaitingStart;
 
+    private static void retry() {
+        long wait;
+        synchronized (LOCK) {
+            if (sRetryQueued) return;
+            if (sUnanswered >= 9) {
+                if (!sGaveUp) { sGaveUp = true; try { android.util.Log.w("PixelSuite", "Health: Pixel Suite didn't answer 9 reports; waiting for the next change"); } catch (Throwable ignored) { } }
+                return;
+            }
+            wait = Math.min(600000L, 20000L << Math.min(5, sUnanswered++));
+            sRetryQueued = true;
+        }
+        try { main().postDelayed(new Runnable() { @Override public void run() { synchronized (LOCK) { sRetryQueued = false; } send(); } }, wait); }
+        catch (Throwable ignored) { synchronized (LOCK) { sRetryQueued = false; } }
+    }
+
+    private static void afterStart() {
+        synchronized (LOCK) { if (sWaitingStart) return; sWaitingStart = true; }
+        try { main().postDelayed(new Runnable() { @Override public void run() { synchronized (LOCK) { sWaitingStart = false; } send(); } }, 15000); }
+        catch (Throwable ignored) { synchronized (LOCK) { sWaitingStart = false; } }
+    }
+
+    private static boolean started(Context c) {
+        if (!"android".equals(c.getPackageName())) return true;
+        try { return "1".equals(Class.forName("android.os.SystemProperties").getMethod("get", String.class).invoke(null, "sys.boot_completed")); }
+        catch (Throwable t) { return true; }
+    }
+
+    private static void deliverAnswered(Context c, Intent i, final boolean rows, final ArrayList<String> traces, final String crash) throws Throwable {
+        if (APP.equals(c.getPackageName())) { HealthReceiver.store(c, i); return; }
+        android.os.Bundle options = null;
+        try {
+            Class<?> bo = Class.forName("android.app.BroadcastOptions");
+            Object o = bo.getMethod("makeBasic").invoke(null);
+            bo.getMethod("setShareIdentityEnabled", boolean.class).invoke(o, true);
+            options = (android.os.Bundle) bo.getMethod("toBundle").invoke(o);
+        } catch (Throwable ignored) { }
+        android.content.BroadcastReceiver answer = new android.content.BroadcastReceiver() {
+            @Override public void onReceive(Context x, Intent r) {
+                if (getResultCode() == 1) { synchronized (LOCK) { sUnanswered = 0; sGaveUp = false; } return; }
+                synchronized (LOCK) {
+                    if (rows) sDirty = true;
+                    if (crash != null && sCrashNow == null) sCrashNow = crash;
+                    if (traces != null) { sTrace.addAll(0, traces); while (sTrace.size() > MAX_TRACE) sTrace.remove(0); }
+                }
+                retry();
+            }
+        };
+        Method ordered;
+        try {
+            ordered = Context.class.getMethod("sendOrderedBroadcast", Intent.class, String.class, android.os.Bundle.class,
+                    android.content.BroadcastReceiver.class, Handler.class, int.class, String.class, android.os.Bundle.class);
+        } catch (NoSuchMethodException e) { deliver(c, i); return; }
+        ordered.invoke(c, i, null, options, answer, main(), 0, null, null);
+    }
 
     private static void send() {
         try {
             Context c = app();
-            if (c == null || APP.equals(c.getPackageName())) return;
+            if (c == null) return;
+            if (!started(c)) { afterStart(); return; }
             ArrayList<String> rows = new ArrayList<String>(); String crashNow;
             ArrayList<String> traces = null;
             synchronized (LOCK) {
@@ -359,18 +422,19 @@ final class Health {
                 if (!sDirty) {
                     Intent ti = base(c).putStringArrayListExtra("traces", traces);
                     final ArrayList<String> back = traces;
-                    try { deliver(c, ti); } catch (Throwable t) { sTrace.addAll(0, back); }
+                    try { deliverAnswered(c, ti, false, back, null); } catch (Throwable t) { sTrace.addAll(0, back); retry(); }
                     return;
                 }
                 sDirty = false; crashNow = sCrashNow; sCrashNow = null;
                 for (Map.Entry<String, int[]> e : sPlaced.entrySet()) { rows.add("O\t" + e.getKey() + "\t" + e.getValue()[0]); }
                 for (Map.Entry<String, String> e : sMiss.entrySet()) rows.add("M\t" + e.getKey() + "\t" + e.getValue());
+                for (String e : sSolved) rows.add("S\t" + e);
                 for (Object[] e : sErr.values()) rows.add("E\t" + e[0] + "\t" + e[1] + "\t" + e[2] + "\t" + ((String) e[3]).replace('\n', '\u001f'));
             }
             Intent i = base(c).putStringArrayListExtra("rows", rows);
             if (traces != null) i.putStringArrayListExtra("traces", traces);
             if (crashNow != null) { ArrayList<String> cr = new ArrayList<String>(); cr.add(crashNow); i.putStringArrayListExtra("crashes", cr); }
-            deliver(c, i);
-        } catch (Throwable ignored) { synchronized (LOCK) { sDirty = true; } }
+            deliverAnswered(c, i, true, traces, crashNow);
+        } catch (Throwable ignored) { synchronized (LOCK) { sDirty = true; } retry(); }
     }
 }

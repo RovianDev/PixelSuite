@@ -2789,7 +2789,7 @@ final class DoubleTapWake {
                 case MotionEvent.ACTION_DOWN: {
                     if (sPinUp) { mIgnore = true; mTap = false; mPilfered = false; mLeftover = false; mPrevUpAt = 0; return; }
                     boolean screenOn = sPm != null && sPm.isInteractive();
-                    boolean lock = lockScreenShowing();
+                    boolean lock = lockScreenShowing() && !SideFeed.openOverLock();
                     mIgnore = !screenOn || !lock;
                     mTap = false;
                     mPilfered = false;

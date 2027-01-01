@@ -232,6 +232,10 @@ final class DoNotAnnoy {
                     if (getResultCode() != 1) DoNotAnnoy.notify(c, title, number, body);
                 }
             }, new Handler(Looper.getMainLooper()), 0, null, null);
+            if (number != null && !number.isEmpty()) {
+                String asks = DoNotAnnoyReceiver.asks(c, number, "io.github.roviandev.pixelsuite");
+                if (asks == null) Health.solved("DoNotAnnoy", "Call button"); else Health.problem("DoNotAnnoy", "Call button", "The Call button of a blocked call doesn't call right away: " + asks);
+            }
         } catch (Throwable t) {
             notify(c, title, number, body);
         }
@@ -265,9 +269,7 @@ final class DoNotAnnoy {
                     PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
             b.setContentIntent(log);
             if (number != null && !number.isEmpty()) {
-                PendingIntent call = PendingIntent.getActivity(c, id + 1,
-                        new Intent(Intent.ACTION_CALL, Uri.fromParts("tel", number, null)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
-                        PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+                PendingIntent call = DoNotAnnoyReceiver.callIntent(c, number, id);
                 b.addAction(new Notification.Action.Builder(android.R.drawable.sym_action_call, "Call", call).build());
                 try { b.extend(new Notification.WearableExtender().addAction(new Notification.Action.Builder(android.R.drawable.sym_action_call, "Call", call).build())); } catch (Throwable ignored) { }
             }

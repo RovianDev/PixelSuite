@@ -42,7 +42,7 @@ final class ChromeLayout {
     private static final java.util.WeakHashMap<View, Integer> sHeldGone = new java.util.WeakHashMap<View, Integer>();
     private static final String[] HIDE = {"home_button", "tab_switcher_button", "optional_toolbar_button_container", "optional_toolbar_button", "signin_button"};
     private static final Handler MAIN = new Handler(Looper.getMainLooper());
-    private static final WeakHashMap<View, Holder> sHolders = new WeakHashMap<View, Holder>();
+    private static final OwnMap<View, Holder> sHolders = new OwnMap<View, Holder>();
     private static boolean sObserving;
     private static volatile boolean sOn;
     static boolean on() { return sOn; }
@@ -481,7 +481,7 @@ final class ChromeLayout {
         return ids;
     }
 
-    private static final WeakHashMap<ViewGroup, View[]> sBarParts = new WeakHashMap<ViewGroup, View[]>();
+    private static final OwnMap<ViewGroup, View[]> sBarParts = new OwnMap<ViewGroup, View[]>();
 
     private static View[] parts(ViewGroup t) {
         View[] p = sBarParts.get(t);
@@ -1505,6 +1505,7 @@ final class ChromeLayout {
             kind = k;
             bar = b;
             navOn = k != Kind.FORWARD;
+            if (k == Kind.PROFILE) ChromeFace.on(this);
             navShown = navOn ? 1f : NAV_DIM;
             setClickable(true);
             setLongClickable(k == Kind.TABS || k == Kind.BACK);
@@ -1771,15 +1772,20 @@ final class ChromeLayout {
                 }
                 case PROFILE: {
                     if (tapping) { float k = 1f + 0.06f * bump; c.scale(k, k, cx, cy); }
+                    float face = ChromeSuperDark.incognitoSelected() ? 0f : ChromeFace.shown();
+                    if (face > 0f) ChromeFace.draw(c, cx, cy, s * 1.2f, alpha);
+                    if (face < 1f) {
+                    ink(alpha * (1f - face));
                     c.drawCircle(cx, cy, s * 0.95f, p);
                     c.drawCircle(cx, cy - s * 0.22f, s * 0.32f, p);
                     path.moveTo(cx - s * 0.6f, cy + s * 0.68f);
                     path.cubicTo(cx - s * 0.45f, cy + s * 0.2f, cx + s * 0.45f, cy + s * 0.2f, cx + s * 0.6f, cy + s * 0.68f);
                     c.drawPath(path, p);
+                    }
                     if (tapping) {
                         ink(alpha * 0.45f * (1f - t));
                         p.setStrokeWidth(1.5f * d);
-                        c.drawCircle(cx, cy, s * (0.95f + 0.6f * ChromeTabTransition.DECELERATE.getInterpolation(t)), p);
+                        c.drawCircle(cx, cy, s * ((face > 0f ? 1.2f : 0.95f) + 0.6f * ChromeTabTransition.DECELERATE.getInterpolation(t)), p);
                     }
                     break;
                 }

@@ -30,6 +30,8 @@ final class PixelSearch {
     static final String BACKDROP_KEY = "pixelsuite_search_backdrop";
     static final String FROST_KEY = "pixelsuite_search_frost";
     static final String FEED_BACKDROP_KEY = "pixelsuite_search_feed_backdrop";
+    static final String PLAIN_BACKDROP_KEY = "pixelsuite_search_plain_backdrop";
+    static final String PLAIN_FEED_BACKDROP_KEY = "pixelsuite_search_plain_feed_backdrop";
     static final String HEARTS_KEY = "pixelsuite_search_hearts";
     static final String LEAD_KEY = "pixelsuite_search_lead";
     static final String STARRED = "pixelsuitestarredcontacts";
@@ -307,14 +309,6 @@ final class PixelSearch {
 
     static String actionName(String id) { for (int i = 0; i < ACTIONS.length; i++) if (ACTIONS[i].equals(id)) return ACTION_NAMES[i]; return id; }
 
-    static String slotName(Context c, Slot s) {
-        if ("action".equals(s.type)) return I18n.t(actionName(s.value));
-        if (!s.label.isEmpty()) return s.label;
-        if ("app".equals(s.type)) {
-            try { return String.valueOf(c.getPackageManager().getApplicationLabel(c.getPackageManager().getApplicationInfo(s.pkg(), 0))); } catch (Throwable ignored) { }
-        }
-        return s.value;
-    }
 
     static int mix(int a, int b, float t) {
         t = Math.max(0f, Math.min(1f, t));

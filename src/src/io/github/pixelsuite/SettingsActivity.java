@@ -89,10 +89,13 @@ public class SettingsActivity extends Activity {
     private PixelSearchPage mSearchPage;
     private TextView mBackupSummary;
 
-    private final Runnable mPatronChanged=new Runnable(){public void run(){if(!isFinishing()&&!isDestroyed()){updateAdProtectionStatus();load();if(mCallRecordingSettings!=null)mCallRecordingSettings.reload();if(mAppRoot!=null)PatronUi.apply(mAppRoot);}}};
+    private final Runnable mPatronChanged=new Runnable(){public void run(){if(!isFinishing()&&!isDestroyed()){updateAdProtectionStatus();load();paidSwitches();CarStudio.live(AutoLook.KEY);if(mCallRecordingSettings!=null)mCallRecordingSettings.reload();if(mAppRoot!=null)PatronUi.apply(mAppRoot);}}};
 
     private final java.util.Set<String> mInitialReads=new java.util.HashSet<String>();
 
+    private final long mOpenedAt=android.os.SystemClock.uptimeMillis();private boolean mSeen;
+    private boolean held(){return !mInitialReads.isEmpty()&&android.os.SystemClock.uptimeMillis()-mOpenedAt<450;}
+    private void opened(){if(mSeen)return;mSeen=true;long took=android.os.SystemClock.uptimeMillis()-mOpenedAt;if(took>900)Health.problem("SettingsActivity","Page opening","A page took "+took+" ms to open: "+getIntent().getStringExtra("page"));else Health.solved("SettingsActivity","Page opening");}
     private void initialReadDone(String source){mInitialReads.remove(source);if(mAppRoot!=null){mAppRoot.jumpDrawablesToCurrentState();mAppRoot.invalidate();}}
 
     private android.database.ContentObserver mPaletteObserver,mDnaObserver;
@@ -109,6 +112,8 @@ public class SettingsActivity extends Activity {
     private static final ExecutorService IO = new ThreadPoolExecutor(0, 1, 10L,
 
             TimeUnit.SECONDS, new LinkedBlockingQueue<Runnable>());
+
+    private static final ExecutorService CHECKS = new ThreadPoolExecutor(0, 1, 10L, TimeUnit.SECONDS, new LinkedBlockingQueue<Runnable>());
 
     private static final ExecutorService STORE_IO = new ThreadPoolExecutor(0, 1, 10L,
             TimeUnit.SECONDS, new LinkedBlockingQueue<Runnable>());
@@ -171,8 +176,10 @@ public class SettingsActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         try{Health.watchCrashes();}catch(Throwable ignored){}
         I18n.refresh(this);
-        IO.execute(new Runnable(){public void run(){Defaults.decide();HoldMenu.keep(getApplicationContext(),false);}});
-        if(savedInstanceState==null&&getIntent().getStringExtra("page")==null){final android.content.Context app=getApplicationContext();IO.execute(new Runnable(){public void run(){SuiteApps.freshen(app);}});}
+        IO.execute(new Runnable(){public void run(){Defaults.decide();}});
+
+        final android.content.Context app=getApplicationContext();final boolean front=savedInstanceState==null&&getIntent().getStringExtra("page")==null;final boolean first=!sStartChecks;sStartChecks=true;
+        if(front||first)mMain.postDelayed(new Runnable(){public void run(){CHECKS.execute(new Runnable(){public void run(){HoldMenu.keep(app,false);if(first){RootKeep.check(app);SystemReport.check(app);HealthPage.learn(app);}if(front)SuiteApps.freshen(app);}});}},1200);
 
         mDark = (getResources().getConfiguration().uiMode & Configuration.UI_MODE_NIGHT_MASK)
 
@@ -260,7 +267,7 @@ public class SettingsActivity extends Activity {
                 }
             };titleLine.setBaselineAligned(false);titleLine.setGravity(Gravity.CENTER_VERTICAL);
             titleLine.addView(title,new LinearLayout.LayoutParams(-2,-2));
-            ImageView badge=new DollarBadgeView(this);badge.setTag("patron.header");badge.setContentDescription(I18n.cs("Patreon feature"));
+            ImageView badge=new DollarBadgeView(this);badge.setTag("patron.header");badge.setContentDescription(I18n.cs("Membership feature"));
             LinearLayout.LayoutParams bp=new LinearLayout.LayoutParams(dp(30),dp(38));bp.leftMargin=dp(2);titleLine.addView(badge,bp);
             heading.addView(titleLine,new LinearLayout.LayoutParams(-1,-2));
         }else if("launcher".equals(pageId)){
@@ -400,15 +407,19 @@ public class SettingsActivity extends Activity {
 
         for(String key:mSwitches.keySet())if(!sSwitchValues.containsKey(key))cached=false;
 
-        if((!mSwitches.isEmpty()||!mChoiceLabels.isEmpty())&&!cached)mInitialReads.add("settings");
+        if((!mSwitches.isEmpty()||!mChoiceLabels.isEmpty())&&!showNow()&&!cached)mInitialReads.add("settings");
 
         if(mCallRecordingSettings!=null&&!mCallRecordingSettings.cached()){mInitialReads.add("recording");mCallRecordingSettings.onInitialLoad(new Runnable(){public void run(){initialReadDone("recording");}});}
 
-        if(mStoreBlockedCount!=null)mInitialReads.add("blocker_summary");
+        if(mStoreBlockedCount!=null){
+            android.content.SharedPreferences last=getSharedPreferences("pixelsuite_ui",MODE_PRIVATE);int held=last.getInt("blocked_count",-1);
+            if(held>=0)mStoreBlockedCount.setText(I18n.cs(held+" apps protected from updates"));
+            try{mOtaStatus.setText(I18n.cs("1".equals(android.provider.Settings.Secure.getString(getContentResolver(),OtaBlocker.KEY))?"On":"Off"));}catch(Throwable t){Health.caught(t);}
+        }
 
         root.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener(){public boolean onPreDraw(){
-            if(!mInitialReads.isEmpty())return false;
-
+            if(held())return false;
+            opened();
             root.getViewTreeObserver().removeOnPreDrawListener(this);return true;
         }});
 
@@ -430,23 +441,25 @@ public class SettingsActivity extends Activity {
     private PatronMembershipRefresh mPatronMembershipRefresh;
     @Override
     protected void onResume() {
-        super.onResume();mPageResumed=true;mPageNavigation=false;
+        super.onResume();mPageResumed=true;sFront=true;mPageNavigation=false;
         if(!mPageShown){mPageShown=true;animatePageIn();}
-        refreshAppSurfaces();startDeveloperGear();EsimPurchase.resume(this);
+        refreshAppSurfaces();startDeveloperGear();EsimPurchase.resume(this);freshChoices();
         if(getIntent().hasExtra("esim_code")){final String code=getIntent().getStringExtra("esim_code");getIntent().removeExtra("esim_code");mMain.post(()->EsimPurchase.open(SettingsActivity.this,code));}
 
-        if(getIntent().getBooleanExtra("patron_thanks",false)){getIntent().removeExtra("patron_thanks");mMain.post(new Runnable(){public void run(){PatronPaper.open(SettingsActivity.this,2,null);}});}
-
-        else if(getIntent().hasExtra("patron_error")){final String error=getIntent().getStringExtra("patron_error");getIntent().removeExtra("patron_error");mMain.post(new Runnable(){public void run(){PatronPaper.open(SettingsActivity.this,0,error);}});}
+        String patronTrouble;
+        if(PatronAccess.thanks())mMain.post(()->{if(!isFinishing()&&!isDestroyed())PatronPaper.open(SettingsActivity.this,2,null);});
+        else if((patronTrouble=PatronAccess.trouble())!=null){final String error=patronTrouble;mMain.post(()->{if(!isFinishing()&&!isDestroyed())PatronPaper.open(SettingsActivity.this,0,error);});}
 
         else if(PatronAccess.claimPending(this))claimSignIn(0);
 
-        else if(PatronAccess.prefs(this).getBoolean("join_return",false)&&!PatronAccess.loggedIn(this)){PatronAccess.prefs(this).edit().putBoolean("join_return",false).apply();mMain.post(new Runnable(){public void run(){PatronPaper.open(SettingsActivity.this,1,null);}});}
+        else if(PatronAccess.prefs(this).getBoolean("join_return",false)&&!PatronAccess.loggedIn(this))PatronAccess.prefs(this).edit().putBoolean("join_return",false).apply();
 
+        if(PatronAccess.payPending(this))PatronAccess.payBack(this,()->{if(mPageResumed&&!isFinishing()&&!isDestroyed())JoinBloom.open(SettingsActivity.this,null,JoinBloom.EMAIL);});
         if(mPatronMembershipRefresh==null)mPatronMembershipRefresh=new PatronMembershipRefresh(this);
         boolean returnedFromJoin=PatronAccess.prefs(this).getBoolean("join_return",false);
         if(returnedFromJoin)PatronAccess.prefs(this).edit().putBoolean("join_return",false).apply();
         mPatronMembershipRefresh.resume(returnedFromJoin);
+        if(PatronAccess.prefs(this).getBoolean("upgrade_return",false)){PatronAccess.prefs(this).edit().remove("upgrade_return").apply();if(PatronAccess.loggedIn(this)&&!PatronAccess.offline(this))PatronAccess.refresh(this);}
 
         if(mPrivacyGate!=null){mPrivacyGate.resume();if(!mPrivacyGate.isOpen()){mPrivacyContent.setVisibility(View.INVISIBLE);authenticatePrivacy();return;}}
 
@@ -479,7 +492,7 @@ public class SettingsActivity extends Activity {
             IO.execute(new Runnable(){public void run(){Root.run("[ \"$(getprop "+SuperDark.PROP+")\" = 1 ] || setprop "+SuperDark.PROP+" 1");}});}
     }
 
-    @Override protected void onPause(){
+    @Override protected void onPause(){PatronAccess.payAway();
         mPageResumed=false;
         if(mPatronMembershipRefresh!=null)mPatronMembershipRefresh.pause();
 
@@ -489,7 +502,7 @@ public class SettingsActivity extends Activity {
 
         if(mPrivacyGate!=null){mPrivacyGate.pause();mPrivacyContent.setVisibility(View.INVISIBLE);}
 
-        for(FeaturePreview preview:mPreviews)preview.setHostActive(false);super.onPause();
+        for(FeaturePreview preview:mPreviews)preview.setHostActive(false);super.onPause();sFront=false;
     }
 
     @Override protected void onStop(){
@@ -504,7 +517,7 @@ public class SettingsActivity extends Activity {
         android.app.KeyguardManager lock=(android.app.KeyguardManager)getSystemService(KEYGUARD_SERVICE);
 
         if(lock==null||!lock.isDeviceSecure()){
-            AppToast.makeText(this,I18n.cs("Set a phone screen lock first"),Toast.LENGTH_LONG).show();finish();return;
+            privacyAuthenticated(attempt);mMain.postDelayed(new Runnable(){public void run(){if(mPageResumed&&!isFinishing()&&mPrivacyContent.getVisibility()!=View.VISIBLE)Health.problem("PrivacyLock","Page","Privacy & Security stayed empty without a screen lock");}},1500);return;
         }
 
         mPrivacyFailures=0;
@@ -581,7 +594,7 @@ public class SettingsActivity extends Activity {
             if(allowed)WatchCell.schedule(this);
         }
     }
-    @Override protected void onDestroy(){GmsScope.onRemoved=null;if(mSearch!=null)mSearch.dispose();PatronAccess.unwatch(mPatronChanged);if(mIconPackPage!=null)mIconPackPage.dispose();if(mStoreBlockerPage!=null)mStoreBlockerPage.dispose();stopDeveloperGear();if(mPaletteObserver!=null)getContentResolver().unregisterContentObserver(mPaletteObserver);if(mDnaObserver!=null)getContentResolver().unregisterContentObserver(mDnaObserver);if(mPrivacyGate!=null){mPrivacyGate.stop();if(mPrivacyAuthSignal!=null)mPrivacyAuthSignal.cancel();}if(mRestart!=null)mRestart.dispose();for(AlertDialog dialog:new java.util.ArrayList<AlertDialog>(mSettingsDialogs))dialog.dismiss();for(FeaturePreview preview:mPreviews)preview.dispose();super.onDestroy();}
+    @Override protected void onDestroy(){GmsScope.onRemoved=null;AutoSetup.leave(mCarShow);if(mSearch!=null)mSearch.dispose();PatronAccess.unwatch(mPatronChanged);if(mIconPackPage!=null)mIconPackPage.dispose();if(mStoreBlockerPage!=null)mStoreBlockerPage.dispose();stopDeveloperGear();if(mPaletteObserver!=null)getContentResolver().unregisterContentObserver(mPaletteObserver);if(mDnaObserver!=null)getContentResolver().unregisterContentObserver(mDnaObserver);if(mPrivacyGate!=null){mPrivacyGate.stop();if(mPrivacyAuthSignal!=null)mPrivacyAuthSignal.cancel();}if(mRestart!=null)mRestart.dispose();for(AlertDialog dialog:new java.util.ArrayList<AlertDialog>(mSettingsDialogs))dialog.dismiss();for(FeaturePreview preview:mPreviews)preview.dispose();super.onDestroy();}
 
     private static boolean sPropChecked;
 
@@ -610,9 +623,9 @@ public class SettingsActivity extends Activity {
 
         new FeaturePage("gestures",Feature.DOUBLE_TAP_SLEEP,"ic_ps_sleep","Double tap to sleep","Double-tap an empty spot on the home screen to lock your phone."),
 
-        new FeaturePage("gestures",Feature.TAP_CHECK,"ic_ps_tapwake_toggle","Tap or Double-tap to wake","Wake your phone with a tap or a double tap, with pocket protection."),
+        new FeaturePage("gestures",Feature.TAP_CHECK,"ic_ps_tapwake_toggle","Tap or double tap to wake","Wake your phone with a tap or a double tap, with pocket protection."),
 
-        new FeaturePage("launcher",LauncherFeatures.GRID,"ic_ps_folder_grid","Folder grid","Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu."),
+        new FeaturePage("launcher",LauncherFeatures.GRID,"ic_ps_folder_grid","Folder grid","Folders grow as you add apps. Pick a grid from each folder's three-dot menu."),
 
         new FeaturePage("drawer",LauncherFeatures.DRAWER,"ic_ps_drawer_folder","App drawer folders","Place folders anywhere among your apps, with their own grids and sorting."),
 
@@ -628,9 +641,9 @@ public class SettingsActivity extends Activity {
 
         new FeaturePage("launcher",LauncherFeatures.LABEL_SIZE,"ic_ps_label_size","Icon label size","Five text sizes for app names. Icons stay the same size."),
 
-        new FeaturePage("launcher",LauncherFeatures.HIDE_SEARCH,"ic_ps_search_bar","Hide search bar","Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space."),
+        new FeaturePage("launcher",LauncherFeatures.HIDE_SEARCH,"ic_ps_search_bar","Hide search bar","Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space."),
 
-        new FeaturePage("launcher",LauncherHideGlance.KEY,"ic_ps_hide_glance","Hide At a Glance","Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets."),
+        new FeaturePage("launcher",LauncherHideGlance.KEY,"ic_ps_hide_glance","Hide At a Glance","Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets."),
 
         new FeaturePage("launcher","hold_menu","ic_ps_hold_menu","Hold menu","Choose what you see when you hold an app, a folder or the home screen."),
 
@@ -638,7 +651,7 @@ public class SettingsActivity extends Activity {
 
         new FeaturePage("recents",RecentsLock.KEY,"ic_ps_recents_lock","Lock apps in recents","Lock an app's card so Clear all keeps it."),
 
-        new FeaturePage("drawer",LauncherFeatures.NO_SWIPE_HINT,"ic_ps_swipe_hint","Hide swipe-up hint","Stops the hint that plays after a few short swipes that don't open the drawer."),
+        new FeaturePage("drawer",LauncherFeatures.NO_SWIPE_HINT,"ic_ps_swipe_hint","Hide swipe-up hint","Stops the hint that shows after a few short swipes that don't open the drawer."),
 
         new FeaturePage("themes",SuperDark.KEY,"ic_ps_super_dark","Super Dark-Mode","Pure black backgrounds and darker menus in dark theme."),
 
@@ -663,7 +676,7 @@ public class SettingsActivity extends Activity {
 
     private static boolean premiumPage(String id){
         return "gboard".equals(id)||"gboard_autocorrect".equals(id)||"chrome".equals(id)||"extensions".equals(id)||"ad_blocker".equals(id)
-                ||"vpn".equals(id)||"dark_pages".equals(id)||"google_dialer".equals(id)||"google_app".equals(id)||WidgetPanel.KEY.equals(id)||PixelSearch.PAGE.equals(id)||"app_scan".equals(id)||"app_dialer".equals(id);
+                ||"vpn".equals(id)||"dark_pages".equals(id)||"google_dialer".equals(id)||"google_app".equals(id)||WidgetPanel.KEY.equals(id)||"google_feed".equals(id)||PixelSearch.PAGE.equals(id)||"app_scan".equals(id)||"app_dialer".equals(id)||AutoApp.owns(id);
     }
 
     private static void dropRowBadges(View v){
@@ -681,6 +694,9 @@ public class SettingsActivity extends Activity {
 
         if("doodles".equals(id))return "Doodles";
         if("aod".equals(id))return "Always-on display";
+        if("statusbar".equals(id))return "Status bar";if("statusbar_icons".equals(id))return "Hide icons";
+        if("quick_settings".equals(id))return "Quick settings and notifications";if("lockscreen".equals(id))return "Lock screen";
+        if("sound".equals(id))return "Sound";if("system_tweaks".equals(id))return "System";if("motion".equals(id))return "Movements and Touch lock";if("workspace".equals(id))return "Workspace";if("workspace_sets".equals(id))return "Sets";
 
         if("drawer".equals(id))return "App drawer";if("launcher".equals(id))return "Pixel launcher";if("files".equals(id))return "Files";if("themes".equals(id))return "Themes";
 
@@ -699,6 +715,9 @@ public class SettingsActivity extends Activity {
 
         if("ota_blocker".equals(id))return "OTA blocker";
 
+        if("root_keep".equals(id))return "Root";
+
+        if(AutoApp.owns(id))return AutoApp.title(id);
         if("google_apps".equals(id))return "Google apps";
 
         if("vpn".equals(id))return "VPN";
@@ -714,7 +733,7 @@ public class SettingsActivity extends Activity {
         if("pixel_watch".equals(id))return "Pixel watch";
         if("camera".equals(id))return "Pixel camera";
 
-        if("pixelsuite_widget_panel".equals(id))return "Widgets feed";
+        if("pixelsuite_widget_panel".equals(id)||"google_feed".equals(id))return "Feeds";
         if("pixel_search".equals(id))return "Pixel search";
         if("suite_apps".equals(id))return "Pixel Suite apps";if("app_dialer".equals(id))return "Pixel dialer";if("app_scan".equals(id))return "Pixel PDF";
         if("otp".equals(id))return "Autofill OTP";
@@ -727,6 +746,7 @@ public class SettingsActivity extends Activity {
     }
 
     private String pageSubtitle(String id){
+        if("google_feed".equals(id))id="pixelsuite_widget_panel";
         if(feature(id)!=null)return "Make it work your way.";
 
         if("buttons".equals(id))return "Quick actions from your phone's buttons.";
@@ -735,6 +755,9 @@ public class SettingsActivity extends Activity {
 
         if("doodles".equals(id))return "Draw on screenshots and photos.";
         if("aod".equals(id))return "The clock and info while charging, and after the power button.";
+        if("statusbar".equals(id))return "The clock, network speed, icons and touches at the top.";if("statusbar_icons".equals(id))return "Choose what the status bar doesn't show.";
+        if("quick_settings".equals(id))return "Your picture at the top, data used, extra buttons and pop-ups.";if("lockscreen".equals(id))return "Charging info, double tap and your fingerprint.";
+        if("sound".equals(id))return "Volume keys and headphones.";if("system_tweaks".equals(id))return "Rotation, gesture bar, animations, pop-ups and menus.";if("motion".equals(id))return "Shake, twist, and a screen that ignores touches.";if("workspace".equals(id))return "Your apps side by side, one swipe away.";if("workspace_sets".equals(id))return "A name and apps for each one, and what opens it.";
 
         if("drawer".equals(id))return "Folders, dragging and the swipe-up hint.";if("launcher".equals(id))return "Folders, names, search bar and recents.";
 
@@ -755,6 +778,9 @@ public class SettingsActivity extends Activity {
 
         if("ota_blocker".equals(id))return "System update controls.";
 
+        if("root_keep".equals(id))return "Keep root through system updates.";
+
+        if(AutoApp.owns(id))return AutoApp.about(id);
         if("google_apps".equals(id))return "Tools for your Google apps.";
 
         if("vpn".equals(id))return "Browse from another country.";
@@ -770,7 +796,7 @@ public class SettingsActivity extends Activity {
         if("pixel_watch".equals(id))return "eSIM setup with a QR code";
         if("camera".equals(id))return "Your manual settings stay as you left them.";
 
-        if("pixelsuite_widget_panel".equals(id))return "A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.";
+        if("pixelsuite_widget_panel".equals(id))return "A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.";
         if("pixel_search".equals(id))return "Everything on your phone, one search away.";
         if("suite_apps".equals(id))return "Apps that come with Pixel Suite.";if("app_dialer".equals(id))return "Your phone app, made for Pixel Suite.";if("app_scan".equals(id))return "Scan, convert, edit and sign PDFs.";
         if("otp".equals(id))return "One-time codes, filled in for you.";
@@ -783,7 +809,7 @@ public class SettingsActivity extends Activity {
     }
 
     private boolean mPageResumed,mPageNavigation,mPageClosing,mPageShown;
-    private boolean mClaiming;
+    private boolean mClaiming;static volatile boolean sFront;
     private void claimSignIn(final int attempt){
         if(mClaiming&&attempt==0)return;mClaiming=true;
         PatronAccess.claim(this,new java.util.function.Consumer<String>(){public void accept(String error){
@@ -801,7 +827,8 @@ public class SettingsActivity extends Activity {
         if(!page){mPageNavigation=false;super.startActivity(intent,options);return;}
         if(mPageClosing)return;
         mPageNavigation=!"privacy".equals(intent.getStringExtra("page"));
-        int in=pageAnimation("ps_bloom_in"),hold=pageAnimation("ps_page_hold");
+        boolean same=AutoApp.owns(getIntent().getStringExtra("page"))&&AutoApp.owns(intent.getStringExtra("page"));if(same)intent.putExtra("same",true);
+        int in=pageAnimation(same?"ps_same_in":"ps_bloom_in"),hold=pageAnimation("ps_page_hold");
         if(options==null&&in!=0&&hold!=0&&AppMotion.enabled(this)){super.startActivity(intent,android.app.ActivityOptions.makeCustomAnimation(this,in,hold).toBundle());return;}
         super.startActivity(intent,options);
         overridePendingTransition(0,0);
@@ -814,13 +841,14 @@ public class SettingsActivity extends Activity {
         final int count=list.getChildCount();
         final float[] shown=new float[count];
         final float drop=-dp(10);
-        for(int i=1;i<count;i++){View v=list.getChildAt(i);shown[i]=v.getAlpha();v.setAlpha(0f);v.setTranslationY(drop);}
+        final boolean same=getIntent().getBooleanExtra("same",false);
+        for(int i=1;i<count;i++){View v=list.getChildAt(i);shown[i]=v.getAlpha();if(same&&v instanceof CarStudio)continue;v.setAlpha(0f);v.setTranslationY(drop);}
         mPageScroll.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener(){
             public boolean onPreDraw(){
-                if(!mInitialReads.isEmpty())return true;
+                if(held())return true;
                 mPageScroll.getViewTreeObserver().removeOnPreDrawListener(this);
                 for(int i=1;i<count&&i<list.getChildCount();i++){
-                    View v=list.getChildAt(i);
+                    View v=list.getChildAt(i);if(same&&v instanceof CarStudio)continue;
                     v.animate().alpha(shown[i]).translationY(0).setStartDelay(40+Math.min(i,10)*36L).setDuration(300).setInterpolator(new android.view.animation.DecelerateInterpolator(2f)).start();
                 }
                 return true;
@@ -832,21 +860,57 @@ public class SettingsActivity extends Activity {
         if(mPageClosing)return;
         mPageNavigation=true;mPageClosing=true;
         if(mPageScroll!=null&&AppMotion.enabled(this)&&(mPrivacyGate==null||mPrivacyGate.isOpen())){
-            int settle=pageAnimation("ps_page_settle"),out=pageAnimation("ps_bloom_out");
+            int settle=pageAnimation("ps_page_settle"),out=pageAnimation(getIntent().getBooleanExtra("same",false)?"ps_same_out":"ps_bloom_out");
             String at=getIntent().getStringExtra("page");
             mPageScroll.animate().cancel();
             if(settle!=0&&out!=0&&at!=null&&!"home".equals(at)){super.finish();overridePendingTransition(settle,out);}
             else mPageScroll.animate().alpha(0).translationY(dp(20)).setDuration(160).setInterpolator(new android.view.animation.AccelerateInterpolator()).withEndAction(()->finishPage()).start();
         }else finishPage();
     }
+    private static boolean sStartChecks;
     private void openPage(String id){startActivity(new Intent(this,SettingsActivity.class).putExtra("page",id));}
 
     private void buildPage(LinearLayout page){
+        SliderLock.fresh();
+        if("google_feed".equals(getIntent().getStringExtra("page")))getIntent().putExtra("page",WidgetPanel.KEY);
         String id=getIntent().getStringExtra("page");FeaturePage f=feature(id);
         if(NavButtons.KEY.equals(id)){buildNavigationButtons(page);return;}
+        if("statusbar".equals(id)){
+            scenes(page,id);kit(page,id);
+            section(page,"Icons");LinearLayout more=group(page);
+            navigation(more,"Hide icons","Choose what the status bar doesn't show","ic_ps_x_page_icons",new Runnable(){public void run(){openPage("statusbar_icons");}});
+            finishGroup(more);
+            section(page,"Seconds");LinearLayout seconds=group(page);
+            row(seconds,MiscOptions.CLOCK_SECONDS,"ic_ps_clock_seconds",mAccent,"Seconds in the status bar","Shows seconds on the clock. Uses a little more battery.");
+            finishGroup(seconds);
+            return;
+        }
+        if("quick_settings".equals(id)){
+            scenes(page,id);kit(page,id);
+            section(page,"More buttons");
+            explanation(page,"Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.");
+            return;
+        }
+        if("motion".equals(id)){
+            scenes(page,id);kit(page,id);
+            section(page,"How it works");
+            explanation(page,"Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.");
+            explanation(page,"Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.");
+            explanation(page,"With the screen off, pick up your phone first.");
+            explanation(page,"Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.");
+            return;
+        }
+        if("statusbar_icons".equals(id)||"lockscreen".equals(id)||"sound".equals(id)||"system_tweaks".equals(id)){scenes(page,id);kit(page,id);return;}
+        if("workspace".equals(id)){
+            scenes(page,id);LinearLayout top=group(page);mPlaced.add(PixelDesk.KEY);
+            navigation(top,"Sets","Different apps for work, home or anything else","ic_ps_x_desk_sets",new Runnable(){public void run(){openPage(DeskStudio.PAGE);}});finishGroup(top);kit(page,id);return;
+        }
+        if(DeskStudio.PAGE.equals(id)){
+            page.addView(new DeskStudio(this,carPage(),new DeskStudio.Turn(){public void turn(String key,int value){PixelKit.Option o=PixelKit.get(key);String v=String.valueOf(value);navSave(key,v,o==null?v:o.label(v));}},mText,mTextSecondary,mAccent,mCard),new LinearLayout.LayoutParams(-1,-2));return;
+        }
         if("aod".equals(id)){
             LinearLayout controls=group(page);
-            row(controls,AodPlus.KEY_CHARGING,"ic_ps_aod_charging",mAccent,"AOD while charging","Always-on display while plugged in");
+            row(controls,AodPlus.KEY_CHARGING,"ic_ps_aod_charging",mAccent,"AOD while charging","Keeps the always-on display on while your phone is plugged in");
             row(controls,AodPlus.KEY_AFTER,"ic_ps_aod_after",mAccent,"AOD after screen off","The power button shows the always-on display for a few seconds");
             finishGroup(controls);
             LinearLayout timing=group(page);
@@ -869,8 +933,8 @@ public class SettingsActivity extends Activity {
             navChoice(choices,Feature.FLASHLIGHT,"Double-press power button",new String[]{"Off","Flashlight","Camera (stock)","Wallet (stock)"},new String[]{"2","1","0","3"},"0");
             finishGroup(choices);
             section(page,"How it works");
-            explanation(page,"Flashlight: double-press power to turn it on or off, also when locked. Camera (stock) opens the camera.");
-            explanation(page,"Wallet (stock) opens Google Wallet.");
+            explanation(page,"Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.");
+            explanation(page,"Wallet opens Google Wallet.");
             featurePreview(page,f);
             return;
         }
@@ -892,7 +956,7 @@ public class SettingsActivity extends Activity {
             finishGroup(choices);
             section(page,"How it works");
             explanation(page,"Circle to Search works like holding the navigation handle. Screenshot works like power + volume down.");
-            explanation(page,"Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.");
+            explanation(page,"Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.");
             explanation(page,"While your phone is locked, a hold does what you pick in Hold power button when locked. Each choice works on its own.");
             featurePreview(page,f);
             return;
@@ -946,6 +1010,7 @@ public class SettingsActivity extends Activity {
                 explanation(page,"Hold and drag a shortcut to move it. Turn its switch off to hide it.");
                 explanation(page,"Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.");
                 explanation(page,"Clear badge clears the notifications that can be dismissed, and the dot goes away.");
+                explanation(page,"Share APK sends an app to someone. Apps made of several parts go out as one .apks file.");
                 extraPreview(page,"menu_order","Reorder and hide shortcuts");
                 extraPreview(page,LauncherFeatures.HIDE_HOME_SHORTCUTS,"App shortcuts");
                 extraPreview(page,"clear_badge","Clear badge");
@@ -1029,9 +1094,9 @@ public class SettingsActivity extends Activity {
         if("do_not_annoy".equals(id)){
             try{getPackageManager().getPackageInfo("com.android.imsstack",0);mDnaPixelStack=true;}catch(android.content.pm.PackageManager.NameNotFoundException absent){mDnaPixelStack=false;}
             LinearLayout controls=group(page);
-            row(controls,DoNotAnnoy.KEY,"ic_ps_do_not_annoy",mAccent,"Do Not Annoy","Silences calls and keeps you connected. Add its Quick Settings tile.");
-            row(controls,"pixelsuite_dna_watch","ic_ps_watch",mAccent,"Pixel Watch with LTE","For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.");
-            row(controls,DoNotAnnoyWhatsApp.KEY,"ic_ps_dna_wa",mAccent,"Block WhatsApp calls","While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.");
+            row(controls,DoNotAnnoy.KEY,"ic_ps_do_not_annoy",mAccent,"Do Not Annoy","Silences calls and keeps you connected. Add its Quick settings tile.");
+            row(controls,"pixelsuite_dna_watch","ic_ps_watch",mAccent,"Pixel Watch with LTE","If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.");
+            row(controls,DoNotAnnoyWhatsApp.KEY,"ic_ps_dna_wa",mAccent,"Block WhatsApp calls","WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.");
             finishGroup(controls);
             explanation(page,mDnaPixelStack?"Callers hear that you're unavailable. You get a notification with a Call button for each missed call. Emergency calls always come through.":"Calls are declined before your phone rings. You get a notification with a Call button for each missed call. Emergency calls always come through.");
             explanation(page,"No LTE Pixel Watch? Leave this off.");
@@ -1047,7 +1112,27 @@ public class SettingsActivity extends Activity {
 
             navigation(controls,"OTA blocker","Off","ic_ps_ota_blocker",new Runnable(){public void run(){openPage("ota_blocker");}});
 
-            mOtaStatus=navigationSummary(controls);finishGroup(controls);return;
+            mOtaStatus=navigationSummary(controls);
+
+            navigation(controls,"Root",RootKeep.summary(this),"ic_ps_root",new Runnable(){public void run(){openPage("root_keep");}});
+            final TextView rootSummary=navigationSummary(controls);rootSummary.setText(RootKeep.summary(this));finishGroup(controls);return;
+        }
+
+        if("root_keep".equals(id)){
+            RootKeep.build(this,page,new RootKeep.Host(){
+                public LinearLayout group(LinearLayout p){return SettingsActivity.this.group(p);}
+                public void finishGroup(LinearLayout g){SettingsActivity.this.finishGroup(g);}
+                public void section(LinearLayout p,String label){SettingsActivity.this.section(p,label);}
+                public void explanation(LinearLayout p,String text){SettingsActivity.this.explanation(p,text);}
+                public TextView text(String s,float sp,int color,boolean medium){return SettingsActivity.this.text(s,sp,color,medium);}
+                public View badge(String icon){ImageView image=new ImageView(SettingsActivity.this);Drawable drawable=drawable(icon);if(drawable!=null){drawable=drawable.mutate();drawable.setTint(sectionInk(icon));image.setImageDrawable(drawable);}image.setPadding(dp(9),dp(9),dp(9),dp(9));image.setScaleType(ImageView.ScaleType.FIT_CENTER);GradientDrawable badge=new GradientDrawable();badge.setShape(GradientDrawable.OVAL);badge.setColor(sectionColor(icon));image.setBackground(badge);return image;}
+                public void style(Switch s){s.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mAccent,mTextSecondary}));tintSwitchTrack(RootKeep.KEY,s);}
+                public int ink(){return mText;}
+                public int muted(){return mTextSecondary;}
+                public int accent(){return mAccent;}
+                public void io(Runnable r){IO.execute(r);}
+            });
+            return;
         }
 
         if("store_blocker".equals(id)){
@@ -1082,7 +1167,7 @@ public class SettingsActivity extends Activity {
 
             row(controls,OtaBlocker.KEY,"ic_ps_ota_block",mAccent,"OTA blocker","Stops system updates and hides Software updates in Settings.");
 
-            row(controls,OtaBlocker.RESET_KEY,"ic_ps_reset_lock",mAccent,"Lock factory reset","Erase all data is greyed out in Settings while OTA blocker is on.");finishGroup(controls);
+            row(controls,OtaBlocker.RESET_KEY,"ic_ps_reset_lock",mAccent,"Lock factory reset","Greys out Erase all data in Settings while OTA blocker is on.");finishGroup(controls);
 
             updateMiscPicker();explanation(page,"Reopen Settings to see the change.");
 
@@ -1114,7 +1199,7 @@ public class SettingsActivity extends Activity {
             LinearLayout list=group(page);
 
             final String vpnPage="vpn";
-            navigation(list,"Ad Blocker","Block ads, with filtering per site","ic_ps_cr_adblock",new Runnable(){public void run(){openPage("ad_blocker");}});
+            navigation(list,"Ad Blocker","Blocks ads, with its own level for each site","ic_ps_cr_adblock",new Runnable(){public void run(){openPage("ad_blocker");}});
             PatronUi.navigationBadge(this,(LinearLayout)list.getChildAt(list.getChildCount()-1),"Ad Blocker");
             navigation(list,"VPN","Browse from another country, in Chrome or every app","ic_ps_vpn",new Runnable(){public void run(){openPage(vpnPage);}});
             PatronUi.navigationBadge(this,(LinearLayout)list.getChildAt(list.getChildCount()-1),"VPN");
@@ -1147,6 +1232,30 @@ public class SettingsActivity extends Activity {
             return;
         }
 
+        if(CarStudio.PINS.equals(id)){
+            carStudio(page,CarStudio.BAR);page.addView(new CarPins(this,setNow(AutoAny.KEY),carPage(),mText,mTextSecondary,mAccent,mCard),new LinearLayout.LayoutParams(-1,-2));return;
+        }
+        if(CarStudio.PAIRS.equals(id)){
+            carStudio(page,CarStudio.SPLIT);page.addView(new CarPairs(this,carPage(),mText,mTextSecondary,mAccent,mCard),new LinearLayout.LayoutParams(-1,-2));
+            explanation(page,"Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.");return;
+        }
+        if(CarStudio.CARDS.equals(id)){
+            carStudio(page,CarStudio.CARD);page.addView(new CarCards(this,carPage(),mText,mTextSecondary,mAccent,mCard),new LinearLayout.LayoutParams(-1,-2));
+            explanation(page,"An app only runs there while you're parked. When you drive off, the card shows what it plays instead.");return;
+        }
+        if(CarStudio.BOARD_PAGE.equals(id)){
+            carStudio(page,CarStudio.BOARD);page.addView(new CarKeys(this,carPage(),mText,mTextSecondary,mAccent,mCard),new LinearLayout.LayoutParams(-1,-2));
+            explanation(page,"Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.");return;
+        }
+        if(AutoApp.PAGE.equals(id)){
+            PixelScope.watch(this);carStudio(page,CarStudio.USUAL);carMissing(page);carOptions(page,id);
+            explanation(page,"The first time, connect your phone to your car and follow the steps on both screens.");
+            explanation(page,"The NEW look is there the next time your phone connects to your car.");
+            explanation(page,"The Play Store blocker keeps Android Auto from updating, so an update can't break these features.");
+            explanation(page,"That's all. No developer mode, no unknown sources, and nothing on your car changes.");
+            carNotice(page);return;
+        }
+
         if("google_apps".equals(id)){
             LinearLayout apps=group(page);
 
@@ -1177,6 +1286,8 @@ public class SettingsActivity extends Activity {
             chromeGuidePart(guide,"Chrome+","Controls move to the bottom, with smooth tab animations. In the tab switcher, the orange + opens an incognito tab.");
             chromeGuidePart(guide,"Ad blocker","Filter ads per site, from basic to complete. Complete also hides cookie banners and pop-ups. You can remove any element too.");
             chromeGuidePart(guide,"Speed dial","Round icons for up to 19 websites and folders. Hold and drag to move one, or drop it on another to make a folder. Edit a website to give it your own picture.");
+            chromeGuidePart(guide,"On all your phones","Your speed dial is the same on every phone with Chrome+, with sharp, full icons.");
+            chromeGuidePart(guide,"Reset icon","Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.");
             chromeGuidePart(guide,"Folders","Tap to open; hold to rename or remove. Hold a website inside to edit, move or remove it.");
             chromeGuidePart(guide,"Extensions","Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.");
             return;
@@ -1236,12 +1347,12 @@ public class SettingsActivity extends Activity {
 
         if("gboard".equals(id)){
             LinearLayout mainGroup=group(page);
-            row(mainGroup,GboardMain.KEY,"ic_ps_gb_power",mAccent,"Use Gboard+","All of Gboard+ at once. Your choices are kept while it's off");
+            row(mainGroup,GboardMain.KEY,"ic_ps_gb_power",mAccent,"Use Gboard+","Turns all of Gboard+ on or off. Your choices are kept");
             finishGroup(mainGroup);
             Lockable options=new Lockable(this);page.addView(options,new LinearLayout.LayoutParams(-1,-2));mGboardOptions=options;
 
             LinearLayout look=group(options);
-            row(look,GboardFrost.KEY,"ic_ps_gb_frost",mAccent,"Frosted Gboard","See-through keyboard background, with rims");
+            row(look,GboardFrost.KEY,"ic_ps_gb_frost",mAccent,"Frosted Gboard","A see-through keyboard with glowing edges");
             finishGroup(look);
 
             explanation(options,"In some apps, like Chrome, the keyboard's top corners look white. Those apps end their page where the keyboard starts, so there's nothing behind the corners to show.");
@@ -1255,6 +1366,7 @@ public class SettingsActivity extends Activity {
             controls=group(options);
             row(controls,GboardPlus.KEY_KEYS,"ic_ps_gb_keys",mAccent,"Rounded keys","Rounded keys and corners, with smooth key pop-ups");
             row(controls,GboardPlus.KEY_DEL_LETTERS,"ic_ps_gb_backspace",mAccent,"Backspace swipe deletes letters","Swipe left from delete to remove letter by letter");
+            row(controls,GboardPlus.KEY_ANGLES,"ic_ps_gb_angles",mAccent,"Switch (,.) with (<>) on ?123","After tapping ?123, the keys beside space type < and >");
             navigation(controls,"Resize",gboardGeoSummary(),"ic_ps_gb_resize",new Runnable(){public void run(){gboardResizer();}});
             finishGroup(controls);
             section(options,"Typing and clipboard");
@@ -1325,7 +1437,8 @@ public class SettingsActivity extends Activity {
         if("share_menu".equals(id)){
             LinearLayout controls=group(page);
 
-            row(controls,ShareSheet.KEY,"ic_ps_share_tools",mAccent,"Share sheet tools","Pin, reorder and hide sharing apps");finishGroup(controls);
+            row(controls,ShareSheet.KEY,"ic_ps_share_tools",mAccent,"Share sheet tools","Pin, reorder and hide sharing apps");
+            kitOnly(moreOptions(controls),"share_hide");finishGroup(controls);
 
             section(page,"How it works");
             explanation(page,"• Drag an app into the top row to pin it, then drag to reorder.\n\n• Hold an app or contact to pin or hide it.\n\n• Hidden items are under Hidden apps and Hidden contacts. Hold one to unhide it.");
@@ -1419,7 +1532,7 @@ public class SettingsActivity extends Activity {
             section(page,"Search");
             LinearLayout search=group(page);
             search.addView(mSearchPage.scopes(),new LinearLayout.LayoutParams(-1,-2));
-            navigation(search,"Search inside files","Tap to look through your files now.","ic_ps_search_index",new Runnable(){public void run(){mSearchPage.indexNow();}});
+            navigation(search,"Search inside files","Tap to look through your files now.","ic_ps_search_index",new Runnable(){public void run(){if(!PatronUi.intercept(SettingsActivity.this,PixelSearch.KEY))mSearchPage.indexNow();}});
             mSearchPage.indexSummary=navigationSummary(search);
             row(search,SearchIndex.AUTO_KEY,"ic_ps_search_auto",mAccent,"Refresh automatically","Adds new and changed files the moment they appear.");
             finishGroup(search);
@@ -1440,36 +1553,44 @@ public class SettingsActivity extends Activity {
             return;
         }
         if(WidgetPanel.KEY.equals(id)){
-            section(page,"Home screen");
-            feedPreview(page,FeedPreview.HOME);
-
-            LinearLayout homeOpacity=group(page);widgetPanelOpacity(homeOpacity,WidgetPanel.OPACITY_KEY,"How much of the feed's background shows. The status bar and home bar follow it.");finishGroup(homeOpacity);
-            LinearLayout home=group(page);
-            row(home,WidgetPanel.KEY,"ic_ps_widget_home",mAccent,"Widgets feed","Your widgets, the weather and the date, one swipe from your home screen.");
-            row(home,PixelSearch.FEED_PULL_KEY,"ic_ps_search_pull",mAccent,"Pixel search","Pull down at the top of the feed to search. Works even with the search bar off.");
-            LinearLayout searchMore=dropdown(home,"feed_search_more_open","More Pixel search options");
-            row(searchMore,PixelSearch.FEED_LOCK_KEY,"ic_ps_search_lock",mAccent,"Search on the lock screen","Pull down in the lock screen feed too. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.");
-            row(searchMore,PixelSearch.LOCK_CLIP_KEY,"ic_ps_search_clip",mAccent,"Clipboard on the lock screen","Paste what you copied in lock screen search. Anyone holding your phone could paste it too.");
-            feedSide(home,WidgetPanel.SIDE_KEY,"ic_ps_feed_side","Side","The feed comes in from this side of your home screen.");
-            feedGoogle(home,WidgetPanel.NO_GOOGLE_KEY,"ic_ps_feed_google","Keep the Google feed","Swipe the other way for the Google feed.");
-            row(home,WidgetPanel.HEADER_KEY,"ic_ps_widget_header",mAccent,"Hide weather and date","Your widgets start at the top of the feed.");finishGroup(home);
-            section(page,"Lock screen");
-            feedPreview(page,FeedPreview.LOCK);
-            LinearLayout lockOpacity=group(page);widgetPanelOpacity(lockOpacity,WidgetPanel.LOCK_OPACITY_KEY,"How much of the feed's background shows.");finishGroup(lockOpacity);
-            LinearLayout lock=group(page);
-            row(lock,WidgetPanel.LOCK_KEY,"ic_ps_widget_lock",mAccent,"Widgets feed","Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.");
-            feedSide(lock,WidgetPanel.LOCK_SIDE_KEY,"ic_ps_feed_side_lock","Side","The feed comes in from this side of the lock screen.");
-            row(lock,WidgetPanel.LOCK_HEADER_KEY,"ic_ps_widget_header_lock",mAccent,"Hide weather and date","Your widgets start at the top of the feed.");
-            row(lock,WidgetPanel.LOCK_OPEN_KEY,"ic_ps_open_unlocked",mAccent,"Open apps without unlocking","Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.");
-            navigation(lock,"Apps that open without unlocking","Choose which apps open from the lock screen","ic_ps_apps_unlocked",new Runnable(){public void run(){
-                MiscAppPicker.showFor(SettingsActivity.this,IO,mText,mTextSecondary,mAccent,WidgetPanel.LOCK_APPS_KEY,"Apps that open without unlocking","Saved.",new MiscAppPicker.Presenter(){public void show(AlertDialog dialog){showSettingsDialog(dialog);}});
-            }});finishGroup(lock);
+            for(final boolean onLock:new boolean[]{false,true}){
+                section(page,onLock?"Lock screen":"Home screen");
+                LinearLayout which=group(page);
+                row(which,onLock?WidgetPanel.LOCK_KEY:WidgetPanel.KEY,onLock?"ic_ps_widget_lock":"ic_ps_widget_home",mAccent,"Enable Widgets feed",onLock?"Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.":"Your widgets, the weather and the date, one swipe from your home screen.");
+                final String google=onLock?SideFeed.KEY_LOCK:SideFeed.KEY_HOME;
+                appSwitch(which,onLock?"ic_ps_x_feed_lock":"ic_ps_x_feed_home","Enable Google feed",onLock?"The same feed, one swipe from your lock screen.":"Always loaded, one swipe from your home screen.",onLock?SideFeed.lock(this):SideFeed.home(this),true,true,new SuiteApps.Toggle(){public void set(boolean on){feedPut(google,on,onLock?null:WidgetPanel.NO_GOOGLE_KEY+" "+(on?0:1));FeedPreview.live(google,on?1:0);if(mFeedSides[onLock?1:0]!=null)mFeedSides[onLock?1:0].run();}});
+                which.getChildAt(which.getChildCount()-1).setTag("search.anchor:"+google);finishGroup(which);
+                feedPreview(page,onLock?FeedPreview.LOCK:FeedPreview.HOME);
+                LinearLayout shine=group(page);widgetPanelOpacity(shine,onLock?WidgetPanel.LOCK_OPACITY_KEY:WidgetPanel.OPACITY_KEY,onLock?"How much of the feed's background shows.":"How much of the feed's background shows. The status bar and home bar follow it.");finishGroup(shine);
+                section(page,"Widgets feed");LinearLayout own=group(page);
+                feedSides(own,onLock);
+                if(onLock){
+                    twin(own,PixelSearch.FEED_LOCK_KEY,"ic_ps_search_pull","Pixel search","Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.");
+                    twin(moreOptions(own),PixelSearch.LOCK_CLIP_KEY,"ic_ps_search_clip","Clipboard on the lock screen","Paste what you copied in lock screen search. Anyone holding your phone could paste it too.");
+                }else{
+                    row(own,PixelSearch.FEED_PULL_KEY,"ic_ps_search_pull",mAccent,"Pixel search","Pull down at the top of the feed to search. Works even with the search bar off.");
+                    LinearLayout searchMore=moreOptions(own);
+                    row(searchMore,PixelSearch.FEED_LOCK_KEY,"ic_ps_search_lock",mAccent,"Search on the lock screen","Pull down in the lock screen feed too. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.");
+                    row(searchMore,PixelSearch.LOCK_CLIP_KEY,"ic_ps_search_clip",mAccent,"Clipboard on the lock screen","Paste what you copied in lock screen search. Anyone holding your phone could paste it too.");
+                }
+                row(own,onLock?WidgetPanel.LOCK_HEADER_KEY:WidgetPanel.HEADER_KEY,onLock?"ic_ps_widget_header_lock":"ic_ps_widget_header",mAccent,"Hide weather and date","Your widgets start at the top of the feed.");finishGroup(own);
+                if(!onLock)continue;
+                section(page,"Without unlocking");LinearLayout open=group(page);
+                row(open,WidgetPanel.LOCK_OPEN_KEY,"ic_ps_open_unlocked",mAccent,"Open apps without unlocking","The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.");
+                navigation(open,"Apps that open without unlocking","Choose which apps open from the lock screen","ic_ps_apps_unlocked",new Runnable(){public void run(){
+                    MiscAppPicker.showFor(SettingsActivity.this,IO,mText,mTextSecondary,mAccent,WidgetPanel.LOCK_APPS_KEY,"Apps that open without unlocking","Saved.",new MiscAppPicker.Presenter(){public void show(AlertDialog dialog){showSettingsDialog(dialog);}});
+                }});
+                row(open,SideFeed.LINKS,"ic_ps_x_feed_links",mAccent,"Open stories without unlocking","Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.");
+                finishGroup(open);
+            }
             section(page,"How it works");
-            explanation(page,"Choose the side for each feed. On the home screen, the Google feed can stay on the other side.");
+            explanation(page,"With both feeds on, they sit on opposite sides. Move one and the other changes sides too.");
+            explanation(page,"The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.");
+            explanation(page,"Leaving a story you opened on the lock screen brings you back to the feed.");
             explanation(page,"Tap + to add a widget. Tap a widget to open its app.");
             explanation(page,"Hold a widget to move, resize or remove widgets, then tap the check mark.");
             explanation(page,"Tap the date for your calendar and the weather for the forecast.");
-            explanation(page,"To close a feed, swipe it back the way it came.");
+            explanation(page,"To close a feed, swipe it back the way it came, go back or swipe up.");
             explanation(page,"On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.");
             explanation(page,"Pixel Suite and Settings always ask to unlock.");
             explanation(page,"Each feed keeps its own widgets.");
@@ -1488,11 +1609,11 @@ public class SettingsActivity extends Activity {
         if("miscellaneous".equals(id)){
             LinearLayout controls=group(page);
 
-            row(controls,ScreenshotWarm.KEY,"ic_ps_fast_screenshot",mAccent,"Reduce screenshot delay","Screenshots appear instantly. Uses a little extra memory.");
+            row(controls,ScreenshotWarm.KEY,"ic_ps_fast_screenshot",mAccent,"Faster screenshots","Screenshots appear instantly. Uses a little extra memory.");
 
             row(controls,UsbTop.KEY,"ic_ps_usb_top",mAccent,"USB on top","The USB notification stays pinned at the top and picks File transfer when unlocked. USB debugging sits right under it.");
 
-            LinearLayout usbMore=dropdown(controls,"usb_more_open","More USB options");
+            LinearLayout usbMore=moreOptions(controls);
             row(usbMore,UsbQuick.KEY,"ic_ps_usb_quick",mAccent,"Quick USB modes","Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.");
 
             row(controls,MiscSystem.SECURE_KEY,"ic_ps_secure_capture",mAccent,"Allow screenshots of secure screens","Screenshots and recordings in apps that block them.\nTurn off other modules that do this first.");
@@ -1515,8 +1636,6 @@ public class SettingsActivity extends Activity {
 
             row(controls,ShowFps.KEY,"ic_ps_fps",mAccent,"Show FPS","Live frame counter at the top right");
 
-            row(controls,MiscOptions.CLOCK_SECONDS,"ic_ps_clock_seconds",mAccent,"Seconds in the status bar","The clock at the top shows seconds. Uses a little more battery.");
-
             finishGroup(controls);
 
             return;
@@ -1529,6 +1648,7 @@ public class SettingsActivity extends Activity {
             row(controls,ClearAll.KEY_ONLY,"ic_ps_clearall_only",mAccent,"Only Clear all","Only Clear all, in the middle");
 
             row(controls,RecentsLock.KEY,"ic_ps_recents_lock",mAccent,"Lock apps in recents","Choose Lock from an app's recents menu to keep its card when you clear apps.");finishGroup(controls);
+            kit(page,id);
 
             explanation(page,"To protect an app with your fingerprint or PIN, use Privacy & Security.");
 
@@ -1591,7 +1711,7 @@ public class SettingsActivity extends Activity {
 
             String[] entries=Changelog.read(this).split("(?m)^## ");int shown=0;
 
-            for(String entry:entries){if(entry.trim().isEmpty())continue;if(shown++>=3)break;int end=entry.indexOf('\n');String heading=end<0?entry.trim():entry.substring(0,end).trim();String body=end<0?"":entry.substring(end+1).trim();int introEnd=body.indexOf("\n\n");int items=changelogItems(body);if(introEnd>=0&&body.substring(0,introEnd).indexOf('\n')<0&&!body.startsWith("✨")&&!body.startsWith("•")&&!body.startsWith("-"))body=body.substring(introEnd+2).trim();if(changelogItems(body)!=items)Health.problem("SettingsActivity","changelog items hidden",heading+": "+(items-changelogItems(body))+" of "+items+" items not shown");changelogEntry(page,heading,body);}
+            for(String entry:entries){if(entry.trim().isEmpty())continue;if(shown++>=3)break;int end=entry.indexOf('\n');String heading=end<0?entry.trim():entry.substring(0,end).trim();String body=end<0?"":entry.substring(end+1).trim();int introEnd=body.indexOf("\n\n");int items=changelogItems(body);if(introEnd>=0&&body.substring(0,introEnd).indexOf('\n')<0&&!body.startsWith("✨")&&!body.startsWith("\uD83C\uDF86")&&!body.startsWith("•")&&!body.startsWith("-"))body=body.substring(introEnd+2).trim();if(changelogItems(body)!=items)Health.problem("SettingsActivity","changelog items hidden",heading+": "+(items-changelogItems(body))+" of "+items+" items not shown");changelogEntry(page,heading,body);}
 
             return;
         }
@@ -1611,9 +1731,11 @@ public class SettingsActivity extends Activity {
                 navigation(features,"App drawer","Folders, dragging and the swipe-up hint","ic_ps_drawer",new Runnable(){public void run(){openPage("drawer");}});
 
                 navigation(features,"Recent apps","Clear all, locked cards and landscape view","ic_ps_recent_apps",new Runnable(){public void run(){openPage("recents");}});
-            }for(final FeaturePage item:PAGES)if(item.group.equals(id)&&(!"themes".equals(id)||SuperDark.KEY.equals(item.key))&&(!LauncherHideGlance.KEY.equals(item.key)||LauncherHideGlance.supported()))navigation(features,item.title,item.summary,item.icon,new Runnable(){public void run(){openPage(item.key);}});
+            }for(final FeaturePage item:PAGES)if(item.group.equals(id)&&(!"themes".equals(id)||SuperDark.KEY.equals(item.key))&&(!LauncherHideGlance.KEY.equals(item.key)||LauncherHideGlance.supported())){navigation(features,item.title,item.summary,item.icon,new Runnable(){public void run(){openPage(item.key);}});if(Feature.THREE_FINGER.equals(item.key))kitOnly(features,"hold_crop");}
+            if("gestures".equals(id))navigation(features,"Movements and Touch lock","Shake or twist for the flashlight, camera or Wallet","ic_ps_x_page_motion",new Runnable(){public void run(){openPage("motion");}});
             if("launcher".equals(id)){navChoice(features,SystemToasts.KEY,"Show toasts",new String[]{"Top","Middle","Bottom (Stock)"},new String[]{"top","middle","bottom"},"top");}
             finishGroup(features);
+            if("gestures".equals(id))scenes(page,id);
             if("themes".equals(id))((LinearLayout.LayoutParams)features.getLayoutParams()).bottomMargin=dp(6);
 
             if("themes".equals(id)){
@@ -1645,6 +1767,8 @@ public class SettingsActivity extends Activity {
 
         navigation(categories,"Gestures","Screenshots, sleep, wake and dragging","ic_ps_gestures",new Runnable(){public void run(){openPage("gestures");}});
 
+        navigation(categories,"Workspace","Your apps side by side, in sets with their own name","ic_ps_x_page_workspace",new Runnable(){public void run(){openPage("workspace");}});
+
         finishGroup(categories);
 
         categories=homeSection(page,"Personalize");
@@ -1656,6 +1780,12 @@ public class SettingsActivity extends Activity {
         navigation(categories,"Doodles","Shapes in Pixel Studio and Google Photos","ic_ps_doodles",new Runnable(){public void run(){openPage("doodles");}});
 
         navigation(categories,"Always-on display","While charging and after the power button","ic_ps_aod",new Runnable(){public void run(){openPage("aod");}});
+
+        navigation(categories,"Status bar","Clock, network speed, icons and touches","ic_ps_x_page_statusbar",new Runnable(){public void run(){openPage("statusbar");}});
+
+        navigation(categories,"Quick settings and notifications","A picture at the top, data used and pop-ups","ic_ps_x_page_shade",new Runnable(){public void run(){openPage("quick_settings");}});
+
+        navigation(categories,"Lock screen","Charging info, double tap and fingerprint","ic_ps_x_page_lockscreen",new Runnable(){public void run(){openPage("lockscreen");}});
 
         finishGroup(categories);
 
@@ -1669,6 +1799,9 @@ public class SettingsActivity extends Activity {
 
         categories=homeSection(page,"Patreon");
 
+        navigation(categories,"Android Auto","Your phone on your car's screen","ic_ps_x_android_auto",new Runnable(){public void run(){openPage(AutoApp.PAGE);}});
+        PatronUi.navigationBadge(this,(LinearLayout)categories.getChildAt(categories.getChildCount()-1),"Android Auto");
+
         navigation(categories,"Google apps","Phone, Chrome, Gboard, Google, News and watch","ic_ps_google_apps",new Runnable(){public void run(){openPage("google_apps");}});
 
         googleNavigationIcon(categories);
@@ -1676,7 +1809,7 @@ public class SettingsActivity extends Activity {
         navigation(categories,"Pixel Suite apps","Pixel dialer, Pixel search and Pixel PDF","ic_ps_suite_apps",new Runnable(){public void run(){openPage("suite_apps");}});
         PatronUi.navigationBadge(this,(LinearLayout)categories.getChildAt(categories.getChildCount()-1),"Pixel Suite apps");
 
-        navigation(categories,"Widgets feed","Your own widgets, left or right.","ic_ps_widget_panel",new Runnable(){public void run(){openPage("pixelsuite_widget_panel");}});
+        navigation(categories,"Feeds","Your widgets and the Google feed, left and right","ic_ps_widget_panel",new Runnable(){public void run(){openPage("pixelsuite_widget_panel");}});
 
         navigation(categories,"VPN","Open-source servers worldwide","ic_ps_vpn",new Runnable(){public void run(){openPage("vpn");}});
 
@@ -1695,6 +1828,10 @@ public class SettingsActivity extends Activity {
 
         categories=homeSection(page,"More");
         navigation(categories,"Autofill OTP","Codes from your messages, right above the keyboard","ic_ps_otp",new Runnable(){public void run(){openPage("otp");}});
+
+        navigation(categories,"Sound","Volume keys and headphones","ic_ps_x_page_sound",new Runnable(){public void run(){openPage("sound");}});
+
+        navigation(categories,"System","Rotation, animations, pop-ups and menus","ic_ps_x_page_system",new Runnable(){public void run(){openPage("system_tweaks");}});
 
         navigation(categories,"Miscellaneous","Screenshots, accessibility, keyboard and developer options","ic_ps_miscellaneous",new Runnable(){public void run(){openPage("miscellaneous");}});
 
@@ -1726,7 +1863,7 @@ public class SettingsActivity extends Activity {
     }
 
     private void updateAdProtectionStatus(){
-        if(mAdProtectionStatus!=null){mAdProtectionStatus.setText(I18n.cs(PatronAccess.unlocked()?"Included with your Patreon unlock":"Unlock ad blocking with Patreon"));mAdProtectionStatus.setClickable(!PatronAccess.unlocked());mAdProtectionStatus.setFocusable(!PatronAccess.unlocked());}
+        if(mAdProtectionStatus!=null){mAdProtectionStatus.setText(I18n.cs(PatronAccess.unlocked()?"Included with your membership":"Unlock ad blocking with a membership"));mAdProtectionStatus.setClickable(!PatronAccess.unlocked());mAdProtectionStatus.setFocusable(!PatronAccess.unlocked());}
     }
     private void appendScopeFooter(LinearLayout page,String id){
         String note="do_not_annoy".equals(id)?FeatureScopes.doNotAnnoy(mDnaPixelStack):FeatureScopes.get(id);if(note==null)return;
@@ -1785,8 +1922,6 @@ public class SettingsActivity extends Activity {
         page.addView(preview,params);
     }
 
-    private View mFeedGoogle;
-
     private LinearLayout feedRow(String icon,String title,String summary){
         LinearLayout row=new LinearLayout(this);row.setOrientation(LinearLayout.HORIZONTAL);row.setGravity(Gravity.CENTER_VERTICAL);
         row.setPadding(dp(18),dp(16),dp(16),dp(16));row.setMinimumHeight(dp(72));
@@ -1810,7 +1945,7 @@ public class SettingsActivity extends Activity {
         control.addView(row,new FrameLayout.LayoutParams(-1,-2));
         View cover=new View(this);
         cover.setTag("patron.cover");
-        cover.setContentDescription(I18n.cs("Unlock this feature with Patreon"));
+        cover.setContentDescription(I18n.cs("Unlock this feature with a membership"));
         cover.setFocusable(true);
         cover.setOnClickListener(v->PatronUi.intercept(this,gate));
         control.addView(cover,new FrameLayout.LayoutParams(-1,-1));
@@ -1821,102 +1956,52 @@ public class SettingsActivity extends Activity {
 
     private int secureNow(String key,int fallback){try{return android.provider.Settings.Secure.getInt(getContentResolver(),key,fallback);}catch(Throwable t){return fallback;}}
 
-    private void feedSide(LinearLayout group,final String key,String icon,String title,String summary){
-        final boolean lock=WidgetPanel.LOCK_SIDE_KEY.equals(key);
-        final String gate=lock?WidgetPanel.LOCK_KEY:WidgetPanel.KEY;
-        final boolean rtl=FeedPreview.systemRtl();
-        LinearLayout row=feedRow(icon,title,summary);
-        row.setTag("search.anchor:"+key);
-        final FeedPreview.Sides sides=new FeedPreview.Sides(this,mAccent,mOnAccent,mText,mDark?0x26ffffff:0x14000000);
-        sides.setContentDescription(I18n.cs(title));
-        final int[] now={secureNow(key,0)==1?1:0};
+    private void feedPut(final String key,final boolean on,final String more){
+        sSwitchValues.put(key,on);PixelScene.live(key);mSaves++;
+        IO.execute(new Runnable(){public void run(){final boolean ok=Root.run("settings put secure "+key+" "+(on?1:0)+(more==null?"":"; settings put secure "+more))!=null;mMain.post(new Runnable(){public void run(){if(ok||isFinishing()||isDestroyed())return;sSwitchValues.remove(key);showRootBanner(true);AppToast.makeText(SettingsActivity.this,I18n.cs("Couldn't save: root access needed"),Toast.LENGTH_SHORT).show();}});}});
+    }
 
-        final boolean[] map={lock?!rtl:rtl};
-        sides.set(now[0]==1?!map[0]:map[0],false);
-        sides.listen(new FeedPreview.Sides.Listener(){public void picked(final boolean right){
+    private final Runnable[] mFeedSides=new Runnable[2];
+    private void feedSidesNow(String key){int i=WidgetPanel.KEY.equals(key)?0:WidgetPanel.LOCK_KEY.equals(key)?1:-1;if(i>=0&&mFeedSides[i]!=null)mFeedSides[i].run();}
+    private void feedSides(LinearLayout group,final boolean lock){
+        final String gate=lock?WidgetPanel.LOCK_KEY:WidgetPanel.KEY,widgetsKey=lock?WidgetPanel.LOCK_SIDE_KEY:WidgetPanel.SIDE_KEY,googleKey=lock?SideFeed.SIDE_LOCK:SideFeed.SIDE_HOME,googleOn=lock?SideFeed.KEY_LOCK:SideFeed.KEY_HOME;
+        final boolean rtl=FeedPreview.systemRtl(),first=lock?!rtl:rtl;
+        LinearLayout row=feedRow(lock?"ic_ps_feed_side_lock":"ic_ps_feed_side","Side","The Google feed takes the other side.");row.setTag("search.anchor:"+widgetsKey);
+        final TextView about=(TextView)((LinearLayout)row.getChildAt(1)).getChildAt(1);
+        final FeedPreview.Sides sides=new FeedPreview.Sides(this,mAccent,mOnAccent,mText,mDark?0x26ffffff:0x14000000);sides.setContentDescription(I18n.cs("Side"));
+        final boolean[] right={false};
+        final Runnable now=new Runnable(){public void run(){
+            boolean widgets=setNow(gate),google=lock?setNow(googleOn):sSwitchValues.containsKey(googleOn)?sSwitchValues.get(googleOn):SideFeed.home(SettingsActivity.this);
+            boolean is=widgets||!google?(secureNow(widgetsKey,0)==1?!first:first):secureNow(googleKey,0)==1;
+            right[0]=is;sides.set(is,sides.isLaidOut());about.setText(I18n.cs(widgets&&google?"The Widgets feed comes in from this side, the Google feed from the other.":google?"The Google feed comes in from this side.":"The Widgets feed comes in from this side."));
+        }};
+        mFeedSides[lock?1:0]=now;now.run();
+        sides.listen(new FeedPreview.Sides.Listener(){public void picked(final boolean want){
             if(PatronUi.intercept(SettingsActivity.this,gate))return;
-            final int value=right==map[0]?0:1;
-            final int before=now[0];
-            sides.set(right,true);
-            if(value==before)return;
-            now[0]=value;
-            FeedPreview.live(key,value);
-            if(!lock)feedGoogleShown(value==1,true);
-            IO.execute(new Runnable(){public void run(){
-                final boolean ok=Root.run("settings put secure "+key+" "+value)!=null;
-                mMain.post(new Runnable(){public void run(){
-                    if(isFinishing()||isDestroyed())return;
-                    if(ok)return;
-                    now[0]=before;sides.set(!right,true);FeedPreview.live(key,before);if(!lock)feedGoogleShown(before==1,true);showRootBanner(true);
-                }});
-            }});
+            sides.set(want,true);if(want==right[0])return;right[0]=want;
+            boolean widgets=setNow(gate);final int w=want==first?0:1,g=(widgets?!want:want)?1:0;
+            FeedPreview.live(widgetsKey,w);FeedPreview.live(googleKey,g);
+            IO.execute(new Runnable(){public void run(){final boolean ok=Root.run("settings put secure "+widgetsKey+" "+w+"; settings put secure "+googleKey+" "+g)!=null;mMain.post(new Runnable(){public void run(){
+                if(isFinishing()||isDestroyed()||ok)return;
+                right[0]=!want;sides.set(!want,true);FeedPreview.live(widgetsKey,1-w);FeedPreview.live(googleKey,1-g);showRootBanner(true);
+            }});}});
         }});
-        LinearLayout.LayoutParams slp=new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,ViewGroup.LayoutParams.WRAP_CONTENT);slp.leftMargin=dp(12);
-        row.addView(sides,slp);
+        LinearLayout.LayoutParams slp=new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,ViewGroup.LayoutParams.WRAP_CONTENT);slp.leftMargin=dp(12);row.addView(sides,slp);
         feedPaid(group,row,gate);
     }
 
-    private void feedGoogle(LinearLayout group,final String key,String icon,final String title,String summary){
-        LinearLayout row=feedRow(icon,title,summary);
-        row.setTag("search.anchor:"+key);
-        final Switch sw=new Switch(this);
-        sw.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mAccent,mTextSecondary}));
-        tintSwitchTrack(key,sw);
-        sw.setContentDescription(I18n.cs(title));
-        sw.setChecked(secureNow(key,0)==0);sw.jumpDrawablesToCurrentState();
-        final boolean[] quiet={false};
-        sw.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener(){public void onCheckedChanged(CompoundButton b,final boolean keep){
-            if(quiet[0])return;
-            if(PatronUi.intercept(SettingsActivity.this,WidgetPanel.KEY)){quiet[0]=true;sw.setChecked(!keep);quiet[0]=false;return;}
-            final int value=keep?0:1;
-            FeedPreview.live(key,value);
-            IO.execute(new Runnable(){public void run(){
-                final boolean ok=Root.run("settings put secure "+key+" "+value)!=null;
-                mMain.post(new Runnable(){public void run(){
-                    if(isFinishing()||isDestroyed()||ok)return;
-                    quiet[0]=true;sw.setChecked(!keep);quiet[0]=false;FeedPreview.live(key,keep?1:0);showRootBanner(true);
-                }});
-            }});
-        }});
-        LinearLayout.LayoutParams slp=new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,ViewGroup.LayoutParams.WRAP_CONTENT);slp.leftMargin=dp(12);
-        row.addView(sw,slp);
-        row.setClickable(true);row.setFocusable(true);
-        row.setOnClickListener(new View.OnClickListener(){public void onClick(View v){if(PatronUi.intercept(SettingsActivity.this,WidgetPanel.KEY))return;if(sw.isEnabled())sw.toggle();}});
-        mFeedGoogle=feedPaid(group,row,WidgetPanel.KEY);
-        feedGoogleShown(secureNow(WidgetPanel.SIDE_KEY,0)==1,false);
+    private void twin(LinearLayout group,final String key,String icon,String title,String summary){
+        final Switch first=mSwitches.get(key);if(first==null)return;
+        LinearLayout row=feedRow(icon,title,summary);final Switch sw=new Switch(this);sw.setClickable(false);sw.setFocusable(false);sw.setContentDescription(I18n.cs(title));
+        sw.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mAccent,mTextSecondary}));tintSwitchTrack(key,sw);sw.setChecked(first.isChecked());sw.jumpDrawablesToCurrentState();
+        LinearLayout.LayoutParams slp=new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,ViewGroup.LayoutParams.WRAP_CONTENT);slp.leftMargin=dp(12);row.addView(sw,slp);
+        row.setClickable(true);row.setFocusable(true);row.setOnClickListener(new View.OnClickListener(){public void onClick(View v){if(PatronUi.intercept(SettingsActivity.this,key))return;if(first.isEnabled())first.toggle();}});
+        sw.getViewTreeObserver();sw.addOnAttachStateChangeListener(new View.OnAttachStateChangeListener(){
+            final android.view.ViewTreeObserver.OnPreDrawListener same=new android.view.ViewTreeObserver.OnPreDrawListener(){boolean shown;public boolean onPreDraw(){if(sw.isChecked()!=first.isChecked()){sw.setChecked(first.isChecked());if(!shown)sw.jumpDrawablesToCurrentState();}shown=true;if(sw.isEnabled()!=first.isEnabled())sw.setEnabled(first.isEnabled());return true;}};
+            public void onViewAttachedToWindow(View v){v.getViewTreeObserver().addOnPreDrawListener(same);}public void onViewDetachedFromWindow(View v){v.getViewTreeObserver().removeOnPreDrawListener(same);}
+        });
+        group.addView(row,new LinearLayout.LayoutParams(-1,-2));
     }
-
-    private void feedGoogleShown(final boolean show,boolean animate){
-        final View v=mFeedGoogle;if(v==null)return;
-        boolean shown=v.getVisibility()==View.VISIBLE;
-        if(mFeedGoogleAnim!=null){mFeedGoogleAnim.cancel();mFeedGoogleAnim=null;}
-        final ViewGroup.LayoutParams lp=v.getLayoutParams();
-        if(!animate||v.getParent()==null||((View)v.getParent()).getWidth()==0){lp.height=ViewGroup.LayoutParams.WRAP_CONTENT;v.setAlpha(1f);v.setVisibility(show?View.VISIBLE:View.GONE);v.requestLayout();return;}
-        if(show==shown&&lp.height==ViewGroup.LayoutParams.WRAP_CONTENT)return;
-        int width=((View)v.getParent()).getWidth();
-        v.measure(View.MeasureSpec.makeMeasureSpec(width,View.MeasureSpec.EXACTLY),View.MeasureSpec.makeMeasureSpec(0,View.MeasureSpec.UNSPECIFIED));
-        final int full=Math.max(1,v.getMeasuredHeight());
-        final float from=shown?(lp.height>=0?lp.height/(float)full:1f):0f;
-        v.setVisibility(View.VISIBLE);
-        lp.height=Math.max(1,Math.round(full*from));v.requestLayout();
-        final android.animation.ValueAnimator a=android.animation.ValueAnimator.ofFloat(from,show?1f:0f);
-        a.setDuration(Math.round(340*Math.abs((show?1f:0f)-from)));
-        a.setInterpolator(new android.view.animation.DecelerateInterpolator(1.6f));
-        a.addUpdateListener(new android.animation.ValueAnimator.AnimatorUpdateListener(){public void onAnimationUpdate(android.animation.ValueAnimator an){
-            float k=(Float)an.getAnimatedValue();lp.height=Math.max(1,Math.round(full*k));v.setAlpha(Math.max(0f,Math.min(1f,k*k)));v.requestLayout();
-        }});
-        a.addListener(new android.animation.AnimatorListenerAdapter(){
-            boolean cancelled;
-            @Override public void onAnimationCancel(android.animation.Animator x){cancelled=true;}
-            @Override public void onAnimationEnd(android.animation.Animator x){
-                if(mFeedGoogleAnim==a)mFeedGoogleAnim=null;if(cancelled)return;
-                v.setAlpha(1f);lp.height=ViewGroup.LayoutParams.WRAP_CONTENT;v.setVisibility(show?View.VISIBLE:View.GONE);v.requestLayout();
-            }});
-        mFeedGoogleAnim=a;
-        a.start();
-    }
-
-    private android.animation.ValueAnimator mFeedGoogleAnim;
 
     void styleSwitch(Switch sw){
         sw.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mAccent,mTextSecondary}));
@@ -1931,7 +2016,7 @@ public class SettingsActivity extends Activity {
         if(known!=null){sw.setChecked(known);sw.jumpDrawablesToCurrentState();}else sw.setVisibility(View.INVISIBLE);
         sw.setEnabled(known!=null);
         sw.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener(){@Override public void onCheckedChanged(CompoundButton b,boolean on){
-            if(!mUpdating){sSwitchValues.put(key,on);save(key,on,sw);updateMiscPicker();FeedPreview.live(key,on?1:0);}
+            if(!mUpdating){sSwitchValues.put(key,on);save(key,on,sw);updateMiscPicker();FeedPreview.live(key,on?1:0);feedSidesNow(key);PixelScene.live(key);}
             if(changed!=null)changed.run();
         }});
         mSwitches.put(key,sw);
@@ -1981,7 +2066,14 @@ public class SettingsActivity extends Activity {
                 }}).create());}});}});
     }
 
-    @Override protected void onActivityResult(int request,int result,Intent data){super.onActivityResult(request,result,data);if(request==PixelSearchPage.PICK_CONTACT){if(mSearchPage!=null)mSearchPage.picked(result,data);return;}if((request==Backup.SAVE||request==Backup.OPEN)&&result==RESULT_OK){backupResult(request,data);return;}if(request==CallRecordingSettings.PICK_FOLDER&&mCallRecordingSettings!=null){mCallRecordingSettings.result(result,data);return;}if(request==202&&getIntent().getBooleanExtra("resume_update_install",false)){getIntent().removeExtra("resume_update_install");try{if((Boolean)getPackageManager().getClass().getMethod("canRequestPackageInstalls").invoke(getPackageManager()))beginUpdateInstall();else if(mUpdateStatus!=null)mUpdateStatus.setText(I18n.cs("Installation permission was not enabled. Tap Download and install when ready."));}catch(Exception unavailable){}}}
+    @Override public void onTrimMemory(int level){super.onTrimMemory(level);if(level>=TRIM_MEMORY_UI_HIDDEN){PixelScene.Stage.forget();CarStudio.forget();Keep.trim(getApplicationContext());}}
+    private void headerPicked(final android.net.Uri picture){
+        IO.execute(new Runnable(){public void run(){
+            final boolean ok=HeaderPicture.save(SettingsActivity.this,picture)&&Root.run("settings put secure "+PixelShade.PICTURE+" 0; sleep 0.3; settings put secure "+PixelShade.PICTURE+" 2")!=null;
+            mMain.post(new Runnable(){public void run(){if(isFinishing()||isDestroyed())return;if(ok){mPicNow=2;getSharedPreferences("pixelsuite_ui",MODE_PRIVATE).edit().putInt("qs_picture_last",2).apply();mNavSaved.put(PixelShade.PICTURE,"2");pictureShown();pictureReset(true);PixelScene.live(PixelShade.PICTURE);}AppToast.makeText(SettingsActivity.this,I18n.cs(ok?"Saved. Pull down Quick settings to see it.":"This picture couldn't be opened"),Toast.LENGTH_SHORT).show();}});
+        }});
+    }
+    @Override protected void onActivityResult(int request,int result,Intent data){super.onActivityResult(request,result,data);if(request==HeaderPicture.PICK){if(result==RESULT_OK&&data!=null&&data.getData()!=null)headerPicked(data.getData());return;}if(request==PixelSearchPage.PICK_CONTACT){if(mSearchPage!=null)mSearchPage.picked(result,data);return;}if((request==Backup.SAVE||request==Backup.OPEN)&&result==RESULT_OK){backupResult(request,data);return;}if(request==CallRecordingSettings.PICK_FOLDER&&mCallRecordingSettings!=null){mCallRecordingSettings.result(result,data);return;}if(request==202&&getIntent().getBooleanExtra("resume_update_install",false)){getIntent().removeExtra("resume_update_install");try{if((Boolean)getPackageManager().getClass().getMethod("canRequestPackageInstalls").invoke(getPackageManager()))beginUpdateInstall();else if(mUpdateStatus!=null)mUpdateStatus.setText(I18n.cs("Installation permission was not enabled. Tap Download and install when ready."));}catch(Exception unavailable){}}}
 
     private void buildUpdates(LinearLayout page){
         explanation(page,"Pixel Suite checks for updates and installs them right here.");
@@ -2085,6 +2177,7 @@ public class SettingsActivity extends Activity {
     }
 
     private void colorSettingsDialog(View view){
+        if(view instanceof ColorSheet)return;
         if(view instanceof TextView)((TextView)view).setTextColor(mText);
 
         if(view instanceof android.widget.CheckedTextView){
@@ -2278,7 +2371,6 @@ public class SettingsActivity extends Activity {
         int up=Math.round(g[3]);return Math.round(g[0]*100)+"% wide · "+Math.round(g[2]*100)+"% tall · "+(up>=0?up+" dp up":(-up)+" dp down");
     }
     private void gboardResizer(){
-        if(!PatronAccess.unlocked()){PatronPaper.open(this,0,null);return;}
         float[] g=gboardGeo();
         final boolean[] saved={false};
         GboardResizer.open(this,g[0],g[1],g[2],Math.round(g[3]),mDark,mBg,mCard,mText,mTextSecondary,mAccent,new GboardResizer.Saver(){public void save(float w,float cx,float h,int up){
@@ -2288,7 +2380,6 @@ public class SettingsActivity extends Activity {
         }},new Runnable(){public void run(){if(saved[0]&&!isFinishing()&&!isDestroyed())recreate();}});
     }
     private void gboardBarEditor(){
-        if(!PatronAccess.unlocked()){PatronPaper.open(this,0,null);return;}
 
         IO.execute(new Runnable(){public void run(){java.util.List<String> lines=Root.global("cat /data/data/"+SuperDarkApps.GBOARD+"/cache/pixelsuite_gboard_ids 2>/dev/null");final String list=lines==null?null:android.text.TextUtils.join("\n",lines);mMain.post(new Runnable(){public void run(){if(isFinishing()||isDestroyed())return;GboardBarEditor.gboardList(list);gboardBarEditorOpen();}});}});
     }
@@ -2317,9 +2408,9 @@ public class SettingsActivity extends Activity {
 
         row.addView(labels,new LinearLayout.LayoutParams(0,-2,1));TextView arrow=text("\u203a",28,mTextSecondary,false);arrow.setPadding(dp(12),0,0,0);row.addView(arrow);
 
-        if("Google apps".equals(title)||("Widgets feed".equals(title)&&"ic_ps_widget_panel".equals(icon))||"google_apps".equals(getIntent().getStringExtra("page")))PatronUi.navigationBadge(this,row,title);
+        if("Google apps".equals(title)||("Feeds".equals(title)&&"ic_ps_widget_panel".equals(icon))||"google_apps".equals(getIntent().getStringExtra("page")))PatronUi.navigationBadge(this,row,title);
 
-        row.setClickable(true);row.setFocusable(true);row.setContentDescription(I18n.cs(title));row.setTag("search.anchor:"+title);row.setOnClickListener(new View.OnClickListener(){public void onClick(View v){if(PatronAccess.protectedPage(getIntent().getStringExtra("page"))&&!PatronAccess.unlocked()){PatronPaper.open(SettingsActivity.this,0,null);return;}action.run();}});group.addView(row,new LinearLayout.LayoutParams(-1,-2));
+        row.setClickable(true);row.setFocusable(true);row.setContentDescription(I18n.cs(title));row.setTag("search.anchor:"+title);row.setOnClickListener(new View.OnClickListener(){public void onClick(View v){action.run();}});group.addView(row,new LinearLayout.LayoutParams(-1,-2));
     }
 
     private static boolean sRowGapSaid;
@@ -2449,6 +2540,7 @@ public class SettingsActivity extends Activity {
         LinearLayout box=new LinearLayout(this);box.setOrientation(1);box.setPadding(dp(18),dp(12),dp(18),dp(16));
         final OpacitySlider slider=new OpacitySlider(this,mAccent,mDark?0x33ffffff:0x22000000);
         slider.show(widgetPanelOpacityNow(key),false);slider.setContentDescription(I18n.cs("Background opacity"));
+        LinearLayout head=new LinearLayout(this);head.setGravity(Gravity.CENTER_VERTICAL);head.addView(text("Background",16,mText,false),new LinearLayout.LayoutParams(0,-2,1));final TextView value=text("",15,mAccent,true);value.setText(percent(widgetPanelOpacityNow(key)));head.addView(value);SliderLock.add(head,slider,key,mText,IO);box.addView(head,new LinearLayout.LayoutParams(-1,-2));
         box.addView(slider,new LinearLayout.LayoutParams(-1,dp(48)));
         LinearLayout ends=new LinearLayout(this);ends.setOrientation(0);
         TextView low=text("Invisible",13,mTextSecondary,false);ends.addView(low,new LinearLayout.LayoutParams(0,-2,1));
@@ -2459,7 +2551,7 @@ public class SettingsActivity extends Activity {
         final int[] want={-1};final boolean[] busy={false};final long[] wrote={0};
         slider.listen(new OpacitySlider.Listener(){public void changed(int percent){
             if(!PatronAccess.allowed(SettingsActivity.this,key))return;
-            FeedPreview.live(key,percent);
+            FeedPreview.live(key,percent);value.setText(percent(percent));
             synchronized(want){want[0]=percent;if(busy[0])return;busy[0]=true;}
             IO.execute(new Runnable(){public void run(){
                 boolean ok=true;
@@ -2474,10 +2566,10 @@ public class SettingsActivity extends Activity {
         final android.database.ContentObserver watch=new android.database.ContentObserver(mMain){public void onChange(boolean self){
             if(slider.held()||android.os.SystemClock.uptimeMillis()-wrote[0]<600)return;
             synchronized(want){if(busy[0])return;}
-            slider.show(widgetPanelOpacityNow(key),true);
+            slider.show(widgetPanelOpacityNow(key),true);value.setText(percent(widgetPanelOpacityNow(key)));
         }};
         slider.addOnAttachStateChangeListener(new View.OnAttachStateChangeListener(){
-            public void onViewAttachedToWindow(View v){try{getContentResolver().registerContentObserver(android.provider.Settings.Secure.getUriFor(key),false,watch);}catch(Throwable ignored){}slider.show(widgetPanelOpacityNow(key),false);}
+            public void onViewAttachedToWindow(View v){try{getContentResolver().registerContentObserver(android.provider.Settings.Secure.getUriFor(key),false,watch);}catch(Throwable ignored){}slider.show(widgetPanelOpacityNow(key),false);value.setText(percent(widgetPanelOpacityNow(key)));}
             public void onViewDetachedFromWindow(View v){try{getContentResolver().unregisterContentObserver(watch);}catch(Throwable ignored){}}
         });
         FrameLayout control=new FrameLayout(this);
@@ -2485,7 +2577,7 @@ public class SettingsActivity extends Activity {
         control.addView(box,new FrameLayout.LayoutParams(-1,-2));
         View cover=new View(this);
         cover.setTag("patron.cover");
-        cover.setContentDescription(I18n.cs("Unlock this feature with Patreon"));
+        cover.setContentDescription(I18n.cs("Unlock this feature with a membership"));
         cover.setFocusable(true);
         cover.setOnClickListener(v->PatronUi.intercept(this,key));
         control.addView(cover,new FrameLayout.LayoutParams(-1,-1));
@@ -2557,18 +2649,214 @@ public class SettingsActivity extends Activity {
         featurePreview(page,feature(NavButtons.KEY));
         updateNavigationButtons();
     }
-    private void navChoice(LinearLayout group,final String key,final String title,final String[] labels,final String[] values,final String fallback){
+    private void scenes(LinearLayout page,String id){
+        try{
+            PixelScene scene=PixelScene.create(this,id,key->setNow(key));if(scene==null)return;
+            LinearLayout.LayoutParams at=new LinearLayout.LayoutParams(-1,-2);at.topMargin=dp(4);at.bottomMargin=dp(14);page.addView(scene,at);
+        }catch(Throwable t){Health.problem("PixelScene","Create",String.valueOf(t));}
+    }
+    private final Map<String,Boolean> mSetNow=new java.util.HashMap<String,Boolean>();private long mSetAt;
+    private boolean setNow(String key){
+        if(key.equals(DeskSets.KEY))return setNow(PixelDesk.KEY);
+        Boolean v=sSwitchValues.get(key);if(v!=null)return v;
+        long now=android.os.SystemClock.uptimeMillis();if(now-mSetAt>500){mSetAt=now;mSetNow.clear();}
+        v=mSetNow.get(key);if(v==null){String is=android.provider.Settings.Secure.getString(getContentResolver(),key);PixelKit.Option o=PixelKit.get(key);if(is==null&&o!=null)is=o.fallback;v=is!=null&&!is.isEmpty()&&!"0".equals(is)&&!"null".equals(is);mSetNow.put(key,v);}
+        return v;
+    }
+
+    private void carStudio(LinearLayout page,int scene){
+        try{CarStudio studio=new CarStudio(this,scene,key->setNow(key)||(AutoLook.KEY.equals(key)||AutoAny.KEY.equals(key))&&!PatronAccess.unlocked(),carPage(),mText,mTextSecondary,mAccent,mBg,mCard,mDark);LinearLayout.LayoutParams at=new LinearLayout.LayoutParams(-1,-2);at.bottomMargin=dp(10);page.addView(studio,at);}
+        catch(Throwable t){Health.problem("CarStudio","Create",String.valueOf(t));}
+    }
+
+    private Runnable mCarShow;private LinearLayout mCarMissing;
+    private void carMissing(LinearLayout page){
+        mCarMissing=group(page);navigation(mCarMissing,"Approve it in LSPosed","It asks in a notification. Tap here if you don't see it.","ic_ps_x_auto_setup",new Runnable(){public void run(){if(AutoSetup.sApp)PixelScope.ask(SettingsActivity.this);else AutoApp.page(SettingsActivity.this);}});finishGroup(mCarMissing);mCarMissing.setVisibility(View.GONE);
+    }
+
+    private void carOptions(LinearLayout page,String id){
+        java.util.HashSet<String> missing=new java.util.HashSet<String>(HealthPage.missing(this));
+        section(page,"Look");LinearLayout look=group(page);place(look,AutoLook.KEY,missing);
+        LinearLayout in=pocket(look,AutoLook.KEY,"Turn on The NEW Android Auto first.");place(in,AutoCard.KEY,missing);
+        navigation(in,"Car widgets","Pick up to 6 widgets for your car's screen","ic_ps_x_auto_widgets",new Runnable(){public void run(){if(PatronAccess.unlocked()){AutoLook.widgets(SettingsActivity.this);return;}if(mPageScroll!=null)mPageScroll.smoothScrollTo(0,0);CarStudio.widgets();}});finishGroup(look);
+        section(page,"Apps in your car");LinearLayout apps=group(page);place(apps,AutoAny.KEY,missing);
+        in=pocket(apps,AutoAny.KEY,"Turn on Any app in your car first");for(String key:new String[]{AutoAny.MINE,AutoWide.KEY,AutoPairs.KEY,AutoBackKey.KEY,AutoStay.KEY,AutoAny.PHONE})place(in,key,missing);
+        for(String key:new String[]{AutoPins.KEY,AutoAny.HIDE})place(apps,key,missing);
+        navigation(apps,"Car keyboard","A keyboard made for your car, with your Gboard languages and colors","ic_ps_keyboard",new Runnable(){public void run(){openPage(CarStudio.BOARD_PAGE);}});finishGroup(apps);
+        section(page,"More");LinearLayout more=group(page);place(more,AutoDrive.KEY,missing);place(more,AutoHotspot.KEY,missing);place(more,TubeShorts.KEY,missing);
+        for(PixelKit.Option o:PixelKit.options().values())if(o.page.equals(id)&&o.under==null&&!o.always&&!mPlaced.contains(o.key))place(more,o.key,missing);
+        navigation(more,"Android Auto settings","Your cars, wireless and what shows on the screen","ic_ps_x_auto_settings",new Runnable(){public void run(){AutoApp.settings(SettingsActivity.this);}});
+        finishGroup(more);pockets(false);
+        String lost=null;for(PixelKit.Option o:PixelKit.options().values())if(o.page.equals(id)&&!o.always&&findSearchAnchor(page,o.key)==null&&!mSwitches.containsKey(o.key))lost=o.title;
+        Switch red=mSwitches.get(AutoDrive.KEY);if(red!=null&&red.getTrackDrawable() instanceof OemSwitchTrack)Health.solved("CarStudio","Red switch");else Health.problem("CarStudio","Red switch","Video while driving doesn't show its warning color");
+        if(lost==null)Health.solved("CarStudio","Page");else Health.problem("CarStudio","Page","An option isn't on the page: "+lost);
+    }
+    private void place(LinearLayout group,String key,java.util.Set<String> missing){PixelKit.Option o=PixelKit.get(key);if(o==null)return;mPlaced.add(key);kitRow(group,o,missing);kitUnder(group,key,missing);}
+
+    private final java.util.ArrayList<Pocket> mPockets=new java.util.ArrayList<Pocket>();
+    private LinearLayout pocket(LinearLayout group,final String key,final String first){
+        View above=group.getChildAt(group.getChildCount()-1);LinearLayout in=moreOptions(group);Pocket p=(Pocket)in.getParent();
+        p.needs(key,above,new Runnable(){public void run(){CarStudio.Page now=carPage();if(now.allowed(key))now.say(first);else now.locked();}});mPockets.add(p);return in;
+    }
+    private void pockets(boolean move){
+        for(Pocket p:mPockets){boolean on=setNow(p.key)||PatronAccess.protectedKey(p.key)&&!PatronAccess.allowed(this,p.key);p.rest(!on,move);if(p.resting()==on)Health.problem("CarStudio","Pockets","Options don't follow the one they need");else Health.solved("CarStudio","Pockets");}
+    }
+    private AutoChecks mCarChecks;private boolean mRiskAgreed;
+    private void carNotice(LinearLayout page){
+        section(page,"Turned on for you");mCarChecks=new AutoChecks(this,mText,mTextSecondary,mAccent);LinearLayout.LayoutParams at=new LinearLayout.LayoutParams(-1,-2);at.bottomMargin=dp(12);page.addView(mCarChecks,at);
+        mCarShow=new Runnable(){public void run(){carState();}};AutoSetup.watch(this,mCarShow);
+    }
+    private void carState(){
+        if(isFinishing()||isDestroyed()||mCarMissing==null)return;boolean lack=!AutoSetup.sApp||AutoSetup.sWaits;
+        if(lack){View row=mCarMissing.getChildAt(0);LinearLayout words=(LinearLayout)((LinearLayout)row).getChildAt(1);((TextView)words.getChildAt(0)).setText(I18n.cs(AutoSetup.sApp?"Approve it in LSPosed":"Android Auto isn't on this phone"));((TextView)words.getChildAt(1)).setText(I18n.cs(AutoSetup.sApp?"It asks in a notification. Tap here if you don't see it.":"Tap to get it from the Play Store."));}
+        if(lack!=(mCarMissing.getVisibility()==View.VISIBLE)){if(AppMotion.enabled(this)&&mCarMissing.getParent() instanceof ViewGroup){android.transition.AutoTransition t=new android.transition.AutoTransition();t.setDuration(320);t.setOrdering(android.transition.TransitionSet.ORDERING_TOGETHER);t.setInterpolator(new android.view.animation.PathInterpolator(.2f,0,0,1));android.transition.TransitionManager.beginDelayedTransition((ViewGroup)mCarMissing.getParent(),t);}mCarMissing.setVisibility(lack?View.VISIBLE:View.GONE);}
+        if(mCarChecks==null)return;boolean right=true;for(int i=0;i<AutoSetup.STATE.length;i++){mCarChecks.show(i,AutoSetup.STATE[i]);right&=mCarChecks.shown(i)==AutoSetup.STATE[i];}
+        if(right)Health.solved("CarStudio","Checks");else Health.problem("CarStudio","Checks","The list doesn't show what's turned on");
+    }
+    private CarStudio.Page carPage(){return new CarStudio.Page(){
+        public void ask(String title,String text,java.util.function.Consumer<String> done){
+            final android.widget.EditText box=new android.widget.EditText(SettingsActivity.this);box.setSingleLine(true);box.setText(text);box.setHint(I18n.cs("Automatic"));box.setSelectAllOnFocus(true);box.setTextColor(mText);box.setHintTextColor(mTextSecondary);box.setInputType(android.text.InputType.TYPE_CLASS_TEXT|android.text.InputType.TYPE_TEXT_FLAG_CAP_SENTENCES);box.setImeOptions(android.view.inputmethod.EditorInfo.IME_ACTION_DONE);
+            android.widget.FrameLayout room=new android.widget.FrameLayout(SettingsActivity.this);room.setPadding(dp(24),dp(10),dp(24),0);room.addView(box);
+            final AlertDialog dialog=new AlertDialog.Builder(SettingsActivity.this).setTitle(I18n.cs(title)).setView(room).setPositiveButton(I18n.cs("Save"),(x,y)->done.accept(box.getText().toString())).setNegativeButton(I18n.cs("Cancel"),null).create();
+            box.setOnEditorActionListener((v,action,e)->{done.accept(box.getText().toString());dialog.dismiss();return true;});showSettingsDialog(dialog);box.requestFocus();if(dialog.getWindow()!=null)dialog.getWindow().setSoftInputMode(android.view.WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE);
+        }
+        public void choose(String key){PixelKit.Option o=PixelKit.get(key);MiscAppPicker.showFor(SettingsActivity.this,IO,mText,mTextSecondary,mAccent,key,o.title,o.saved,new MiscAppPicker.Presenter(){public void show(AlertDialog dialog){showSettingsDialog(dialog);}});}
+        public void open(String page){openPage(page);}
+        public boolean allowed(String key){return !PatronAccess.protectedKey(key)||PatronAccess.allowed(SettingsActivity.this,key);}
+        public void locked(){PatronPaper.open(SettingsActivity.this,0,null);}
+        public void run(Runnable job){IO.execute(job);}
+        public void searching(boolean on){final AppSearch s=mSearch;if(s==null)return;s.animate().cancel();if(on)s.animate().alpha(0f).translationY(dp(24)).setDuration(160).setInterpolator(new android.view.animation.AccelerateInterpolator()).withEndAction(new Runnable(){public void run(){s.setVisibility(View.INVISIBLE);}}).start();else{s.setVisibility(View.VISIBLE);s.animate().alpha(1f).translationY(0).setDuration(380).setInterpolator(new android.view.animation.PathInterpolator(.2f,0f,0f,1f)).withEndAction(null).start();}}
+        public void say(String text){AppToast.makeText(SettingsActivity.this,I18n.cs(text),1).show();}
+    };}
+    private void kit(LinearLayout page,String id){
+        java.util.HashSet<String> missing=new java.util.HashSet<String>();
+        missing.addAll(HealthPage.missing(this));
+        String section=null;LinearLayout group=null;
+        for(final PixelKit.Option o:PixelKit.options().values()){
+            if(!o.page.equals(id)||o.under!=null||o.always||mPlaced.contains(o.key))continue;
+            if(!o.section.equals(section)){if(group!=null)finishGroup(group);section=o.section;section(page,section);group=group(page);}
+            if(o.key.equals(PixelShade.PICTURE))pictureRow(group);else kitRow(group,o,missing);
+            kitUnder(group,o.key,missing);
+        }
+        if(group!=null)finishGroup(group);
+    }
+    private void kitRow(LinearLayout group,final PixelKit.Option o,java.util.Set<String> missing){
+        boolean off=missing!=null&&missing.contains(PixelKit.health(o));String summary=off?"Not available on this Android version.":o.summary;
+        if(o.kind==PixelKit.SLIDE)kitSlide(group,o);
+        else if(o.kind==PixelKit.CHOICE){navChoice(group,o.key,o.title,o.labels,o.values,o.fallback);if(o.note!=null){LinearLayout words=(LinearLayout)((LinearLayout)group.getChildAt(group.getChildCount()-1)).getChildAt(1);TextView note=text(o.note,13,mTextSecondary,false);note.setPadding(0,dp(6),0,0);note.setLineSpacing(dp(2),1);words.addView(note);}}
+        else if(AutoPins.KEY.equals(o.key)||AutoPairs.KEY.equals(o.key)||AutoCard.KEY.equals(o.key))navigation(group,o.title,summary,o.icon,new Runnable(){public void run(){openPage(AutoPins.KEY.equals(o.key)?CarStudio.PINS:AutoPairs.KEY.equals(o.key)?CarStudio.PAIRS:CarStudio.CARDS);}});
+        else if(o.kind==PixelKit.APPS)navigation(group,o.title,summary,o.icon,new Runnable(){public void run(){PixelScene.live(o.key);MiscAppPicker.showFor(SettingsActivity.this,IO,mText,mTextSecondary,mAccent,o.key,o.title,o.saved,new MiscAppPicker.Presenter(){public void show(AlertDialog dialog){showSettingsDialog(dialog);}});}});
+        else row(group,o.key,o.icon,mAccent,o.title,summary);
+        View made=group.getChildAt(group.getChildCount()-1);if(!(made.getTag() instanceof String)||!((String)made.getTag()).startsWith("paid.row:"))made.setTag("search.anchor:"+o.key);
+    }
+    private void kitUnder(LinearLayout group,String key,java.util.Set<String> missing){
+        LinearLayout drop=null;
+        for(PixelKit.Option o:PixelKit.options().values()){
+            if(!key.equals(o.under))continue;
+            if(drop==null)drop=key.equals(PixelShade.PICTURE)?pictureChoices(group):moreOptions(group);
+            kitRow(drop,o,missing);
+            kitUnder(drop,o.key,missing);
+        }
+    }
+
+    private void kitSlide(LinearLayout group,final PixelKit.Option o){
+        LinearLayout box=new LinearLayout(this);box.setOrientation(LinearLayout.VERTICAL);box.setPadding(dp(18),dp(16),dp(18),dp(16));
+        LinearLayout head=new LinearLayout(this);head.setGravity(Gravity.CENTER_VERTICAL);ImageView icon=new ImageView(this);Drawable d=drawable(o.icon);if(d!=null){d=d.mutate();d.setTint(sectionInk(o.icon));icon.setImageDrawable(d);}icon.setPadding(dp(9),dp(9),dp(9),dp(9));icon.setScaleType(ImageView.ScaleType.FIT_CENTER);GradientDrawable badge=new GradientDrawable();badge.setShape(GradientDrawable.OVAL);badge.setColor(sectionColor(o.icon));icon.setBackground(badge);head.addView(icon,new LinearLayout.LayoutParams(dp(44),dp(44)));
+        TextView name=text(o.title,18,mText,false);LinearLayout.LayoutParams at=new LinearLayout.LayoutParams(0,-2,1);at.setMarginStart(dp(16));head.addView(name,at);final TextView value=text("",15,mAccent,true);head.addView(value);box.addView(head,new LinearLayout.LayoutParams(-1,-2));
+        final OpacitySlider slider=new OpacitySlider(this,mAccent,mDark?0x33ffffff:0x22000000);slider.plain=true;final int first=Integer.parseInt(o.fallback);slider.mark(o.shown(first));slider.setContentDescription(I18n.cs(o.title));int now=o.shown(slideNow(o.key,first));slider.show(now,false);value.setText(percent(now));SliderLock.add(head,slider,o.key,mText,IO);LinearLayout.LayoutParams sl=new LinearLayout.LayoutParams(-1,dp(44));sl.setMarginStart(dp(36));box.addView(slider,sl);
+        LinearLayout ends=new LinearLayout(this);TextView low=text(o.labels[0],13,mTextSecondary,false);ends.addView(low,new LinearLayout.LayoutParams(0,-2,1));TextView high=text(o.labels[1],13,mTextSecondary,false);high.setGravity(Gravity.END);ends.addView(high,new LinearLayout.LayoutParams(0,-2,1));LinearLayout.LayoutParams en=new LinearLayout.LayoutParams(-1,-2);en.setMarginStart(dp(60));en.setMarginEnd(dp(24));box.addView(ends,en);
+        final int[] want={-1};final boolean[] busy={false};final long[] wrote={0};final boolean place=java.util.Arrays.asList(DeskArea.KEYS).contains(o.key);
+        slider.listen(new OpacitySlider.Listener(){public void changed(int at){
+            final int now=o.shown(at);value.setText(percent(at));if(place)DeskShow.show(SettingsActivity.this,mAccent,o.key,now);PixelScene.live(o.key);
+            synchronized(want){want[0]=now;if(busy[0])return;busy[0]=true;}
+            IO.execute(new Runnable(){public void run(){
+                boolean ok=true;while(true){int v;synchronized(want){v=want[0];want[0]=-1;if(v<0){busy[0]=false;break;}}wrote[0]=android.os.SystemClock.uptimeMillis();ok=Root.run(PixelKit.command(o.key,String.valueOf(v)))!=null;if(!ok){synchronized(want){want[0]=-1;busy[0]=false;}break;}}
+                if(!ok)mMain.post(new Runnable(){public void run(){if(!isFinishing()&&!isDestroyed())showRootBanner(true);}});
+            }});
+        }});
+        slider.addOnAttachStateChangeListener(new View.OnAttachStateChangeListener(){public void onViewAttachedToWindow(View v){if(android.os.SystemClock.uptimeMillis()-wrote[0]>600&&!slider.held()){int is=o.shown(slideNow(o.key,first));slider.show(is,false);value.setText(percent(is));}}public void onViewDetachedFromWindow(View v){}});
+        group.addView(box,new LinearLayout.LayoutParams(-1,-2));
+    }
+    private static String percent(int v){return String.format(java.util.Locale.getDefault(),"%d%%",v);}
+    private int slideNow(String key,int first){try{return Math.max(1,Math.min(100,android.provider.Settings.Secure.getInt(getContentResolver(),key,first)));}catch(Throwable t){return first;}}
+    private final java.util.HashSet<String> mPlaced=new java.util.HashSet<String>();
+    private void kitOnly(LinearLayout group,String name){PixelKit.Option o=PixelKit.get(PixelKit.PREFIX+name);mPlaced.add(o.key);kitRow(group,o,null);kitUnder(group,o.key,null);}
+
+    private Switch mPicOn,mPicWall;private ImageView mPicReset;private int mPicNow;
+    private static Switch switchOf(View row){LinearLayout l=(LinearLayout)row;return (Switch)l.getChildAt(l.getChildCount()-1);}
+    private int pictureNow(){try{return android.provider.Settings.Secure.getInt(getContentResolver(),PixelShade.PICTURE,0);}catch(Throwable t){return 0;}}
+    private void pictureRow(LinearLayout group){
+        mPicNow=pictureNow();
+        appSwitch(group,"ic_ps_x_qs_picture","Picture at the top","A picture behind the clock and buttons that fades into the panel.",mPicNow!=0,true,false,new SuiteApps.Toggle(){public void set(boolean on){
+            int last=getSharedPreferences("pixelsuite_ui",MODE_PRIVATE).getInt("qs_picture_last",1);if(last==2&&!HeaderPicture.file(SettingsActivity.this).exists())last=1;setPicture(on?last:0);
+        }});
+        View row=group.getChildAt(group.getChildCount()-1);row.setTag("search.anchor:"+PixelShade.PICTURE);mPicOn=switchOf(row);
+    }
+    private LinearLayout pictureChoices(LinearLayout group){
+        LinearLayout drop=moreOptions(group);
+        appSwitch(drop,"ic_ps_x_qs_wall","Your wallpaper","The same picture as your home screen.",mPicNow==1,true,false,new SuiteApps.Toggle(){public void set(boolean on){setPicture(on?1:HeaderPicture.file(SettingsActivity.this).exists()?2:0);}});mPicWall=switchOf(drop.getChildAt(0));
+        navigation(drop,"Choose a picture","For the top of Quick settings","ic_ps_x_qs_pick",new Runnable(){public void run(){HeaderPicture.pick(SettingsActivity.this);}});
+        LinearLayout pick=(LinearLayout)drop.getChildAt(1);
+        mPicReset=new ImageView(this);Drawable cross=drawable("ic_ps_x_reset");if(cross!=null){cross=cross.mutate();cross.setTint(mAccent);mPicReset.setImageDrawable(cross);}
+        mPicReset.setPadding(dp(9),dp(9),dp(9),dp(9));GradientDrawable round=new GradientDrawable();round.setShape(GradientDrawable.OVAL);round.setColor(mAccent&0xffffff|0x24000000);mPicReset.setBackground(round);mPicReset.setContentDescription(I18n.cs("Remove your picture"));
+        mPicReset.setOnClickListener(new View.OnClickListener(){public void onClick(View v){v.performHapticFeedback(android.view.HapticFeedbackConstants.CLOCK_TICK);
+            HeaderPicture.file(SettingsActivity.this).delete();getSharedPreferences("pixelsuite_ui",MODE_PRIVATE).edit().putInt("qs_picture_last",1).apply();if(mPicNow==2)setPicture(1);pictureReset(true);
+        }});
+        LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(dp(38),dp(38));lp.setMarginStart(dp(10));pick.addView(mPicReset,pick.getChildCount()-1,lp);pictureReset(false);
+        return drop;
+    }
+    private void setPicture(final int to){
+        final int was=mPicNow;mPicNow=to;if(to!=0)getSharedPreferences("pixelsuite_ui",MODE_PRIVATE).edit().putInt("qs_picture_last",to).apply();pictureShown();
+        mSaves++;IO.execute(new Runnable(){public void run(){final boolean ok=Root.run("settings put secure "+PixelShade.PICTURE+" "+to)!=null;mMain.post(new Runnable(){public void run(){if(isFinishing()||isDestroyed())return;
+            if(ok){mNavSaved.put(PixelShade.PICTURE,String.valueOf(to));PixelScene.live(PixelShade.PICTURE);}else{mPicNow=was;pictureShown();showRootBanner(true);AppToast.makeText(SettingsActivity.this,I18n.cs("Couldn't save: root access needed"),Toast.LENGTH_SHORT).show();}
+        }});}});
+    }
+    private void pictureShown(){if(mPicOn!=null)mPicOn.setChecked(mPicNow!=0);if(mPicWall!=null)mPicWall.setChecked(mPicNow==1);}
+    private void pictureReset(boolean animate){
+        final ImageView v=mPicReset;if(v==null)return;final boolean show=HeaderPicture.file(this).exists();v.animate().cancel();v.setEnabled(show);
+        if(!animate||!AppMotion.enabled(this)){v.setVisibility(show?View.VISIBLE:View.GONE);v.setAlpha(1f);v.setScaleX(1f);v.setScaleY(1f);v.setRotation(0);return;}
+        if(show&&v.getVisibility()==View.VISIBLE)return;
+        if(show){v.setVisibility(View.VISIBLE);v.setAlpha(0f);v.setScaleX(.2f);v.setScaleY(.2f);v.setRotation(-90);v.animate().alpha(1f).scaleX(1f).scaleY(1f).rotation(0).setDuration(460).setInterpolator(new android.view.animation.OvershootInterpolator(1.8f)).withEndAction(null).start();}
+        else v.animate().alpha(0f).scaleX(.2f).scaleY(.2f).rotation(90).setDuration(260).setInterpolator(new android.view.animation.PathInterpolator(.4f,0f,1f,1f)).withEndAction(new Runnable(){public void run(){v.setVisibility(View.GONE);}}).start();
+    }
+    static String[] marked(String key,String[] labels,String[] values,String fallback){
+        String[] out=labels.clone();PixelKit.Option o=PixelKit.owns(key)?PixelKit.get(key):null;int at=-1;
+        for(int i=0;i<out.length;i++){int cut=out[i].toLowerCase(java.util.Locale.ROOT).indexOf(" (stock)");if(cut>0){out[i]=out[i].substring(0,cut);if(at<0)at=i;}}
+        if(at<0)at=java.util.Arrays.asList(values).indexOf(o!=null&&o.stock!=null?o.stock:fallback);
+        if(at>=0)out[at]=PixelKit.usual(out[at]);return out;
+    }
+
+    private void navChoice(LinearLayout group,final String key,final String title,final String[] plain,final String[] values,final String fallback){
+        final String[] labels=marked(key,plain,values,fallback);final PixelKit.Option option=PixelKit.owns(key)?PixelKit.get(key):null;final boolean color=option!=null&&option.color;
         String current=navValue(key,fallback);int selected=java.util.Arrays.asList(values).indexOf(current);if(selected<0)selected=java.util.Arrays.asList(values).indexOf(fallback);
-        navigation(group,title,labels[Math.max(0,selected)],SystemToasts.KEY.equals(key)?"ic_ps_toast":NavButtons.LEFT.equals(key)?"ic_ps_nav_left":NavButtons.RIGHT.equals(key)?"ic_ps_nav_right":NavButtons.GAP.equals(key)?"ic_ps_nav_gap":NavButtons.LINE.equals(key)?"ic_ps_nav_line":AodPlus.KEY_SECONDS.equals(key)?"ic_ps_aod_timer":Feature.FLASHLIGHT.equals(key)?"ic_ps_power_double":VolumeCamera.KEY_ACTION.equals(key)?"ic_ps_volume_double":PowerHold.KEY.equals(key)?"ic_ps_power_hold":PowerHold.KEY_LOCKED.equals(key)?"ic_ps_lock_options":"ic_ps_nav_hold",()->{
-            int choice=java.util.Arrays.asList(values).indexOf(navValue(key,fallback));
-            showSettingsDialog(new AlertDialog.Builder(this).setTitle(I18n.cs(title)).setSingleChoiceItems(I18n.all(labels),Math.max(0,choice),(dialog,which)->{
-                dialog.dismiss();mSaves++;final String value=values[which];IO.execute(()->{final boolean ok=Root.run(navCommand(key,value))!=null;mMain.post(()->{if(isFinishing()||isDestroyed())return;if(ok){mNavSaved.put(key,value);mNavLabels.get(key).setText(I18n.cs(labels[which]));updateNavigationButtons();}else{showRootBanner(true);AppToast.makeText(this,I18n.cs("Couldn't save: root access needed"),Toast.LENGTH_SHORT).show();}});});
-            }).create());
-        });mNavLabels.put(key,navigationSummary(group));
+        navigation(group,title,color&&current.startsWith("#")?current:labels[Math.max(0,selected)],SystemToasts.KEY.equals(key)?"ic_ps_toast":NavButtons.LEFT.equals(key)?"ic_ps_nav_left":NavButtons.RIGHT.equals(key)?"ic_ps_nav_right":NavButtons.GAP.equals(key)?"ic_ps_nav_gap":NavButtons.LINE.equals(key)?"ic_ps_nav_line":AodPlus.KEY_SECONDS.equals(key)?"ic_ps_aod_timer":Feature.FLASHLIGHT.equals(key)?"ic_ps_power_double":VolumeCamera.KEY_ACTION.equals(key)?"ic_ps_volume_double":PowerHold.KEY.equals(key)?"ic_ps_power_hold":PowerHold.KEY_LOCKED.equals(key)?"ic_ps_lock_options":PixelKit.owns(key)?PixelKit.icon(key):"ic_ps_nav_hold",()->{
+            PixelScene.live(key);String now=navValue(key,fallback);
+            if(color){
+                final AlertDialog[] sheet=new AlertDialog[1];
+                sheet[0]=new AlertDialog.Builder(this).setTitle(I18n.cs(title)).setView(new ColorSheet(this,now,I18n.all(labels),values,option.colors,mText,mTextSecondary,mAccent,new ColorSheet.Done(){public void picked(String value){sheet[0].dismiss();int i=java.util.Arrays.asList(values).indexOf(value);navSave(key,value,i<0?value:labels[i]);}})).create();
+                showSettingsDialog(sheet[0]);return;
+            }
+            int choice=java.util.Arrays.asList(values).indexOf(now);if(choice<0)choice=java.util.Arrays.asList(values).indexOf(fallback);
+            showSettingsDialog(new AlertDialog.Builder(this).setTitle(I18n.cs(title)).setSingleChoiceItems(I18n.all(labels),Math.max(0,choice),(dialog,which)->{dialog.dismiss();navSave(key,values[which],labels[which]);}).create());
+        });TextView label=navigationSummary(group);mNavLabels.put(key,label);if(color)colorDot(label,current);
+    }
+
+    private void freshChoices(){
+        for(Map.Entry<String,TextView> e:mNavLabels.entrySet()){PixelKit.Option o=PixelKit.owns(e.getKey())?PixelKit.get(e.getKey()):null;if(o==null||o.values==null||o.color)continue;String is=android.provider.Settings.Secure.getString(getContentResolver(),o.key);if(is==null)is=o.fallback;final String was=mNavSaved.get(o.key);if(is.equals(was)||was==null&&I18n.cs(o.label(is)).toString().contentEquals(e.getValue().getText()))continue;
+            mNavSaved.put(o.key,is);final TextView shown=e.getValue();final CharSequence now=I18n.cs(o.label(is));if(!AppMotion.enabled(this)||!shown.isLaidOut()){shown.setText(now);continue;}shown.animate().cancel();shown.animate().alpha(0f).setStartDelay(260).setDuration(110).withEndAction(new Runnable(){public void run(){shown.setText(now);shown.animate().alpha(1f).setStartDelay(0).setDuration(260).withEndAction(null).start();}}).start();}
+    }
+    private void navSave(final String key,final String value,final String label){
+        if(PatronUi.intercept(this,key))return;
+        mSaves++;IO.execute(()->{final boolean ok=Root.run(navCommand(key,value))!=null;mMain.post(()->{if(isFinishing()||isDestroyed())return;if(ok){mNavSaved.put(key,value);PixelScene.live(key);TextView shown=mNavLabels.get(key);if(shown==null)return;shown.setText(I18n.cs(label));PixelKit.Option o=PixelKit.owns(key)?PixelKit.get(key):null;if(o!=null&&o.color)colorDot(shown,value);updateNavigationButtons();}else{showRootBanner(true);AppToast.makeText(this,I18n.cs("Couldn't save: root access needed"),Toast.LENGTH_SHORT).show();}});});
+    }
+    private void colorDot(TextView label,String value){
+        int c=0;try{c=value.startsWith("#")?ColorNames.parse(value):ColorNames.color(Integer.parseInt(value));PixelKit.Option o=null;for(Map.Entry<String,TextView> e:mNavLabels.entrySet())if(e.getValue()==label)o=PixelKit.get(e.getKey());if(o!=null&&!value.startsWith("#")){int i=java.util.Arrays.asList(o.values).indexOf(value);c=i<0?0:o.colors[i];}}catch(Throwable ignored){}
+        GradientDrawable d=null;if(c!=0){d=new GradientDrawable();d.setShape(GradientDrawable.OVAL);d.setColor(c);d.setStroke(dp(1),0x33808080);d.setSize(dp(14),dp(14));d.setBounds(0,0,dp(14),dp(14));}
+        label.setCompoundDrawablePadding(dp(8));label.setCompoundDrawablesRelative(d,null,null,null);
     }
 
     private static String navCommand(String key,String value){
-        String put="settings put secure "+key+" "+value;
+        String put="settings put secure "+key+" "+(value.startsWith("#")?"'"+value+"'":value);
 
         if(Feature.FLASHLIGHT.equals(key))return put+"; settings put secure "+Flashlight.KEY_TARGET+" "+("3".equals(value)?1:0)+"; settings put secure "+Flashlight.KEY_ENABLED+" "+("2".equals(value)?0:1)+"; settings put secure camera_double_tap_power_gesture_disabled "+("2".equals(value)?1:0);
         if(VolumeCamera.KEY_ACTION.equals(key))return put+"; settings put secure "+Feature.VOLDOWN_CAMERA+" "+("off".equals(value)?0:1);
@@ -2633,7 +2921,6 @@ public class SettingsActivity extends Activity {
     }
 
     private void pickDarkTime(final String key,String title){
-        if(!PatronAccess.unlocked()){PatronPaper.open(this,0,null);return;}
         final int current=darkSetting(key,DarkPages.KEY_FROM.equals(key)?DarkPages.DEFAULT_FROM:DarkPages.DEFAULT_TO);
         final boolean h24=android.text.format.DateFormat.is24HourFormat(this);
         LinearLayout wheels=new LinearLayout(this);wheels.setOrientation(LinearLayout.HORIZONTAL);wheels.setGravity(Gravity.CENTER);wheels.setPadding(dp(24),dp(8),dp(24),0);
@@ -2689,7 +2976,7 @@ public class SettingsActivity extends Activity {
         if(PatronAccess.protectedKey(key))row.setTag("paid.row:"+key);
         row.setClickable(true);row.setFocusable(true);row.setOnClickListener(new View.OnClickListener(){public void onClick(View v){
             if(PatronUi.intercept(SettingsActivity.this,key))return;
-            IO.execute(new Runnable(){public void run(){final int[] current=Root.readSecure(new String[]{key});mMain.post(new Runnable(){public void run(){
+            IO.execute(new Runnable(){public void run(){final int[] current=Root.readSecure(getContentResolver(),new String[]{key});mMain.post(new Runnable(){public void run(){
                 if(isFinishing()||isDestroyed())return;if(current==null){showRootBanner(true);return;}
 
                 showSettingsDialog(new AlertDialog.Builder(SettingsActivity.this).setTitle(I18n.cs(title)).setSingleChoiceItems(I18n.all(items),Math.max(0,Math.min(items.length-1,current[0]-offset)),new DialogInterface.OnClickListener(){public void onClick(DialogInterface dialog,final int which){
@@ -2705,6 +2992,36 @@ public class SettingsActivity extends Activity {
         }});group.addView(row,new LinearLayout.LayoutParams(-1,-2));
     }
 
+    private String[] shownKeys(){java.util.LinkedHashSet<String> all=new java.util.LinkedHashSet<String>(mSwitches.keySet());all.addAll(mChoiceLabels.keySet());if(mStyleSlider!=null)all.add(SuperDark.KEY);return all.toArray(new String[0]);}
+    private boolean showNow(){try{String[] keys=shownKeys();int[] values=Root.direct(getContentResolver(),keys);if(values==null)return false;adjust(keys,values);showValues(keys,values);return true;}catch(Throwable t){mUpdating=false;Health.caught(t);return false;}}
+    private void adjust(String[] keys,int[] values){
+                if(values!=null)for(int i=0;i<keys.length;i++)if(PrivacyLock.GRACE_KEY.equals(keys[i])){
+                    try{values[i]=PrivacyLock.graceOn(android.provider.Settings.Secure.getString(getContentResolver(),PrivacyLock.GRACE_KEY))?1:0;}catch(Throwable ignored){}
+                }else if(GboardMain.KEY.equals(keys[i])){
+                    try{values[i]=GboardMain.on(getContentResolver())?1:0;}catch(Throwable ignored){}
+                }else if(MiscOptions.defaultOff(keys[i])){
+                    try{values[i]="1".equals(android.provider.Settings.Secure.getString(getContentResolver(),keys[i]))?1:0;}catch(Throwable ignored){}
+                }else if(PrivacyLock.ENABLED_KEY.equals(keys[i])||PrivacyLock.PROTECT_KEY.equals(keys[i])){
+                    try{String raw=android.provider.Settings.Secure.getString(getContentResolver(),keys[i]);values[i]=(PrivacyLock.ENABLED_KEY.equals(keys[i])?PrivacyLock.enabledValue(raw):PrivacyLock.onValue(raw))?1:0;}catch(Throwable ignored){}
+                }
+    }
+    private void showValues(String[] keys,int[] values){
+                        mUpdating = true;
+
+                        for(int j=0;j<keys.length;j++)if(SuperDark.KEY.equals(keys[j]))mStyleSuperDark=values[j]==1;
+
+                        for (int i = 0; i < keys.length; i++) {
+                            Switch sw = mSwitches.get(keys[i]);
+
+                            if(sw!=null){if(PatronAccess.protectedKey(keys[i])&&!PatronAccess.allowed(SettingsActivity.this,keys[i]))values[i]=0;if(StudioSupport.blocked(SettingsActivity.this,keys[i]))values[i]=0;boolean checked=values[i]==1;sSwitchValues.put(keys[i],checked);if(sw.isChecked()!=checked)sw.setChecked(checked);sw.setVisibility(View.VISIBLE);sw.setEnabled(true);sw.jumpDrawablesToCurrentState();}
+
+                            updateChoiceLabel(keys[i],values[i]);
+                        }
+
+                        updateMiscPicker();
+
+                        mUpdating = false;
+    }
     private void load() {
         java.util.LinkedHashSet<String> allKeys=new java.util.LinkedHashSet<String>(mSwitches.keySet());
 
@@ -2720,18 +3037,8 @@ public class SettingsActivity extends Activity {
             @Override
 
             public void run() {
-                final int[] values = Root.readSecure(keys);
-
-                if(values!=null)for(int i=0;i<keys.length;i++)if(PrivacyLock.GRACE_KEY.equals(keys[i])){
-                    try{values[i]=PrivacyLock.graceOn(android.provider.Settings.Secure.getString(getContentResolver(),PrivacyLock.GRACE_KEY))?1:0;}catch(Throwable ignored){}
-                }else if(GboardMain.KEY.equals(keys[i])){
-                    try{values[i]=GboardMain.on(getContentResolver())?1:0;}catch(Throwable ignored){}
-                }else if(MiscOptions.defaultOff(keys[i])){
-                    try{values[i]="1".equals(android.provider.Settings.Secure.getString(getContentResolver(),keys[i]))?1:0;}catch(Throwable ignored){}
-                }else if(PrivacyLock.ENABLED_KEY.equals(keys[i])||PrivacyLock.PROTECT_KEY.equals(keys[i])){
-                    try{String raw=android.provider.Settings.Secure.getString(getContentResolver(),keys[i]);values[i]=(PrivacyLock.ENABLED_KEY.equals(keys[i])?PrivacyLock.enabledValue(raw):PrivacyLock.onValue(raw))?1:0;}catch(Throwable ignored){}
-                }
-
+                final int[] values = Root.readSecure(getContentResolver(),keys);
+                adjust(keys,values);
                 mMain.post(new Runnable() {
                     @Override
 
@@ -2760,21 +3067,7 @@ public class SettingsActivity extends Activity {
 
                         showRootBanner(false);
 
-                        mUpdating = true;
-
-                        for(int j=0;j<keys.length;j++)if(SuperDark.KEY.equals(keys[j]))mStyleSuperDark=values[j]==1;
-
-                        for (int i = 0; i < keys.length; i++) {
-                            Switch sw = mSwitches.get(keys[i]);
-
-                            if(sw!=null){if(PatronAccess.protectedKey(keys[i])&&!PatronAccess.allowed(SettingsActivity.this,keys[i]))values[i]=0;if(StudioSupport.blocked(SettingsActivity.this,keys[i]))values[i]=0;boolean checked=values[i]==1;sSwitchValues.put(keys[i],checked);if(sw.isChecked()!=checked)sw.setChecked(checked);sw.setVisibility(View.VISIBLE);sw.setEnabled(true);sw.jumpDrawablesToCurrentState();}
-
-                            updateChoiceLabel(keys[i],values[i]);
-                        }
-
-                        updateMiscPicker();
-
-                        mUpdating = false;if(mAppRoot!=null)PatronUi.apply(mAppRoot);initialReadDone("settings");
+                        showValues(keys,values);if(mAppRoot!=null)PatronUi.apply(mAppRoot);initialReadDone("settings");
                     }
                 });
             }
@@ -2810,6 +3103,7 @@ public class SettingsActivity extends Activity {
         if(PatronUi.intercept(this,key)){mUpdating=true;sw.setChecked(false);mUpdating=false;return;}
         if((PixelSearch.FEED_LOCK_KEY.equals(key)||PixelSearch.LOCK_CLIP_KEY.equals(key))&&on&&!mLockSearchAgreed){mUpdating=true;sSwitchValues.put(key,false);sw.setChecked(false);mUpdating=false;agreeLockSearch(sw,PixelSearch.LOCK_CLIP_KEY.equals(key));return;}
         mLockSearchAgreed=false;
+        if(AutoDrive.KEY.equals(key)&&on&&!mRiskAgreed){mUpdating=true;sSwitchValues.put(key,false);sw.setChecked(false);Switch twin=mSwitches.get(key);if(twin!=null)twin.setChecked(false);mUpdating=false;RiskAsk.show(this,sw,mText,mTextSecondary,mDark,"Turn on Video while driving?","Apps on your car's screen stay on while you drive, videos too. Please drive safely.",()->{if(isFinishing()||isDestroyed())return;mRiskAgreed=true;sw.setChecked(true);mRiskAgreed=false;});return;}
 
         if("pixelsuite_dna_watch".equals(key)&&on&&android.os.Build.VERSION.SDK_INT>=31&&checkSelfPermission("android.permission.BLUETOOTH_CONNECT")!=android.content.pm.PackageManager.PERMISSION_GRANTED){
             mUpdating=true;sSwitchValues.put(key,false);sw.setChecked(false);mUpdating=false;
@@ -2866,8 +3160,10 @@ public class SettingsActivity extends Activity {
 
         if(ShareSheet.KEY.equals(key))return put+" && am force-stop "+ShareSheet.PACKAGE;
 
+        if(AutoLook.KEY.equals(key))return AutoLook.command(on);
+        if(AutoAny.owns(key))return AutoAny.command(key,on);
         if(GoogleFeedAds.KEY.equals(key))return put+" && am force-stop "+GoogleFeedAds.PACKAGE;
-        if(GboardMain.KEY.equals(key)||GboardToolbar.KEY.equals(key)||GboardPlus.KEY_SHORTCUTS.equals(key)||GboardPlus.KEY_KEYS.equals(key)||GboardPlus.KEY_CLIP.equals(key)||GboardPlus.KEY_HIDE_CHIPS.equals(key)||GboardPlus.KEY_HIDE_MENU.equals(key)||GboardPlus.KEY_HIDE_RIGHT.equals(key)||GboardPlus.KEY_DICTATION.equals(key)||GboardPlus.KEY_ROWS.equals(key)||GboardPlus.KEY_ROWS_TOP.equals(key)||GboardPlus.KEY_FREE.equals(key)||GboardPlus.KEY_DEL_LETTERS.equals(key)||GboardPlus.KEY_AR_NO_AUTOCORRECT.equals(key)||GboardFrost.KEY.equals(key))return put+" && am force-stop "+SuperDarkApps.GBOARD;
+        if(GboardMain.KEY.equals(key)||GboardToolbar.KEY.equals(key)||GboardPlus.KEY_SHORTCUTS.equals(key)||GboardPlus.KEY_KEYS.equals(key)||GboardPlus.KEY_CLIP.equals(key)||GboardPlus.KEY_HIDE_CHIPS.equals(key)||GboardPlus.KEY_HIDE_MENU.equals(key)||GboardPlus.KEY_HIDE_RIGHT.equals(key)||GboardPlus.KEY_DICTATION.equals(key)||GboardPlus.KEY_ROWS.equals(key)||GboardPlus.KEY_ROWS_TOP.equals(key)||GboardPlus.KEY_FREE.equals(key)||GboardPlus.KEY_DEL_LETTERS.equals(key)||GboardPlus.KEY_ANGLES.equals(key)||GboardPlus.KEY_AR_NO_AUTOCORRECT.equals(key)||GboardFrost.KEY.equals(key))return put+" && am force-stop "+SuperDarkApps.GBOARD;
 
         if(WatchEsim.KEY.equals(key))return put+" && am force-stop "+WatchEsim.PACKAGE;
 
@@ -2925,9 +3221,13 @@ public class SettingsActivity extends Activity {
 
         Drawable d = drawable(icon);
 
-        if (d != null) { d = d.mutate(); d.setTint(sectionInk(icon)); iv.setImageDrawable(d); }
+        boolean picture = d instanceof android.graphics.drawable.BitmapDrawable;
 
-        badge.addView(iv, new FrameLayout.LayoutParams(dp(22), dp(22), Gravity.CENTER));
+        if (d != null) { d = d.mutate(); if (!picture) d.setTint(sectionInk(icon)); iv.setImageDrawable(d); }
+
+        if (picture) { circle.setColor(0x00000000); iv.setScaleType(ImageView.ScaleType.FIT_CENTER); badge.addView(iv, new FrameLayout.LayoutParams(dp(40), dp(40), Gravity.CENTER)); }
+
+        else badge.addView(iv, new FrameLayout.LayoutParams(dp(22), dp(22), Gravity.CENTER));
 
         LinearLayout.LayoutParams blp = new LinearLayout.LayoutParams(dp(40), dp(40));
 
@@ -3007,7 +3307,7 @@ public class SettingsActivity extends Activity {
             @Override
 
             public void onCheckedChanged(CompoundButton b, boolean on) {
-                if (!mUpdating) {sSwitchValues.put(key,on);save(key, on, sw);updateMiscPicker();FeedPreview.live(key,on?1:0);}
+                if (!mUpdating) {sSwitchValues.put(key,on);save(key, on, sw);updateMiscPicker();FeedPreview.live(key,on?1:0);feedSidesNow(key);PixelScene.live(key);}
             }
         });
 
@@ -3047,6 +3347,8 @@ public class SettingsActivity extends Activity {
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT));
     }
 
+    private final java.util.HashMap<Switch,Boolean> mPaidSwitches=new java.util.HashMap<Switch,Boolean>();
+    private void paidSwitches(){boolean in=PatronAccess.unlocked();if(mSearchPage!=null)mSearchPage.signed();for(Map.Entry<Switch,Boolean> e:mPaidSwitches.entrySet()){boolean on=in&&e.getValue();if(e.getKey().isChecked()!=on)e.getKey().setChecked(on);if(e.getKey().isChecked()!=on)Health.problem("PatronUi","Signed out","A switch stays on without a membership");else Health.solved("PatronUi","Signed out");}}
     private void appSwitch(LinearLayout group,String icon,String title,String summary,boolean on,final boolean usable,final boolean paid,final SuiteApps.Toggle toggle){
         LinearLayout row=new LinearLayout(this);row.setOrientation(LinearLayout.HORIZONTAL);row.setGravity(Gravity.CENTER_VERTICAL);row.setPadding(dp(18),dp(16),dp(16),dp(16));row.setMinimumHeight(dp(72));
         FrameLayout badge=new FrameLayout(this);GradientDrawable circle=new GradientDrawable();circle.setShape(GradientDrawable.OVAL);circle.setColor(sectionColor(icon));badge.setBackground(circle);
@@ -3058,14 +3360,14 @@ public class SettingsActivity extends Activity {
         row.addView(texts,new LinearLayout.LayoutParams(0,ViewGroup.LayoutParams.WRAP_CONTENT,1f));
         final Switch sw=new Switch(this);
         sw.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mAccent,mTextSecondary}));
-        sw.setContentDescription(I18n.cs(title));sw.setChecked(on);sw.jumpDrawablesToCurrentState();sw.setClickable(false);sw.setFocusable(false);
+        sw.setContentDescription(I18n.cs(title));sw.setChecked(on&&(!paid||PatronAccess.unlocked()));sw.jumpDrawablesToCurrentState();sw.setClickable(false);sw.setFocusable(false);if(paid)mPaidSwitches.put(sw,on);
         if(!usable){badge.setAlpha(0.4f);texts.setAlpha(0.4f);sw.setAlpha(0.4f);}
         LinearLayout.LayoutParams slp=new LinearLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT,ViewGroup.LayoutParams.WRAP_CONTENT);slp.leftMargin=dp(12);row.addView(sw,slp);
         row.setClickable(true);row.setFocusable(true);row.setContentDescription(I18n.cs(title));
         row.setOnClickListener(new View.OnClickListener(){public void onClick(View v){
             if(!usable)return;
             if(paid&&!PatronAccess.unlocked()){PatronPaper.open(SettingsActivity.this,0,null);return;}
-            sw.toggle();toggle.set(sw.isChecked());
+            sw.toggle();if(paid)mPaidSwitches.put(sw,sw.isChecked());toggle.set(sw.isChecked());
         }});
         group.addView(row,new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,ViewGroup.LayoutParams.WRAP_CONTENT));
     }
@@ -3112,108 +3414,31 @@ public class SettingsActivity extends Activity {
 
             mMain.post(new Runnable(){public void run(){if(isFinishing()||isDestroyed())return;if(values==null||values.size()<3){mStoreBlockedCount.setText(I18n.cs("Couldn't load apps"));mOtaStatus.setText(I18n.cs("Unavailable"));initialReadDone("blocker_summary");return;}
 
-                java.util.Set<String> blocked="null".equals(values.get(0))?new java.util.HashSet<String>(java.util.Arrays.asList(StoreBlocker.CORE)):MiscOptions.parse(values.get(0));
+                java.util.Set<String> blocked="null".equals(values.get(0))?StoreBlocker.core():MiscOptions.parse(values.get(0));
 
-                if(!"1".equals(values.get(2)))blocked.addAll(java.util.Arrays.asList(StoreBlocker.CORE));
+                if(!"1".equals(values.get(2)))blocked.addAll(StoreBlocker.core());
                 java.util.Set<String> released=StoreBlocker.released(getContentResolver(),values.get(2));for(String pkg:StoreBlocker.featureApps(getContentResolver()).keySet())if(!released.contains(pkg))blocked.add(pkg);
 
                 int count=0;for(String pkg:blocked)if(rooted.contains(pkg))count++;else try{getPackageManager().getApplicationInfo(pkg,0);count++;}catch(Exception missing){}
 
-                mStoreBlockedCount.setText(I18n.cs(count+" apps protected from updates"));mOtaStatus.setText(I18n.cs("1".equals(values.get(1))?"On":"Off"));initialReadDone("blocker_summary");
+                getSharedPreferences("pixelsuite_ui",MODE_PRIVATE).edit().putInt("blocked_count",count).apply();mStoreBlockedCount.setText(I18n.cs(count+" apps protected from updates"));mOtaStatus.setText(I18n.cs("1".equals(values.get(1))?"On":"Off"));initialReadDone("blocker_summary");
             }});
         }});
     }
 
-    private FrameLayout mDropPanel; private DropChevron mDropChevron; private String mDropPref;
-    private android.animation.ValueAnimator mDropAnim;
+    private static final class Drop { FrameLayout panel; View parent; float top,bottom; }
+    private final java.util.ArrayList<Drop> mDrops=new java.util.ArrayList<Drop>();
+    private Drop dropOf(View panel){for(Drop d:mDrops)if(d.panel==panel)return d;return null;}
 
-    private LinearLayout dropdown(LinearLayout group,String pref,String label){
-        final LinearLayout holder=new LinearLayout(this);holder.setOrientation(LinearLayout.VERTICAL);
-        final FrameLayout panel=new FrameLayout(this);panel.setClipChildren(true);panel.setClipToPadding(true);
-        panel.addView(holder,new FrameLayout.LayoutParams(-1,-2));
-        View above=group.getChildCount()>0?group.getChildAt(group.getChildCount()-1):null;
-        group.addView(panel,new LinearLayout.LayoutParams(-1,-2));
-        final DropChevron chev=new DropChevron(this,mAccent);
-        chev.setContentDescription(I18n.cs(label));chev.setClickable(true);chev.setFocusable(true);
-        if(above instanceof LinearLayout){
-            LinearLayout row=(LinearLayout)above;int at=row.getChildCount();
-            for(int i=0;i<row.getChildCount();i++)if(row.getChildAt(i) instanceof Switch){at=i;break;}
-            LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(dp(36),dp(36));lp.leftMargin=dp(8);
-            row.addView(chev,at,lp);
-        }
-        mDropPanel=panel;mDropChevron=chev;mDropPref=pref;
-        boolean open=getSharedPreferences("pixelsuite_ui",MODE_PRIVATE).getBoolean(pref,false);
-        panel.setVisibility(open?View.VISIBLE:View.GONE);chev.turn(open?1f:0f);
-        chev.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dropTo(mDropPanel.getVisibility()!=View.VISIBLE||mDropOpening==Boolean.FALSE,true);}});
-        return holder;
-    }
-
-    private Boolean mDropOpening;
-
-    private void dropTo(final boolean open,boolean animate){
-        final FrameLayout panel=mDropPanel;final DropChevron chev=mDropChevron;if(panel==null)return;
-        if(mDropAnim!=null){mDropAnim.cancel();mDropAnim=null;}
-        try{getSharedPreferences("pixelsuite_ui",MODE_PRIVATE).edit().putBoolean(mDropPref,open).apply();}catch(Throwable ignored){}
-        final View holder=panel.getChildAt(0);
-        boolean motion=true;try{motion=android.provider.Settings.Global.getFloat(getContentResolver(),"animator_duration_scale",1f)>0f;}catch(Throwable ignored){}
-        if(!animate||!motion){
-            mDropOpening=null;dropJoined(open);panel.getLayoutParams().height=ViewGroup.LayoutParams.WRAP_CONTENT;panel.setVisibility(open?View.VISIBLE:View.GONE);
-            holder.setAlpha(1f);holder.setTranslationY(0);chev.turn(open?1f:0f);panel.requestLayout();return;
-        }
-        int width=panel.getWidth()>0?panel.getWidth():((View)panel.getParent()).getWidth();
-        holder.measure(View.MeasureSpec.makeMeasureSpec(Math.max(1,width),View.MeasureSpec.EXACTLY),View.MeasureSpec.makeMeasureSpec(0,View.MeasureSpec.UNSPECIFIED));
-        final int full=holder.getMeasuredHeight();
-        final int from=panel.getVisibility()==View.VISIBLE?(panel.getHeight()>0?panel.getHeight():full):0,to=open?full:0;
-        final float turnFrom=chev.turned();
-        mDropOpening=open;if(open)dropJoined(true);
-        panel.getLayoutParams().height=from;panel.setVisibility(View.VISIBLE);panel.requestLayout();
-        final android.animation.ValueAnimator a=android.animation.ValueAnimator.ofFloat(0f,1f);
-        a.setDuration(open?340:260);a.setInterpolator(new android.view.animation.PathInterpolator(.2f,0f,0f,1f));
-        a.addUpdateListener(new android.animation.ValueAnimator.AnimatorUpdateListener(){public void onAnimationUpdate(android.animation.ValueAnimator v){
-            float k=(Float)v.getAnimatedValue();
-            panel.getLayoutParams().height=Math.round(from+(to-from)*k);panel.requestLayout();
-            float shown=full<=0?1f:panel.getLayoutParams().height/(float)full;
-            holder.setAlpha(Math.max(0f,Math.min(1f,open?(k-.15f)/.85f:1f-k*1.4f)));
-            holder.setTranslationY(-(1f-shown)*dp(14));
-
-            float t=open?turnFrom+(1f-turnFrom)*overshoot(k):turnFrom*(1f-k);
-            chev.turn(t);
-        }});
-        a.addListener(new android.animation.AnimatorListenerAdapter(){
-            boolean cancelled;
-            @Override public void onAnimationCancel(android.animation.Animator x){cancelled=true;}
-            @Override public void onAnimationEnd(android.animation.Animator x){
-                if(cancelled)return;mDropAnim=null;mDropOpening=null;if(!open)dropJoined(false);
-                panel.getLayoutParams().height=ViewGroup.LayoutParams.WRAP_CONTENT;panel.setVisibility(open?View.VISIBLE:View.GONE);
-                holder.setAlpha(1f);holder.setTranslationY(0);chev.turn(open?1f:0f);panel.requestLayout();
-            }
-        });
-        mDropAnim=a;a.start();
-    }
-
-    private static float overshoot(float k){float s=1.6f,t=k-1f;return t*t*((s+1)*t+s)+1f;}
-
-    private static final class DropChevron extends View {
-        private final android.graphics.Paint fill=new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG),line=new android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG);
-        private final android.graphics.Path path=new android.graphics.Path();private float turned;
-        DropChevron(android.content.Context c,int accent){
-            super(c);fill.setColor((accent&0xFFFFFF)|0x24000000);
-            line.setStyle(android.graphics.Paint.Style.STROKE);line.setStrokeCap(android.graphics.Paint.Cap.ROUND);line.setStrokeJoin(android.graphics.Paint.Join.ROUND);line.setColor(accent);
-        }
-        void turn(float t){turned=t;invalidate();}
-        float turned(){return turned;}
-        @Override public void setPressed(boolean p){super.setPressed(p);animate().scaleX(p?.88f:1f).scaleY(p?.88f:1f).setDuration(p?90:220).setInterpolator(new android.view.animation.OvershootInterpolator(p?0f:2.4f)).start();}
-        @Override protected void onDraw(android.graphics.Canvas c){
-            float w=getWidth(),h=getHeight(),r=Math.min(w,h)/2f,cx=w/2f,cy=h/2f,d=getResources().getDisplayMetrics().density;
-            c.drawCircle(cx,cy,r,fill);
-            line.setStrokeWidth(2f*d);
-            int save=c.save();c.rotate(180f*turned,cx,cy);
-            float a=r*.36f;path.rewind();path.moveTo(cx-a,cy-a*.42f);path.lineTo(cx,cy+a*.5f);path.lineTo(cx+a,cy-a*.42f);
-            c.drawPath(path,line);c.restoreToCount(save);
-        }
+    private LinearLayout moreOptions(LinearLayout group){
+        LinearLayout holder=new LinearLayout(this);holder.setOrientation(LinearLayout.VERTICAL);
+        Pocket panel=new Pocket(this);
+        panel.addView(holder,new FrameLayout.LayoutParams(-1,-2));group.addView(panel,new LinearLayout.LayoutParams(-1,-2));
+        Drop drop=new Drop();drop.panel=panel;mDrops.add(drop);return holder;
     }
 
     private void updateMiscPicker(){
+        if(!mPockets.isEmpty())pockets(true);
         updateNavigationButtons();
         updateGboardMain();
 
@@ -3328,7 +3553,7 @@ public class SettingsActivity extends Activity {
         return g;
     }
 
-    private void finishGroup(LinearLayout g) {
+    private void finishGroup(final LinearLayout g) {
         int n = g.getChildCount();
 
         for (int i = 0; i < n; i++) {
@@ -3340,13 +3565,14 @@ public class SettingsActivity extends Activity {
 
             View row = g.getChildAt(i);
 
-            if (row == mDropPanel && mDropPanel.getChildAt(0) instanceof ViewGroup) {
-                ViewGroup in = (ViewGroup) mDropPanel.getChildAt(0);
+            Drop drop = dropOf(row);
+            if (drop != null && drop.panel.getChildAt(0) instanceof ViewGroup) {
+                ViewGroup in = (ViewGroup) drop.panel.getChildAt(0);
                 int m = in.getChildCount();
                 for (int j = 0; j < m; j++) { View r = in.getChildAt(j); r.setBackground(subRowBackground(j == 0 ? dp(18) : dp(4), j == m - 1 ? dp(18) : dp(4))); if (j > 0) ((LinearLayout.LayoutParams) r.getLayoutParams()).topMargin = dp(2); }
                 in.setPaddingRelative(dp(16), dp(2), dp(12), dp(12));
                 row.setBackground(rowBackground(0, bottom));
-                mDropParent = i > 0 ? g.getChildAt(i - 1) : null; mDropParentTop = i - 1 == 0 ? big : small; mDropParentBottom = small;
+                drop.parent = i > 0 ? g.getChildAt(i - 1) : null; drop.top = i - 1 == 0 ? big : small; drop.bottom = small;
             } else if (i > 0 && mSubRows.contains(row)) {
                 row.setBackground(subRowCard(bottom));
                 row.setPaddingRelative(row.getPaddingStart() + dp(16), row.getPaddingTop() + dp(2), row.getPaddingEnd() + dp(12), row.getPaddingBottom() + dp(12));
@@ -3354,14 +3580,19 @@ public class SettingsActivity extends Activity {
             } else row.setBackground(rowBackground(top, bottom));
 
             if (i > 0) {
-                ((LinearLayout.LayoutParams) row.getLayoutParams()).topMargin = row == mDropPanel || mSubRows.contains(row) ? 0 : dp(3);
+                ((LinearLayout.LayoutParams) row.getLayoutParams()).topMargin = drop != null || mSubRows.contains(row) ? 0 : dp(3);
             }
-            if (row == mDropPanel || (i > 0 && mSubRows.contains(row))) ((LinearLayout.LayoutParams) row.getLayoutParams()).bottomMargin = i == n - 1 ? 0 : dp(7);
+            if (drop != null || (i > 0 && mSubRows.contains(row))) ((LinearLayout.LayoutParams) row.getLayoutParams()).bottomMargin = i == n - 1 ? 0 : dp(7);
         }
-        if (mDropPanel != null && mDropPanel.getParent() == g) dropJoined(mDropPanel.getVisibility() == View.VISIBLE);
+        for (final Drop drop : mDrops) if (drop.panel.getParent() == g) {
+            if (drop.parent != null) drop.parent.setBackground(rowBackground(drop.top, 0));
+            drop.panel.post(new Runnable() { @Override public void run() {
+                if (!drop.panel.isAttachedToWindow() || !g.isShown()) return;
+                if (drop.panel.isShown() && drop.panel.getHeight() > 0) Health.solved("SettingsActivity", "more options hidden"); else Health.problem("SettingsActivity", "more options hidden", "the options under a feature don't show: " + drop.panel.getVisibility() + ", " + drop.panel.getHeight() + " px");
+            } });
+        }
     }
 
-    private View mDropParent; private float mDropParentTop, mDropParentBottom;
     private final java.util.Set<View> mSubRows = new java.util.HashSet<View>();
 
     private Drawable subRowCard(float bottom) {
@@ -3371,10 +3602,6 @@ public class SettingsActivity extends Activity {
         android.graphics.drawable.LayerDrawable card = new android.graphics.drawable.LayerDrawable(new Drawable[]{outer, subRowBackground(dp(18), dp(18))});
         card.setLayerInsetRelative(1, dp(16), dp(2), dp(12), dp(12));
         return card;
-    }
-
-    private void dropJoined(boolean joined) {
-        if (mDropParent != null) mDropParent.setBackground(rowBackground(mDropParentTop, joined ? 0 : mDropParentBottom));
     }
 
     private Drawable subRowBackground(float top, float bottom) {
@@ -3518,12 +3745,13 @@ public class SettingsActivity extends Activity {
 
     int switchTrackOff(){return mAppSuperDark?0xff1a1a1a:mDark?0xff49454f:0xffcac4d0;}
 
+    private static boolean warns(String key){return StoreBlocker.UNLOCK_KEY.equals(key)||AutoDrive.KEY.equals(key);}
     private void tintSwitchTrack(String key,Switch sw){
-        if(!StoreBlocker.UNLOCK_KEY.equals(key)){SwitchStyle.apply(sw,mAccent,switchTrackOff(),mOnAccent,mTextSecondary);return;}
+        if(!warns(key)){SwitchStyle.apply(sw,mAccent,switchTrackOff(),mOnAccent,mTextSecondary);return;}
 
         sw.setThumbTintList(new ColorStateList(new int[][]{new int[]{android.R.attr.state_checked},new int[]{}},new int[]{mOnAccent,mTextSecondary}));
 
-        if(StoreBlocker.UNLOCK_KEY.equals(key)){
+        if(warns(key)){
             if(!(sw.getTrackDrawable() instanceof OemSwitchTrack)){sw.setTrackTintList(null);sw.setTrackDrawable(new OemSwitchTrack(sw.getTrackDrawable()));}
 
             sw.getTrackDrawable().setState(sw.getDrawableState());sw.invalidate();return;
@@ -3621,13 +3849,13 @@ public class SettingsActivity extends Activity {
         String anchor=getIntent().getStringExtra("search_anchor");if(anchor==null||mPageScroll==null)return;getIntent().removeExtra("search_anchor");
         if(anchor.equals("@PatronAccount")){PatronAccount.open(this);return;}
         if(anchor.equals("@PatronPaper")){PatronPaper.open(this,0,null);return;}
+        if(anchor.startsWith("@Join")){JoinBloom.open(this,null,anchor.length()==6?Math.max(0,Math.min(5,anchor.charAt(5)-48)):0);return;}
         if(anchor.equals("@EsimPurchase")){EsimPurchase.open(this);return;}
         View found=findSearchAnchor(mPageScroll,anchor);if(found==null&&mSwitches.containsKey(anchor))found=(View)mSwitches.get(anchor).getParent();if(found==null)return;
         revealView(found);
     }
     private void revealView(View found){
         if(found==null||mPageScroll==null)return;
-        if(mDropPanel!=null&&mDropPanel.getVisibility()!=View.VISIBLE)for(View v=found;v!=null;v=v.getParent() instanceof View?(View)v.getParent():null)if(v==mDropPanel){dropTo(true,false);break;}
         java.util.List<View> chain=new java.util.ArrayList<View>();
         for(View v=found;v!=null&&v!=mPageScroll;v=v.getParent() instanceof View?(View)v.getParent():null)chain.add(v);
         View row=chain.size()>=3?chain.get(chain.size()-3):found;
@@ -3685,7 +3913,7 @@ public class SettingsActivity extends Activity {
             flags |= 0x00000010;
         }
 
-        decor.setSystemUiVisibility(flags);
+        decor.setSystemUiVisibility(flags); AppBars.page(this);
     }
 
     private int sys(String name, int fallback) {

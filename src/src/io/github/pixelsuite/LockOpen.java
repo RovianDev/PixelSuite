@@ -17,7 +17,7 @@ final class LockOpen {
     private static volatile boolean sOpen, sPanel;
     private static volatile Set<String> sApps = Collections.emptySet();
 
-    private static volatile String sSession;
+    private static volatile String sSession, sFeed; static final String FEED = "feed!";
 
     private static volatile int sSetup = -1, sReported = -1;
     private static Context sContext;
@@ -30,6 +30,8 @@ final class LockOpen {
         if (record == null) throw new ClassNotFoundException("com.android.server.wm.ActivityRecord");
         Set<Object> hooks = Xp.hookAllMethods(record, "canShowWhenLocked", new Xp.Callback() {
             @Override protected void afterHookedMethod(Xp.Param p) {
+                String feed = sFeed; if (sFromFeed && !Boolean.TRUE.equals(p.getResult()) && fromFeed(p.thisObject != null ? p.thisObject : p.args[0])) { p.setResult(Boolean.TRUE); return; }
+                if (feed != null && !Boolean.TRUE.equals(p.getResult())) { ComponentName over = component(p.thisObject != null ? p.thisObject : p.args[0]); if (over != null && feed.equals(over.getPackageName()) && setupAllowed(feed) && SideFeed.lock(sContext) && SideFeed.links(sContext) && mine(p.thisObject != null ? p.thisObject : p.args[0])) { p.setResult(Boolean.TRUE); return; } }
                 if (!sPanel) return;
                 String session = sSession;
                 if (session == null) return;
@@ -54,6 +56,13 @@ final class LockOpen {
             }
         });
         if (hooks.isEmpty()) throw new NoSuchMethodException("ActivityRecord.canShowWhenLocked");
+        try {
+            if (Xp.hookAllMethods(record, "finishIfPossible", new Xp.Callback() { @Override protected void beforeHookedMethod(Xp.Param p) {
+                String feed = sFeed; if (feed == null || p.args.length < 3) return; ComponentName c = component(p.thisObject); if (c == null || !feed.equals(c.getPackageName()) || !mine(p.thisObject)) return;
+                if (Boolean.TRUE.equals(Xp.callMethod(p.thisObject, "isRootOfTask")) && Boolean.TRUE.equals(Xp.callMethod(p.thisObject, "isVisibleRequested"))) SideFeed.storyEnds();
+            } }).isEmpty()) throw new NoSuchMethodException("finishIfPossible"); Health.solved("SideFeed", "Story closes");
+            if (Xp.hookAllMethods(record, "deliverNewIntentLocked", new Xp.Callback() { @Override protected void beforeHookedMethod(Xp.Param p) { if (sContext == null || !sFromFeed && sFeed == null || p.args.length < 4) return; given(p.thisObject, p.args[3]); } }).isEmpty()) throw new NoSuchMethodException("deliverNewIntentLocked");
+        } catch (Throwable t) { Health.problem("SideFeed", "Story closes", "The page turns black for a moment when you leave a story on the lock screen: " + t); }
         sInstalled = true;
         android.os.HandlerThread thread = new android.os.HandlerThread("PixelSuiteLockOpen");
         thread.start();
@@ -91,7 +100,7 @@ final class LockOpen {
 
             c.registerReceiver(new android.content.BroadcastReceiver() {
                 @Override public void onReceive(Context context, android.content.Intent intent) {
-                    sSession = null;
+                    boolean had = sSession != null || sFeed != null; sSession = null; sFeed = null; if (had) covered();
                     try { Settings.Secure.putString(sContext.getContentResolver(), WidgetPanel.LOCK_SESSION_KEY, null); } catch (Throwable ignored) { }
                 }
             }, new android.content.IntentFilter(android.content.Intent.ACTION_SCREEN_OFF), null, sWorker);
@@ -102,6 +111,11 @@ final class LockOpen {
         load(c);
     }
 
+    private static void covered() {
+        try {
+            Object atms = Xp.callStaticMethod(Class.forName("android.os.ServiceManager"), "getService", "activity_task"); synchronized (Xp.getObjectField(atms, "mGlobalLock")) { Object all = Xp.getObjectField(atms, "mRootWindowContainer"); all.getClass().getMethod("ensureActivitiesVisible").invoke(all); } Health.solved("SideFeed", "Screen off");
+        } catch (Throwable t) { Health.problem("SideFeed", "Screen off", "The lock screen may stay black after the screen was off in a story: " + t); }
+    }
     private static void load(Context c) {
         if (c == null) return;
         try { sPanel = Settings.Secure.getInt(c.getContentResolver(), WidgetPanel.LOCK_KEY, 0) == 1; } catch (Throwable t) { sPanel = false; }
@@ -112,7 +126,8 @@ final class LockOpen {
             String v = Settings.Secure.getString(c.getContentResolver(), WidgetPanel.LOCK_SESSION_KEY);
             int bar = v == null ? -1 : v.indexOf('|');
             String what = v == null || v.isEmpty() ? null : bar >= 0 ? v.substring(0, bar) : v;
-            sSession = what == null || what.isEmpty() || "null".equals(what) ? null : what;
+            boolean feed = what != null && what.startsWith(FEED); sFeed = feed ? what.substring(FEED.length()) : null;
+            sSession = what == null || what.isEmpty() || "null".equals(what) || feed ? null : what;
         } catch (Throwable t) { sSession = null; }
         try {
             String v = Settings.Secure.getString(c.getContentResolver(), WidgetPanel.LOCK_CONFIG_KEY);
@@ -121,10 +136,41 @@ final class LockOpen {
         } catch (Throwable t) { sSetup = -1; }
     }
 
+    private static volatile boolean sFromFeed; private static int sAsked;
+    static void feed(int how) { sFromFeed = how == 2; if (how > 0) { sFeed = null; sSince = 0; } if (how == 2) sOpenedAt = System.currentTimeMillis(); }
+
+    private static volatile long sOpenedAt, sSince; private static java.lang.ref.WeakReference<Object> sStoryTask = new java.lang.ref.WeakReference<Object>(null), sGiven = new java.lang.ref.WeakReference<Object>(null); private static final long STARTS = 3000;
+    private static boolean mine(Object activity) {
+        try {
+            long since = sSince; if (since == 0) return false; if (((Number) Xp.getObjectField(activity, "createTime")).longValue() < since - 5 && sGiven.get() != activity) return false;
+            Object task = Xp.callMethod(activity, "getTask"); if (System.currentTimeMillis() - since < STARTS) { sStoryTask = new java.lang.ref.WeakReference<Object>(task); return true; } return task != null && task == sStoryTask.get();
+        } catch (Throwable t) { Health.problem("SideFeed", "Links", "Can't tell a story from the app's other pages, so it stays behind the lock screen: " + t); return false; }
+    }
+
+    static void sendBack() {
+        sWorker.post(() -> { try {
+            Object task = sStoryTask.get(); if (task == null || sFeed == null) return; Object atms = Xp.callStaticMethod(Class.forName("android.os.ServiceManager"), "getService", "activity_task"); synchronized (Xp.getObjectField(atms, "mGlobalLock")) { Xp.callMethod(Xp.callMethod(task, "getRootTask"), "moveTaskToBack", task); }
+        } catch (Throwable t) { Health.problem("SideFeed", "Story closes", "The home swipe can't close a story: " + t); } });
+    }
+
+    private static void given(Object activity, Object from) {
+        ComponentName c = component(activity); if (c == null || from == null) return; String pkg = c.getPackageName(); long now = System.currentTimeMillis();
+        if (sFromFeed && SideFeed.GOOGLE.equals(from) && !SideFeed.GOOGLE.equals(pkg)) { sGiven = new java.lang.ref.WeakReference<Object>(activity); if (SideFeed.links(sContext) && setupAllowed(pkg)) { sSince = now; sFeed = pkg; } else asks(activity); }
+        else if (pkg.equals(sFeed) && pkg.equals(from)) { if (now - sSince < STARTS) sGiven = new java.lang.ref.WeakReference<Object>(activity); else asks(activity); }
+    }
+    private static void asks(Object activity) { if (sAsked != System.identityHashCode(activity)) { sAsked = System.identityHashCode(activity); sWorker.post(() -> FeedLinks.sendAsMe(sContext, new android.content.Intent(FeedLinks.WAITS).setPackage("com.android.systemui").addFlags(android.content.Intent.FLAG_RECEIVER_FOREGROUND))); } }
+    private static boolean fromFeed(Object activity) {
+        try {
+            Field by = activity == null ? null : field(activity.getClass(), "launchedFromPackage"); if (by == null) { Health.problem("SideFeed", "Links", "Stories can't open in front of the lock screen, this part of Android changed"); sFromFeed = false; return false; }
+            ComponentName c = component(activity); if (c == null || !SideFeed.GOOGLE.equals(by.get(activity)) || SideFeed.lock(sContext) == false) return false; String pkg = c.getPackageName(); long made = ((Number) Xp.getObjectField(activity, "createTime")).longValue(); if (made < sOpenedAt - 5) return false;
+            if (SideFeed.links(sContext) && !SideFeed.GOOGLE.equals(pkg) && setupAllowed(pkg)) { if (!pkg.equals(sFeed) || made > sSince) sSince = made; sFeed = pkg; return mine(activity); }
+            asks(activity);
+        } catch (Throwable t) { Health.problem("SideFeed", "Links", String.valueOf(t)); } return false;
+    }
     private static boolean setupAllowed(String pkg) {
         if (pkg == null || pkg.indexOf('/') >= 0) return false;
         for (String always : WidgetPanel.LOCK_ALWAYS_ASK) if (always.equals(pkg)) return false;
-        return true;
+        return !FeedLinks.SHARES.equals(pkg);
     }
 
     private static boolean allowed(String pkg) {

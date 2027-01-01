@@ -1,3 +1,169 @@
+## v4.0.0
+🎆 **Frohes neues Jahr!** Danke für ein großartiges Jahr. Das ist mein bisher größtes Update, und es ist mein Neujahrsgeschenk an euch.
+
+**💎 Patreon**
+
+🚗 Neues Android Auto
+• **Neues Design**: Hol dir Googles neues Android Auto-Design schon heute, mit Karten über den ganzen Bildschirm und Widgets.
+• **Jede App in deinem Auto**: Öffne jede App von deinem Handy auf dem Bildschirm deines Autos, während du parkst, zum Beispiel YouTube, einen Browser oder ein Spiel.
+• **Geteilte Ansicht**: Nutze zwei Apps nebeneinander. Zieh die Linie dazwischen, um ihre Größe zu ändern. Zwei Videos können gleichzeitig laufen.
+• **Video während der Fahrt**: Apps bleiben auf dem Bildschirm des Autos, während du fährst. Das ist standardmäßig aus und geschieht auf eigene Gefahr. Bitte fahr vorsichtig.
+• **Dein Handy in deinem Auto**: Zeigt dein ganzes Handy auf dem Bildschirm des Autos, und du steuerst es, indem du diesen Bildschirm berührst.
+• **Auto-Tastatur**: Eine Tastatur für den Bildschirm des Autos, mit deinen Gboard-Sprachen. Du kannst ihre Größe ändern und sie verschieben.
+• **Kartenkachel**: Die Kachel neben der Karte kann zeigen, was auf deinem Handy läuft, oder eine ganze App.
+• **Meine Apps**: Ein Tab nur mit den Apps, die du auswählst, damit du nicht durch alle scrollen musst.
+• **Apps anheften**: Wähle, welche Apps in der Leiste des Autos bleiben, und ihre Reihenfolge.
+• **Neu anordnen**: Schieb Tabs, Apps und Lieblingskontakte dorthin, wo du sie haben willst.
+• **Apps ausblenden**: Entferne Apps, die du in deinem Auto nicht sehen willst.
+• **Apps im Querformat**: Wähle Apps, die sich quer öffnen, damit sie den Bildschirm des Autos füllen.
+• **Zwischen Tabs wischen**: Wische nach links oder rechts, um in der App-Liste und auf der Telefonseite den Tab zu wechseln.
+• **Wähltastatur im Auto**: Die Telefonseite hat einen Tab „Wählen“, der die Wähltastatur sofort öffnet, mit runden Tasten, die leichter zu treffen sind.
+• **Zurück-Taste**: Ergänzt in der Leiste des Autos eine Zurück-Taste, die wie die auf deinem Handy funktioniert.
+• **Automatischer Hotspot**: Dein Hotspot schaltet sich ein, wenn sich dein Handy mit dem Auto verbindet, und aus, wenn du gehst.
+• **Kein Ballast in YouTube**: Entfernt Shorts und Community-Beiträge, sodass du nur Videos und Playlists siehst. Funktioniert im Auto und auf dem Handy.
+• **Drei Videos nebeneinander**: YouTube zeigt in der geteilten Ansicht drei statt zwei Videos nebeneinander.
+• **Keine Vibration**: Dein Handy vibriert nicht jedes Mal, wenn du den Bildschirm des Autos berührst.
+• **Live-Vorschau**: Die Einstellungsseite zeigt den Bildschirm deines Autos, sodass du jede Änderung vor der Fahrt siehst.
+• **Keine überraschenden Updates**: Der Play Store kann Android Auto und YouTube nicht von selbst aktualisieren, weil eine neue Version diese Funktionen kaputt machen kann.
+
+🧩 Neue Feeds, Chrome+, Gboard+ und mehr
+• **Google-Feed auf beiden Seiten**: Öffne den Google-Feed von links oder rechts, auf dem Startbildschirm und dem Sperrbildschirm.
+• **Neue Art, den Google-Feed zu öffnen**: Ich habe eine neue Technik entwickelt, um den Google-Feed zu öffnen. Sie ist viel flüssiger und zuverlässiger als Googles eigene.
+• **Feeds-Seite**: Die Einstellungen für deine Widgets und den Google-Feed sind jetzt auf einer Seite.
+• **Flüssigere Feeds**: Dein Bildschirm wechselt nur während des Wischens zum Google-Feed dynamisch auf bis zu 120 Hz und geht danach wieder herunter, um Akku zu sparen. Auch deine Widgets öffnen sich jetzt ab dem ersten Wischen flüssig.
+• **Chrome+ Schnellwahl-Sync**: Füge auf einem Handy eine Website zu deiner Schnellwahl hinzu, und sie erscheint auch auf deinen anderen Handys.
+• **Chrome+ Symbole**: Websites haben schärfere Symbole, und eine neue Taste „Symbol zurücksetzen“ bringt das ursprüngliche zurück. Dein Kontobild erscheint jetzt auch in Chrome.
+• **Gboard+**: Das Milchglas ist klarer, die Tasten können durchsichtig sein, und du kannst < und > auf der ?123-Seite neben die Leertaste legen.
+• **Pixel-Suche**: Du kannst ihren Hintergrund jetzt auch ohne Milchglas durchsichtig machen.
+• **Pixel PDF**: Zoome hinein und bewege die Seite mit zwei Fingern in jede Richtung.
+
+📞 Neuer Pixel dialer 1.4
+• **Zwei Leitungen**: Wenn du zwei SIMs hast, halte die Anruftaste gedrückt, um zu wählen, mit welcher du anrufst.
+• **Kopierte Aufnahmen**: Kopiere alte Aufnahmen auf dein Handy, und sie erscheinen in der App mit Name, Datum und Länge.
+• **WhatsApp-Anrufe**: Deine Videos von WhatsApp-Anrufen bekommen ein eigenes Album in deiner Galerie.
+• **Schnellere Aufnahmen**: Die Liste lädt in Sekunden, selbst mit Tausenden von Aufnahmen.
+
+💛 Neue Mitgliedschaft
+• **Buy Me a Coffee**: Du kannst jetzt auch dort Mitglied werden, für 5 $ im Monat oder 50 $ im Jahr. Es schaltet dieselben Funktionen frei wie Patreon.
+• **Automatisch freigeschaltet**: Bezahle bei Buy Me a Coffee mit einem Google-Konto, das auf deinem Handy ist, und Pixel Suite öffnet sich und schaltet sich von selbst frei. Es gilt für ein Handy gleichzeitig.
+• **Exklusiver Code**: Jedes Mitglied bei Buy Me a Coffee bekommt einen Code, der sich nie ändert. Damit meldest du dich mit einem Tippen wieder an oder wechselst auf ein neues Handy.
+• **Daten deiner Mitgliedschaft**: Sieh, seit wann du dabei bist und wann sich deine Mitgliedschaft verlängert.
+• **Telegram für Mitglieder**: Eine private Gruppe für Mitglieder, der du direkt aus der App beitreten kannst.
+
+✨ Neue Funktionen
+• **Arbeitsbereich**: Nutze fünf Apps auf einem Bildschirm. Eine ist groß, die anderen vier laufen darunter. Tippe auf eine kleine App, um sie mit der großen zu tauschen. Du kannst bis zu sechs App-Gruppen speichern, zum Beispiel eine für die Arbeit und eine für Spiele.
+• **Kamerainsel**: Anrufe, Timer, Musik, Taschenlampe und Ladevorgang erscheinen in einer kleinen Blase um die Frontkamera. Tippe darauf, um sie zu steuern.
+• **Zuschneiden mit drei Fingern**: Halte drei Finger auf den Bildschirm, umrande den gewünschten Teil und speichere oder teile nur diesen Teil.
+• **Touch-Sperre**: Sperrt den Touchscreen, während ein Video weiterläuft, damit deine Kinder oder nasse Hände nichts drücken können. Zum Entsperren drückst du die Ein-/Aus-Taste oder eine Lautstärketaste.
+• **Schütteln oder drehen**: Schüttle oder drehe dein Handy zweimal, um die Taschenlampe einzuschalten oder die Kamera oder Wallet zu öffnen. Mach es noch einmal, um es zu beenden.
+• **App-Lautstärke**: Jede App, die Ton abspielt, bekommt einen eigenen Lautstärkeregler. So machst du ein Spiel leiser und deine Musik bleibt laut.
+• **Hotspot mit USB**: Schließe dein Handy an einen Computer an, um dein Internet zu teilen und über dasselbe Kabel weiter Dateien zu kopieren.
+• **Randlicht**: Die Ränder deines Bildschirms leuchten, wenn eine Benachrichtigung ankommt. Die Farbe wählst du.
+• **Root behalten**: Installiere ein Systemupdate, ohne Root zu verlieren. Pixel Suite stellt es wieder her, bevor du neu startest.
+• **APK teilen**: Halte eine App auf dem Startbildschirm gedrückt und schick ihre APK an Freunde.
+
+📶 Neue Statusleiste
+• **Uhr**: Zeige den Tag oder das Datum neben der Uhrzeit, ändere ihre Größe oder mach sie fett.
+• **Ladeleistung**: Sieh, mit wie viel Watt dein Handy lädt oder wie viel es verbraucht, und wie warm es ist.
+• **Akku-Stil**: Mach aus dem Akkusymbol einen Kreis, einen Kreis mit Prozentzahl oder nur die Prozentzahl.
+• **Akkulinie**: Eine dünne Linie am oberen Bildschirmrand wird kürzer, je leerer dein Akku wird.
+• **Netzwerkgeschwindigkeit**: Sieh deine Download- und Upload-Geschwindigkeit live.
+• **Wischen für die Helligkeit**: Fahre mit dem Finger über die Statusleiste, um die Helligkeit zu ändern.
+• **Doppeltippen zum Ausschalten des Bildschirms**: Tippe doppelt auf die Statusleiste und dein Handy wird gesperrt.
+• **Seitlicher Abstand**: Rücke die Uhr und die Symbole näher an die Ränder oder weiter davon weg.
+• **Benachrichtigungssymbole**: Wähle, wie viele Symbole angezeigt werden, bevor sie zu einem Punkt werden.
+• **Symbole ausblenden**: Entferne Symbole, die du nicht sehen willst, zum Beispiel Bluetooth, VPN oder Roaming. Das Weckersymbol kann ausgeblendet bleiben, bis dein Wecker bald klingelt.
+
+🎛️ Neue Schnelleinstellungen und Benachrichtigungen
+• **Bild oben**: Lege deinen Hintergrund oder ein beliebiges Foto hinter die Uhr und die Kacheln.
+• **15 neue Kacheln**: Schalte Dinge direkt aus dem Panel ein und aus, zum Beispiel Touch-Sperre, Arbeitsbereich, App-Lautstärke, Screenshot, 5G, Mobile Daten und Privates DNS.
+• **Anordnung der Kacheln**: Wähle, wie viele Kacheln und Reihen du siehst, ihre Form und ihre Farbe.
+• **Farbe der Lautstärkeregler**: Gib den Lautstärkereglern jede Farbe, die dir gefällt.
+• **Prozentwerte**: Sieh Helligkeit und Lautstärke als genaue Zahl auf den Reglern.
+• **Mobile Daten**: Sieh direkt unter den Kacheln, wie viele Daten du verbraucht hast.
+• **Mediaplayer**: Ersetzt den welligen Fortschrittsbalken durch einen geraden und macht die Lautsprechertaste kleiner.
+• **Anzeigedauer**: Wähle, wie lange eine Benachrichtigung auf dem Bildschirm bleibt, von 2 Sekunden bis 1 Minute.
+• **Aufgeklappte Benachrichtigungen**: Benachrichtigungen öffnen sich von selbst ganz, sodass du sie lesen kannst, ohne sie herunterzuziehen.
+• **Ruhe, während du dein Handy nutzt**: Benachrichtigungen klingeln und vibrieren nicht, während du am Handy bist. Anrufe und Wecker schon.
+
+🔒 Neuer Sperrbildschirm
+• **Ladeinfos**: Zeigt Watt und Temperatur neben dem Ladetext.
+• **Aufgeräumter Sperrbildschirm**: Blende die Statusleiste und den Hinweis zum Entsperren durch Wischen aus.
+• **Keine PIN alle 72 Stunden**: Android fragt alle 3 Tage nach deiner PIN, auch wenn du deinen Fingerabdruck nutzt. Das hört damit auf.
+• **Keine Ladeanimation**: Entfernt die Welle, die beim Anschließen über den Bildschirm läuft.
+
+🔊 Neue Tonoptionen
+• **Lautstärketasten steuern immer Medien**: Sie ändern die Medienlautstärke, auch wenn nichts läuft.
+• **Der erste Druck ändert die Lautstärke**: Normalerweise zeigt der erste Druck nur den Regler. Jetzt ändert er die Lautstärke sofort.
+• **Lautstärkestufen**: Wähle, wie oft du drücken musst, um von stumm bis voll zu kommen, für feinere Abstufungen.
+• **Halten zum Songwechsel**: Halte bei ausgeschaltetem Bildschirm Lauter gedrückt für den nächsten Song oder Leiser für den vorherigen.
+• **Keine Lautstärkewarnung**: Entfernt die Meldung, die dich aufhält, wenn du deine Kopfhörer lauter machst.
+
+⚙️ Neue Systemoptionen
+• **Zurück-Wischen**: Wähle, welcher Teil des Rands zum Zurückgehen funktioniert, und schalte die Vibration dabei aus.
+• **Gestenleiste**: Ändere Größe und Farbe der Linie am unteren Bildschirmrand.
+• **Animationsgeschwindigkeit**: Mach Animationen schneller oder langsamer.
+• **Drehung**: Lass den Bildschirm auch auf den Kopf drehen und blende die kleine Drehtaste aus.
+• **Bildschirmaufnahme**: Startet sofort, ohne den Countdown von 3 Sekunden.
+• **Screenshots**: Mach sie ohne Ton und ohne die Statusleiste im Bild.
+• **Bubbles**: Wähle Apps, die sich immer in einer schwebenden Blase öffnen. Auch Links können sich darin öffnen.
+• **Links in jeder App öffnen**: Tippe auf einen Link und wähle aus allen Apps, die ihn öffnen können.
+• **Aufgeräumte Menüs**: Entferne Apps, die du nie nutzt, aus dem Teilen-Menü, dem Menü „Öffnen mit“ und dem Textmenü.
+• **Apps aus den letzten Apps ausblenden**: Ausgewählte Apps erscheinen nicht in deinen letzten Apps.
+• **Automatisch ausschalten**: Bluetooth, WLAN und Hotspot schalten sich selbst aus, wenn eine Weile nichts verbunden war.
+• **WLAN- und Bluetooth-Kacheln**: Android schaltet beides am nächsten Tag wieder ein. Jetzt bleibt aus auch aus.
+• **Widgets aktuell halten**: Widgets bleiben nach einem App-Update nicht mehr leer und folgen dem hellen und dunklen Modus.
+• **Weniger Pop-ups**: Blendet die Meldungen zu niedrigem Akku, Geräteprotokollen und Zwischenablage aus.
+• **Energiesparmodus behält dein Design**: Dein Handy bleibt im hellen Modus, wenn sich der Energiesparmodus einschaltet.
+• **Tippen durch Überlagerungen**: Tasten funktionieren weiter, wenn eine App wie ein Blaulichtfilter über dem Bildschirm liegt.
+• **Einstellungen-App**: Ergänzt „Nie“ beim Bildschirm-Timeout und zeigt mehr Details zu jeder App.
+
+🔄 Geändert
+• **Kein Ärger**: Schaltet jetzt dein ganzes Handy stumm, auch Medien. Nur Wecker klingeln noch.
+• **Sichere Versionen**: Hat eine App eine Version, die ich nicht getestet habe, steht rot „Unsicher“ daneben, mit einem grünen Link zur sicheren Version.
+• **Reglersperre**: Tippe auf das Schloss an einem Regler, damit du ihn beim Scrollen nicht aus Versehen verschiebst.
+• **Einfachere Einstellungen**: Ich habe mehr als hundert Namen und Beschreibungen neu geschrieben, und du musst nicht mehr auf einen Pfeil tippen, um die Optionen einer Funktion zu sehen.
+
+🎨 Schneller und flüssiger
+• **Pixel Suite**: Seiten öffnen sich fast sofort, und die App braucht weniger Arbeitsspeicher.
+• **Federnde Seiten**: Jede Seite und Liste gibt oben und unten nach und federt zurück.
+• **Ordner**: Ihre Menüs öffnen und schließen sich so flüssig wie die der Apps.
+• **Gesundheitscheck**: Er prüft jede neue Funktion und sagt dir, wenn ein App-Update eine davon kaputt macht.
+
+🛠️ Patreon-Fehlerbehebungen
+• **Anmeldung**: Behebt ein Problem, bei dem du nach der Anmeldung selbst zu Pixel Suite zurückkehren musstest.
+• **Anmeldung**: Behebt ein Problem, bei dem deine Funktionen in seltenen Fällen nach der Anmeldung gesperrt blieben.
+• **Startbildschirm**: Behebt ein Problem, bei dem Pixel dialer und Pixel PDF ihren Platz verloren, nachdem du wieder beigetreten warst.
+• **Gboard+**: Behebt ein Problem, bei dem die Milchglas-Tastatur beim Öffnen oder Schließen die Farbe wechselte.
+• **Gboard+**: Behebt ein Problem, bei dem einige Funktionen nach einem Neustart weg waren.
+• **Chrome+**: Behebt ein Problem, bei dem das neueste Chrome unten zwei Leisten zeigte.
+• **Chrome+**: Behebt ein Problem, bei dem sich Chrome schloss, wenn du von einer Website zurückgingst.
+• **Chrome+**: Behebt ein Problem, bei dem eine Website in der Schnellwahl blieb, nachdem du sie in einen Ordner verschoben hattest.
+• **Pixel-Suche**: Behebt ein Problem, bei dem lange Rechnungen wie 2500-120-35 kein Ergebnis brachten.
+• **Pixel-Suche**: Behebt ein Problem, bei dem Lieblingskontakte Buchstaben statt ihrer Bilder zeigten.
+• **Pixel dialer**: Behebt ein Problem, bei dem WhatsApp-Anrufe WhatsApp öffneten, aber nie starteten.
+• **Pixel dialer**: Behebt ein Problem, bei dem ältere Aufnahmen nicht abgespielt oder geteilt werden konnten.
+• **Pixel dialer**: Behebt ein Problem, bei dem Aufnahmen in anderen Ordnern nicht erschienen.
+• **Pixel dialer**: Behebt ein Problem, bei dem die Tontaste „Telefon“ anzeigte, obwohl eine Uhr oder ein Headset verbunden war.
+• **Pixel dialer**: Behebt ein Problem, bei dem die Anrufblase über dem Anrufbildschirm blieb.
+• **Pixel dialer**: Behebt ein Problem, bei dem der Name eines neuen Kontakts erst nach einer Weile in deinen Anrufen erschien.
+
+🛠️ Behoben
+• **Nicht nerven**: Behebt ein Problem, bei dem WhatsApp-Anrufe mit neueren WhatsApp-Versionen trotzdem klingelten.
+• **Nicht nerven**: Behebt ein Problem, bei dem beim Zurückrufen einer blockierten Nummer gefragt wurde, welche App verwendet werden soll.
+• **Sichern & Wiederherstellen**: Behebt ein Problem, bei dem eine App nicht wiederhergestellt werden konnte, wenn ihre Sicherung eine andere Signatur hatte.
+• **Ein-/Aus-Taste zweimal drücken**: Behebt ein Problem, bei dem der erste Druck den Bildschirm ausschaltete.
+• **Play Store-Blocker**: Behebt ein Problem, bei dem die Zahl der blockierten Apps falsch war.
+• **Ordner**: Behebt ein Problem, bei dem ein Ordner und sein Menü nach dem Dezember-Update verschiedene Farben hatten.
+• **Bildschirmrekorder**: Behebt ein Problem, bei dem „Video gespeichert“ kurz in der falschen Farbe erschien.
+• **Toasts**: Behebt ein Problem, bei dem die kleinen Meldungen beim Erscheinen grau aussahen.
+• **Einstellungen**: Behebt ein Problem, bei dem der Schalter „Diese SIM verwenden“ beim Scrollen flackerte.
+• **Datenschutz & Sicherheit**: Behebt ein Problem, bei dem sich die Seite auf Handys ohne Displaysperre von selbst schloss.
+• **Gesundheitscheck**: Behebt ein Problem, bei dem er in seltenen Fällen Probleme nach einem Neustart übersah.
+• **Arabisch, Persisch und Hebräisch**: Behebt ein Problem, bei dem Wörter in manchen Texten in der falschen Reihenfolge standen.
+
+Neue Optionen sind aus, bis du sie einschaltest. Starte dein Handy nach der Installation neu.
+
 ## v3.2.8
 ✨ Neu
 • **Pixel Kamera behält deine manuellen Einstellungen**: Verschlusszeit, ISO, Fokus, Weißabgleich, Belichtung und Schatten bleiben so, wie du sie eingestellt hast, wenn du die Kamera wieder öffnest. Kein erneutes Einstellen von 1/60 bei flackerndem Licht mehr. Stell etwas in der Kamera wieder auf Automatisch, damit es vergessen wird. (Sonstiges › Pixel Kamera)
@@ -33,248 +199,5 @@
 
 🧪 Ein Versuch zu beheben
 • **Doppeltippen zum Sperren** schaltete den Bildschirm aus, während du deine PIN auf dem Bildschirm „PIN zur Erhöhung der Sicherheit erforderlich“ eingibst (GitHub-Issue #5). (Gesten › Zum Aktivieren tippen oder doppeltippen)
-
-Über die aktuelle Version installieren und neu starten.
-
-## v3.2.6
-🔄 Änderungen am Halte-Menü
-• **Beide gleichzeitig öffnen** und **Ein Feld** sind weg: Ich wollte sie schon in 3.2.5 entfernen, habe aber vergessen, sie aus diesem Build zu nehmen. Jedes Halte-Menü nutzt jetzt die getrennten Karten des Pixel-Launchers in deinem Look. (Sie waren unter Pixel-Launcher › Halte-Menü)
-• **Pixel Suite-Bereich**: Sein Schalter steht jetzt oben auf der Seite neben **Pixel Suite-Verknüpfungen** und ist für alle an. Schalte ihn aus, und die Verknüpfungen von Pixel Suite stehen einfach in der Liste des Menüs. (Pixel-Launcher › Halte-Menü)
-
-🐞 Fehlerbehebungen in Pixel Suite
-• **Play Store-Blocker**: Wenn **OEM-Apps freigeben** an ist, kannst du WhatsApp abwählen und aktualisieren lassen. Solange **WhatsApp-Anrufe blockieren** an war, blieb es gesperrt und ließ sich nicht abwählen. (OTA- & Store-Blocker › Play Store-Blocker › Apps auswählen)
-• **Persisch, Arabisch, Hebräisch**: Auf den Seiten von Pixel Suite steht der Text jeder Option wieder neben ihrem Symbol statt darunter.
-
-Über die aktuelle Version installieren und neu starten.
-
-## v3.2.5
-Gesundheitscheck, ein Halte-Menü, das du selbst anordnest, Keep-Synchronisierung nach deinem Wunsch und eine Anrufkarte, die in Pixel Telefon oben bleibt, Google Wallet auf der Ein-/Aus-Taste und viele Fehlerbehebungen.
-
-✨ Neu
-• **Gesundheitscheck** (unten auf der Hauptseite von Pixel Suite): Jede Funktion prüft sich jetzt selbst, so siehst du auf einen Blick, was auf deinem Handy funktioniert (grün), was nicht (rot), was deine App-Version nicht unterstützt (gelb) und deine Patreon-Funktionen (blau). Tippe auf eine Funktion, um zu sehen, wo sie läuft. Selbst getestet und alles in Ordnung? Tippe auf das **!** daneben und wähle **Als normal markieren**. Probleme, die ein Update behoben hat, verschwinden von selbst, sobald du es installierst. Er zeigt dir auch, wenn LSPosed im abgesicherten Modus ist.
-• **Bericht teilen**: Funktioniert etwas nicht? Tippe einfach auf **Bericht teilen** und sende ihn. Es ist eine einzige Datei mit allem, was zur Behebung nötig ist, inklusive der Protokolle von LSPosed und des vollständigen Systemprotokolls, du musst also nichts aus LSPosed teilen, und du siehst, was gerade passiert, während die Datei vorbereitet wird (Systemprotokoll wird gesammelt…, APK wird extrahiert…).
-• **Einen Fehler gefunden? Sag es mir auf Telegram**: Teile Probleme und Fehler immer zusammen mit deinem Bericht in **[Bug reports](https://t.me/RovianDev/5)** und stelle alle Fragen in **[Help](https://t.me/RovianDev/7)**.
-• **Nur das Nötige**: Der Bericht enthält nur Protokolle, die für Fehlerbehebungen gebraucht werden, und es werden keine persönlichen Daten oder Informationen gesammelt. Funktioniert eine Funktion mit deiner Version einer App nicht mehr, geht die APK dieser App mit, damit es behoben werden kann; das entscheidet der Schalter **APK der App bei Bedarf teilen**, der für deinen ersten Bericht an bleibt.
-• **Ordne dein Halte-Menü**: zwei Listen, Pixel Suite-Verknüpfungen und Pixel launcher-Verknüpfungen (App-Info, App pausieren, Widgets, Entfernen, Bubble). Jede Verknüpfung hat einen Schalter zum Ausblenden und einen Griff, um sie an ihren Platz zu ziehen. (Pixel-Launcher › Halte-Menü)
-• **Pixel Suite-Bereich**: Behalte die Verknüpfungen von Pixel Suite in einem eigenen Bereich des Halte-Menüs; tippe darauf, um ihn zu öffnen oder zu schließen, und wähle, ob er zusammen mit den Verknüpfungen offen bleiben darf. (Pixel-Launcher › Halte-Menü)
-• **Google Wallet mit zweimal Drücken der Ein-/Aus-Taste öffnen**: Wähle einfach **Wallet (Original)**. (Schaltflächen › Ein-/Aus-Taste zweimal drücken)
-
-💎 Patreon
-• **Pixel Telefon: Keep-Synchronisierung nach deinem Wunsch**: ein Schalter: an, eine Notiz geht von selbst zu Keep; aus, nur wenn du auf das Synchronisierungssymbol der Notiz tippst. Jede Notiz hat ein Synchronisierungssymbol und einen Papierkorb, und der Papierkorb fragt „Delete from Keep note?“, so entscheidest du, ob Keep seine Kopie behält. Deine Notizen bleiben immer in Pixel Telefon, und eine Synchronisierung dauert weniger als 2 Sekunden. (Pixel Telefon › Settings › Sync to Keep automatically / manually)
-• **Keep zeigt, wenn synchronisiert wird**: Das Keep-Symbol bekommt ein Pausezeichen und „Dialer-Notizen werden synchronisiert“, während Pixel Telefon eine Notiz schreibt, und öffnet sich wieder, sobald es fertig ist.
-• **Pixel Telefon: Dein Anruf bleibt oben**: Ein eingehender oder laufender Anruf erscheint in der Benachrichtigungsleiste als dieselbe Karte mit ihren Tasten (über Lautsprecher annehmen, ablehnen, annehmen, Ton, auflegen), über allen anderen Benachrichtigungen.
-• **Pixel Telefon: Wähle, wo du den Anruf hörst**: Halte die Ton-Taste gedrückt und Telefon, Lautsprecher und deine Uhr oder Kopfhörer klappen aus ihr heraus; tippe auf eins oder gleite darauf. Oder gib deiner Uhr eine eigene Taste anstelle von Halten. (Pixel Telefon › Settings › Sound during calls)
-• **Pixel Telefon: Über Lautsprecher annehmen**: Die Anrufkarte hat neben Annehmen eine Lautsprecher-Taste. Tippe darauf, um über den Lautsprecher anzunehmen, oder halte sie gedrückt, um stattdessen deine Uhr zu wählen.
-• **Pixel Telefon: Ordne die Anruftasten**: Schiebe Stumm, Wähltasten, Notizen, Halten, Ton und Aufnahme dorthin, wo du sie haben willst. (Pixel Telefon › Settings › In-call buttons)
-• **Widget-Feed**: Das Herunterziehen für die Pixel-Suche fühlt sich sauberer an: Die Menütaste folgt deinem Finger, und die Suche öffnet sich in einer flüssigen Bewegung aus ihr heraus, wenn du loslässt. Das klappt überall im Feed, sogar auf dem Datum oder dem Wetter.
-• **Pixel Telefon**: Das Wegwischen (und Zurückholen) der Such- und Wähltasten-Schaltflächen fühlt sich flüssiger an: Sie folgen deinem Finger, ohne gestaucht zu werden, und verschwinden in einer sauberen Bewegung, wenn du loslässt.
-• **Pixel Telefon**: flüssig auf 120-Hz-Bildschirmen, ohne kleine Ruckler mehr, wenn sich etwas öffnet oder schließt.
-• **Pixel Telefon**: Die Ton-Taste wechselt im selben Moment, in dem du tippst, egal wie schnell du tippst.
-
-🪄 Feinschliff
-• **Oberflächenstil Original**: Ordnermenüs, Ein Feld und das Halte-Menü des Startbildschirms nutzen dieselbe Kartenfarbe wie die eigenen Menüs des Pixel-Launchers.
-• **Menü des Startbildschirms**: Milchglas-Rand wie bei den anderen Menüs.
-• **Pixel Suite-Einstellungen im Halte-Menü des Startbildschirms**: Schalte sie mit dem neuen Schalter oben auf der Seite Pixel-Launcher neben dem Titel ein oder aus. (Pixel-Launcher)
-• **Seite Halte-Menü** aufgeräumt: Ihre Optionen sind danach gruppiert, was du gedrückt hältst (Apps, App-Verknüpfungen, Ordner, Startbildschirm). (Pixel-Launcher › Halte-Menü)
-• **Toasts**: Eine Meldung, die auf zwei Zeilen umbricht, ist zentriert.
-
-🛠️ Patreon-Fehlerbehebungen
-• **Google-Feed** (Googles eigene Fehler, behoben als Teil der Patreon-Unterstützung): Direkt nach dem Öffnen des Feeds zurück zum Startbildschirm wischen klappt immer, flüssig und ohne dass der Feed neu lädt, und in Sprachen, die von rechts nach links geschrieben werden, geht ein Zurückwischen in die richtige Richtung. Das Wischen zum Feed dunkelt den Startbildschirm nicht mehr ab und zeigt keine weiße Fläche mehr, bevor die Karten erscheinen, und der Feed bewegt sich wie der Widget-Feed: Er folgt deinem Finger, mit derselben Animation beim Loslassen. Alle Google-Feed-Änderungen von Pixel Suite gehören jetzt zu Patreon; ohne Patreon funktioniert der Feed genau so, wie Google ihn gemacht hat.
-• **Google-Feed in den dunklen Looks**: Öffnest du ihn direkt nach dem Start der Google-App, blitzt keine leere schwarze Seite mehr auf; die Karten blenden sanft ein.
-• **Chrome+**: Mach einen Screenshot in Chrome und die Option für einen **scrollenden Screenshot** ist jedes Mal da, auch nachdem Chrome im Hintergrund war (Chromes eigener Fehler, behoben als Teil der Patreon-Unterstützung).
-• **Gboard+**: Die Verknüpfungen unter der Symbolleiste verschwinden nicht mehr, nachdem du etwas kopierst oder mit der Weltkugel die Sprache wechselst, und das Zwischenablage-Symbol öffnet die Zwischenablage, auch während kopierter Text, ein Passwort oder ein anderer Vorschlag über der Tastatur angezeigt wird.
-• **Widget-Feed auf dem Sperrbildschirm**: Das Entsperren mit einem Muster funktioniert wieder, während der Feed an ist.
-• **Pixel-Suche**: Der Rechner kann subtrahieren (1318-896), das Verschieben der Tabs in Was durchsucht wird schließt Pixel Suite nicht mehr, die Symbole der Statusleiste nehmen die Farbe des Startbildschirms an, sobald die Suche schließt, und das Feld Suchleiste bearbeiten öffnet sich nicht mehr mit einer halb abgeschnittenen Zeile.
-• **Pixel Telefon**: Das Wechseln zwischen Telefon, Lautsprecher und deiner Uhr oder deinen Ohrhörern landet immer dort, wo du getippt hast, die Wähltasten-Schaltfläche schließt sich, ohne dass ihr Rand aufblitzt, nachdem ein Anruf auf die Uhr gewechselt hat, kannst du zurück zum Telefon wechseln, die Suchleiste und beide Schaltflächen sind im Schwarz-Design und in Super-Dunkel schwarz, und die Suche nach einem arabischen Namen reißt seine Buchstaben nicht mehr auseinander.
-• **Pixel PDF**: Smart-Scan speichert oder teilt nie ein leeres PDF, und die PDF-Liste scrollt nicht mehr in eine große leere Fläche.
-• **Werbeblocker**: „Werbung in allen Apps blockieren“ bleibt an, wenn du es einschaltest.
-• **Patreon**: Nach dem Ab- und wieder Anmelden sind Anrufaufnahme und Werbung im Google-Feed ausblenden wieder so, wie du sie hattest.
-
-🐞 Fehlerbehebungen in Pixel Suite
-• **Milchglas folgt deinen Designfarben**: Jede Milchglasfläche (Toasts, Suchleisten, Pillen, Ordner, Menüs, Felder, der Streifen oben in der App-Übersicht und die sanfte Blende oben und unten auf Seiten) nimmt deine Designfarbe an statt eines festen Blautons. Super-Dunkel bleibt reines Schwarz.
-• **Statusleiste**: Uhr und Symbole blitzen nicht mehr kurz weiß auf, wenn du von Seite zu Seite gehst, in jeder App.
-• **Play Store-Blocker**: Apps mit einem wartenden Update zeigen es wieder an (die installierte Version grün als Sicher, die neue rot als Unsicher).
-• **Leiser-Taste zweimal drücken**: Die Kamera bleibt nicht mehr ab und zu hinter dem Sperrbildschirm verborgen. (Schaltflächen › Leiser-Taste zweimal drücken)
-• **Ordner in der App-Übersicht**: Ein auf den Startbildschirm gezogener Ordner behält nach einem Neustart seine Apps, und ein abgebrochenes Zurückwischen schließt den offenen Ordner nicht mehr.
-• **Halte-Menü**: Mit Ein Feld öffnet sich das Menü einer App weit oben auf dem Startbildschirm unter der App statt unter der Statusleiste; ein Menü auf einem Suchergebnis ist nicht mehr hinter der Tastatur versteckt; jedes Halte-Menü hat in jedem Look dieselbe Farbe, reines Schwarz in Super-Dunkel. Mit Ein Feld aus liegt kein dunkler Schatten mehr über den Symbolen hinter den Lücken zwischen den Karten, und die Ränder der Karten flackern nicht mehr, wenn eine auf- oder zugeht.
-• **Bildschirmaufnahme**: Die Meldung „Video gespeichert“ ist im hellen Modus wieder lesbar und passt zu deinem Look.
-• **Google Fotos**: Im hellen Design ist die Meldung „Video wird gespeichert…“ im Editor hell und lesbar (sie war dunkel mit schwarzem Text).
-• **Sprachwechsel**: App-Namen auf dem Startbildschirm und in der App-Übersicht folgen sofort der neuen Sprache.
-• **Arabisch, Persisch, Hebräisch**: Im Halte-Menü überdecken Beenden erzwingen, Symbol ändern, Umbenennen, App sperren und Ordner erstellen ihre Symbole nicht mehr, Ordnermenüs haben ihre Symbole rechts, und Auswahllisten sind von rechts nach links angeordnet.
-• **Pixel Suite-App**: Im hellen Design werden Uhr und Statusleistensymbole nicht mehr weiß und unlesbar, während ein Auswahlfeld offen ist.
-
-Über die aktuelle Version installieren und neu starten.
-
-## v3.2.2
-Wähle, was dein Halte-Menü zeigt, Ein Feld, Verknüpfungen für Pixel Telefon und Pixel PDF, flüssigere Menüs in der App-Übersicht und viele Fehlerbehebungen.
-
-✨ Neu
-• **Dein Halte-Menü, wie du es willst**: Wähle, was erscheint, wenn du eine App, einen Ordner oder den Startbildschirm hältst. Schalte einfach Badge löschen, Beenden erzwingen, Ordner umbenennen, Ordner sortieren oder Pixel Suite-Einstellungen ein. (Pixel-Launcher › Halte-Menü)
-• **Ein Feld**: Lieber das Original-Halte-Menü des Pixel-Launchers? Schalte einfach Ein Feld aus: App-Info, App pausieren und Bubble sind wieder eigene Zeilen, und die Verknüpfungen einer App bekommen wie bei Google eine eigene Karte, alles in deinem Look. (Pixel-Launcher › Halte-Menü)
-• **Alles an einem Ort**: Das Ausblenden der App-Verknüpfungen (auf dem Startbildschirm oder in der App-Übersicht) und „App-Liste“ ausblenden sind auf die Seite Halte-Menü gezogen, neben die Optionen des Menüs und Ein Feld. (Pixel-Launcher › Halte-Menü)
-
-💎 Patreon
-• **Verknüpfungen für Pixel Telefon**: Halte das Symbol von Pixel Telefon, um einen Favoriten sofort anzurufen oder Wähltasten, Aufnahmen, Anrufe oder Kontakte zu öffnen. Deine Favoriten erscheinen auch in der Suche des Launchers.
-• **Verknüpfungen für Pixel PDF**: Halte das Symbol von Pixel PDF, um direkt zu Smart-Scan, Bild zu PDF, PDFs zusammenführen oder deinen Dateien zu springen.
-
-🪄 Feinschliff
-• **Flüssigere Menüs in der App-Übersicht**: Mit Milchglas ist das Halten einer App in der App-Übersicht viel flüssiger.
-• **Fingerabdruck-Abfrage**: Wenn du eine App oder einen Ordner sperrst oder entsperrst, folgt die Abfrage deinem Look: Milchglas mit Rahmen, schwarz im Super-Dunkelmodus. (Datenschutz & Sicherheit › App- & Ordnersperre)
-• **Halte-Menü von Ordnern**: Jedes Symbol passt zu den Farben des Menüs.
-
-🐞 Fehlerbehebungen in Pixel Suite
-• **Leiser-Taste zweimal drücken (Sicherheit)**: Bei gesperrtem Handy öffnet sich immer die gesperrte Kamera, und Zurück führt zum Sperrbildschirm. Vorher konnte sich direkt nach dem Ausschalten des Bildschirms die normale Kamera öffnen, und Zurück führte ohne PIN zum Startbildschirm. (Schaltflächen › Leiser-Taste zweimal drücken)
-• **Zurück schließt zuerst das Menü**: Ist das Menü einer App auf dem Startbildschirm, in einem Ordner oder in der App-Übersicht offen, schließt Zurück nur das Menü, und ein weiteres Zurück schließt den Ordner oder die App-Übersicht.
-• **Halte-Menüs verdecken die gehaltene App nicht mehr**, auch nicht in der zweiten Reihe eines Ordners.
-• **Suchleiste ausblenden** blendet nur die Suchleiste von Google aus, und die Pixel-Suche bleibt, auch nach einem Neustart des Launchers. (Pixel-Launcher › Suchleiste ausblenden)
-• **Pixel-Suche** behält das gewählte Design: Dunkel bleibt dunkel, auch mit Super-Dunkelmodus. (Pixel Suite-Apps › Pixel-Suche)
-• **Sperrbildschirm**: Ein Tippen auf Uhr, Wecker, Wetter oder Datum bewirkt bei gesperrtem Handy nichts, und ein Doppeltippen schaltet den Bildschirm aus. (Gesten › Zum Aktivieren tippen oder doppeltippen › Verhalten auf dem Sperrbildschirm › Pixel Suite)
-• **Doppeltippen zum Aktivieren**: Ein Tippen auf Uhr, Wecker oder Wetter im Always-on-Display öffnet sie nicht mehr, und Tippen zum Aktivieren funktioniert direkt, nachdem du den Bildschirm mit einem Doppeltippen ausgeschaltet hast.
-• **Doppeltippen zum Ausschalten** schaltet den Bildschirm nicht mehr aus, wenn du zweimal auf das Fingerabdruck-Symbol tippst.
-• **Bildschirmaufnahme**: Die Schaltflächen X und Starten springen beim Öffnen nicht mehr, und alle Texte sind jetzt zentriert.
-• **App sperren** und **Ordner sperren** erscheinen in Halte-Menüs nur, wenn die App- & Ordnersperre an ist. (Datenschutz & Sicherheit › App- & Ordnersperre)
-
-Über die aktuelle Version installieren und neu starten.
-
-
-## v3.2.1
-Volle Unterstützung für das November-Update, Pixel-Suche, Pixel Telefon, Pixel PDF, ein Ordnermenü auf dem Startbildschirm, Beenden erzwingen, Handy-Check und viele Fehlerbehebungen.
-
-📱 November-Update
-• **Android 17 QPR2 (November-Update)**: Pixel Suite läuft auf dem neuen Build, und ältere Builds funktionieren weiter wie bisher. Das Update hatte Folgendes kaputt gemacht, und alles funktioniert wieder:
-• **Super-Dunkelmodus**: wieder echtes Schwarz in der Benachrichtigungsleiste, der App-Übersicht, in Ordnern und überall sonst, wo er greift, auch nach einem Neustart, und kein grauer Bildschirm beim Entsperren. (Designs › Super-Dunkelmodus)
-• **App-Menüs**: Wenn du eine App auf dem Startbildschirm oder in der App-Übersicht gedrückt hältst, öffnet sich ihr Menü jedes Mal, als ein mattiertes Feld mit Rand, ihren Verknüpfungen und den Optionen von Pixel Suite.
-• **Ordner**: Ordner auf dem Startbildschirm öffnen sich mit demselben mattierten Look, derselben Unschärfe und demselben Rand wie in der App-Übersicht, und der Effekt beim Entfernen eines Ordners ist zurück.
-• **Mehrere Symbole auf einmal**: Ziehst du mehrere ausgewählte Symbole auf Entfernen, werden alle entfernt (Rückgängig holt alle zurück), und beim Verschieben auf eine andere Seite bleiben keine Originale mehr zurück.
-• **Screenshots**: Der Auslöserton ist wieder da und folgt deiner Klingeltonlautstärke.
-• **App- & Ordnersperre**: Eine gesperrte App fragt nach deinem Fingerabdruck, bevor sie sich öffnet, nicht danach, und das Entfernen einer gesperrten App oder eines gesperrten Ordners vom Startbildschirm fragt wieder nach deinem Fingerabdruck.
-• **Doppeltippen zum Sperren**: Doppeltippen auf Wecker, Wetter oder Datum auf dem Sperrbildschirm schaltet den Bildschirm aus, statt sie zu öffnen, und das Eintippen deiner PIN schaltet den Bildschirm nicht mehr aus. (Gesten › Zum Aktivieren tippen oder doppeltippen › Verhalten auf dem Sperrbildschirm › Pixel Suite)
-• **Bildschirmaufnahme-Feld**: öffnet sich sauber, ohne durchscheinende Schnelleinstellungen, Aufblitzen oder blasse Karte, und seine Tasten sitzen richtig.
-• **Teilen-Menü**: Ausgeblendete Apps zum Teilen bleiben wieder ausgeblendet, und die Bearbeiten-Schaltfläche ist zurück, wenn du aus Google Fotos teilst.
-• **Toasts**: „Video gespeichert“, „Video gelöscht“ und andere Systemmeldungen sind wieder eine einzige Pille und folgen deinem Design, auch Super Dark.
-• **Auch wieder da**: die Pixel Suite-Zeile mit ihrem Symbol im Halte-Menü des Startbildschirms, der Stil der Fingerabdruck-Abfrage, Symbolformen, „Alle löschen“ für App-Paare und das Ausblenden von Verknüpfungen in den Menüs der App-Übersicht.
-
-✨ Neu
-• **Neue Animation für Pixel Suite**: Seiten, Dialoge und Menüs öffnen und schließen sich mit einer komplett neuen Animation, viel flüssiger und mit neuen Techniken gebaut.
-• **Handy-Check**: Tippe oben links auf der Hauptseite auf das **!**, um dein Handy, die Android-Version und das Sicherheitsupdate zu sehen und ob Pixel Suite darauf **Sicher**, **Ungetestet** oder **Unsicher** ist, mit schnellen Links zu OTA-Blocker und Telegram.
-• **Ordnermenü auf dem Startbildschirm**: Halte einen Ordner gedrückt, um ihn umzubenennen, zu sortieren (A–Z oder deine eigene Reihenfolge), zu sperren oder zu entfernen, mit demselben Menü wie die Ordner in der App-Übersicht.
-• **Beenden erzwingen**: Halte eine beliebige App gedrückt und wähle „Beenden erzwingen“, um sie komplett zu schließen.
-• **App-Verknüpfungen auf dem Startbildschirm, in der App-Übersicht oder beidem ausblenden**. (Pixel-Launcher › App-Verknüpfungen)
-• **Pausierte Apps**: Wenn du eine pausierte App gedrückt hältst, öffnet sich ihr Menü mit ihren Verknüpfungen.
-• **Sichere und unsichere Versionen**: Wartet für eine App ein Update, wird deine installierte Version grün als Sicher und die wartende rot als Unsicher angezeigt. Tippe auf die sichere Version, um genau diese Version herunterzuladen. (OTA- & Store-Blocker › Play Store-Blocker)
-• **„App-Liste“ ausblenden** im Menü, das erscheint, wenn du eine leere Stelle auf dem Startbildschirm gedrückt hältst. (Pixel-Launcher › „App-Liste“ ausblenden)
-• **Hinweis zum Hochwischen ausblenden**: kein Hinweis mehr nach ein paar missglückten Wischern zur App-Übersicht. (App-Übersicht › Hinweis zum Hochwischen ausblenden)
-• **Sekunden in der Uhr der Statusleiste**. (Sonstiges › Sekunden in der Statusleiste)
-• **Frischer Start**: Bei einer Neuinstallation sind alle Funktionen zuerst aus, damit du nur einschaltest, was du willst. Ein Update behält deine Einstellungen bei.
-
-💎 Patreon
-• **Pixel Suite-Apps**: Pixel-Suche, Pixel Telefon und Pixel PDF, an denen ich lange gearbeitet habe, sind endlich da, alle an einem Ort. (Pixel Suite-Apps)
-• **Pixel-Suche**: Ersetze die nutzlose Google-Suchleiste komplett durch eine, die wirklich dein Handy durchsucht. Apps, Kontakte, Einstellungen und Dateien, alles direkt auf dem Handy gefunden (nur Websuchen gehen online). Sie findet sogar Wörter und Zahlen in deinen PDFs und in Word-, Excel- und PowerPoint-Dateien. Halte die Leiste gedrückt, um Größe, Farben, Design und Schaltflächen zu ändern. (Pixel Suite-Apps › Pixel-Suche)
-• **Pixel-Suche, alles drin**: Favoriten und Lieblingskontakte hinter dem Herz, Währungsumrechnung mit Flaggen, ein Rechner, der auch Einheiten umrechnet (etwa 5 km in Meilen), empfohlene Apps und letzte Suchen, Pins und eine Suchmaschinen-Taste auf der Leiste, die Wortvorschläge deiner Tastatur, Schließanimationen, die du in einer Live-Vorschau auswählst, und ein Widget für den Startbildschirm. Dateien zeigen, wann sie zuletzt geändert wurden, und erscheinen, sobald sie hinzukommen; halte eine Datei gedrückt, um sie zu teilen, in ihrem Ordner zu zeigen oder zu löschen.
-• **Pixel-Suche im Widget-Feed**: Beide arbeiten zusammen. Ziehe im Widget-Feed nach unten und die Pixel-Suche öffnet sich über dem verschwommenen Feed. (Widget-Feed › Pixel-Suche) Das klappt auch auf dem Sperrbildschirm, wo Rechnungen und Währungen ohne Entsperren funktionieren. (Widget-Feed › Pfeil neben Pixel-Suche › Auf dem Sperrbildschirm suchen)
-• **Pixel Telefon**: eine vollständige Telefon-App für Pixel Suite. Sie nimmt jeden Anruf automatisch auf, beide Seiten, in der Qualität deiner Wahl, und **nimmt auch WhatsApp-Sprach- und Videoanrufe auf**, gespeichert als Video des Anrufs mit dem Ton beider Seiten. Notizen, die du während eines Anrufs schreibst, werden in Google Keep gespeichert, eine Notiz pro Person. Tabs für Favoriten, Anrufe, Kontakte und Aufnahmen, Annehmen per Tippen oder Wischen und der Pixel Suite-Look, Super Dark inklusive. (Pixel Suite-Apps › Pixel Telefon) ***(Jemanden ohne sein Wissen aufzunehmen kann dort, wo du lebst, gesetzlich verboten sein. Du bist für deine Aufnahmen und ihre Nutzung verantwortlich, nicht RovianDev.)***
-• **Pixel PDF**: eine vollständige PDF-App. Scanne Dokumente und Ausweise, wandle Bilder, Word- und PowerPoint-Dateien in PDFs um und PDFs in Word, PowerPoint oder JPG. PDFs zusammenführen, komprimieren, sperren und entsperren, Text hinzufügen, unterschreiben und darauf zeichnen, drucken und PDFs aus anderen Apps öffnen. (Pixel Suite-Apps › Pixel PDF)
-• **Widget-Feed auf dem Sperrbildschirm** mit dem November-Update: Der Sperrbildschirm bewegt sich wie eine Seite, und du kannst den Feed von fast überall aufwischen, sogar unterhalb einer Benachrichtigung, ohne die Benachrichtigungsleiste, das PIN-Feld, den Zurück-Pfeil oder den Fingerabdrucksensor auszulösen. Er federt wie auf dem Startbildschirm, wenn er sich einpendelt und wenn du über die Widgets hinauswischst. (Widget-Feed)
-• **Sperrbildschirm und Fingerabdruck**: Nachdem du den Widget-Feed verlässt, erscheint sofort das Fingerabdruck-Symbol (nie ein Schloss), und dein Fingerabdruck entsperrt gleich. Berührst du die Fingerabdruckstelle direkt nach der Nutzung des Feeds, wird nicht versehentlich entsperrt.
-
-🛠️ Patreon-Fehlerbehebungen
-• **Widget-Feed auf dem Sperrbildschirm**: Mit eingeblendetem PIN-Feld schiebt ein seitlicher Wisch den Feed nicht mehr dahinter, und der Feed sperrt das Handy nicht mehr direkt nach dem Entsperren per Fingerabdruck wieder.
-• **Gboard+**: Ein Tippen auf das Zwischenablage-Symbol funktioniert wieder direkt nach dem Kopieren, die Tasten kommen nach dem Schließen des Werkzeugfelds zurück, die Spracheingabe funktioniert auf Arabisch und in anderen Sprachen und lässt die Symbolleiste nicht mehr leer und blau zurück, Wischer drücken keine Tasten der Symbolleiste mehr und blockieren die Zurück-Geste nicht, und die schwebende Tastatur behält ihr Layout, auch oben auf dem Bildschirm, mit runden Ecken und einer Symbolleiste, die sie ausfüllt.
-• **Chrome+**: Tabs öffnen sich ohne Wartezeit nach dem Tippen, das Bild eines Tabs blendet nicht mehr auf eine leere Seite über, und ein schlafender Tab behält sein Bild, bis die Seite gezeichnet ist.
-
-🐞 Fehlerbehebungen in Pixel Suite
-• **OTP automatisch ausfüllen**: Der Code steht am Anfang der Vorschlagszeile der Tastatur, nie oben auf dem Bildschirm oder über Googles eigenem Code-Vorschlag. Er funktioniert mit der schwebenden Tastatur, verschwindet, sobald der Code eingegeben ist, und auch Codes nur aus Buchstaben werden erkannt.
-• **Auf Telegram teilen** ist zurück in Pixel Stack, Pixel Blast und Pixel Siege: Teile nach einem Spiel deinen Punktestand in der Telegram-Gruppe.
-• **Sperrbildschirm**: Ein seitlicher oder schräger Wisch zieht die Benachrichtigungsleiste nicht mehr kurz herunter.
-• **PIN-Feld**: Ein Wisch über eine Zahl lässt sie nicht mehr hervorgehoben.
-• **Ordner in der App-Übersicht**: Das Halte-Menü sitzt direkt neben dem Ordner, auch weit unten in der Übersicht.
-• **Nicht nerven**: „Uhr nicht erreichbar“ erscheint nicht mehr ohne Pixel Watch mit LTE oder solange diese Option aus ist.
-
-Über die aktuelle Version installieren und neu starten.
-
-
-## v3.2.0
-Widget-Feed, OTP automatisch ausfüllen, WhatsApp-Anrufe blockieren, ein viel größeres Pixel Arcade, Filme zu den Funktionen und viele Fehlerbehebungen.
-
-✨ Neu
-• **OTP automatisch ausfüllen**: Einmalcodes aus SMS, Chat-Apps und E-Mails (auch Outlook) erscheinen über der Tastatur und werden mit einem Tippen eingefügt, oder von selbst, wenn du das einschaltest. Codes mit Buchstaben und Ziffern funktionieren auch. (OTP automatisch ausfüllen)
-• **WhatsApp-Anrufe blockieren**: Solange Nicht nerven an ist, klingeln WhatsApp-Anrufe nie und Anrufende sehen „Anruf nicht möglich“. Eine Benachrichtigung zeigt, wer angerufen hat, mit einer Schaltfläche „Anrufen“ für den Rückruf. Blockierte Anrufe stehen weiter im Anrufe-Tab von WhatsApp, und Nachrichten und deine eigenen Anrufe funktionieren wie gewohnt. (Nicht nerven)
-• **USB oben**: Die USB-Benachrichtigung bleibt oben angeheftet und wählt Dateiübertragung, wenn dein Smartphone entsperrt ist, mit USB-Debugging direkt darunter. (Sonstiges › USB oben)
-• **Schnelle USB-Modi**: Wechsle ohne Fingerabdruck oder PIN zu Dateiübertragung, solange dein Smartphone entsperrt ist. (Sonstiges › USB oben)
-• **Sicher vor Updates**: Eine Option, die in einer App wirkt (wie WhatsApp-Anrufe blockieren), hält diese App von Updates ab, solange sie an ist, damit kein Update sie kaputt macht. (OTA- & Store-Blocker › Play Store-Blocker)
-• **App-Listen**: Listen, in denen du Apps auswählst, haben jetzt eine richtige Suchleiste und ein Kästchen „Alles auswählen“.
-• **LSPosed-Bereich**: External Storage und WhatsApp werden jetzt als empfohlen angezeigt, da Dateien und WhatsApp-Anrufe blockieren sie brauchen.
-• **Im Querformat**: Die Seiten von Pixel Suite passen jetzt auch zum seitlich gedrehten Smartphone.
-• **Filme zu den Funktionen**: Jede Funktionsseite beginnt jetzt mit einem kurzen Film, der zeigt, was sie macht.
-
-💎 Patreon
-• **Widget-Feed**: Deine eigene Seite mit Widgets neben dem Startbildschirm und dem Sperrbildschirm. Füge Widgets über die gewohnte Auswahl hinzu, verschiebe sie und ändere ihre Größe, und wähle ihre Seite und wie durchsichtig sie ist. Lass den Google-Feed auf der anderen Seite oder lass ihn weg. Auf dem Sperrbildschirm können Widgets die Apps, die du auswählst, ohne Entsperren öffnen, also wähle sorgfältig. (Widget-Feed)
-• **Tabs in Chrome+**: Ein Tab öffnet sich jetzt immer mit einem sanften Zoom statt einer Überblendung, und zurück im Tab-Raster behält der Tab seinen ganzen Rahmen, während er an seinen Platz schrumpft, mit voller Bildrate. Die Farben folgen dem Tab, und die Karte deines aktuellen Tabs wird nie von der unteren Leiste abgeschnitten. (Chrome+)
-• **Zurück und Vorwärts in Chrome+**: Die Pfeile in der unteren Leiste folgen dem Verlauf der Seite, ein blasser Pfeil heißt also, dass es nicht weitergeht. (Chrome+)
-• **Tab-Übersicht in Chrome+**: Mehr Platz zwischen den Plus-Schaltflächen und der Tab-Gruppe in der unteren Leiste. (Chrome+)
-• **Arabische Tasten in Gboard+**: Die Buchstaben ر und ى tauschen in der dritten Reihe die Plätze, damit du leichter tippst, auf Wunsch eines Patreon-Mitglieds. (Gboard+)
-
-🛠️ Patreon-Fehlerbehebungen
-• **Chrome+**: Die Schaltfläche der angehefteten Erweiterung verschwindet beim Scrollen einer Seite nicht mehr, der Ladekreis bleibt nicht mehr im Feed der Seite „Neuer Tab“ stehen, und die untere Leiste bleibt auf der Seite der inaktiven Tabs unten, und eine Website, die du aus einem Schnellwahl-Ordner öffnest, öffnet sich wieder im selben Tab, sodass dich „Zurück“ zur Seite „Neuer Tab“ bringt, statt Chrome zu verlassen.
-• **Gboard+**: Codes, Autofill und kopierter Text erscheinen mit eingeschaltetem „Vorschlagschips ausblenden“ wieder über der Tastatur. Die Verknüpfungen der Symbolleiste reagieren immer auf Tippen, „Zwischenablage löschen?“ schließt die Tastatur in Chrome nicht mehr, der Chip mit kopiertem Text ragt nicht mehr über den Rand, und der Zurück-Pfeil der Zwischenablage ist leichter zu treffen.
-
-🕹️ Pixel Arcade
-• **Querformat**: Alle drei Spiele laufen im Querformat, und Wischen von der Seite beendet ein Spiel nicht mehr aus Versehen.
-• **Kleine Bildschirme**: Die Spielkarten passen jetzt auf kleinere Bildschirme, auch mit großer Schrift.
-• **Engelhaft oder Dämonisch** (Pixel Blast): Wähle an den Altären eine Seite und steigere sie bis Stufe 10. Engelhafte Laseraugen und dämonischer Feueratem erledigen mit jeder Stufe mehr Geister mit einem Treffer und ab Stufe 10 alle, treffen Bosse hart und brechen durch Säulen (der Laser zerschmettert sie, das Feuer schmilzt sie) und werden dabei immer stärker und eindrucksvoller.
-• **Donner oder Inferno** (Pixel Siege): Baue nach einer Stufe einen Kern ein und steigere ihn bis Stufe 10. Donnerblitze und Infernoraketen erledigen mit jeder Stufe mehr Panzer mit einem Treffer und ab Stufe 10 alle (außer Bossen und Kriegsherren), und deine Helferdrohne und dein Überschild ändern sich mit deinem Weg.
-• **100 Stufen**: alle 5 Stufen ein neuer Boss mit Namen und immer einzigartigere Gegner, je weiter du kommst. Pixel Siege bekommt außerdem Türen zwischen den Stufen, neu gezeichnete Feindpanzer und 14 Karten mit Treibstofffässern.
-• **Basis in Pixel Siege**: Sie wird mit deiner Stufe robuster, mit Lebensbalken, Stahlecken und einem Polizeilicht, wenn sie getroffen wird.
-• **Vollbild**: Statusleiste und Navigationsleiste verschwinden beim Spielen, und zum Verlassen braucht es ein zweites Wischen, damit du nicht aus Versehen gehst. Das Spielemenü behält beide Leisten.
-• **Pause- und Beenden-Schaltflächen**, Schadenszahlen über jedem Treffer und Level-up-Titel. Tippen aufs Spielfeld sammelt jetzt nur noch Power-ups ein.
-• **Neues Menü**: Das Spielemenü federt wie auf Sprungfedern, und jedes Spiel spielt seinen eigenen Ton, wenn dein Finger darüberstreicht. Die Blase, die du gedrückt hältst, ist runder und größer, zittert und hat neue Klänge.
-• **Fehlerbehebungen**: Du kannst nach einem verlorenen Leben zurückkommen, pausierte Spiele öffnen sich nicht mehr leer, jede Stufe hat ihre Geister und jede Bossstufe ihren Boss, Geister sehen in späteren Stufen nicht mehr alle gleich aus und bewegen sich nicht mehr gleich, beide Finger zählen bei der Steuerung immer, ein Boss bekommt nicht mehr von jeder überlappenden Explosion gleichzeitig einen Treffer, und eine neue Stufe beginnt nicht mehr damit, dass du dich von selbst bewegst oder schießt.
-
-🪄 Feinschliff
-• **Eigene Symbole**: Zeilen, die sich ein Symbol teilten, haben jetzt jede ihr eigenes.
-
-🐞 Fehlerbehebungen in Pixel Suite
-• **Navigationsschaltflächen**: Die Tastatur verdeckt in manchen Apps nicht mehr, was du tippst, etwa in den Kommentaren von Instagram.
-• **Screenshot-Verzögerung verringern**: Lässt den Screenshot-Prozess von System UI nicht mehr abstürzen, wenn System UI im Bereich von Pixel Suite nicht angehakt ist.
-• **Leiser-Taste zweimal drücken**: Nur ein echter Anruf hält es jetzt auf, keine App, die das Smartphone im Anrufmodus lässt, und kein pausierter Ton.
-• **Dateien › Neueste zuerst**: Ein Ordner erscheint beim Zurückgehen nicht mehr leer.
-• **Suche**: Lange Ergebnisse enden jetzt bei einem ganzen Wort, statt mitten im Wort abgeschnitten zu werden.
-
-🔧 Google-Fehlerbehebungen
-• **Dateien**: Ordner mit Tausenden Dateien (etwa ein großer Download- oder Camera-Ordner) öffnen sich jetzt in etwa einer Sekunde, statt leer zu bleiben. Hake dafür External Storage im LSPosed-Bereich von Pixel Suite an.
-• **Google-Feed**: Wischen zum Feed direkt nach dem Schließen bleibt nicht mehr ohne Wirkung. Er öffnet sich und folgt deinem Finger.
-• **Google-Feed**: Ein Wischen vom Rand schließt ihn nicht mehr als Zurück-Geste, und direkt nach dem Schließen erscheint der Zurück-Pfeil nicht mehr, ohne etwas zu tun.
-
-Über die aktuelle Version installieren und neu starten.
-
-## v3.1.2
-Zwei neue Spiele in Pixel Arcade! Dazu ein überarbeitetes Pixel Stack, „Auf einen Blick“ ausblenden, neue Optionen für die Navigationsschaltflächen und Fehlerbehebungen.
-
-🕹️ Pixel Arcade: zwei weitere Spiele sind da!
-• **Halte das Logo** oben auf der Startseite von Pixel Suite gedrückt und wähle dein Spiel. Jede Karte zeigt ihr Spiel live!
-• **Pixel Blast (neu!)**: Spreng dich durch Kisten und Geister! Kicke Bomben, sammle Edelsteine, besiege alle 5 Level einen Boss und werde Evil oder Angelic, jeweils mit eigenen wilden Kräften.
-• **Pixel Siege (neu!)**: Verteidige das Logo mit deinem Panzer! Er wächst über fünf Stufen, alle 5 Level rollt ein Boss an, und legendäre Preise wie Airstrike, Shockwave und die Nuke warten auf Tasten über deiner Steuerung.
-• **Pixel Stack, überarbeitet!** Drei Herzen, goldene Blöcke, alle 100 Punkte ein höherer Gang, und jeder Block spielt den nächsten Ton einer Klaviermelodie.
-• **Pausieren und weiterspielen**: Geh jederzeit raus und mach genau dort weiter, wo du aufgehört hast, auch nach einem Neustart. Sicherungen enthalten deine Bestwerte und pausierten Spiele.
-• **Zeig deinen Punktestand!** Jedes Spiel hat seine eigene Punktekarte für unsere Telegram-Community.
-
-✨ Neu
-• 🧹 **„Auf einen Blick“ ausblenden** (Android 16 und älter): entfernt „Auf einen Blick“ vom Startbildschirm und gibt die Zeile für deine Apps, Ordner und Widgets frei. (Pixel-Launcher)
-• 🧭 **Navigationsschaltflächen**: Wähle den Abstand der Schaltflächen zur Gestenleiste und blende die Gestenleiste aus, ihre Wischgesten funktionieren weiter. (Gesten › Navigationsschaltflächen)
-
-💎 Patreon
-• 🌙 **Dunkle Seiten**: Kartennummern sind auf Zahlungsseiten lesbar, die dunklen Text erzwungen haben.
-
-🪄 Feinschliff
-• 🔠 **Persisch**: Pixel Suite nutzt jetzt die Schrift Vazirmatn, mit durchgehend natürlicheren Formulierungen.
-• ✂️ **Freies Zuschneiden von Screenshots und Pixel Studio-Kritzeleien**: ausgegraut, mit Hinweis, auf Smartphones ohne den Screenshot-Editor (Pixel 9 und neuer haben ihn).
-• 🏷️ **LSPosed-Bereichszeilen**: App-Namen bleiben in jeder Sprache so, wie LSPosed sie zeigt.
-
-🐞 Fehlerbehebungen
-• 🧭 **Navigationsschaltflächen**: Pixel Launcher konnte in neueren Versionen mit aktiven Schaltflächen abstürzen, und die Schaltflächen blieben in Vollbildvideos im Querformat sichtbar.
-• 🗂️ **App-Übersicht**: Eine aus einem geöffneten Ordner gezogene App konnte im alten Ordner weiter angezeigt werden.
-• 📦 **Pixel Launcher von Android 16**: Beim Verschieben mehrerer Apps erschien „Kein Platz auf dieser Seite“, und Ordner in der App-Übersicht funktionierten nicht.
-• 🔢 **4-stellige PIN automatisch bestätigen**: funktioniert jetzt auf dem neueren Sperrbildschirm.
-• 🔍 **Suchleiste ausblenden**: funktioniert auf weiteren Pixel Launcher-Versionen, die es als nicht unterstützt meldeten.
 
 Über die aktuelle Version installieren und neu starten.

@@ -76,11 +76,16 @@ final class StoreBackup {
         return m;
     }
 
-    static String restore(String pkg, long code) {
+    static String restore(String pkg, long code) { return restore(pkg, code, false); }
+
+    static final String SIGNED_DIFFERENTLY = "INSTALL_FAILED_UPDATE_INCOMPATIBLE";
+
+    static String restore(String pkg, long code, boolean replace) {
         if (!safe(pkg)) return "Unknown app";
         String d = "\"" + DIR + "/" + pkg + "/" + code + "\"";
+        String first = replace ? "[ -f " + d + "/base.apk ] || { echo 'Its saved copy is missing'; exit 0; }; pm uninstall " + pkg + " >/dev/null 2>&1; " : "";
         String t = "/data/local/tmp/pixelsuite-restore-" + pkg;
-        List<String> out = run("setprop " + RESTORE_PROP + " " + pkg + "; "
+        List<String> out = run(first + "setprop " + RESTORE_PROP + " " + pkg + "; "
                 + "s=$(pm install-create -r -d --user 0 2>&1); id=$(echo \"$s\" | sed -n 's/.*\\[\\([0-9][0-9]*\\)\\].*/\\1/p'); r=\"$s\"; "
                 + "if [ -n \"$id\" ]; then ok=1; for f in " + d + "/*.apk; do z=$(stat -c %s \"$f\"); "
                 + "w=$(cat \"$f\" | pm install-write -S $z $id \"${f##*/}\" - 2>&1); case \"$w\" in *Success*) ;; *) ok=0; r=\"$w\"; break;; esac; done; "

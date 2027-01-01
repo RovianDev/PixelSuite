@@ -16,7 +16,7 @@ import android.widget.ScrollView;
 import android.widget.Toast;
 
 final class DrawerFolderMenu {
-    static PopupWindow open;
+    static MenuWindow open;
 
     private DrawerFolderMenu() {}
 
@@ -56,9 +56,7 @@ final class DrawerFolderMenu {
         final FrameLayout root = new FrameLayout(c);
         final FrameLayout.LayoutParams place = new FrameLayout.LayoutParams(-1, -2, Gravity.TOP);
         root.addView(menu, place);
-        final PopupWindow window = new PopupWindow(root, FrostedSurface.dp(c, 164), -2, false);
-        window.setBackgroundDrawable(new ColorDrawable(0)); window.setOutsideTouchable(true);
-        window.setInputMethodMode(PopupWindow.INPUT_METHOD_NOT_NEEDED);
+        final MenuWindow window = new MenuWindow(root, FrostedSurface.dp(c, 164), false);
         root.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { dismiss(); } });
 
         Rect frame = new Rect(); icon.getWindowVisibleDisplayFrame(frame);
@@ -87,18 +85,18 @@ final class DrawerFolderMenu {
         window.setOnDismissListener(new PopupWindow.OnDismissListener() {
             public void onDismiss() {
                 icon.removeOnAttachStateChangeListener(lifecycle); if (open == window) open = null;
-                if (container != null && holder == container) { holder = null; try { LauncherFeatures.call(container, "close", true); } catch (Throwable ignored) { } }
             }
         });
+        window.onLeave = new Runnable() { public void run() {
+            if (open == window) open = null;
+            if (container != null && holder == container) { holder = null; try { LauncherFeatures.call(container, "close", true); } catch (Throwable ignored) { } }
+        } };
         window.showAtLocation(icon.getRootView(), Gravity.TOP | Gravity.LEFT, left, top);
-        FrostedSurface.holdMenuWindow(menu, 20);
-
+        final View lit = MenuGlass.hold(window, menu, icon, left, top, width, height, up, Math.max(0, Math.min(width, visible.exactCenterX() - left)));
         try {
-            final ScrollView lit = menu; final int want = FrostedSurface.holdMenuColor(c);
-            final float px = FrostedSurface.dp(c, 6), py = FrostedSurface.dp(c, 30);
-            menu.postDelayed(new Runnable() { public void run() { if (lit.isAttachedToWindow() && lit.getAlpha() > 0.99f) LookCheck.surface(lit, px, py, want, "DrawerFolderMenu", container == null ? "drawer folder menu" : "Home folder menu"); } }, 450);
+            final int want = FrostedSurface.holdMenuColor(c); final float px = FrostedSurface.dp(c, 6), py = FrostedSurface.dp(c, 30);
+            if (lit != null) lit.postDelayed(new Runnable() { public void run() { if (lit.isAttachedToWindow() && lit.getAlpha() > 0.99f) LookCheck.surface(lit, px, py, want, "DrawerFolderMenu", container == null ? "drawer folder menu" : "Home folder menu"); } }, 550);
         } catch (Throwable t) { Health.caught(t); }
-        menu.setAlpha(0); menu.animate().alpha(1).setDuration(150).start();
         open = window; holder = container;
     }
 
@@ -161,7 +159,7 @@ final class DrawerFolderMenu {
     }
 
     static void dismiss() {
-        PopupWindow window = open; open = null;
+        MenuWindow window = open; open = null;
         if (window != null) try { window.dismiss(); } catch (Throwable ignored) { }
     }
 

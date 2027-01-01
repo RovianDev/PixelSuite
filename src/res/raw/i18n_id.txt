@@ -5,7 +5,7 @@ Blocks ads in Chrome, Google News and other apps. The lists update daily.	Memblo
 Fewer ads.\nFaster pages.	Lebih sedikit iklan.\nHalaman lebih cepat.
 Preparing ad protection…	Menyiapkan perlindungan iklan…
 Restart the phone once to start blocking.	Mulai ulang ponsel sekali untuk mulai memblokir.
-Unlock with Patreon	Buka dengan Patreon
+Unlock with a membership	Buka dengan keanggotaan
 Update lists	Update daftar
 Updating…	Mengupdate…
 Works in every app and browser, also with Private DNS.	Berfungsi di semua aplikasi dan browser, juga dengan DNS Pribadi.
@@ -26,7 +26,7 @@ Couldn't save site settings. Try again.	Tidak dapat menyimpan setelan situs. Cob
 Default for all websites	Default untuk semua situs
 Enter a domain or an http/https URL	Masukkan domain atau URL http/https
 Filtering level	Tingkat filter
-Included with your Patreon unlock	Termasuk dalam akses Patreon Anda
+Included with your membership	Termasuk dalam keanggotaan Anda
 Loading site settings…	Memuat setelan situs…
 No allowed websites	Tidak ada situs yang diizinkan
 No filtering	Tanpa filter
@@ -41,7 +41,7 @@ Reset all site settings	Reset semua setelan situs
 Reset all site settings?	Reset semua setelan situs?
 Saving…	Menyimpan…
 Tap a website to change its level or use the default.	Ketuk situs untuk mengubah tingkatnya atau memakai default.
-Unlock ad blocking with Patreon	Buka pemblokiran iklan dengan Patreon
+Unlock ad blocking with a membership	Buka pemblokiran iklan dengan keanggotaan
 \nDefault for all websites	\nDefault untuk semua situs
 Close	Tutup
 Clear search	Hapus penelusuran
@@ -242,7 +242,7 @@ This purchase pass is not valid for this phone.	Pass pembelian ini tidak valid u
 This purchase was revoked or moved to another phone.	Pembelian ini dicabut atau dipindahkan ke ponsel lain.
 Unlock	Buka kunci
 Unlocking…	Membuka kunci…
-Yours to keep on this phone. Patreon is not required.	Milik Anda selamanya di ponsel ini. Patreon tidak diperlukan.
+Yours to keep on this phone. No membership needed.	Milik Anda selamanya di ponsel ini. Tidak perlu keanggotaan.
 • **Chrome** (com.android.chrome) — Dark pages\n\nRestart Chrome after adding its scope.	• **Chrome** (com.android.chrome) — Halaman gelap\n\nMulai ulang Chrome setelah menambahkan cakupannya.
 • **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.	• **Chrome** (com.android.chrome) — pembersihan kotak iklan di artikel yang dibuka dengan Chrome\n\nGoogle Berita (com.google.android.apps.magazines) tidak memerlukan cakupan. Pemblokiran domain iklan memakai pemblokir di seluruh sistem.
 • **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.	• **Chrome** (com.android.chrome) — pembersihan kotak iklan kosong\n\nMulai ulang Chrome setelah menambahkan cakupannya. Pemblokiran domain iklan tidak memerlukan cakupan.
@@ -450,8 +450,8 @@ Welcome back!	Selamat datang kembali!
 ✨ Quest Complete!	✨ Misi Selesai!
 📜 A Quest for the Kind-Hearted	📜 Misi untuk Hati yang Baik
 Google apps	Aplikasi Google
-Patreon feature	Fitur Patreon
-Unlock this feature with Patreon	Buka fitur ini dengan Patreon
+Membership feature	Fitur keanggotaan
+Unlock this feature with a membership	Buka fitur ini dengan keanggotaan
 Android didn't allow the VPN. Open the VPN page and tap Connect.	Android tidak mengizinkan VPN. Buka halaman VPN lalu ketuk Hubungkan.
 Another VPN took over	VPN lain mengambil alih
 Checking that websites open…	Memeriksa apakah situs terbuka…
@@ -467,7 +467,7 @@ Open-source volunteer server	Server relawan open source
 No server answered	Tidak ada server yang menjawab
 Server stopped answering	Server berhenti menjawab
 Trying the faster UDP connection (up to 30 s)…	Mencoba koneksi UDP yang lebih cepat (hingga 30 dtk)…
-VPN is a Patreon feature	VPN adalah fitur Patreon
+VPN is a membership feature	VPN adalah fitur keanggotaan
 connections refused	koneksi ditolak
 no answer	tidak ada jawaban
 Circle to Search isn't available	Circle to Search tidak tersedia
@@ -515,17 +515,14 @@ Call ended	Panggilan berakhir
 Call log: Alex · Blocked	Log panggilan: Alex · Diblokir
 Call recording	Perekaman panggilan
 Camera (stock)	Kamera (bawaan)
-Centered labels. Clearer view.	Label di tengah. Tampilan lebih jelas.
 Change icon → Icon pack	Ganti ikon → Paket ikon
 Change icons	Ganti ikon
 Choose Icon pack	Pilih paket ikon
 Choose a pack	Pilih paket
-Choose an image	Pilih gambar
 Cleaner articles in Chrome	Artikel lebih bersih di Chrome
 Clear all	Hapus semua
 Collections	Koleksi
 Connected	Terhubung
-Controls within reach	Kontrol dalam jangkauan
 Create	Buat
 Crop	Pangkas
 Crop freely	Pangkas bebas
@@ -536,7 +533,6 @@ Discover	Discover
 Display & touch	Layar & sentuhan
 Do Not Disturb	Jangan Ganggu
 Done	Selesai
-Dot cleared	Titik dihapus
 Downloads	Download
 Drag to make a folder	Tarik untuk membuat folder
 Edit photo	Edit foto
@@ -547,12 +543,10 @@ Erase all data	Hapus semua data
 Every tab in view	Semua tab terlihat
 Example app	Aplikasi contoh
 Example pack	Paket contoh
-Factory reset locked	Reset ke setelan pabrik dikunci
 Father	Ayah
 Fill	Isi
 Flashlight	Senter
 Folder	Folder
-For you	Untuk Anda
 Fri, Oct 16	Jum, 16 Okt
 Friday, Oct 16	Jumat, 16 Okt
 Friend	Teman
@@ -566,35 +560,25 @@ Hide several apps	Sembunyikan beberapa aplikasi
 Hold	Tahan
 Hold and drag pinned apps	Tahan dan tarik aplikasi yang disematkan
 Hold to unhide	Tahan untuk menampilkan
-How about this spot?	Bagaimana dengan tempat ini?
 Incoming call declined	Panggilan masuk ditolak
 Incoming call deflected	Panggilan masuk dialihkan
-Incoming calls quiet	Panggilan masuk senyap
 Internet	Internet
-Keep Notes	Keep Notes
-Let's find a new place.	Ayo cari tempat baru.
 Lock	Kunci
 Manage suggested contacts	Kelola kontak yang disarankan
 Message	Pesan
 Minus hides the contacts row	Tanda minus menyembunyikan baris kontak
-Mobile bookmarks	Bookmark seluler
 Mobile network	Jaringan seluler
 More of your feed	Lebih banyak dari feed Anda
 My folder	Folder saya
 New tab	Tab baru
 Newest first	Terbaru dulu
 News article	Artikel berita
-No empty ad boxes	Tanpa kotak iklan kosong
 No recent apps	Tidak ada aplikasi terbaru
-No sponsored gaps	Tanpa celah bersponsor
 Notifications	Notifikasi
 OTA blocker	Pemblokir OTA
 Oct 12, 10:20	12 Okt, 10.20
 Oct 8, 08:10	8 Okt, 08.10
-One app. Your choice.	Satu aplikasi. Pilihan Anda.
 Open. Swipe. Close.	Buka. Geser. Tutup.
-Order saved	Urutan disimpan
-Other bookmarks	Bookmark lainnya
 Packages blocked	Paket diblokir
 Perfect. See you there!	Sempurna. Sampai jumpa di sana!
 Phone	Telepon
@@ -615,18 +599,15 @@ Recorded	Direkam
 Recording	Merekam
 Recording saved	Rekaman disimpan
 Recordings / Calls	Recordings / Calls
-Restricted packages	Paket yang dibatasi
 Scan QR code	Pindai kode QR
 Scan your carrier's code	Pindai kode operator Anda
 Screenshot	Screenshot
 Screenshot saved	Screenshot disimpan
-Scroll to continue	Scroll untuk melanjutkan
 Search the web	Telusuri web
 Select	Pilih
 Select apps	Pilih aplikasi
 Sep 30, 21:00	30 Sep, 21.00
 Share or restore hidden apps	Bagikan atau pulihkan aplikasi tersembunyi
-Show touches	Tampilkan ketukan
 Sites	Situs
 Software updates	Update software
 Sort  ⌄	Urutkan  ⌄
@@ -658,7 +639,6 @@ Yes! A coffee sounds good.	Ya! Kopi kedengarannya enak.
 Yesterday	Kemarin
 Yesterday 18:30	Kemarin 18.30
 Your Pixel. Your way.	Pixel Anda. Gaya Anda.
-Your tabs	Tab Anda
 ‹ Back	‹ Kembali
 ↓ Move to bottom	↓ Pindahkan ke bawah
 Lock folder	Kunci folder
@@ -767,12 +747,12 @@ Ad blocker	Pemblokir iklan
 Ad blocking for news browsing	Pemblokiran iklan saat membaca berita
 Add-ons for Chrome+.	Add-on untuk Chrome+.
 Adds Scan QR code to Mobile network when your carrier isn't listed	Menambahkan Pindai kode QR ke Jaringan seluler saat operator Anda tidak tercantum
-All of Gboard+ at once. Your choices are kept while it's off	Semua Gboard+ sekaligus. Pilihan Anda tetap tersimpan saat nonaktif
+Turns all of Gboard+ on or off. Your choices are kept	Semua Gboard+ sekaligus. Pilihan Anda tetap tersimpan saat nonaktif
 Allow screenshots of secure screens	Izinkan screenshot layar aman
 Allow update notifications	Izinkan notifikasi update
 Always show Clear all	Selalu tampilkan Hapus semua
 Always-on display	Tampilan Selalu Aktif
-Always-on display while plugged in	Tampilan Selalu Aktif saat terhubung ke daya
+Keeps the always-on display on while your phone is plugged in	Tampilan Selalu Aktif saat terhubung ke daya
 Apps & folders lock	Kunci aplikasi & folder
 App drawer	Panel aplikasi
 App drawer folders	Folder panel aplikasi
@@ -792,7 +772,7 @@ Backup & Restore keeps every saved version, also of uninstalled apps.	Pencadanga
 Backup restored	Cadangan dipulihkan
 Backup saved	Cadangan disimpan
 Battery saver can still turn it off.	Penghemat baterai tetap dapat menonaktifkannya.
-Block ads, with filtering per site	Blokir iklan, dengan filter per situs
+Blocks ads, with its own level for each site	Blokir iklan, dengan filter per situs
 Blocks ads while you read the news.	Memblokir iklan saat Anda membaca berita.
 Blur Off	Tanpa Blur
 Blur Off\nNo blur, solid surfaces.\n\nStock\nThe system's own look.\n\nFrosted Glass (Default)\nBlurs what's behind folders, menus and messages.	Tanpa Blur\nTanpa blur, permukaan solid.\n\nBawaan\nTampilan bawaan sistem.\n\nKaca Buram (Default)\nMemburamkan apa yang ada di belakang folder, menu, dan pesan.
@@ -866,7 +846,7 @@ Draw on screenshots and photos.	Gambar di screenshot dan foto.
 Draw shapes and arrows on screenshots.	Gambar bentuk dan panah di screenshot.
 Draw shapes on photos: Edit → Doodles. They stay editable.	Gambar bentuk di foto: Edit → Coretan. Tetap dapat diedit.
 Ends	Berakhir
-Erase all data is greyed out in Settings while OTA blocker is on.	Hapus semua data menjadi abu-abu di Setelan saat pemblokir OTA aktif.
+Greys out Erase all data in Settings while OTA blocker is on.	Hapus semua data menjadi abu-abu di Setelan saat pemblokir OTA aktif.
 Every feature, fix and release	Setiap fitur, perbaikan, dan rilis
 Feature preview	Pratinjau fitur
 Features preview	Pratinjau fitur
@@ -880,13 +860,13 @@ Folder grid	Petak folder
 Folder sorting	Pengurutan folder
 Folders	Folder
 Folders first, then your newest files.	Folder dulu, lalu file terbaru Anda.
-Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu.	Folder membesar sesuai jumlah aplikasi di dalamnya. Pilih petak dari menu titik tiga setiap folder.
+Folders grow as you add apps. Pick a grid from each folder's three-dot menu.	Folder membesar sesuai jumlah aplikasi di dalamnya. Pilih petak dari menu titik tiga setiap folder.
 Folders, dragging and app shortcuts	Folder, penarikan, dan pintasan aplikasi
 Folders, dragging and app shortcuts.	Folder, penarikan, dan pintasan aplikasi.
 Folders, drawer, names, search bar and recents	Folder, panel, nama, kotak penelusuran, dan aplikasi terbaru
 Folders, names, search bar and recents.	Folder, nama, kotak penelusuran, dan aplikasi terbaru.
 Follows your dark theme schedule. In light theme, normal colors and blur come back.	Mengikuti jadwal tema gelap Anda. Di tema terang, warna normal dan blur kembali.
-For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.	Untuk Pixel Watch dengan paket selulernya sendiri: jaringannya juga dimatikan. Memerlukan aplikasi Pixel Suite untuk jam tangan.
+If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.	Untuk Pixel Watch dengan paket selulernya sendiri: jaringannya juga dimatikan. Memerlukan aplikasi Pixel Suite untuk jam tangan.
 For fingerprint or PIN protection, use Privacy & Security.	Untuk perlindungan sidik jari atau PIN, gunakan Privasi & Keamanan.
 Free screenshot crop	Pangkas screenshot bebas
 From Chrome to Chrome+	Dari Chrome ke Chrome+
@@ -1006,10 +986,10 @@ Quick actions from your phone's buttons.	Tindakan cepat dari tombol ponsel Anda.
 Recent	Terbaru
 Record and save calls	Rekam dan simpan panggilan
 Record calls in the Phone app, in any country, without the announcement	Rekam panggilan di aplikasi Telepon, di negara mana pun, tanpa pengumuman
-Reduce screenshot delay	Kurangi jeda screenshot
+Faster screenshots	Kurangi jeda screenshot
 Refresh rate slider	Penggeser kecepatan refresh
 Removes sponsored cards from your feed, with no gaps left	Menghapus kartu bersponsor dari feed Anda, tanpa celah tersisa
-Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space.	Menghapus kotak penelusuran dari bagian bawah layar utama. Dock turun dan aplikasi memakai ruangnya.
+Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space.	Menghapus kotak penelusuran dari bagian bawah layar utama. Dock turun dan aplikasi memakai ruangnya.
 Removing apps from the home screen doesn't uninstall them.	Menghapus aplikasi dari layar utama tidak meng-uninstalnya.
 Rename apps	Ganti nama aplikasi
 Reopen Settings to see the change.	Buka Setelan lagi untuk melihat perubahannya.
@@ -1047,8 +1027,8 @@ Show toasts	Tampilkan toast
 Shows right away everywhere. Tap the reset arrow for the original icon.	Langsung tampil di mana-mana. Ketuk panah reset untuk ikon asli.
 Shows right away everywhere. Work profile and Private Space apps keep their names.	Langsung tampil di mana-mana. Aplikasi profil kerja dan Ruang Privasi tetap memakai namanya.
 Silence	Senyap
-Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.	Senyap, Jangan Ganggu, dan Jangan Ganggu Saya aktif dengan menahan dan nonaktif dengan tahan berikutnya. Tanpa Gangguan melakukan ketiganya sekaligus.
-Silences calls and keeps you connected. Add its Quick Settings tile.	Menyenyapkan panggilan dan menjaga Anda tetap terhubung. Tambahkan kartunya di Setelan Cepat.
+Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.	Senyap, Jangan Ganggu, dan Jangan Ganggu Saya aktif dengan menahan dan nonaktif dengan tahan berikutnya. Tanpa Gangguan melakukan ketiganya dan juga membisukan yang lainnya, termasuk media. Hanya alarm Anda yang tetap berbunyi. Tahan lagi: suara kembali seperti semula, dan Jangan Ganggu serta Jangan Ganggu Saya nonaktif.
+Silences calls and keeps you connected. Add its Quick settings tile.	Menyenyapkan panggilan dan menjaga Anda tetap terhubung. Tambahkan kartunya di Setelan Cepat.
 Single tap	Ketuk sekali
 Small fixes, simple controls.	Perbaikan kecil, kontrol sederhana.
 Smoother hand-crafted animations, built-in extensions, bottom controls and a custom speed dial.	Animasi buatan tangan yang lebih mulus, ekstensi bawaan, kontrol di bawah, dan speed dial kustom.
@@ -1075,7 +1055,7 @@ Take a screenshot	Ambil screenshot
 Tap Extensions on Chrome's new tab page to use them. Tap one for its settings, or hold it to pin it to the toolbar.	Ketuk Ekstensi di halaman tab baru Chrome untuk menggunakannya. Ketuk salah satu untuk setelannya, atau tahan untuk menyematkannya ke toolbar.
 Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.	Ketuk Ekstensi di halaman tab baru untuk menggunakannya. Tahan salah satu untuk menyematkannya ke toolbar.
 Tap an app to see its saved versions.	Ketuk aplikasi untuk melihat versi yang tersimpan.
-Tap or Double-tap to wake	Ketuk atau ketuk dua kali untuk membangunkan
+Tap or double tap to wake	Ketuk atau ketuk dua kali untuk membangunkan
 Text size	Ukuran teks
 That isn't a Pixel Suite backup	Itu bukan cadangan Pixel Suite
 The 3 newest versions of each app are kept.	3 versi terbaru setiap aplikasi disimpan.
@@ -1174,7 +1154,7 @@ Unexpected APK size	Ukuran APK tidak terduga
 Update could not be downloaded or verified. Check your connection and try again.	Update tidak dapat didownload atau diverifikasi. Periksa koneksi lalu coba lagi.
 Verified. Opening Android installer…	Terverifikasi. Membuka penginstal Android…
 Verifying the official releases…	Memverifikasi rilis resmi…
-Add the VPN tile to Quick Settings to connect with one tap.	Tambahkan kartu VPN ke Setelan Cepat untuk terhubung dengan satu ketukan.
+Add the VPN tile to Quick settings to connect with one tap.	Tambahkan kartu VPN ke Setelan Cepat untuk terhubung dengan satu ketukan.
 Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.	Hanya Chrome: aktifkan VPN dari Ekstensi Chrome. Hanya Chrome yang memakainya, dan situs melihat negara itu.
 Connect	Hubungkan
 Couldn't connect	Tidak dapat terhubung
@@ -1194,7 +1174,7 @@ Refresh servers	Perbarui server
 Tap Refresh servers	Ketuk Perbarui server
 Turn off	Nonaktifkan
 Use for all apps	Gunakan untuk semua aplikasi
-VPN is part of Patreon premium	VPN adalah bagian dari Patreon premium
+VPN is part of the membership	VPN adalah bagian dari keanggotaan
 Couldn't ask for VPN permission	Tidak dapat meminta izin VPN
 VPN permission is needed to connect	Izin VPN diperlukan untuk terhubung
 Russia	Rusia
@@ -1229,7 +1209,7 @@ just now	baru saja
 1 hour ago	1 jam lalu
 1 day ago	1 hari lalu
 Ad lists: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite's own blocker.	Daftar iklan: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pemblokir milik Pixel Suite sendiri.
-The Ad blocker is part of Pixel Suite's Patreon features	Pemblokir iklan termasuk fitur Patreon Pixel Suite
+The Ad blocker is part of the Pixel Suite membership	Pemblokir iklan termasuk dalam keanggotaan Pixel Suite
 Root access is needed	Perlu akses root
 Off: ads are no longer blocked	Mati: iklan tidak diblokir lagi
 Couldn't download the ad lists (no connection?). The current list stays.	Tidak bisa mengunduh daftar iklan (tidak ada koneksi?). Daftar saat ini tetap dipakai.
@@ -1388,7 +1368,7 @@ Reboot to finish updating. Long-press to hide.	Mulai ulang untuk menyelesaikan p
 Couldn't reboot: root access needed	Tidak bisa memulai ulang: perlu akses root
 Search in Chrome	Telusuri di Chrome
 Couldn't refresh: root access needed	Tidak bisa menyegarkan: perlu akses root
-See-through keyboard background, with rims	Latar keyboard tembus pandang, dengan tepian
+A see-through keyboard with glowing edges	Latar keyboard tembus pandang, dengan tepian
 The keyboard's background turns to frosted glass: what's behind it shows through, blurred, with the rims. The keys stay as they are.	Latar keyboard menjadi kaca buram: yang ada di belakangnya terlihat samar, dengan tepian. Tombolnya tetap seperti semula.
 Frosted Gboard	Gboard Buram
 Follows the phone language	Mengikuti bahasa ponsel
@@ -1607,7 +1587,6 @@ Extra life	Nyawa tambahan
 Bigger blast	Ledakan lebih besar
 Speed up	Lebih cepat
 Portal open!	Portal terbuka!
-Weapon upgrade!	Senjata naik level!
 Rockets!	Roket!
 Double points	Poin ganda
 Poison bombs!	Bom racun!
@@ -1682,7 +1661,7 @@ Shown	Ditampilkan
 Hidden	Disembunyikan
 Swipe gestures still work, also with the gesture bar hidden.	Gestur geser tetap berfungsi, juga saat bilah gestur disembunyikan.
 Hide At a Glance	Sembunyikan Sekilas
-Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets.	Menghapus Sekilas dari bagian atas layar utama. Barisnya bebas untuk aplikasi, folder, dan widget Anda.
+Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets.	Menghapus Sekilas dari bagian atas layar utama. Barisnya bebas untuk aplikasi, folder, dan widget Anda.
 Hold an app, folder or widget and drop it in the free row.	Tahan aplikasi, folder, atau widget lalu lepaskan di baris yang kosong.
 For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.	Untuk Android 16 dan yang lebih lama. Versi yang lebih baru dapat menghapus Sekilas langsung dari layar utama.
 Code autofill	Isi otomatis kode
@@ -1710,8 +1689,6 @@ Invisible	Tak terlihat
 Solid	Solid
 How much of the feed's background shows. The status bar and home bar follow it.	Seberapa banyak latar belakang feed yang terlihat. Bilah status dan bilah beranda mengikutinya.
 Hold a widget to move, resize or remove widgets, then tap the check mark.	Tahan widget untuk memindahkan, mengubah ukuran, atau menghapus widget, lalu ketuk tanda centang.
-Ditch the Google feed. Build your own.	Tinggalkan feed Google. Buat feed Anda sendiri.
-Strip out the Google feed completely and replace it with a fully customizable page of your own widgets.	Hapus feed Google sepenuhnya dan ganti dengan halaman widget Anda sendiri yang bisa disesuaikan sepenuhnya.
 Home screen	Layar utama
 Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.	Widget Anda, cukup satu usapan dari layar kunci. Aplikasi apa pun, ukuran apa pun, tanpa membuka kunci ponsel.
 How much of the feed's background shows.	Seberapa banyak latar belakang feed yang terlihat.
@@ -1721,22 +1698,16 @@ Couldn't add that widget	Tidak bisa menambahkan widget itu
 Open apps without unlocking	Buka aplikasi tanpa membuka kunci
 Saved.	Tersimpan.
 Pixel Suite and Settings always ask to unlock.	Pixel Suite dan Setelan selalu meminta buka kunci.
-Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.	Aplikasi yang Anda pilih terbuka langsung di layar kunci, tanpa sidik jari, jadi pilihlah dengan hati-hati. Keluar dari aplikasi membawa Anda kembali ke layar kunci.
+The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.	Aplikasi yang Anda pilih terbuka langsung di layar kunci, tanpa sidik jari, jadi pilihlah dengan hati-hati. Keluar dari aplikasi membawa Anda kembali ke layar kunci.
 Apps that open without unlocking	Aplikasi yang terbuka tanpa membuka kunci
 Choose which apps open from the lock screen	Pilih aplikasi yang terbuka dari layar kunci
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking. Swipe right to go back.	Di layar kunci, aplikasi meminta buka kunci dulu kecuali Anda memilihnya di Buka aplikasi tanpa membuka kunci. Geser ke kanan untuk kembali.
 Your widgets, the weather and the date, one swipe from your home screen.	Widget, cuaca, dan tanggal Anda, cukup sekali geser dari layar utama.
 Side	Sisi
-The feed comes in from this side of your home screen.	Feed muncul dari sisi layar utama ini.
-The feed comes in from this side of the lock screen.	Feed muncul dari sisi layar kunci ini.
 Keep the Google feed	Pertahankan feed Google
 Swipe the other way for the Google feed.	Geser ke arah sebaliknya untuk feed Google.
-Choose the side for each feed. On the home screen, the Google feed can stay on the other side.	Pilih sisi untuk setiap feed. Di layar utama, feed Google bisa tetap di sisi lainnya.
 Tap the date for your calendar and the weather for the forecast.	Ketuk tanggal untuk kalender dan cuaca untuk prakiraan.
-To close a feed, swipe it back the way it came.	Untuk menutup feed, geser kembali ke arah asalnya.
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.	Di layar kunci, aplikasi meminta buka kunci dulu kecuali Anda memilihnya di Buka aplikasi tanpa membuka kunci.
-A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.	Halaman widget Anda sendiri yang bisa disesuaikan sepenuhnya, di sisi pilihan Anda. Pertahankan feed Google di sisi lainnya, atau tinggalkan.
-Your own widgets, left or right.	Widget Anda sendiri, di kiri atau kanan.
 Left	Kiri
 Right	Kanan
 Google feed	Feed Google
@@ -1748,7 +1719,7 @@ Quick USB modes	Mode USB cepat
 Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.	Beralih ke Transfer file, Tethering USB, dan mode USB lainnya tanpa sidik jari atau PIN selama ponsel tidak terkunci.
 More USB options	Opsi USB lainnya
 Block WhatsApp calls	Blokir panggilan WhatsApp
-While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.	Selama Jangan Ganggu Saya aktif, panggilan WhatsApp tidak sampai ke Anda dan penelepon melihat Tidak dapat menelepon. Pesan dan panggilan Anda sendiri tetap berjalan seperti biasa.
+WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.	Selama Jangan Ganggu Saya aktif, panggilan WhatsApp tidak sampai ke Anda dan penelepon melihat Tidak dapat menelepon. Pesan dan panggilan Anda sendiri tetap berjalan seperti biasa.
 WhatsApp call turned away by Do Not Annoy	Panggilan WhatsApp ditolak oleh Jangan Ganggu Saya
 Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.	Menolak panggilan WhatsApp selama Jangan Ganggu Saya aktif dan Blokir panggilan WhatsApp dinyalakan. Mulai ulang WhatsApp setelah menambahkan cakupan ini.
 Opens folders with thousands of files quickly, in every app, without empty folders after going back. Reboot after adding this scope.	Membuka folder berisi ribuan file dengan cepat di semua aplikasi, tanpa folder kosong setelah kembali. Mulai ulang setelah menambahkan cakupan ini.
@@ -1802,7 +1773,6 @@ Demon Twins	Kembar Iblis
 Glitch Emperor	Kaisar Glitch
 What each extension does	Fungsi setiap ekstensi
 Kept from updates while {0} is on, so an update can't break it. Turn that off to let it update.	Tidak diperbarui selama {0} aktif, agar pembaruan tidak merusaknya. Nonaktifkan untuk mengizinkan pembaruan.
-Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.	Opsi yang bekerja di dalam aplikasi, seperti "Blokir panggilan WhatsApp", mencegah aplikasi itu diperbarui selama aktif. Aplikasinya tampil terkunci di sini.
 Its data wasn't found	Datanya tidak ditemukan
 Its saved data is incomplete	Data yang disimpan tidak lengkap
 The app isn't installed	Aplikasi tidak terpasang
@@ -1818,10 +1788,7 @@ A new search bar on your home screen. Find apps, contacts, files, settings and m
 Look	Tampilan
 Color	Warna
 Blurs what's behind the bar, with glowing edges.	Memburamkan yang ada di balik bilah, dengan tepi bercahaya.
-How much of the outer bar shows.	Seberapa terlihat bilah luar.
-How much of the search box and side buttons shows.	Seberapa terlihat kotak pencarian dan tombol samping.
 Voice search, Google Lens, Song search	Penelusuran suara, Google Lens, Telusuri lagu
-Choose and order what shows up	Pilih yang muncul dan urutannya
 Web search	Penelusuran web
 What to search	Yang dicari
 Search inside files	Cari di dalam file
@@ -1851,9 +1818,7 @@ Shortcut	Pintasan
 Add a button	Tambahkan tombol
 Choose an app	Pilih aplikasi
 Couldn't open your contacts	Tidak dapat membuka kontak
-Getting the app's shortcuts…	Mengambil pintasan aplikasi…
 Go to your home screen once, then try again.	Buka layar utama sekali, lalu coba lagi.
-In the search box	Di kotak pencarian
 Left side	Sisi kiri
 Right side	Sisi kanan
 Looking through your files…	Memeriksa file Anda…
@@ -1864,8 +1829,6 @@ Move right	Pindahkan ke kanan
 Move up	Pindahkan ke atas
 No buttons	Tidak ada tombol
 Preview	Pratinjau
-Results show in this order. Turn off what you don't need.	Hasil muncul dengan urutan ini. Nonaktifkan yang tidak Anda perlukan.
-That side is full	Sisi itu sudah penuh
 This app has no shortcuts	Aplikasi ini tidak punya pintasan
 This contact has no phone number	Kontak ini tidak punya nomor telepon
 Turn Pixel search off and on again to allow searching your files.	Nonaktifkan lalu aktifkan lagi Pencarian Pixel untuk mengizinkan pencarian file Anda.
@@ -1957,7 +1920,7 @@ Added to favorite contacts	Ditambahkan ke kontak favorit
 Hold the search bar and add contacts first	Tahan bilah penelusuran dan tambahkan kontak terlebih dahulu
 No favorites in your dialer yet	Belum ada favorit di telepon Anda
 Hide swipe-up hint	Sembunyikan petunjuk geser ke atas
-Stops the hint that plays after a few short swipes that don't open the drawer.	Menghentikan petunjuk yang muncul setelah beberapa geseran pendek yang tidak membuka laci.
+Stops the hint that shows after a few short swipes that don't open the drawer.	Menghentikan petunjuk yang muncul setelah beberapa geseran pendek yang tidak membuka laci.
 Closing animation	Animasi penutup
 Shutter	Tirai
 Glide	Meluncur
@@ -2014,13 +1977,9 @@ Calls, contacts, favorites and call recording.	Panggilan, kontak, favorit, dan p
 Calls, favorites, contacts and recordings	Panggilan, favorit, kontak, dan rekaman
 Dialer settings	Setelan dialer
 Theme, sounds and call recording	Tema, suara, dan perekaman panggilan
-Install the Pixel Suite apps module in your root manager, then restart your phone.	Pasang modul Pixel Suite Apps di pengelola root Anda, lalu mulai ulang ponsel.
 Look for new pages	Tampilan halaman baru
 Open Image to PDF	Buka Gambar ke PDF
 Open Pixel dialer	Buka Dialer Pixel
-Photograph pages or pick photos	Potret halaman atau pilih foto
-Photograph pages or pick photos, straighten and tidy them, then save or share them as one PDF.	Potret halaman atau pilih foto, luruskan dan rapikan, lalu simpan atau bagikan sebagai satu PDF.
-Shows Image to PDF with your apps, with its own icon.	Menampilkan Gambar ke PDF di antara aplikasi Anda, dengan ikonnya sendiri.
 The Scan to PDF button on the search bar is set in Pixel search.	Tombol Pindai ke PDF di bilah penelusuran diatur di Pencarian Pixel.
 Turn Pixel dialer on first	Aktifkan Dialer Pixel dulu
 Turn each app on or off and change its settings.	Aktifkan atau nonaktifkan tiap aplikasi dan ubah setelannya.
@@ -2116,7 +2075,7 @@ Delete these files?	Hapus file ini?
 Pinned	Disematkan
 Up to 5 apps that always come first in Featured apps. Tap an app to unpin it.	Hingga 5 aplikasi yang selalu tampil lebih dulu di Aplikasi unggulan. Ketuk aplikasi untuk melepas sematannya.
 Seconds in the status bar	Detik di bilah status
-The clock at the top shows seconds. Uses a little more battery.	Jam di atas menampilkan detik. Memakai baterai sedikit lebih banyak.
+Shows seconds on the clock. Uses a little more battery.	Jam di atas menampilkan detik. Memakai baterai sedikit lebih banyak.
 Pull down at the top of the feed to search. Works even with the search bar off.	Tarik ke bawah di bagian atas feed untuk mencari. Tetap berfungsi meski bilah penelusuran nonaktif.
 Use Pixel search on the lock screen?	Gunakan Pencarian Pixel di layar kunci?
 Touch the fingerprint sensor to turn it on. Opening apps and other results still asks you to unlock.	Sentuh sensor sidik jari untuk mengaktifkannya. Membuka aplikasi dan hasil lain tetap perlu membuka kunci.
@@ -2186,24 +2145,18 @@ Clear badge clears the notifications that can be dismissed, and the dot goes awa
 • **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Peluncur Pixel** (com.google.android.apps.nexuslauncher) — menu tahan\n• **Framework Sistem** (system) — Paksa berhenti
 Hold the home screen and choose Pixel Suite settings.	Tahan layar utama lalu pilih Setelan Pixel Suite.
 One panel	Satu panel
-Show hold menus as one panel instead of Pixel launcher's separate cards.	Tampilkan menu tahan dalam satu panel, bukan kartu terpisah dari Peluncur Pixel.
-With One panel off, an app's shortcuts get their own card when they aren't hidden.	Saat Satu panel nonaktif, pintasan aplikasi tampil di kartunya sendiri jika tidak disembunyikan.
 Shortcut order	Urutan pintasan
 Pixel launcher's own shortcuts	Pintasan bawaan Pixel launcher
 Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	Urutan pintasan menentukan letak pintasan Pixel Suite saat Anda menahan aplikasi: di atas atau di bawah pintasan bawaan Pixel launcher.
 Pixel Suite section	Bagian Pixel Suite
-Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Letakkan pintasan Pixel Suite di bagiannya sendiri. Ketuk untuk membuka atau menutupnya.
 Open both at once	Buka keduanya sekaligus
-Keep the Pixel Suite section open when you open Shortcuts or Actions.	Bagian Pixel Suite tetap terbuka saat Anda membuka Pintasan atau Tindakan.
 Show Pixel Suite shortcuts	Tampilkan pintasan Pixel Suite
 Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Nonaktifkan pintasan bawaan Pixel launcher mana pun untuk menyembunyikannya. Jika semuanya nonaktif, Tindakan hilang.
 Feature health	Kesehatan fitur
 What an update broke, the moment it does	Apa yang dirusak pembaruan, seketika
 Something stopped working	Ada yang berhenti berfungsi
 Everything works	Semuanya berfungsi
-Not marked as good yet	Belum ditandai baik
 No checks yet	Belum ada pemeriksaan
-Mark everything as good	Tandai semuanya baik
 Chrome	Chrome
 Pixel Suite	Pixel Suite
 Crash	Crash
@@ -2228,8 +2181,7 @@ Share report	Bagikan laporan
 Working	Berfungsi
 Errors	Kesalahan
 Normal features	Fitur biasa
-Patreon features	Fitur Patreon
-Collecting logs…	Mengumpulkan log…
+Membership features	Fitur keanggotaan
 Analyzes every feature and finds what needs fixing	Menganalisis setiap fitur dan menemukan yang perlu diperbaiki
 Health check	Pemeriksaan kesehatan
 Pixel Suite health check	Pemeriksaan kesehatan Pixel Suite
@@ -2245,7 +2197,6 @@ Wallet (stock) opens Google Wallet.	Wallet (bawaan) membuka Google Wallet.
 Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	Nyalakan atau matikan senter, buka kamera atau Google Wallet (bawaan), atau tidak melakukan apa pun.
 Share the app APK	Bagikan APK aplikasi
 No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	Tidak ada data atau informasi pribadi yang diambil. Hanya APK dasar aplikasi yang dibagikan, tanpa yang lain. Ini membantu menemukan ketidakcocokan dan memperbaikinya.
-For Android system features, Android's own system file is shared instead.	Untuk fitur sistem Android, yang dibagikan adalah file sistem milik Android.
 Android (system)	Android (sistem)
 Share the Android system file	Bagikan file sistem Android
 No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	Tidak ada data atau informasi pribadi yang diambil. Hanya file sistem milik Android (services.jar) yang dibagikan, tanpa yang lain. Ini membantu menemukan ketidakcocokan dan memperbaikinya.
@@ -2281,8 +2232,8 @@ Shutter speed, ISO, focus and your other manual settings stay as you set them wh
 Shutter speed shortcut	Pintasan kecepatan rana
 Your Pixel camera version ({0}) isn't supported yet.	Versi Kamera Pixel Anda ({0}) belum didukung.
 To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	Untuk melupakan satu setelan, kembalikan ke Otomatis di kamera. Mereset semuanya di kamera akan melupakan semuanya.
-The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	Pintasan muncul di samping kontrol kecepatan rana: satu ketukan menyetel kecepatan itu. Tombol + dan − bergerak dengan langkah lebih kecil.
 While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	Selama ini aktif, Pemblokir Play Store mencegah Kamera Pixel diupdate, agar update tidak merusaknya.
+The Play Store blocker keeps Android Auto from updating, so an update can't break these features.	Pemblokir Play Store mencegah Android Auto diupdate, agar update tidak merusak fitur-fitur ini.
 Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	Masukkan angka setelah 1/ (1 sampai 100000). 60 berarti 1/60 detik.
 Enter a number from 1 to 100000	Masukkan angka dari 1 sampai 100000
 • **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Kamera Pixel** (com.google.android.GoogleCamera)\n\nBuka lagi kamera setelah menambahkan cakupannya.
@@ -2309,3 +2260,862 @@ Shortcut speed	Kecepatan pintasan
 Finer steps	Langkah lebih halus
 The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	Tombol + dan − melewati lebih banyak kecepatan, seperti 1/50, 1/60, dan 1/100.
 Turning a setting off here forgets it, so the camera uses its own again.	Menonaktifkan pengaturan di sini akan melupakannya, sehingga kamera kembali memakai pengaturannya sendiri.
+Replace the installed app?	Ganti aplikasi yang terpasang?
+This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good.	Salinan tersimpan ini ditandatangani berbeda dari aplikasi di ponsel Anda, jadi tidak bisa dipasang di atasnya. Ganti akan menghapus aplikasi yang terpasang dulu, lalu mengembalikan salinan tersimpan. Semua isi aplikasi yang terpasang sekarang terhapus permanen.
+Share APK	Bagikan APK
+Getting the APK ready…	Menyiapkan APK…
+This app isn't installed	Aplikasi ini tidak terpasang
+Couldn't share this APK	Tidak bisa membagikan APK ini
+Hold an app and choose Share APK to send it to someone.	Tahan aplikasi dan pilih Bagikan APK untuk mengirimkannya ke seseorang.
+Share APK sends an app to someone. Apps made of several parts go out as one .apks file.	Bagikan APK mengirim aplikasi ke seseorang. Aplikasi yang terdiri dari beberapa bagian dikirim sebagai satu file .apks.
+Root	Root
+Keep root	Pertahankan root
+Updating anyway? Turn on {0} first.	Tetap memperbarui? Nyalakan {0} dulu.
+Keep root through system updates.	Pertahankan root melewati pembaruan sistem.
+Keep root through system updates	Pertahankan root melewati pembaruan sistem
+{0} kept through system updates	{0} dipertahankan melewati pembaruan sistem
+Keep root through updates	Pertahankan root saat pembaruan
+Keep {0} through updates	Pertahankan {0} saat pembaruan
+After a system update, root is put back on the new system before you restart.	Setelah pembaruan sistem, root dipasang lagi di sistem baru sebelum Anda memulai ulang.
+APatch isn't supported yet	APatch belum didukung
+No supported root app found	Tidak ada aplikasi root yang didukung
+Couldn't set this up	Tidak bisa menyiapkannya
+Off. An update will remove root	Mati. Pembaruan akan menghapus root
+Testing…	Menguji…
+Installing to the inactive slot…	Memasang ke slot tidak aktif…
+Patching the new system…	Menambal sistem baru…
+Finishing the update…	Menyelesaikan pembaruan…
+Getting ready for the update…	Bersiap untuk pembaruan…
+Test passed	Uji berhasil
+Test failed. Nothing was changed on your system	Uji gagal. Tidak ada yang diubah di sistem Anda
+Done. Restart to finish	Selesai. Mulai ulang untuk menyelesaikan
+Couldn't finish. Open {0} before restarting	Tidak selesai. Buka {0} sebelum memulai ulang
+Update stopped. Root kept on this system	Pembaruan berhenti. Root tetap di sistem ini
+Installing the update…	Memasang pembaruan…
+{0} isn't installed the usual way, so it can't be kept	{0} tidak terpasang dengan cara biasa, jadi tidak bisa dipertahankan
+This system's original image wasn't found	Image asli sistem ini tidak ditemukan
+Updated with root kept	Diperbarui dengan root tetap ada
+Keep root after the update	Pertahankan root setelah pembaruan
+Show or hide details	Tampilkan atau sembunyikan detail
+Prepare root for the update	Siapkan root untuk pembaruan
+Install the update	Pasang pembaruan
+Patch the new system with {0}	Tambal sistem baru dengan {0}
+Install to the inactive slot	Pasang ke slot tidak aktif
+Check it and arm the bootloop guard	Periksa dan aktifkan penjaga bootloop
+your root app	aplikasi root Anda
+Root app	Aplikasi root
+Found on this phone	Ditemukan di ponsel ini
+Not on this phone	Tidak ada di ponsel ini
+Last update	Pembaruan terakhir
+Updated to {0} with root kept.	Diperbarui ke {0} dengan root tetap ada.
+The update didn't start, so the phone went back to the previous system. Root was kept.	Pembaruan tidak mau menyala, jadi ponsel kembali ke sistem sebelumnya. Root tetap ada.
+Updated to {0} with root. Some modules were paused to get past a stuck start. Turn them back on in your root app when they support this system.	Diperbarui ke {0} dengan root. Beberapa modul dijeda agar bisa melewati start yang macet. Nyalakan lagi di aplikasi root Anda saat sudah mendukung sistem ini.
+The new system didn't finish starting, even with modules paused.	Sistem baru tidak selesai menyala, bahkan dengan modul dijeda.
+No system update since this was turned on	Belum ada pembaruan sistem sejak ini dinyalakan
+Pixel Suite finds your root app by itself. When a system update installs, it patches the new system the same way that app does, before you restart.	Pixel Suite menemukan aplikasi root Anda sendiri. Saat pembaruan sistem dipasang, ia menambal sistem baru dengan cara yang sama seperti aplikasi itu, sebelum Anda memulai ulang.
+Your current system keeps its root, so the phone can always go back to it. The bootloader is never touched.	Sistem Anda saat ini tetap punya root, jadi ponsel selalu bisa kembali ke sana. Bootloader tidak pernah disentuh.
+Hold the card to run a test. It patches the other slot, checks it and puts the original back.	Tahan kartu untuk menjalankan uji. Uji ini menambal slot lain, memeriksanya, lalu mengembalikan yang asli.
+• **System Framework** (system), so a restart waits until root is on the new system	• **System Framework** (system), agar mulai ulang menunggu sampai root ada di sistem baru
+System report	Laporan sistem
+On all your phones	Di semua ponsel Anda
+Your speed dial is the same on every phone with Chrome+, with sharp, full icons.	Speed dial Anda sama di setiap ponsel dengan Chrome+, dengan ikon yang tajam dan utuh.
+The other slot can't be tested right now. Nothing was changed	Slot lain belum bisa diuji sekarang. Tidak ada yang diubah
+Icon reset	Ikon direset
+Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.	Memberi situs web gambar Anda sendiri? Tahan, ketuk Edit, lalu Reset ikon untuk mengembalikan ikon situs.
+Date next to the clock	Tanggal di samping jam
+Shows the day or the date next to the time.	Status bar menampilkan hari atau tanggal di samping jam.
+Battery power next to the clock	Daya baterai di samping jam
+Shows how many watts your phone is using or charging with, the battery temperature, or both.	Berapa watt yang dipakai atau diisi ponsel Anda, suhu baterainya, atau keduanya.
+Clock size	Ukuran jam
+Make the clock smaller or larger.	Membuat jam di status bar lebih kecil atau lebih besar.
+Bold clock	Jam tebal
+Makes the clock's numbers thicker.	Angka lebih tebal untuk jam di status bar.
+Battery line	Garis baterai
+A thin line along the top of the screen shows your battery level: green while charging, orange and then red when it's low.	Garis di tepi atas menunjukkan sisa baterai. Hijau saat mengisi daya, oranye dan merah saat hampir habis.
+Network speed	Kecepatan jaringan
+Shows your download and upload speed in the status bar.	Kecepatan ponsel Anda mendownload dan mengupload saat ini, di status bar.
+Hide low speeds	Sembunyikan kecepatan rendah
+Shows the speed only when it's faster than this.	Kecepatan jaringan hanya muncul jika lebih cepat dari ini.
+Touches	Sentuhan
+Double tap to turn off the screen	Ketuk dua kali untuk mematikan layar
+Double tap the status bar to turn off the screen.	Ketuk dua kali status bar untuk mematikan layar.
+Swipe for brightness	Geser untuk kecerahan
+Swipe along the status bar to change the brightness.	Geser jari di sepanjang status bar untuk mengubah kecerahan.
+Notification icons	Ikon notifikasi
+How many notification icons show before the dot.	Jumlah ikon notifikasi yang ditampilkan status bar sebelum titik.
+Icons to hide	Ikon yang disembunyikan
+Hides the Bluetooth icon.	Menyembunyikan ikon Bluetooth.
+Hides the Wi-Fi icon.	Menyembunyikan ikon Wi-Fi.
+Mobile signal	Sinyal seluler
+Hides the signal bars.	Menyembunyikan batang sinyal.
+5G and 4G label	Label 5G dan 4G
+Hides the network type next to the signal bars.	Menyembunyikan jenis jaringan di samping batang sinyal.
+Roaming	Roaming
+Hides the R shown while you're roaming.	Menyembunyikan huruf R yang muncul saat roaming.
+Hides the airplane icon.	Menyembunyikan ikon pesawat.
+Hides the VPN icon.	Menyembunyikan ikon VPN.
+Hotspot	Hotspot
+Hides the hotspot icon.	Menyembunyikan ikon hotspot.
+Modes and Do Not Disturb	Mode dan Jangan Ganggu
+Hides the icon of the mode that's on.	Menyembunyikan ikon mode yang aktif.
+Silent and vibrate	Senyap dan getar
+Hides the silent and vibrate icon.	Menyembunyikan ikon senyap dan getar.
+Data Saver	Penghemat Data
+Hides the Data Saver icon.	Menyembunyikan ikon Penghemat Data.
+Headphones	Headphone
+Hides the icon for wired headphones.	Menyembunyikan ikon headphone berkabel.
+Connected display	Layar terhubung
+Hides the icon for a connected screen.	Menyembunyikan ikon layar yang terhubung.
+Work profile	Profil kerja
+Hides the briefcase shown in work apps.	Menyembunyikan ikon koper di aplikasi kerja.
+Alarm icon until it's close	Alarm, sampai waktunya dekat
+Shows the alarm icon only when your next alarm is this close.	Ikon alarm hanya muncul jika alarm berikutnya sudah sedekat ini.
+Quick settings	Setelan Cepat
+Picture at the top	Gambar di bagian atas
+A picture behind the clock and buttons that fades into the panel.	Gambar di belakang jam dan tombol yang memudar ke dalam panel.
+Picture strength	Kekuatan gambar
+How clear the picture is.	Seberapa jelas gambarnya.
+Mobile data usage	Data seluler terpakai
+Shows how much mobile data you've used, under the buttons.	Satu baris di bawah tombol berisi data seluler yang sudah Anda pakai.
+Buttons per row	Tombol per baris
+How many small buttons fit side by side.	Berapa banyak tombol kecil yang muat berdampingan.
+Rows per page	Baris tombol
+How many rows of buttons one page shows.	Berapa baris yang ditampilkan satu halaman Setelan Cepat.
+Button shape	Bentuk tombol
+Choose one shape for every button in Quick settings.	Semua tombol di Setelan Cepat memakai bentuk ini.
+Show percentages	Persentase di penggeser
+Shows the percentage on the brightness and volume sliders.	Penggeser kecerahan dan volume menampilkan persentasenya.
+Close after tapping a button	Tutup setelah mengetuk tombol
+Quick settings closes by itself after you tap a button.	Setelan Cepat menutup sendiri setelah Anda mengetuk tombol.
+Media player	Pemutar media
+Straight progress bar	Bilah progres lurus
+Replaces the wavy progress bar with a straight one while music plays.	Tanpa gelombang di bilah progres saat musik diputar.
+Hide the speaker's name	Hanya ikon speaker
+Shows only the icon of your speaker or headphones, so long song names fit better.	Menyembunyikan nama speaker atau headphone agar judul lagu yang panjang lebih muat.
+How long pop-ups stay	Lama pop-up tampil
+How long a new notification stays at the top of the screen.	Waktu sampai notifikasi baru di bagian atas hilang sendiri.
+Expanded notifications	Notifikasi terbuka penuh
+Shows the whole text of every notification, so you don't have to pull them down one by one.	Notifikasi menampilkan seluruh teksnya tanpa perlu ditarik satu per satu.
+Quiet while you use your phone	Senyap saat ponsel dipakai
+Notifications stay silent while you're using your phone. Calls and alarms still ring.	Notifikasi tidak berbunyi atau bergetar saat layar menyala dan tidak terkunci. Panggilan dan alarm tetap berbunyi.
+Charging power and temperature	Daya dan suhu pengisian
+Shows the watts and battery temperature next to the charging text.	Watt dan suhu baterai di samping teks pengisian daya di layar kunci.
+Double tap an empty spot on the lock screen.	Ketuk dua kali tempat kosong di layar kunci.
+Hide the status bar	Sembunyikan status bar
+Removes the carrier, icons and battery from the top of the lock screen.	Tanpa operator, ikon, atau baterai di bagian atas layar kunci.
+Hide the unlock hint	Sembunyikan petunjuk buka kunci
+Hides "Swipe up to open" at the bottom of the lock screen.	Menyembunyikan "Geser ke atas untuk membuka" di bagian bawah layar kunci.
+No PIN every 72 hours	Sidik jari tanpa PIN 72 jam
+Your fingerprint keeps working, without the PIN Android asks for every 3 days. It still asks after a restart.	Sidik jari Anda tetap berfungsi. Android tidak akan meminta PIN setiap 3 hari; setelah dimulai ulang tetap meminta.
+Volume keys	Tombol volume
+Volume keys control media	Tombol volume mengatur media
+The volume keys always change the media volume, even when nothing's playing. Calls keep their own volume.	Tombol volume selalu mengubah volume media, bahkan saat tidak ada yang diputar. Panggilan tetap punya volumenya sendiri.
+First press changes the volume	Tekanan pertama mengubah volume
+The first press changes the volume right away, instead of only showing the slider.	Tekanan pertama langsung mengubah volume, bukan hanya menampilkan penggeser.
+Media volume steps	Tingkat volume media
+More steps change the volume less with each press. Restart your phone after you change it.	Makin banyak tingkat, makin kecil perubahan volume per tekanan. Mulai ulang ponsel setelah mengubahnya.
+Hold to change songs	Tahan untuk ganti lagu
+While music plays with the screen off, hold volume up for the next song and volume down for the previous one.	Saat layar mati dan musik diputar, tahan volume naik untuk lagu berikutnya dan volume turun untuk lagu sebelumnya.
+Screenshots	Screenshot
+Silent screenshots	Screenshot tanpa suara
+No camera sound when you take a screenshot.	Tanpa suara kamera saat mengambil screenshot.
+No wave when you plug in	Tanpa gelombang saat dicolokkan
+Hides the light that spreads over the screen when your phone starts charging.	Menyembunyikan cahaya yang menyebar di layar saat ponsel mulai mengisi daya.
+No loud volume warning	Tanpa peringatan volume keras
+Turn your headphones up without the warning. Loud sound over a long time can damage your hearing.	Naikkan volume headphone tanpa peringatan pendengaran. Suara keras dalam waktu lama dapat merusak pendengaran.
+Screen	Layar
+Rotate upside down	Putar terbalik
+With auto-rotate on, the screen also turns when your phone is upside down.	Saat putar otomatis aktif, layar juga berputar ketika ponsel dipegang terbalik.
+Hide the rotate button	Sembunyikan tombol putar
+Hides the round button that shows up when you turn your phone while rotation is locked.	Tidak ada tombol bulat yang muncul saat ponsel diputar dan rotasi terkunci.
+Size of the gesture bar	Ukuran bilah gestur
+Changes the line at the bottom of the screen. Gestures still work.	Garis di bagian bawah layar. Gestur tetap berfungsi.
+Color of the gesture bar	Warna bilah gestur
+Colors the line at the bottom of the screen, in every app.	Garis di bagian bawah layar memakai warna ini di semua aplikasi.
+Animation speed	Kecepatan semua animasi
+How fast windows and pages move, in every app.	Seberapa cepat jendela dan halaman bergerak di semua aplikasi.
+Battery Saver keeps your theme	Penghemat Baterai tetap memakai tema Anda
+Battery Saver won't switch your phone to the dark theme.	Penghemat Baterai tidak lagi menyalakan tema gelap.
+Touch through overlays	Sentuh menembus overlay
+Buttons still work under see-through overlays like screen filters. Android normally blocks those touches.	Tombol tetap berfungsi di bawah overlay transparan seperti filter layar. Android memblokir sentuhan itu secara default.
+Screenshots without the status bar	Screenshot tanpa status bar
+Leaves the time and icons at the top out of your screenshots.	Jam dan ikon di bagian atas tidak ikut dalam screenshot.
+Pop-ups	Pop-up
+No low battery message	Tanpa pesan baterai lemah
+Hides the pop-up when your battery is low. The battery icon still turns red.	Menyembunyikan pesan saat baterai lemah. Ikon baterai tetap berubah merah.
+Skip the device log question	Tanpa pertanyaan log perangkat
+Apps you've given log access can read logs without asking every time.	Aplikasi yang Anda beri akses log membacanya tanpa pop-up yang bertanya setiap kali.
+No clipboard message	Tanpa pesan papan klip
+Hides the message that says an app pasted from your clipboard.	Menyembunyikan pesan bahwa aplikasi menempelkan dari papan klip Anda.
+Links and menus	Link dan menu
+Open links in any app	Link terbuka di aplikasi Anda
+Links offer every app that can open them, not just the ones the website approved.	Link menawarkan semua aplikasi yang bisa membukanya, tidak hanya yang disetujui situsnya.
+Hide apps from every share menu	Sembunyikan aplikasi dari semua menu berbagi
+Leave out the apps you never share to.	Pilih aplikasi yang tidak pernah Anda pakai untuk berbagi.
+Hide apps from Open with	Sembunyikan aplikasi dari Buka dengan
+Leave out the apps you never open files or links with. They still show if nothing else can open a file.	Pilih aplikasi yang tidak pernah Anda pakai untuk membuka file atau link. Jika tidak ada yang lain yang bisa membuka file, aplikasi itu tetap muncul.
+Hide apps from the text menu	Sembunyikan aplikasi dari menu teks
+Leave out the apps that add buttons you don't use when you select text.	Pilih aplikasi yang menambahkan tombol yang tidak Anda pakai saat memilih teks.
+Workspace	Ruang kerja
+Swipe diagonally from a bottom corner and your last apps open together: a large one and up to four small ones, all live. Tap a small one to swap it, pull it down to close it, swipe up from the bottom to leave. The assistant then uses the other corner.	Geser diagonal dari sudut bawah dan aplikasi terakhir Anda terbuka bersama: satu besar dan hingga empat kecil, semuanya aktif. Ketuk yang kecil untuk menukarnya, tarik ke bawah untuk menutupnya. Usap ke atas dari bawah untuk keluar. Asisten lalu memakai sudut yang lain.
+Bubbles	Balon
+Always open in a bubble	Selalu buka di balon
+The apps you choose open in a bubble over whatever you're doing.	Aplikasi yang Anda pilih terbuka di balon di atas aplikasi yang sedang dipakai.
+Links open in a bubble	Link terbuka di balon
+Links you tap open in a bubble, so you never leave the app you're in.	Ketuk link di aplikasi dan link terbuka di balon, jadi Anda tetap di tempat semula.
+Share in a bubble	Berbagi di balon
+The app you share to opens in a bubble, so you never leave the app you're in.	Aplikasi tujuan berbagi terbuka di balon, jadi Anda tetap di tempat semula.
+Private apps	Aplikasi pribadi
+Hide apps from recents	Sembunyikan aplikasi dari terbaru
+The apps you choose disappear from recents when you leave them.	Aplikasi yang Anda pilih tidak muncul di daftar terbaru setelah Anda keluar.
+Settings app	Aplikasi Setelan
+Never turn off the screen	Jangan pernah matikan layar
+Adds Never to the screen timeout list in Settings.	Menambahkan Tidak pernah ke daftar waktu tunggu layar di Setelan.
+More details in App info	Detail lengkap di Info aplikasi
+Adds the exact version, the Android it was made for, when it was installed and which app installed it.	Di bagian bawah Info aplikasi: versi persisnya, dibuat untuk Android berapa, kapan diinstal, dan oleh aplikasi apa.
+Straight to the app's permission	Langsung ke izin aplikasi
+When an app asks to show over other apps, Settings opens its switch instead of the whole list.	Saat aplikasi meminta tampil di atas aplikasi lain, Setelan membuka tombol aplikasi itu, bukan seluruh daftar.
+Straight to the accessibility switch	Langsung ke tombol aksesibilitas
+When an app asks for accessibility access, Settings opens its page instead of the whole list.	Saat aplikasi meminta akses aksesibilitas, Setelan membuka halaman aplikasi itu, bukan seluruh daftar.
+Turn off by itself	Mati sendiri
+Private DNS with a VPN	DNS pribadi dengan VPN
+Turns off while a VPN is connected and comes back afterwards.	Mati selama VPN terhubung dan kembali setelahnya.
+Turns off after this long with nothing connected.	Mati setelah tidak ada yang terhubung selama ini.
+Turns off after this long without a connection.	Mati setelah tidak terhubung selama ini.
+Turns off after nobody was connected for this long.	Mati setelah tidak ada orang yang terhubung selama ini.
+Movements	Gerakan
+Shake twice for the flashlight	Kocok dua kali untuk senter
+Two quick chops with your phone in hand turn the flashlight on or off. With the screen off, pick up your phone first.	Dua ayunan cepat dengan ponsel di tangan menyalakan atau mematikan senter. Saat layar mati, angkat ponsel dulu.
+Twist twice for the camera	Putar dua kali untuk kamera
+Turn your wrist quickly, twice, and the camera opens, also when your phone is locked.	Putar pergelangan tangan dengan cepat, dua kali, dan kamera terbuka, juga saat ponsel terkunci.
+Movement strength	Kekuatan gerakan
+Lighter reacts sooner. Stronger avoids accidents.	Lebih ringan bereaksi lebih cepat. Lebih kuat mencegah reaksi tidak sengaja.
+Touch lock	Kunci sentuh
+Add its Quick settings tile. One tap and the screen ignores touches, for children, videos and wet hands. Press the power button to unlock it.	Tambahkan kartunya di Setelan Cepat. Satu ketukan dan layar mengabaikan sentuhan, untuk anak-anak, video, dan tangan basah. Tekan tombol daya untuk membukanya.
+Day	Hari
+Date	Tanggal
+Day and date	Hari dan tanggal
+Watts	Watt
+Temperature	Suhu
+Watts and temperature	Watt dan suhu
+Together	Digabung
+Upload and download	Upload dan download
+Always shown	Selalu tampil
+Only a dot	Hanya titik
+1 hour	1 jam
+3 hours	3 jam
+6 hours	6 jam
+12 hours	12 jam
+24 hours	24 jam
+Your wallpaper	Wallpaper Anda
+Your own picture	Gambar Anda sendiri
+Soft	Lembut
+This week	Minggu ini
+This month	Bulan ini
+Rounded	Membulat
+Squares	Kotak
+Round	Bulat
+2 seconds	2 detik
+8 seconds	8 detik
+1 minute	1 menit
+15 steps	15 tingkat
+30 steps	30 tingkat
+50 steps	50 tingkat
+75 steps	75 tingkat
+Short	Pendek
+Long	Panjang
+Faster	Lebih cepat
+Much faster	Jauh lebih cepat
+Fastest	Tercepat
+Slower	Lebih lambat
+Right corner	Sudut kanan
+Left corner	Sudut kiri
+Both corners	Kedua sudut
+Only from its Quick settings button	Hanya dari tombolnya di Setelan Cepat
+Lighter	Lebih ringan
+Stronger	Lebih kuat
+Teal	Hijau kebiruan
+5 minutes	5 menit
+10 minutes	10 menit
+30 minutes	30 menit
+2 hours	2 jam
+Saved. The share menu is shorter now.	Tersimpan. Menu berbagi kini lebih pendek.
+Saved. Open with is shorter now.	Tersimpan. Buka dengan kini lebih pendek.
+Saved. The menu changes the next time an app opens.	Tersimpan. Menu berubah saat aplikasi dibuka berikutnya.
+Saved. These apps open in a bubble now.	Tersimpan. Aplikasi ini kini terbuka di balon.
+Saved. These apps no longer show up in recents.	Tersimpan. Aplikasi ini tidak lagi muncul di daftar terbaru.
+Privacy & Security stayed empty without a screen lock	Privasi & Keamanan tetap kosong tanpa kunci layar
+Status bar	Status bar
+Hide icons	Sembunyikan ikon
+Quick settings and notifications	Setelan Cepat dan notifikasi
+Sound	Suara
+System	Sistem
+Movements and Touch lock	Gerakan dan Kunci sentuh
+The clock, network speed, icons and touches at the top.	Jam, kecepatan jaringan, ikon, dan sentuhan di bagian atas.
+Choose what the status bar doesn't show.	Pilih apa yang tidak ditampilkan status bar.
+Your picture at the top, data used, extra buttons and pop-ups.	Gambar Anda di bagian atas, data terpakai, tombol tambahan, dan pop-up.
+Charging info, double tap and your fingerprint.	Info pengisian daya, ketuk dua kali, dan sidik jari Anda.
+Volume keys and headphones.	Tombol volume dan headphone.
+Rotation, gesture bar, animations, pop-ups and menus.	Rotasi, bilah gestur, animasi, pop-up, dan menu.
+Shake, twist, and a screen that ignores touches.	Kocok, putar, dan layar yang mengabaikan sentuhan.
+Icons	Ikon
+Choose what the status bar doesn't show	Pilih apa yang tidak ditampilkan status bar
+Seconds	Detik
+Your picture	Gambar Anda
+Choose a picture	Pilih gambar
+For the top of Quick settings	Untuk bagian atas Setelan Cepat
+More buttons	Tombol lainnya
+Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.	Tarik Setelan Cepat ke bawah, ketuk pensil, lalu tambahkan: Kunci sentuh, Tampilan Selalu Aktif, Biarkan layar menyala, Matikan layar, Penggeser volume, Screenshot, DNS pribadi, Data seluler, Wi-Fi, Pop-up, Sinkronisasi otomatis, Volume aplikasi, 5G, Buka di balon, dan Ruang kerja.
+Press the power button. It also ends by itself when a call or an alarm rings.	Tekan tombol daya. Kunci juga berakhir sendiri saat ada panggilan atau alarm berbunyi.
+Switch (,.) with (<>) on ?123	Ganti (,.) dengan (<>) di ?123
+After tapping ?123, the keys beside space type < and >	Setelah mengetuk ?123, tombol di samping spasi mengetik < dan >
+Shake for the flashlight, twist for the camera	Kocok untuk senter, putar untuk kamera
+Clock, network speed, icons and touches	Jam, kecepatan jaringan, ikon, dan sentuhan
+A picture at the top, data used and pop-ups	Gambar di bagian atas, data terpakai, dan pop-up
+Charging info, double tap and fingerprint	Info pengisian daya, ketuk dua kali, dan sidik jari
+Volume keys and headphones	Tombol volume dan headphone
+Rotation, animations, pop-ups and menus	Rotasi, animasi, pop-up, dan menu
+Saved. Pull down Quick settings to see it.	Tersimpan. Tarik Setelan Cepat ke bawah untuk melihatnya.
+This picture couldn't be opened	Gambar ini tidak dapat dibuka
+Not available on this Android version.	Tidak tersedia di versi Android ini.
+Turn it on in Pixel Suite	Aktifkan di Pixel Suite
+Keep screen on	Biarkan layar menyala
+Until you lock your phone	Sampai Anda mengunci ponsel
+Volume panel	Panel volume
+Private DNS	DNS pribadi
+Your provider	Penyedia Anda
+Mobile data	Data seluler
+Notifications stay quiet	Notifikasi tetap senyap
+Turn off the screen	Matikan layar
+Open in a bubble	Buka di balon
+Touch is locked. Press the power button to unlock it	Sentuhan terkunci. Tekan tombol daya untuk membukanya
+Touch works again	Sentuhan berfungsi lagi
+Never	Tidak pernah
+Version code {0}	Kode versi {0}
+Made for Android {0}, needs {1} or newer	Dibuat untuk Android {0}, perlu {1} atau lebih baru
+Installed {0}	Diinstal {0}
+Updated {0}	Diupdate {0}
+Installed by {0}	Diinstal oleh {0}
+Pixel Suite options	Opsi Pixel Suite
+Share, open and text menus	Menu berbagi, buka, dan teks
+WhatsApp calls from dialer	Panggilan WhatsApp dari aplikasi telepon
+Gboard+ after a restart	Gboard+ setelah dimulai ulang
+Night filter	Filter malam
+Nothing happens: the filter blocks the tap	Tidak terjadi apa-apa: filter memblokir ketukan
+PIN required after 72 hours	PIN diperlukan setelah 72 jam
+Use this app	Gunakan aplikasi ini
+Display over other apps	Tampil di atas aplikasi lain
+Select some text here	Pilih teks di sini
+Your music	Musik Anda
+Swipe up to open	Geser ke atas untuk membuka
+Listening loudly may damage your hearing	Mendengarkan terlalu keras dapat merusak pendengaran
+Evening drive	Perjalanan malam
+Day {0}	Hari {0}
+Opened	Dibuka
+{0} used this week	{0} dipakai minggu ini
+Media	Media
+First press	Tekanan pertama
+Battery saver	Penghemat baterai
+Meeting moved to 4 pm	Rapat dipindah ke pukul 16.00
+Open with	Buka dengan
+{0} used this month	{0} dipakai bulan ini
+Ringtone	Nada dering
+Second press	Tekanan kedua
+Don't allow	Jangan izinkan
+Allow once	Izinkan sekali
+Allow access to all device logs?	Izinkan akses ke semua log perangkat?
+pasted from your clipboard	menempelkan dari papan klip Anda
+Battery low: 20% left	Baterai lemah: sisa 20%
+Morning light	Cahaya pagi
+Add an app	Tambahkan aplikasi
+Full screen	Layar penuh
+Close this app	Tutup aplikasi ini
+Hide icon: Bluetooth	Sembunyikan ikon: Bluetooth
+Hide icon: Wi-Fi	Sembunyikan ikon: Wi-Fi
+Hide icon: Mobile signal	Sembunyikan ikon: Sinyal seluler
+Hide icon: Airplane mode	Sembunyikan ikon: Mode pesawat
+Hide icon: VPN	Sembunyikan ikon: VPN
+Hide icon: Hotspot	Sembunyikan ikon: Hotspot
+Hide icon: Modes and Do Not Disturb	Sembunyikan ikon: Mode dan Jangan Ganggu
+Hide icon: Silent and vibrate	Sembunyikan ikon: Senyap dan getar
+Hide icon: Data Saver	Sembunyikan ikon: Penghemat Data
+Hide icon: Headphones	Sembunyikan ikon: Headphone
+Hide icon: Connected display	Sembunyikan ikon: Layar terhubung
+Hide icon: Work profile	Sembunyikan ikon: Profil kerja
+Side spacing	Jarak di sisi
+Move the clock and icons closer to the edges of the screen, or further in.	Memindahkan jam dan ikon lebih dekat ke tepi layar, atau lebih ke dalam.
+Closer to the edges	Lebih dekat ke tepi
+Further in	Lebih ke dalam
+Even further in	Lebih ke dalam lagi
+Around the camera	Di sekitar kamera
+Camera island	Pulau kamera
+Calls, timers, music, the flashlight and charging show around the camera. Tap it for the controls.	Panggilan, timer, musik, senter, dan pengisian daya muncul di sekitar kamera. Ketuk untuk melihat kontrolnya.
+Hides the battery icon. Quick settings still shows it.	Menyembunyikan ikon baterai. Setelan Cepat tetap menampilkannya.
+Active button color	Warna tombol yang aktif
+Buttons you turned on in Quick settings get this color.	Tombol yang Anda aktifkan di Setelan Cepat memakai warna ini.
+Edge light	Cahaya tepi
+Lights up the edge of your screen when a notification arrives.	Tepi layar menyala saat notifikasi muncul.
+The app's color	Warna aplikasi
+Start recordings instantly	Rekaman layar langsung dimulai
+Skips the countdown before a screen recording.	Tanpa hitung mundur sebelum merekam.
+Each app	Setiap aplikasi
+Volume for each app	Volume setiap aplikasi
+Set how loud every app plays. Add the App volume button to Quick settings, then tap it while something is playing.	Atur seberapa keras setiap aplikasi berbunyi. Tambahkan tombol Volume aplikasi ke Setelan Cepat, lalu ketuk saat ada yang diputar.
+Back swipe	Usap kembali
+Back swipe area	Tempat mengusap untuk kembali
+Swipes on the rest of the edge go to the app, for example to open its menu.	Usapan di sisa sisi layar masuk ke aplikasi, misalnya untuk membuka menunya.
+The whole side	Seluruh sisi
+Lower two thirds	Dua pertiga bawah
+Lower half	Setengah bawah
+Upper two thirds	Dua pertiga atas
+Upper half	Setengah atas
+Back without vibration	Kembali tanpa getaran
+Turns off the vibration when you swipe back.	Kembali dengan usapan tidak lagi bergetar.
+App volume	Volume aplikasi
+Play something first. Every app with sound shows up here.	Putar sesuatu dulu. Semua aplikasi yang bersuara muncul di sini.
+4G is used	4G digunakan
+Hang up	Tutup telepon
+Hide icon: Battery	Sembunyikan ikon: Baterai
+Hotspot with USB and files	Hotspot dengan USB dan file
+While your hotspot is on, a USB cable can share your internet and your files at the same time.	Saat hotspot aktif, kabel USB membagikan internet dan file Anda secara bersamaan.
+Battery style	Gaya baterai
+Choose how the battery looks in the status bar.	Tampilan baterai di bilah status.
+Circle and percentage	Lingkaran dan persentase
+Percentage	Persentase
+{0} (Default)	{0} (Default)
+Pick your own color	Pilih warna Anda sendiri
+Color code	Kode warna
+Use this color	Gunakan warna ini
+Color wheel	Roda warna
+Brightness	Kecerahan
+Wallet	Wallet
+Hold three fingers to crop	Tahan tiga jari untuk memotong
+Draw the area with your finger	Gambar areanya dengan jari
+Share without saving	Bagikan tanpa menyimpan
+The picture couldn't be saved	Gambar tidak dapat disimpan
+Open picture	Buka gambar
+Colors the buttons that are on, and the brightness slider.	Tombol yang aktif dan penggeser kecerahan memakai warna ini.
+Volume slider color	Warna penggeser volume
+Colors the volume slider and every slider in the volume panel.	Penggeser volume dan semua penggeser di panel volume memakai warna ini.
+Hides the wave of light on the lock screen and home screen when you start charging.	Menyembunyikan cahaya yang menyebar di layar saat ponsel mulai mengisi daya (layar kunci/layar utama).
+Every app that's playing gets its own slider. Press a volume key and tap the button above the slider, or tap App volume in Quick settings.	Tekan tombol volume lalu ketuk tombol di atas penggeser, atau ketuk Volume aplikasi di Setelan Cepat. Setiap aplikasi yang berbunyi punya penggeser sendiri.
+Bluetooth button turns it off completely	Tombol Bluetooth benar-benar mematikannya
+Tapping Bluetooth in Quick settings turns it off in Settings too, not just until tomorrow.	Mengetuk Bluetooth di Setelan Cepat juga mematikan tombolnya di Setelan, bukan hanya sampai besok.
+Wi-Fi button turns it off completely	Tombol Wi-Fi benar-benar mematikannya
+Tapping Wi-Fi in Quick settings turns it off in Settings too, instead of just leaving the network.	Mengetuk Wi-Fi di Setelan Cepat juga mematikan tombolnya di Setelan, bukan hanya keluar dari jaringan.
+Bluetooth button	Tombol Bluetooth
+Wi-Fi button	Tombol Wi-Fi
+Open camera	Buka kamera
+Open Wallet	Buka Wallet
+Shake twice	Goyang dua kali
+Make two quick chops with your phone in hand. Shake again to turn it off or close it.	Dua ayunan cepat dengan ponsel di tangan. Goyang lagi untuk mematikan atau menutupnya.
+Twist twice	Putar dua kali
+Turn your wrist twice, quickly. Twist again to turn it off or close it.	Putar pergelangan tangan dengan cepat dua kali. Putar lagi untuk mematikan atau menutupnya.
+The screen ignores every touch, for kids, videos or wet hands. Add its Quick settings tile to turn it on, and choose below how to end it.	Tambahkan tombolnya di Setelan Cepat. Sekali ketuk dan layar mengabaikan sentuhan, untuk anak-anak, video, dan tangan basah. Pilih di bawah cara mengakhirinya.
+Power button	Tombol daya
+One press ends Touch lock.	Tekan sekali untuk mengakhiri Kunci sentuh.
+Power button twice	Tombol daya dua kali
+The screen stays on. A single press turns it off as usual, and touch stays locked.	Layar tetap menyala. Sekali tekan mematikannya seperti biasa, dan sentuhan tetap terkunci.
+Volume up twice	Volume naik dua kali
+Press volume up twice quickly.	Tekan volume naik dua kali dengan cepat.
+Volume down twice	Volume turun dua kali
+Press volume down twice quickly.	Tekan volume turun dua kali dengan cepat.
+Hold three fingers on the screen, pick an area, then save or share just that part.	Tahan tiga jari di layar, pilih area, lalu simpan atau bagikan bagian itu saja.
+Save without tapping	Ambil tanpa mengetuk
+Draw the area with your finger. A second and a half after you let go, it's saved by itself.	Gambar areanya dengan jari. Satu setengah detik setelah dilepas, areanya tersimpan sendiri.
+Google feed on the lock screen	Feed Google di layar kunci
+Open stories without unlocking	Buka berita tanpa membuka kunci
+Volume slider	Penggeser volume
+Run a test	Jalankan tes
+Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.	Goyang atau putar dua kali, secepat atau selambat yang Anda mau. Teruskan dan akan menyala lalu mati lagi.
+Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.	Goyang atau putar lagi untuk menutup kamera atau Wallet. Anda kembali ke tempat semula, juga di layar kunci.
+With the screen off, pick up your phone first.	Saat layar mati, angkat ponsel Anda dulu.
+Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.	Kunci sentuh juga berakhir sendiri saat ada panggilan atau alarm. Jika semua cara dimatikan, tombol daya tetap mengakhirinya.
+Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.	Senter: tekan tombol daya dua kali untuk menyalakan atau mematikannya, juga saat terkunci. Kamera membuka kamera.
+Wallet opens Google Wallet.	Wallet membuka Google Wallet.
+Hide apps	Sembunyikan aplikasi
+Always loaded, one swipe from your home screen.	Selalu siap, sekali geser dari layar utama.
+The same feed, one swipe from your lock screen.	Feed yang sama, sekali geser dari layar kunci.
+Stories on the lock screen	Berita di layar kunci
+Stories and apps from the feed open right on the lock screen, in your default browser. Your Google account picture needs unlocking first.	Berita dan aplikasi dari feed terbuka langsung di layar kunci, di browser default Anda. Foto Akun Google Anda perlu membuka kunci dulu.
+Leaving a story you opened on the lock screen brings you back to the feed.	Keluar dari berita yang dibuka di layar kunci membawa Anda kembali ke feed.
+Choose the side for each feed. The Google feed takes the other side.	Pilih sisi untuk setiap feed. Feed Google menempati sisi lainnya.
+Shake or twist for the flashlight, camera or Wallet	Goyang atau putar untuk senter, kamera, atau Wallet
+Always ready, on the home and lock screen	Selalu siap, di layar utama dan layar kunci
+More options	Opsi lainnya
+The same picture as your home screen.	Gambar yang sama dengan layar utama Anda.
+Remove your picture	Hapus gambar Anda
+Touch is locked. Press the power button twice to unlock it	Sentuhan terkunci. Tekan tombol daya dua kali untuk membukanya
+Touch is locked. Press volume up twice to unlock it	Sentuhan terkunci. Tekan volume naik dua kali untuk membukanya
+Touch is locked. Press volume down twice to unlock it	Sentuhan terkunci. Tekan volume turun dua kali untuk membukanya
+Drag handles	Gagang tarik
+Side of the handle	Sisi gagang
+Both sides	Kedua sisi
+Height of the handle	Tinggi gagang
+Bottom	Bawah
+Barely visible	Nyaris tak terlihat
+Sensitivity	Sensitivitas
+Longer swipe	Geseran lebih panjang
+Shorter swipe	Geseran lebih pendek
+Size of the corner	Ukuran sudut
+Along the bottom	Sepanjang bagian bawah
+Corner only	Hanya sudut
+To the middle	Sampai tengah
+Up the side	Ke atas di sisi
+Past the middle	Melewati tengah
+Pull a dragger from the edge and your apps open side by side, all running. Tap the plus to add one, and it keeps the place you give it. Tap a small app to make it large, pull it down to remove it, or hold it to pin it. Swipe the same way, press Back or swipe up to close.	Tarik salah satu gagangnya dan aplikasi Anda terbuka berdampingan, semuanya aktif. Tambahkan dengan tanda plus: masing-masing tetap di tempat yang Anda berikan. Ketuk yang kecil atau geser jari di atasnya dan aplikasi itu melompat keluar, tarik ke bawah untuk mengeluarkannya, tahan untuk menyematkannya. Usapan yang sama menutupnya lagi, begitu juga Kembali dan usapan ke atas. Anda kembali ke tempat semula.
+No app found	Aplikasi tidak ditemukan
+Calls	Panggilan
+Who you're talking to and for how long.	Dengan siapa Anda berbicara dan berapa lama.
+Timers and stopwatches	Timer dan stopwatch
+Music and videos	Musik dan video
+What's playing, with its picture.	Yang sedang diputar, dengan gambarnya.
+While your flashlight is on.	Selama senter menyala.
+Charging	Pengisian daya
+Your battery level for a moment when you plug in.	Level baterai sejenak saat Anda menyambungkan pengisi daya.
+Shows calls, timers, music, the flashlight and charging around the camera. Tap it for controls, and choose below what it shows.	Panggilan, timer, musik, senter, dan pengisian daya muncul di sekitar kamera. Ketuk untuk kontrolnya dan pilih di bawah apa yang ditampilkan.
+Hold three fingers still until the screen dims, drag them over the area and lift them. Then save or share just that part.	Tahan tiga jari tanpa bergerak hingga layar meredup, seret melewati area, lalu angkat. Kemudian simpan atau bagikan bagian itu saja.
+Drag your fingers over the area	Seret jari melewati area
+More steps mean smaller changes with each press. Works right away.	Makin banyak tingkat, makin kecil perubahan volume per tekanan. Langsung berlaku.
+Never turn off	Jangan pernah matikan
+Turns off after this long with nobody connected. Choose Never turn off to keep it on until you turn it off.	Mati setelah tidak ada orang yang terhubung selama ini. Dengan "Jangan pernah matikan", hotspot tetap aktif sampai Anda mematikannya.
+Feeds	Feed
+Your widgets and the Google feed, left and right	Widget Anda dan feed Google, kiri dan kanan
+A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.	Halaman widget Anda sendiri dan feed Google, satu usapan dari layar utama dan layar kunci. Pakai keduanya, salah satu, atau tidak sama sekali.
+Enable Widgets feed	Aktifkan feed widget
+Enable Google feed	Aktifkan feed Google
+Without unlocking	Tanpa membuka kunci
+With both feeds on, they sit on opposite sides. Move one and the other changes sides too.	Saat kedua feed aktif, keduanya ada di sisi berlawanan. Pindahkan satu dan yang lain ikut berganti sisi.
+The Google feed takes the other side.	Feed Google mengambil sisi lainnya.
+The Google feed comes in from this side.	Feed Google masuk dari sisi ini.
+The Widgets feed comes in from this side.	Feed widget masuk dari sisi ini.
+The Widgets feed comes in from this side, the Google feed from the other.	Feed widget masuk dari sisi ini, feed Google dari sisi lain.
+To close a feed, swipe it back the way it came, go back or swipe up.	Untuk menutup feed, usap kembali ke arah datangnya, kembali, atau usap ke atas.
+The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.	Feed Google tetap siap di latar belakang, jadi langsung masuk tanpa apa pun di atas wallpaper Anda.
+Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.	Artikel dan aplikasi dari feed Google terbuka langsung di layar kunci, di browser default Anda. Foto akun Google Anda perlu membuka kunci dulu.
+Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.	Tarik ke bawah di bagian atas feed untuk mencari. Perhitungan, konversi satuan, dan panggilan langsung berfungsi. Membuka aplikasi tetap meminta sidik jari Anda.
+Tap an app to open it	Ketuk aplikasi untuk membukanya
+Keep widgets up to date	Jaga widget tetap terbaru
+Widgets follow light and dark mode, stay visible while their app updates, and refresh when they're empty.	Setiap widget mengikuti mode terang dan gelap, mempertahankan isinya saat aplikasinya diperbarui, dan diminta lagi jika kosong.
+Widgets	Widget
+Light mode	Mode terang
+Dark mode, widget too	Mode gelap, widget juga
+Dark mode, widget stuck	Mode gelap, widget macet
+Lights	Lampu
+Door	Pintu
+Heating	Pemanas
+All new	Serba baru
+The NEW Android Auto	Android Auto yang BARU
+Google's new look for your car: edge-to-edge maps, widgets, light and dark themes, quick settings and a new Gemini.	Tampilan serba baru dari Google: peta dari tepi ke tepi, widget, terang dan gelap, setelan cepat, dan Gemini baru.
+Every app	Semua aplikasi
+Any app in your car	Aplikasi apa pun di mobil
+Every app on your phone opens on your car's screen while you're parked, with its phone layout. Your phone stays free for something else. If you drive off, what you had open comes back when you park again.	Setiap aplikasi di ponsel terbuka di layar mobil saat Anda parkir, dengan tata letak ponselnya. Ponsel Anda tetap bebas untuk hal lain. Jika Anda mulai berkendara, yang tadi terbuka muncul lagi saat Anda parkir kembali.
+My apps	Aplikasi saya
+The apps you choose get their own tab in your car. Needs Any app in your car.	Aplikasi pilihan Anda mendapat tab sendiri di mobil. Perlu Aplikasi apa pun di mobil.
+Saved. Your car shows them right away.	Tersimpan. Mobil Anda langsung menampilkannya.
+My phone in your car	Ponsel saya di mobil
+Your whole phone on your car's screen, and you use it there by touch. It's called My phone, next to your apps. Needs Any app in your car.	Seluruh ponsel Anda di layar mobil, dan Anda memakainya di sana dengan sentuhan. Namanya Ponsel saya, di sebelah aplikasi Anda. Perlu Aplikasi apa pun di mobil.
+Hide car apps	Sembunyikan aplikasi mobil
+Choose which apps to leave out of your car's app list, even Google's own.	Pilih apa yang tidak ditampilkan daftar aplikasi mobil, termasuk entri milik Google.
+Saved. Your car shows it right away.	Tersimpan. Mobil Anda langsung menampilkannya sekarang.
+Landscape apps	Aplikasi lanskap
+The apps you choose start sideways in your car and fill its screen, even if they're made for a phone held upright. Needs Any app in your car.	Aplikasi pilihan Anda dimulai mendatar di mobil dan memenuhi layarnya, meskipun dibuat untuk ponsel tegak. Perlu Aplikasi apa pun di mobil.
+Saved. It counts the next time you open the app in your car.	Tersimpan. Berlaku saat Anda membuka aplikasi itu lagi di mobil.
+Pin apps	Sematkan aplikasi
+Choose the small apps on your car's bar and put them in any order.	Aplikasi kecil di bilah mobil: pilih dan susun sesuai urutan Anda.
+Split view	Layar terpisah
+Two apps side by side on your car's screen, with one tap. In your car you also make a pair by dropping one app on another. Needs Any app in your car.	Dua aplikasi berdampingan di layar mobil, dengan sekali ketuk. Di mobil, Anda juga membuat pasangan dengan menjatuhkan satu aplikasi di atas yang lain. Perlu Aplikasi apa pun di mobil.
+Map card	Kartu peta
+Video while driving	Video saat berkendara
+In the car	Di mobil
+Hotspot in your car	Hotspot di mobil
+Turns on your phone's hotspot when Android Auto connects, and turns it off again when it disconnects.	Hotspot ponsel menyala saat Android Auto tersambung, dan mati lagi saat terputus.
+Calls with Gemini	Panggilan dengan Gemini
+Say "Call" and a name, and your own phone app calls.	Ucapkan "Telepon" dan sebuah nama, lalu aplikasi telepon Anda sendiri yang menelepon.
+YouTube	YouTube
+No corner, only its button or draggers	Tanpa sudut, hanya tombol atau gagangnya
+Side draggers	Gagang di sisi layar
+They light up when you touch them. Pull one out, or just tap it, to open the Workspace.	Gagang menyala saat disentuh. Tarik satu dan Ruang kerja keluar mengikuti jari Anda, atau cukup ketuk.
+Side dragger position	Tinggi gagang di sisi layar
+Curved draggers	Gagang melengkung
+They follow the round bottom corners of your screen. Pull one out, or just tap it, to open the Workspace.	Gagang ini mengikuti sudut bulat di bagian bawah layar. Tarik satu dan Ruang kerja tumbuh dari sudutnya, atau cukup ketuk.
+Dragger length	Panjang gagang
+Dragger transparency	Gagang transparan
+Time left, or how long it's been running. Works with your Clock app.	Sisa waktu, atau sudah berapa lama berjalan. Hanya dari aplikasi Jam Anda.
+Drag with the same fingers	Geser dengan jari yang sama
+After holding, keep your fingers down and drag up or down to mark the full width, as short or as tall as you like. Lift them when it fits.	Jangan angkat setelah menahan: geser ke atas atau bawah dan seluruh lebar ditandai, serendah atau setinggi yang Anda mau. Angkat saat sudah pas.
+Saves the picture as soon as you let go. Share, edit or delete it from the corner.	Gambar tersimpan sendiri saat Anda melepas. Bagikan, edit, atau hapus dari sudut.
+Drag your fingers up or down	Geser jari ke atas atau bawah
+Turn on The NEW Android Auto first.	Aktifkan Android Auto yang BARU dulu.
+Set up Android Auto on your phone first.	Siapkan Android Auto di ponsel Anda dulu.
+Approve it in LSPosed	Setujui di LSPosed
+It asks in a notification. Tap here if you don't see it.	Permintaannya ada di notifikasi. Ketuk di sini jika Anda tidak melihatnya.
+Approve it in LSPosed's notification	Setujui di notifikasi LSPosed
+Android Auto isn't on this phone	Android Auto tidak ada di ponsel ini
+Tap to get it from the Play Store.	Ketuk untuk mendapatkannya dari Play Store.
+The Play Store isn't on this phone.	Play Store tidak ada di ponsel ini.
+Waiting for you	Menunggu Anda
+Not needed now	Belum diperlukan
+Contacts and calls for the Google app	Kontak dan panggilan untuk aplikasi Google
+That's all. No developer mode, no unknown sources, and nothing on your car changes.	Itu saja. Tanpa mode developer, tanpa sumber tidak dikenal, dan tidak ada yang berubah di mobil Anda.
+Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.	Kedua aplikasi aktif dan menerima sentuhan. Keduanya terbuka saat Anda parkir dan tertutup saat Anda jalan. Dua aplikasi navigasi tetap terbuka.
+An app only runs there while you're parked. When you drive off, the card shows what it plays instead.	Aplikasi hanya berjalan di sana saat Anda parkir. Saat Anda jalan, kartu menampilkan apa yang diputarnya.
+The NEW look is there the next time your phone connects to your car.	Tampilan BARU muncul saat ponsel Anda tersambung ke mobil berikutnya.
+Car widgets	Widget mobil
+Pick up to 6 widgets for your car's screen	Pilih hingga 6 widget untuk layar mobil
+Android Auto settings	Setelan Android Auto
+Your cars, wireless and what shows on the screen	Mobil Anda, nirkabel, dan apa yang tampil di layar
+The first time, connect your phone to your car and follow the steps on both screens.	Pertama kali, sambungkan ponsel ke mobil dan ikuti langkah di kedua layar.
+Android Auto	Android Auto
+Your phone on your car's screen	Ponsel Anda di layar mobil
+The small apps on your car's bar, in your order.	Aplikasi kecil di bilah mobil, sesuai urutan Anda.
+Two apps side by side. Drag the divider, or tap the arrows to swap them.	Dua aplikasi berdampingan. Geser pembatasnya, atau ketuk panah untuk menukarnya.
+The card next to the map, with what you want in it.	Kartu di samping peta, dengan isi yang Anda mau.
+Get the NEW Android Auto! Google's all-new look for your car, on your phone today.	Dapatkan Android Auto yang BARU! Tampilan serba baru Google untuk mobil Anda, di ponsel Anda hari ini.
+Drop it on another app to open them side by side	Jatuhkan di atas aplikasi lain untuk membukanya berdampingan
+Twelve of them fit. Remove one in Pixel Suite first.	Muat dua belas. Hapus satu di Pixel Suite dulu.
+That didn't work. Try again.	Tidak berhasil. Coba lagi.
+It's in My apps	Ada di Aplikasi saya
+New pair	Pasangan baru
+Your pinned apps. Hold one to move it, tap an app below to pin it.	Aplikasi yang Anda sematkan. Tahan satu untuk memindahkannya, ketuk aplikasi di bawah untuk menyematkannya.
+Tap an app below to pin it	Ketuk aplikasi di bawah untuk menyematkannya
+Car apps	Aplikasi mobil
+Your phone's apps	Aplikasi di ponsel Anda
+Turn on Any app in your car first	Aktifkan Aplikasi apa pun di mobil dulu
+Two apps	Dua aplikasi
+Phone app	Aplikasi ponsel
+Car app	Aplikasi mobil
+Six apps fit on the bar. Take one off first.	Bilah memuat enam aplikasi. Lepas satu dulu.
+Your car's screen. Every option below shows on it.	Layar mobil Anda. Setiap opsi di bawah tampil di sana.
+Your car's screen	Layar mobil Anda
+Android Auto is off	Android Auto nonaktif
+Pick an app	Pilih aplikasi
+No favorite contacts yet	Belum ada kontak favorit
+Parked	Parkir
+Driving	Mengemudi
+My phone	Ponsel saya
+The hotspot turns on with your car	Hotspot menyala bersama mobil Anda
+The hotspot stays as it is	Hotspot tetap seperti sekarang
+You have these two already	Anda sudah punya pasangan ini
+Twelve pairs fit. Remove one first.	Muat dua belas pasangan. Hapus satu dulu.
+Recents	Terbaru
+Turn on Android Auto to start.	Aktifkan Android Auto untuk mulai.
+The first tab is what the dots open.	Titik-titik membuka tab pertama.
+The keyboard keeps this size in your car.	Keyboard tetap seukuran ini di mobil Anda.
+Drop it where you want it.	Jatuhkan di tempat yang Anda mau.
+Let go to open them side by side.	Lepas untuk membukanya berdampingan.
+Drop it on the screen to bring it back.	Jatuhkan di layar untuk mengembalikannya.
+Drop it on the screen to add it.	Jatuhkan di layar untuk menambahkannya.
+Drop it down here to add it to My apps.	Jatuhkan di bawah sini untuk menambahkannya ke Aplikasi saya.
+Drop it anywhere, or down here to hide it.	Jatuhkan di mana saja, atau di bawah sini untuk menyembunyikannya.
+Drop it anywhere, or down here to remove it.	Jatuhkan di mana saja, atau di bawah sini untuk menghapusnya.
+Let go to hide it from your car.	Lepas untuk menyembunyikannya dari mobil.
+Let go to remove it.	Lepas untuk menghapusnya.
+Let go to bring it back.	Lepas untuk mengembalikannya.
+Let go to add it.	Lepas untuk menambahkannya.
+Drag the divider, or tap the arrows to swap the two.	Geser pembatasnya, atau ketuk panah untuk menukar keduanya.
+Your favorite contacts. Hold one to move it.	Kontak favorit Anda. Tahan satu untuk memindahkannya.
+Drag the keyboard's upper corners to resize it.	Geser sudut atas keyboard untuk mengubah ukurannya.
+Tap the app to see the keyboard.	Ketuk aplikasi untuk melihat keyboard.
+Apps close when you drive off. Navigation stays open.	Aplikasi tertutup saat Anda jalan. Navigasi tetap terbuka.
+Hold an app or a tab to move it. Drop an app down here to hide it.	Tahan aplikasi atau tab untuk memindahkannya. Jatuhkan aplikasi di bawah sini untuk menyembunyikannya.
+Hidden from your car. Tap an app to bring it back.	Tersembunyi dari mobil. Ketuk aplikasi untuk mengembalikannya.
+Tap an app to add it, or hold it and drag it where you want it.	Ketuk aplikasi untuk menambahkannya, atau tahan dan geser ke tempat yang Anda mau.
+Hold an app on the screen and drop it here to add it to My apps.	Tahan aplikasi di layar dan jatuhkan di sini untuk menambahkannya ke Aplikasi saya.
+Your apps. Hold one on the screen and drop it here to add it.	Aplikasi Anda. Tahan satu di layar dan jatuhkan di sini untuk menambahkannya.
+Car apps opens first	Aplikasi mobil terbuka lebih dulu
+My apps opens first	Aplikasi saya terbuka lebih dulu
+All apps opens first	Semua aplikasi terbuka lebih dulu
+Opens when you're parked	Terbuka saat Anda parkir
+Closed while you drive	Tertutup saat Anda mengemudi
+Nothing is playing	Tidak ada yang diputar
+New	Baru
+Text	Teks
+On your car's bar	Di bilah mobil Anda
+One tap away, on the left side	Sekali ketuk, di sisi kiri
+Remove this pair	Hapus pasangan ini
+Tap again to remove it	Ketuk lagi untuk menghapusnya
+Two apps side by side in your car. Pick a pair, or make a new one.	Dua aplikasi berdampingan di mobil. Pilih pasangan, atau buat yang baru.
+Your pairs	Pasangan Anda
+Pick two apps	Pilih dua aplikasi
+Change an app	Ganti aplikasi
+This pair	Pasangan ini
+Open My phone on your car's screen.	Buka Ponsel saya di layar mobil.
+Turn on My phone in Pixel Suite.	Aktifkan Ponsel saya di Pixel Suite.
+These two apps aren't together anymore.	Kedua aplikasi ini tidak lagi berpasangan.
+Open it on your car's screen.	Buka di layar mobil Anda.
+Open again	Buka lagi
+Android Auto's own	Milik Android Auto
+Your music app, as always	Aplikasi musik Anda, seperti biasa
+What's playing on your phone	Yang diputar di ponsel Anda
+Its picture, title and buttons, from any app	Gambar, judul, dan tombolnya, dari aplikasi apa pun
+An app	Sebuah aplikasi
+Runs in the card while you're parked	Berjalan di kartu saat Anda parkir
+What the card next to the map shows.	Yang ditampilkan kartu di samping peta.
+From which app	Dari aplikasi mana
+Which app	Aplikasi yang mana
+Any app	Aplikasi apa pun
+Gemini no longer opens with a swipe from the corner you use here. Everywhere else it works as usual.	Gemini tidak lagi terbuka dengan mengusap dari sudut yang Anda pakai di sini. Di tempat lain tetap berfungsi seperti biasa.
+Sets	Set
+Set 2	Set 2
+Set 3	Set 3
+Set 4	Set 4
+Set 5	Set 5
+Set 6	Set 6
+Your sets	Set Anda
+Opens from	Dibuka dari
+Draggers	Gagang
+Swipe from a corner	Usap dari sudut
+Work	Kerja
+Different apps for work, home or anything else	Aplikasi berbeda untuk kerja, rumah, atau apa pun
+Your apps side by side, in sets with their own name	Aplikasi Anda berdampingan, dalam set dengan namanya sendiri
+Your apps side by side, one swipe away.	Aplikasi Anda berdampingan, cukup sekali usap.
+A name and apps for each one, and what opens it.	Nama dan aplikasi untuk masing-masing, dan apa yang membukanya.
+Tap an app to open it large. Hold it to move it.	Ketuk aplikasi untuk membukanya besar. Tahan untuk memindahkannya.
+Add an app below	Tambahkan aplikasi di bawah
+The app you tap opens here	Aplikasi yang Anda ketuk terbuka di sini
+Remove this set	Hapus set ini
+Four apps fit. Take one out first.	Muat empat aplikasi. Keluarkan satu dulu.
+Six sets fit. Remove one first.	Muat enam set. Hapus satu dulu.
+Left dragger	Gagang kiri
+Right dragger	Gagang kanan
+Left curve	Lengkung kiri
+Right curve	Lengkung kanan
+Quick settings button	Tombol Setelan cepat
+The sets of your Workspace. Pick one, or make a new one.	Set ruang kerja Anda. Pilih satu, atau buat yang baru.
+Name of this set. Tap to change it.	Nama set ini. Ketuk untuk mengubahnya.
+New set	Set baru
+Pick your favorites and they get their own tab in your car.	Aplikasi pilihan Anda mendapat tab sendiri di mobil.
+Use your whole phone on your car's screen, by touch. You'll find it next to your apps as My phone.	Seluruh ponsel Anda di layar mobil, dan Anda memakainya di sana dengan sentuhan. Namanya Ponsel saya, di sebelah aplikasi Anda.
+The apps you pick open sideways and fill your car's screen, even ones made for upright phones.	Aplikasi pilihan Anda dimulai mendatar di mobil dan memenuhi layarnya, meskipun dibuat untuk ponsel tegak.
+Open two apps side by side with one tap. You can also make a pair in your car: just drop one app on another.	Dua aplikasi berdampingan di layar mobil, dengan sekali ketuk. Di mobil, Anda juga membuat pasangan dengan menjatuhkan satu aplikasi di atas yang lain.
+Show more than your music app next to the map: whatever's playing on your phone, or any app you like.	Kartu di samping peta menampilkan yang Anda suka, bukan aplikasi musik: apa yang diputar di ponsel, atau aplikasi apa pun.
+Open any app from your phone on your car's screen while you're parked. It closes when you drive off and comes back when you park again. Swipe left or right to switch tabs.	Setiap aplikasi di ponsel terbuka di layar mobil saat Anda parkir, dengan tata letak ponselnya. Jika Anda mulai berkendara, yang tadi terbuka muncul lagi saat Anda parkir kembali. Geser ke kiri atau kanan untuk berpindah tab.
+Apps in your car	Aplikasi di mobil Anda
+Turned on for you	Aktif otomatis untuk Anda
+Nothing to set here. These turn on by themselves when an option above needs them.	Tidak ada yang perlu diatur di sini. Semua ini aktif sendiri saat dibutuhkan opsi di atas.
+LSPosed asks you once. Tap Approve.	LSPosed bertanya sekali. Ketuk Approve.
+So you can say "Call" and a name to Gemini.	Agar Anda bisa bilang "Telepon" dan sebuah nama ke Gemini.
+Only with Hotspot in your car.	Hanya dengan "Hotspot di mobil".
+Use it at your own risk	Gunakan dengan risiko Anda sendiri
+RovianDev isn't responsible for any damage, accident or fine it may cause. If you turn it on, you're responsible.	RovianDev tidak bertanggung jawab atas kerusakan, kecelakaan, atau denda apa pun yang mungkin ditimbulkannya. Jika Anda mengaktifkannya, Anda yang bertanggung jawab.
+Turn on Video while driving?	Aktifkan "Video saat berkendara"?
+Apps on your car's screen stay on while you drive, videos too. Please drive safely.	Aplikasi di layar mobil tetap menyala saat Anda berkendara, video juga. Harap berkendara dengan aman.
+Back button above the dots	Tombol Kembali di atas titik-titik
+Adds a Back button to your car's bar, right above the dots. It works like Back on your phone.	Tombol Kembali tepat di atas titik-titik pada bilah mobil, untuk aplikasi dari ponsel Anda. Cara kerjanya sama seperti Kembali di ponsel.
+Maps next to another app	Maps di samping aplikasi lain
+While you navigate, Maps keeps its map on your car's screen.	Saat navigasi, Maps tetap menampilkan petanya di layar mobil Anda.
+So it keeps its map next to another app.	Agar petanya tetap ada di samping aplikasi lain.
+Fast app list in your car	Daftar aplikasi cepat di mobil Anda
+Steady picture in your car	Gambar stabil di mobilmu
+Always show the buttons	Tombol selalu tampil
+Back and the dots stay on your car's screen, even over full-screen videos.	Tombol kembali dan titik-titik tidak pernah hilang dari layar mobil, juga saat video layar penuh.
+They stay, in full screen too	Tetap ada, juga di layar penuh
+In full screen they go away	Di layar penuh keduanya hilang
+Drop on another app to pair, or on the bin to remove	Lepas di atas aplikasi lain untuk memasangkan, atau ke tempat sampah untuk menghapus
+Could not remove this shortcut	Tidak dapat menghapus pintasan ini
+Drag either corner for width or the middle handle for height.	Seret salah satu sudut untuk lebar atau pegangan tengah untuk tinggi.
+Car keyboard	Keyboard mobil
+A keyboard made for your car, with your Gboard languages and colors	Keyboard mobil khusus dengan bahasa Gboard, tema, dan pegangan bebas
+A keyboard made for your car's screen, with your Gboard languages, and the size and look you like.	Keyboard khusus untuk layar mobil dengan bahasa Gboard, tema, dan pegangan bebas.
+Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.	Hanya tampil di layar mobil. Keyboard ponsel tetap utuh, dan bahasa Gboard aktif tersinkronisasi otomatis.
+Choose how your car keyboard looks and works.	Sesuaikan keyboard mobil Android Auto khusus Anda.
+Appearance	Tampilan
+System accent color	Warna aksen sistem
+Uses your phone's colors	Mengikuti tema dinamis ponsel Anda
+Background	Latar belakang
+Glass	Kaca
+Key shape	Bentuk tombol
+Sharp	Tajam
+Pill	Pil
+Key borders	Batas tombol
+Size and draggers	Ukuran dan pegangan
+Letters and icons	Huruf dan ikon
+Corners	Sudut
+Free position	Posisi bebas
+Drag the keyboard anywhere on your car screen	Seret keyboard ke mana saja di layar mobil
+Reset size and position	Reset ukuran dan posisi
+Keyboard size and position reset	Ukuran dan posisi keyboard direset
+Typing and layout	Pengetikan dan tata letak
+Number row	Baris angka
+Always show 1–0 above the letters	Selalu tampilkan 1–0 di atas huruf
+Key pop-ups	Pop-up tombol
+Haptic feedback	Umpan balik haptik
+Languages from Gboard	Bahasa dari Gboard
+Manage languages in Gboard	Kelola bahasa di Gboard
+Your car keyboard uses every language you turn on in Gboard	Keyboard mobil Anda mengikuti setiap bahasa yang diaktifkan di Gboard
+Open Gboard settings to manage languages.	Buka setelan Gboard untuk mengelola bahasa.
+Tap keys to test	Ketuk tombol untuk mencoba
+Tap to open keyboard	Ketuk untuk membuka keyboard
+Type on the keys to test	Ketik pada tombol untuk mencoba
+Drag any corner or handle to resize, or type to test.	Seret sudut atau pegangan mana saja untuk mengubah ukuran, atau ketik untuk mencoba.
+Patreon sign-in	Masuk ke Patreon
+No favorites in your dialer yet. Hold the search bar to add contacts	Belum ada favorit di aplikasi telepon. Tahan bilah penelusuran untuk menambahkan kontak
+No junk on YouTube	YouTube tanpa gangguan
+Hides Shorts and community posts with their photos, polls and comments, so only videos and playlists are left. YouTube restarts when you change this. Supports both YouTube & Morphe YouTube.	Menyembunyikan Shorts dan postingan komunitas beserta foto, polling, dan komentarnya, sehingga hanya tersisa video dan playlist. YouTube dimulai ulang saat Anda mengubahnya. Mendukung YouTube dan Morphe YouTube.
+Only with No junk on YouTube. Supports both YouTube & Morphe YouTube.	Hanya dengan YouTube tanpa gangguan. Mendukung YouTube dan Morphe YouTube.
+Lock the slider	Kunci penggeser
+Unlock Pixel Suite	Buka Pixel Suite
+Where did you join?	Di mana kamu bergabung?
+Sign in the same way, and everything unlocks.	Masuk dengan cara yang sama, dan semuanya terbuka.
+Both unlock everything. Choose where you'd like to join.	Keduanya membuka semuanya. Pilih tempat kamu ingin bergabung.
+Already a member? Unlock	Sudah jadi anggota? Buka
+Choose your plan	Pilih paketmu
+On the page, tap Join and choose Pay annually or Pay monthly.	Di halaman itu, ketuk Join lalu pilih bayar tahunan atau bulanan.
+Unlock your membership	Buka keanggotaanmu
+Enter your code	Masukkan kodemu
+Check your inbox and Junk/Spam folder. No code? Make sure it's the address you joined with.	Periksa kotak masuk dan folder spam. Tidak ada kode? Pastikan itu alamat yang kamu pakai bergabung.
+Send code	Kirim kode
+Send a new code	Kirim kode baru
+1 month free	Gratis 1 bulan
+{0} months free	Gratis {0} bulan
+Save {0}%	Hemat {0}%
+Yearly	Tahunan
+Monthly	Bulanan
+a year	per tahun
+a month	per bulan
+Only {0} a month	Hanya {0} per bulan
+Cancel anytime	Batalkan kapan saja
+Join or sign in	Bergabung atau masuk
+See the plans	Lihat paket
+Sign in with Buy Me a Coffee	Masuk dengan Buy Me a Coffee
+Member ✓	Anggota ✓
+Member verified	Keanggotaan terverifikasi
+Account	Akun
+Thank you for supporting Pixel Suite. Everything is unlocked.	Terima kasih telah mendukung Pixel Suite. Semuanya sudah terbuka.
+Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙	Bergabunglah di Patreon atau Buy Me a Coffee untuk membuka semuanya, dan terima kasih telah menjaga proyek ini tetap hidup. 💙
+Sign-in expired. Please sign in again.	Sesi masuk berakhir. Silakan masuk lagi.
+The code is incorrect or expired. Request a new code.	Kode salah atau kedaluwarsa. Minta kode baru.
+This membership is no longer active.	Keanggotaan ini sudah tidak aktif.
+Couldn’t send the email. Please try again in a minute.	Email tidak terkirim. Coba lagi sebentar lagi.
+Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.	Anggota membuka Android Auto BARU dengan aplikasi apa pun di mobilmu, Widgets feed, Pixel search, Chrome+ dan Gboard+, pemblokir iklan dan VPN, Pixel dialer dengan rekaman panggilan, serta feed Google tanpa iklan. Semua dukungan kembali ke aplikasi: mengikuti pembaruan Android dan aplikasi Google, memperbaiki yang rusak, dan membuat fitur baru.
+Unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+, Gboard+, the Ad Blocker, VPN, call recording and an ad-free Google feed.	Buka Android Auto BARU dengan aplikasi apa pun di mobilmu, Widgets feed, Pixel search, Chrome+, Gboard+, pemblokir iklan, VPN, rekaman panggilan, dan feed Google tanpa iklan.
+Upgrade to yearly	Naik ke paket tahunan
+Only for members: pay for {0} months, get {1}.	Khusus anggota: bayar {0} bulan, dapat {1}.
+On Patreon, choose Annual and confirm. We add the extra month for you.	Di Patreon, pilih pembayaran tahunan lalu konfirmasi. Bulan tambahannya kami berikan untukmu.
+for {0} months	untuk {0} bulan
+Yearly member ✓	Anggota tahunan ✓
+Unsafe versions	Versi tidak aman
+Some features may not work with these versions. Tap the green one to get the version that was tested.	Beberapa fitur mungkin tidak berfungsi dengan versi ini. Ketuk yang hijau untuk mendapatkan versi yang sudah diuji.
+Join the members' Telegram	Gabung Telegram anggota
+Opening Telegram…	Membuka Telegram…
+Install Telegram first.	Instal Telegram dulu.
+The members' Telegram opens soon.	Telegram anggota segera dibuka.
+This group is for members.	Grup ini untuk anggota.
+Sign in again, then try once more.	Masuk lagi, lalu coba sekali lagi.
+Your membership couldn't be checked. Try again shortly.	Keanggotaan Anda tidak dapat diperiksa. Coba lagi sebentar lagi.
+Try again in an hour.	Coba lagi dalam satu jam.
+Member since {0}	Anggota sejak {0}
+Renews on {0}	Diperpanjang pada {0}
+Paid until {0}	Dibayar hingga {0}
+If you stop, you get 1 more month for free.	Jika berhenti, Anda mendapat 1 bulan lagi gratis.
+Monthly or yearly	Bulanan atau tahunan
+One plan, everything unlocked	Satu paket, semuanya terbuka
+Prefer to pay yearly? {0} a year on Buy Me a Coffee	Lebih suka bayar tahunan? {0} setahun di Buy Me a Coffee
+Don't share your code with anyone. It also works on a new phone, and using it signs you out on your other phones.	Jangan bagikan kodemu kepada siapa pun. Kode ini juga berfungsi di ponsel baru, dan memakainya akan mengeluarkanmu dari ponsel lain.
+Use an email address instead	Gunakan alamat email saja
+Enter the email address you joined with on Buy Me a Coffee, or your exclusive code.	Masukkan alamat email yang kamu pakai di Buy Me a Coffee, atau kode eksklusifmu.
+Check your exclusive code and try again.	Periksa kode eksklusifmu lalu coba lagi.
+Code found	Kode ditemukan
+Do you want to sign in?	Mau masuk?
+Sign in	Masuk

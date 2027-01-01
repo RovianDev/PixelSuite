@@ -102,10 +102,11 @@ final class SearchEditor extends Dialog implements Choreographer.FrameCallback {
         try {
             SearchEditor e = new SearchEditor(dock);
             shown = new WeakReference<SearchEditor>(e);
-            e.show();
+            e.show(); FeedHome.over(e.getWindow() == null ? null : e.getWindow().getDecorView());
         } catch (Throwable t) { android.util.Log.w(TAG, "search editor: open", t); dock.openSettings(); }
     }
 
+    static boolean showing() { SearchEditor e = shown.get(); return e != null && e.isShowing(); }
     static void closeSoon() {
         SearchEditor e = shown.get();
         if (e != null && e.isShowing()) e.close();
@@ -675,6 +676,22 @@ final class SearchEditor extends Dialog implements Choreographer.FrameCallback {
         LinearLayout colors = strip();
         String chosen = PixelSearch.colorChoice(c);
         for (String sys : PixelSearch.SYSTEM_COLORS) swatch(colors, PixelSearch.systemTone(c, sys), PixelSearch.systemShade(c, sys), sys.equals(chosen), sys);
+        boolean fixed = PixelSearch.systemColor(c);
+        for (int color : PixelSearch.SWATCHES) fixed |= String.format(java.util.Locale.ROOT, "%06x", color & 0xffffff).equals(chosen);
+        final android.widget.FrameLayout wheel = new android.widget.FrameLayout(c);
+        View own = new View(c);
+        own.setBackground(SearchSwatch.rainbow(!fixed, look.text, c.getResources().getDisplayMetrics().density));
+        own.setContentDescription(I18n.cs(ColorSheet.OWN));
+        own.setOnClickListener(v -> {
+            v.performHapticFeedback(android.view.HapticFeedbackConstants.CLOCK_TICK);
+            if (wheel.getChildCount() > 0) { SearchOverlay.bloomOut(wheel, wheel::removeAllViews); return; }
+            wheel.addView(ColorSheet.wheel(c, PixelSearch.color(c) == 0 ? 0xff3f5f91 : PixelSearch.color(c), look.text, look.subText, look.accent, value -> change(PixelSearch.COLOR_KEY, value.substring(1).toLowerCase(java.util.Locale.ROOT))));
+            wheel.post(() -> SearchOverlay.bloomIn(wheel));
+        });
+        LinearLayout.LayoutParams op = new LinearLayout.LayoutParams(dp(38), dp(38));
+        op.setMarginEnd(dp(8));
+        colors.addView(own, op);
+        rows.addView(wheel, new LinearLayout.LayoutParams(-1, -2));
         for (int color : PixelSearch.SWATCHES) {
             String hex = String.format(java.util.Locale.ROOT, "%06x", color & 0xffffff);
             swatch(colors, color, 0, hex.equals(chosen), hex);

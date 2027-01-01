@@ -5,7 +5,7 @@ Blocks ads in Chrome, Google News and other apps. The lists update daily.	Chrome
 Fewer ads.\nFaster pages.	Daha az reklam.\nDaha hızlı sayfalar.
 Preparing ad protection…	Reklam koruması hazırlanıyor…
 Restart the phone once to start blocking.	Engellemeyi başlatmak için telefonu bir kez yeniden başlatın.
-Unlock with Patreon	Patreon ile kilidi aç
+Unlock with a membership	Üyelikle kilidi aç
 Update lists	Listeleri güncelle
 Updating…	Güncelleniyor…
 Works in every app and browser, also with Private DNS.	Her uygulamada ve tarayıcıda, Özel DNS ile de çalışır.
@@ -26,7 +26,7 @@ Couldn't save site settings. Try again.	Site ayarları kaydedilemedi. Tekrar den
 Default for all websites	Tüm web siteleri için varsayılan
 Enter a domain or an http/https URL	Bir alan adı veya http/https URL'si girin
 Filtering level	Filtreleme seviyesi
-Included with your Patreon unlock	Patreon kilit açmanıza dahil
+Included with your membership	Üyeliğinize dahil
 Loading site settings…	Site ayarları yükleniyor…
 No allowed websites	İzin verilen web sitesi yok
 No filtering	Filtreleme yok
@@ -41,7 +41,7 @@ Reset all site settings	Tüm site ayarlarını sıfırla
 Reset all site settings?	Tüm site ayarları sıfırlansın mı?
 Saving…	Kaydediliyor…
 Tap a website to change its level or use the default.	Seviyesini değiştirmek veya varsayılanı kullanmak için bir web sitesine dokunun.
-Unlock ad blocking with Patreon	Reklam engellemenin kilidini Patreon ile açın
+Unlock ad blocking with a membership	Reklam engellemenin kilidini üyelikle açın
 \nDefault for all websites	\nTüm web siteleri için varsayılan
 Close	Kapat
 Clear search	Aramayı temizle
@@ -242,7 +242,7 @@ This purchase pass is not valid for this phone.	Bu satın alma geçişi bu telef
 This purchase was revoked or moved to another phone.	Bu satın alım iptal edildi veya başka bir telefona taşındı.
 Unlock	Kilidi aç
 Unlocking…	Kilit açılıyor…
-Yours to keep on this phone. Patreon is not required.	Bu telefonda sizin. Patreon gerekmez.
+Yours to keep on this phone. No membership needed.	Bu telefonda sizin. Üyelik gerekmez.
 • **Chrome** (com.android.chrome) — Dark pages\n\nRestart Chrome after adding its scope.	• **Chrome** (com.android.chrome) — Koyu sayfalar\n\nKapsamını ekledikten sonra Chrome'u yeniden başlatın.
 • **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.	• **Chrome** (com.android.chrome) — Chrome ile açılan makalelerde reklam kutusu temizliği\n\nGoogle Haberler (com.google.android.apps.magazines) kapsam gerektirmez. Reklam alan adı engelleme sistem genelindeki engelleyiciyi kullanır.
 • **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.	• **Chrome** (com.android.chrome) — boş reklam kutusu temizliği\n\nKapsamını ekledikten sonra Chrome'u yeniden başlatın. Reklam alan adı engelleme kapsam gerektirmez.
@@ -450,8 +450,8 @@ Welcome back!	Tekrar hoş geldiniz!
 ✨ Quest Complete!	✨ Görev Tamamlandı!
 📜 A Quest for the Kind-Hearted	📜 İyi Kalpliler İçin Bir Görev
 Google apps	Google uygulamaları
-Patreon feature	Patreon özelliği
-Unlock this feature with Patreon	Bu özelliğin kilidini Patreon ile açın
+Membership feature	Üyelik özelliği
+Unlock this feature with a membership	Bu özelliğin kilidini üyelikle açın
 Android didn't allow the VPN. Open the VPN page and tap Connect.	Android VPN'e izin vermedi. VPN sayfasını açıp Bağlan'a dokunun.
 Another VPN took over	Başka bir VPN devraldı
 Checking that websites open…	Web sitelerinin açıldığı kontrol ediliyor…
@@ -467,7 +467,7 @@ Open-source volunteer server	Açık kaynak gönüllü sunucusu
 No server answered	Hiçbir sunucu yanıt vermedi
 Server stopped answering	Sunucu yanıt vermeyi bıraktı
 Trying the faster UDP connection (up to 30 s)…	Daha hızlı UDP bağlantısı deneniyor (30 sn'ye kadar)…
-VPN is a Patreon feature	VPN bir Patreon özelliğidir
+VPN is a membership feature	VPN bir üyelik özelliğidir
 connections refused	bağlantılar reddedildi
 no answer	yanıt yok
 Circle to Search isn't available	Circle to Search kullanılamıyor
@@ -515,17 +515,14 @@ Call ended	Arama sona erdi
 Call log: Alex · Blocked	Arama geçmişi: Alex · Engellendi
 Call recording	Arama kaydı
 Camera (stock)	Kamera (stok)
-Centered labels. Clearer view.	Ortalanmış adlar. Daha net görünüm.
 Change icon → Icon pack	Simgeyi değiştir → Simge paketi
 Change icons	Simgeleri değiştir
 Choose Icon pack	Simge paketi seçin
 Choose a pack	Bir paket seçin
-Choose an image	Bir resim seçin
 Cleaner articles in Chrome	Chrome'da daha temiz makaleler
 Clear all	Tümünü temizle
 Collections	Koleksiyonlar
 Connected	Bağlı
-Controls within reach	Kontroller elinizin altında
 Create	Oluştur
 Crop	Kırp
 Crop freely	Serbest kırp
@@ -536,7 +533,6 @@ Discover	Discover
 Display & touch	Ekran ve dokunma
 Do Not Disturb	Rahatsız Etmeyin
 Done	Bitti
-Dot cleared	Nokta kaldırıldı
 Downloads	İndirilenler
 Drag to make a folder	Klasör oluşturmak için sürükleyin
 Edit photo	Fotoğrafı düzenle
@@ -547,12 +543,10 @@ Erase all data	Tüm verileri sil
 Every tab in view	Tüm sekmeler görünür
 Example app	Örnek uygulama
 Example pack	Örnek paket
-Factory reset locked	Fabrika ayarlarına sıfırlama kilitli
 Father	Baba
 Fill	Doldur
 Flashlight	El feneri
 Folder	Klasör
-For you	Sizin için
 Fri, Oct 16	16 Eki Cum
 Friday, Oct 16	16 Ekim Cuma
 Friend	Arkadaş
@@ -566,35 +560,25 @@ Hide several apps	Birden fazla uygulamayı gizle
 Hold	Basılı tut
 Hold and drag pinned apps	Sabitlenmiş uygulamaları basılı tutup sürükleyin
 Hold to unhide	Göstermek için basılı tutun
-How about this spot?	Bu yere ne dersiniz?
 Incoming call declined	Gelen arama reddedildi
 Incoming call deflected	Gelen arama yönlendirildi
-Incoming calls quiet	Gelen aramalar sessiz
 Internet	İnternet
-Keep Notes	Keep Notlar
-Let's find a new place.	Yeni bir yer bulalım.
 Lock	Kilitle
 Manage suggested contacts	Önerilen kişileri yönet
 Message	Mesaj
 Minus hides the contacts row	Eksi işareti kişiler satırını gizler
-Mobile bookmarks	Mobil yer işaretleri
 Mobile network	Mobil ağ
 More of your feed	Akışınızdan daha fazlası
 My folder	Klasörüm
 New tab	Yeni sekme
 Newest first	Önce en yeni
 News article	Haber makalesi
-No empty ad boxes	Boş reklam kutusu yok
 No recent apps	Son kullanılan uygulama yok
-No sponsored gaps	Sponsorlu boşluk yok
 Notifications	Bildirimler
 OTA blocker	OTA engelleyici
 Oct 12, 10:20	12 Eki, 10:20
 Oct 8, 08:10	8 Eki, 08:10
-One app. Your choice.	Tek uygulama. Sizin seçiminiz.
 Open. Swipe. Close.	Aç. Kaydır. Kapat.
-Order saved	Sıralama kaydedildi
-Other bookmarks	Diğer yer işaretleri
 Packages blocked	Paketler engellendi
 Perfect. See you there!	Harika. Orada görüşürüz!
 Phone	Telefon
@@ -615,18 +599,15 @@ Recorded	Kaydedildi
 Recording	Kaydediliyor
 Recording saved	Kayıt kaydedildi
 Recordings / Calls	Recordings / Calls
-Restricted packages	Kısıtlanmış paketler
 Scan QR code	QR kodu tara
 Scan your carrier's code	Operatörünüzün kodunu tarayın
 Screenshot	Ekran görüntüsü
 Screenshot saved	Ekran görüntüsü kaydedildi
-Scroll to continue	Devam etmek için kaydırın
 Search the web	Web'de ara
 Select	Seç
 Select apps	Uygulama seçin
 Sep 30, 21:00	30 Eyl, 21:00
 Share or restore hidden apps	Gizli uygulamaları paylaşın veya geri yükleyin
-Show touches	Dokunmaları göster
 Sites	Siteler
 Software updates	Yazılım güncellemeleri
 Sort  ⌄	Sırala  ⌄
@@ -658,7 +639,6 @@ Yes! A coffee sounds good.	Evet! Kahve iyi olur.
 Yesterday	Dün
 Yesterday 18:30	Dün 18:30
 Your Pixel. Your way.	Pixel'iniz. Sizin tarzınız.
-Your tabs	Sekmeleriniz
 ‹ Back	‹ Geri
 ↓ Move to bottom	↓ En alta taşı
 Lock folder	Klasörü kilitle
@@ -767,12 +747,12 @@ Ad blocker	Reklam engelleyici
 Ad blocking for news browsing	Haber okurken reklam engelleme
 Add-ons for Chrome+.	Chrome+ için eklentiler.
 Adds Scan QR code to Mobile network when your carrier isn't listed	Operatörünüz listede yoksa Mobil ağ'a QR kodu tara seçeneğini ekler
-All of Gboard+ at once. Your choices are kept while it's off	Tüm Gboard+ tek seferde. Kapalıyken seçimleriniz korunur
+Turns all of Gboard+ on or off. Your choices are kept	Tüm Gboard+ tek seferde. Kapalıyken seçimleriniz korunur
 Allow screenshots of secure screens	Güvenli ekranların ekran görüntüsüne izin ver
 Allow update notifications	Güncelleme bildirimlerine izin ver
 Always show Clear all	Tümünü temizle'yi her zaman göster
 Always-on display	Her zaman açık ekran
-Always-on display while plugged in	Şarjdayken her zaman açık ekran
+Keeps the always-on display on while your phone is plugged in	Şarjdayken her zaman açık ekran
 Apps & folders lock	Uygulama ve klasör kilidi
 App drawer	Uygulama çekmecesi
 App drawer folders	Uygulama çekmecesi klasörleri
@@ -792,7 +772,7 @@ Backup & Restore keeps every saved version, also of uninstalled apps.	Yedekle ve
 Backup restored	Yedek geri yüklendi
 Backup saved	Yedek kaydedildi
 Battery saver can still turn it off.	Pil tasarrufu yine de kapatabilir.
-Block ads, with filtering per site	Site bazında filtrelemeyle reklamları engelleyin
+Blocks ads, with its own level for each site	Site bazında filtrelemeyle reklamları engelleyin
 Blocks ads while you read the news.	Haber okurken reklamları engeller.
 Blur Off	Bulanıklık Kapalı
 Blur Off\nNo blur, solid surfaces.\n\nStock\nThe system's own look.\n\nFrosted Glass (Default)\nBlurs what's behind folders, menus and messages.	Bulanıklık Kapalı\nBulanıklık yok, düz yüzeyler.\n\nVarsayılan\nSistemin kendi görünümü.\n\nBuzlu Cam (Varsayılan)\nKlasörlerin, menülerin ve mesajların arkasını bulanıklaştırır.
@@ -866,7 +846,7 @@ Draw on screenshots and photos.	Ekran görüntülerine ve fotoğraflara çizin.
 Draw shapes and arrows on screenshots.	Ekran görüntülerine şekil ve ok çizin.
 Draw shapes on photos: Edit → Doodles. They stay editable.	Fotoğraflara şekil çizin: Düzenle → Karalamalar. Düzenlenebilir kalırlar.
 Ends	Bitiş
-Erase all data is greyed out in Settings while OTA blocker is on.	OTA engelleyici açıkken Ayarlar'da Tüm verileri sil soluk görünür.
+Greys out Erase all data in Settings while OTA blocker is on.	OTA engelleyici açıkken Ayarlar'da Tüm verileri sil soluk görünür.
 Every feature, fix and release	Her özellik, düzeltme ve sürüm
 Feature preview	Özellik önizlemesi
 Features preview	Özellik önizlemesi
@@ -880,13 +860,13 @@ Folder grid	Klasör ızgarası
 Folder sorting	Klasör sıralaması
 Folders	Klasörler
 Folders first, then your newest files.	Önce klasörler, sonra en yeni dosyalarınız.
-Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu.	Klasörler içindeki uygulama sayısıyla büyür. Her klasörün üç nokta menüsünden bir ızgara seçin.
+Folders grow as you add apps. Pick a grid from each folder's three-dot menu.	Klasörler içindeki uygulama sayısıyla büyür. Her klasörün üç nokta menüsünden bir ızgara seçin.
 Folders, dragging and app shortcuts	Klasörler, sürükleme ve uygulama kısayolları
 Folders, dragging and app shortcuts.	Klasörler, sürükleme ve uygulama kısayolları.
 Folders, drawer, names, search bar and recents	Klasörler, çekmece, adlar, arama çubuğu ve son kullanılanlar
 Folders, names, search bar and recents.	Klasörler, adlar, arama çubuğu ve son kullanılanlar.
 Follows your dark theme schedule. In light theme, normal colors and blur come back.	Koyu tema programınıza uyar. Açık temada normal renkler ve bulanıklık geri gelir.
-For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.	Kendi mobil planı olan bir Pixel Watch için: onun ağı da kapanır. Pixel Suite saat uygulaması gerekir.
+If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.	Kendi mobil planı olan bir Pixel Watch için: onun ağı da kapanır. Pixel Suite saat uygulaması gerekir.
 For fingerprint or PIN protection, use Privacy & Security.	Parmak izi veya PIN koruması için Gizlilik ve Güvenlik'i kullanın.
 Free screenshot crop	Serbest ekran görüntüsü kırpma
 From Chrome to Chrome+	Chrome'dan Chrome+'a
@@ -1006,10 +986,10 @@ Quick actions from your phone's buttons.	Telefonunuzun düğmelerinden hızlı i
 Recent	Son kullanılanlar
 Record and save calls	Aramaları kaydedin ve saklayın
 Record calls in the Phone app, in any country, without the announcement	Telefon uygulamasında aramaları her ülkede, anons olmadan kaydedin
-Reduce screenshot delay	Ekran görüntüsü gecikmesini azalt
+Faster screenshots	Ekran görüntüsü gecikmesini azalt
 Refresh rate slider	Yenileme hızı kaydırıcısı
 Removes sponsored cards from your feed, with no gaps left	Sponsorlu kartları akışınızdan boşluk bırakmadan kaldırır
-Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space.	Arama çubuğunu ana ekranın altından kaldırır. Dock aşağı iner ve uygulamalar alanı kullanır.
+Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space.	Arama çubuğunu ana ekranın altından kaldırır. Dock aşağı iner ve uygulamalar alanı kullanır.
 Removing apps from the home screen doesn't uninstall them.	Uygulamaları ana ekrandan kaldırmak onları kaldırmaz.
 Rename apps	Uygulamaları yeniden adlandır
 Reopen Settings to see the change.	Değişikliği görmek için Ayarlar'ı yeniden açın.
@@ -1047,8 +1027,8 @@ Show toasts	Bildirim mesajlarını göster
 Shows right away everywhere. Tap the reset arrow for the original icon.	Her yerde hemen görünür. Orijinal simge için sıfırlama okuna dokunun.
 Shows right away everywhere. Work profile and Private Space apps keep their names.	Her yerde hemen görünür. İş profili ve Özel Alan uygulamaları adlarını korur.
 Silence	Sessiz
-Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.	Sessiz, Rahatsız Etmeyin ve Beni Rahatsız Etme basılı tutunca açılır, sonrakinde kapanır. Rahatsızlık Yok üçünü birlikte yapar.
-Silences calls and keeps you connected. Add its Quick Settings tile.	Aramaları sessize alır ve bağlı kalmanızı sağlar. Hızlı Ayarlar kutusunu ekleyin.
+Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.	Sessiz, Rahatsız Etmeyin ve Beni Rahatsız Etme basılı tutunca açılır, sonrakinde kapanır. Rahatsızlık Yok üçünü birlikte yapar ve medya dahil diğer her şeyi de sessize alır. Yalnızca alarmlarınız çalar. Yeniden basılı tutun: Sesiniz eski hâline döner, Rahatsız Etmeyin ve Beni Rahatsız Etme kapanır.
+Silences calls and keeps you connected. Add its Quick settings tile.	Aramaları sessize alır ve bağlı kalmanızı sağlar. Hızlı Ayarlar kutusunu ekleyin.
 Single tap	Tek dokunma
 Small fixes, simple controls.	Küçük düzeltmeler, basit kontroller.
 Smoother hand-crafted animations, built-in extensions, bottom controls and a custom speed dial.	Daha akıcı el yapımı animasyonlar, yerleşik uzantılar, alt kontroller ve özel hızlı arama.
@@ -1075,7 +1055,7 @@ Take a screenshot	Ekran görüntüsü al
 Tap Extensions on Chrome's new tab page to use them. Tap one for its settings, or hold it to pin it to the toolbar.	Kullanmak için Chrome'un yeni sekme sayfasında Uzantılar'a dokunun. Ayarları için birine dokunun veya araç çubuğuna sabitlemek için basılı tutun.
 Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.	Kullanmak için yeni sekme sayfasında Uzantılar'a dokunun. Araç çubuğuna sabitlemek için birini basılı tutun.
 Tap an app to see its saved versions.	Kayıtlı sürümlerini görmek için bir uygulamaya dokunun.
-Tap or Double-tap to wake	Uyandırmak için dokunun veya çift dokunun
+Tap or double tap to wake	Uyandırmak için dokunun veya çift dokunun
 Text size	Metin boyutu
 That isn't a Pixel Suite backup	Bu bir Pixel Suite yedeği değil
 The 3 newest versions of each app are kept.	Her uygulamanın en yeni 3 sürümü saklanır.
@@ -1174,7 +1154,7 @@ Unexpected APK size	Beklenmeyen APK boyutu
 Update could not be downloaded or verified. Check your connection and try again.	Güncelleme indirilemedi veya doğrulanamadı. Bağlantınızı kontrol edip tekrar deneyin.
 Verified. Opening Android installer…	Doğrulandı. Android yükleyici açılıyor…
 Verifying the official releases…	Resmi sürümler doğrulanıyor…
-Add the VPN tile to Quick Settings to connect with one tap.	Tek dokunuşla bağlanmak için VPN kutusunu Hızlı Ayarlar'a ekleyin.
+Add the VPN tile to Quick settings to connect with one tap.	Tek dokunuşla bağlanmak için VPN kutusunu Hızlı Ayarlar'a ekleyin.
 Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.	Yalnızca Chrome: VPN'i Chrome Uzantıları'ndan açın. Yalnızca Chrome kullanır ve web siteleri o ülkeyi görür.
 Connect	Bağlan
 Couldn't connect	Bağlanılamadı
@@ -1194,7 +1174,7 @@ Refresh servers	Sunucuları yenile
 Tap Refresh servers	Sunucuları yenile'ye dokunun
 Turn off	Kapat
 Use for all apps	Tüm uygulamalar için kullan
-VPN is part of Patreon premium	VPN, Patreon premium'un bir parçasıdır
+VPN is part of the membership	VPN üyeliğin bir parçasıdır
 Couldn't ask for VPN permission	VPN izni istenemedi
 VPN permission is needed to connect	Bağlanmak için VPN izni gerekir
 Russia	Rusya
@@ -1229,7 +1209,7 @@ just now	az önce
 1 hour ago	1 saat önce
 1 day ago	1 gün önce
 Ad lists: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite's own blocker.	Reklam listeleri: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite'in kendi engelleyicisi.
-The Ad blocker is part of Pixel Suite's Patreon features	Reklam engelleyici, Pixel Suite'in Patreon özelliklerinden biridir
+The Ad blocker is part of the Pixel Suite membership	Reklam engelleyici, Pixel Suite üyeliğinin bir parçasıdır
 Root access is needed	Root erişimi gerekli
 Off: ads are no longer blocked	Kapalı: reklamlar artık engellenmiyor
 Couldn't download the ad lists (no connection?). The current list stays.	Reklam listeleri indirilemedi (bağlantı yok mu?). Mevcut liste kalır.
@@ -1388,7 +1368,7 @@ Reboot to finish updating. Long-press to hide.	Güncellemeyi bitirmek için yeni
 Couldn't reboot: root access needed	Yeniden başlatılamadı: root erişimi gerekli
 Search in Chrome	Chrome'da ara
 Couldn't refresh: root access needed	Yenilenemedi: root erişimi gerekli
-See-through keyboard background, with rims	Kenarlı, saydam klavye arka planı
+A see-through keyboard with glowing edges	Kenarlı, saydam klavye arka planı
 The keyboard's background turns to frosted glass: what's behind it shows through, blurred, with the rims. The keys stay as they are.	Klavyenin arka planı buzlu cama dönüşür: arkasındakiler bulanık olarak görünür, kenarlarıyla. Tuşlar olduğu gibi kalır.
 Frosted Gboard	Buzlu Gboard
 Follows the phone language	Telefonun diliyle aynı
@@ -1607,7 +1587,6 @@ Extra life	Ekstra can
 Bigger blast	Daha büyük patlama
 Speed up	Hız arttı
 Portal open!	Geçit açıldı!
-Weapon upgrade!	Silah yükseltildi!
 Rockets!	Roketler!
 Double points	Çift puan
 Poison bombs!	Zehirli bombalar!
@@ -1682,7 +1661,7 @@ Shown	Görünür
 Hidden	Gizli
 Swipe gestures still work, also with the gesture bar hidden.	Kaydırma hareketleri, hareket çubuğu gizliyken de çalışmaya devam eder.
 Hide At a Glance	Bir Bakışta'yı gizle
-Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets.	Bir Bakışta'yı ana ekranın üstünden kaldırır. Satır; uygulamalarınız, klasörleriniz ve widget'larınız için boş kalır.
+Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets.	Bir Bakışta'yı ana ekranın üstünden kaldırır. Satır; uygulamalarınız, klasörleriniz ve widget'larınız için boş kalır.
 Hold an app, folder or widget and drop it in the free row.	Bir uygulamayı, klasörü veya widget'ı basılı tutup boş satıra bırakın.
 For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.	Android 16 ve öncesi için. Daha yeni sürümlerde Bir Bakışta doğrudan ana ekrandan kaldırılabilir.
 Code autofill	Kod otomatik doldurma
@@ -1710,8 +1689,6 @@ Invisible	Görünmez
 Solid	Dolu
 How much of the feed's background shows. The status bar and home bar follow it.	Akışın arka planının ne kadarının görüneceği. Durum çubuğu ve ana ekran çubuğu buna uyar.
 Hold a widget to move, resize or remove widgets, then tap the check mark.	Widget'ları taşımak, yeniden boyutlandırmak veya kaldırmak için bir widget'ı basılı tutun, ardından onay işaretine dokunun.
-Ditch the Google feed. Build your own.	Google akışını bırakın. Kendinizinkini oluşturun.
-Strip out the Google feed completely and replace it with a fully customizable page of your own widgets.	Google akışını tamamen kaldırın ve yerine kendi widget'larınızdan oluşan, tümüyle özelleştirilebilir bir sayfa koyun.
 Home screen	Ana ekran
 Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.	Widget'larınız, kilit ekranından tek kaydırma uzakta. Her uygulama, her boyut, telefonunuzun kilidini açmadan.
 How much of the feed's background shows.	Akışın arka planının ne kadarının görüneceği.
@@ -1721,22 +1698,16 @@ Couldn't add that widget	O widget eklenemedi
 Open apps without unlocking	Kilidi açmadan uygulama aç
 Saved.	Kaydedildi.
 Pixel Suite and Settings always ask to unlock.	Pixel Suite ve Ayarlar her zaman kilidi açmanızı ister.
-Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.	Seçtiğiniz uygulamalar doğrudan kilit ekranında, parmak izi olmadan açılır, bu yüzden dikkatli seçin. Uygulamadan çıkınca kilit ekranına dönersiniz.
+The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.	Seçtiğiniz uygulamalar doğrudan kilit ekranında, parmak izi olmadan açılır, bu yüzden dikkatli seçin. Uygulamadan çıkınca kilit ekranına dönersiniz.
 Apps that open without unlocking	Kilit açmadan açılan uygulamalar
 Choose which apps open from the lock screen	Hangi uygulamaların kilit ekranından açılacağını seçin
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking. Swipe right to go back.	Kilit ekranında, Kilidi açmadan uygulama aç altında seçmediğiniz bir uygulama önce kilidi açmanızı ister. Geri dönmek için sağa kaydırın.
 Your widgets, the weather and the date, one swipe from your home screen.	Widget'larınız, hava durumu ve tarih, ana ekranınızdan bir kaydırma uzakta.
 Side	Taraf
-The feed comes in from this side of your home screen.	Akış, ana ekranınızın bu tarafından gelir.
-The feed comes in from this side of the lock screen.	Akış, kilit ekranının bu tarafından gelir.
 Keep the Google feed	Google akışını koru
 Swipe the other way for the Google feed.	Google akışı için diğer yöne kaydırın.
-Choose the side for each feed. On the home screen, the Google feed can stay on the other side.	Her akış için tarafı seçin. Ana ekranda Google akışı diğer tarafta kalabilir.
 Tap the date for your calendar and the weather for the forecast.	Takvim için tarihe, tahmin için hava durumuna dokunun.
-To close a feed, swipe it back the way it came.	Bir akışı kapatmak için geldiği yöne geri kaydırın.
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.	Kilit ekranında, Kilidi açmadan uygulama aç altında seçmediğiniz bir uygulama önce kilidi açmanızı ister.
-A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.	Kendi widget'larınızdan oluşan, tümüyle özelleştirilebilir bir sayfa; seçtiğiniz tarafta. Google akışını diğer tarafta tutun ya da kaldırın.
-Your own widgets, left or right.	Kendi widget'larınız, solda ya da sağda.
 Left	Sol
 Right	Sağ
 Google feed	Google akışı
@@ -1748,7 +1719,7 @@ Quick USB modes	Hızlı USB modları
 Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.	Telefonun kilidi açıkken parmak izi veya PIN olmadan Dosya aktarımı, USB tethering ve diğer USB modlarına geçin.
 More USB options	Diğer USB seçenekleri
 Block WhatsApp calls	WhatsApp aramalarını engelle
-While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.	Beni Rahatsız Etme açıkken WhatsApp aramaları size ulaşmaz ve arayan kişi Aranamıyor uyarısını görür. Mesajlar ve kendi aramalarınız her zamanki gibi çalışır.
+WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.	Beni Rahatsız Etme açıkken WhatsApp aramaları size ulaşmaz ve arayan kişi Aranamıyor uyarısını görür. Mesajlar ve kendi aramalarınız her zamanki gibi çalışır.
 WhatsApp call turned away by Do Not Annoy	Beni Rahatsız Etme bir WhatsApp aramasını geri çevirdi
 Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.	Beni Rahatsız Etme açıkken ve WhatsApp aramalarını engelle etkinken WhatsApp aramalarını geri çevirir. Bu kapsamı ekledikten sonra WhatsApp'ı yeniden başlatın.
 Opens folders with thousands of files quickly, in every app, without empty folders after going back. Reboot after adding this scope.	Binlerce dosya içeren klasörleri her uygulamada hızla açar, geri dönünce klasörler boş görünmez. Bu kapsamı ekledikten sonra yeniden başlatın.
@@ -1802,7 +1773,6 @@ Demon Twins	İblis İkizler
 Glitch Emperor	Glitch İmparator
 What each extension does	Her uzantı ne yapar
 Kept from updates while {0} is on, so an update can't break it. Turn that off to let it update.	{0} açıkken güncellenmez, böylece bir güncelleme onu bozmaz. Güncellenmesine izin vermek için kapatın.
-Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.	Bir uygulamanın içinde çalışan seçenekler, örneğin "WhatsApp aramalarını engelle", açık oldukları sürece o uygulamanın güncellenmesini engeller. Burada kilitli görünür.
 Its data wasn't found	Verileri bulunamadı
 Its saved data is incomplete	Kayıtlı verileri eksik
 The app isn't installed	Uygulama yüklü değil
@@ -1818,10 +1788,7 @@ A new search bar on your home screen. Find apps, contacts, files, settings and m
 Look	Görünüm
 Color	Renk
 Blurs what's behind the bar, with glowing edges.	Çubuğun arkasını bulanıklaştırır, kenarları parlar.
-How much of the outer bar shows.	Dış çubuğun ne kadar görüneceği.
-How much of the search box and side buttons shows.	Arama kutusunun ve yan düğmelerin ne kadar görüneceği.
 Voice search, Google Lens, Song search	Sesli arama, Google Lens, Şarkı arama
-Choose and order what shows up	Neyin görüneceğini ve sırasını seçin
 Web search	Web araması
 What to search	Neler aransın
 Search inside files	Dosyaların içinde ara
@@ -1851,9 +1818,7 @@ Shortcut	Kısayol
 Add a button	Düğme ekle
 Choose an app	Bir uygulama seçin
 Couldn't open your contacts	Kişileriniz açılamadı
-Getting the app's shortcuts…	Uygulamanın kısayolları alınıyor…
 Go to your home screen once, then try again.	Bir kez ana ekranınıza gidin, sonra tekrar deneyin.
-In the search box	Arama kutusunda
 Left side	Sol taraf
 Right side	Sağ taraf
 Looking through your files…	Dosyalarınız taranıyor…
@@ -1864,8 +1829,6 @@ Move right	Sağa taşı
 Move up	Yukarı taşı
 No buttons	Düğme yok
 Preview	Önizleme
-Results show in this order. Turn off what you don't need.	Sonuçlar bu sırayla görünür. İhtiyacınız olmayanları kapatın.
-That side is full	O taraf dolu
 This app has no shortcuts	Bu uygulamanın kısayolu yok
 This contact has no phone number	Bu kişinin telefon numarası yok
 Turn Pixel search off and on again to allow searching your files.	Dosyalarınızda aramaya izin vermek için Pixel Arama'yı kapatıp yeniden açın.
@@ -1957,7 +1920,7 @@ Added to favorite contacts	Favori kişilere eklendi
 Hold the search bar and add contacts first	Önce arama çubuğuna basılı tutup kişi ekleyin
 No favorites in your dialer yet	Telefonunuzda henüz favori yok
 Hide swipe-up hint	Yukarı kaydırma ipucunu gizle
-Stops the hint that plays after a few short swipes that don't open the drawer.	Çekmeceyi açmayan birkaç kısa kaydırmadan sonra oynayan ipucunu durdurur.
+Stops the hint that shows after a few short swipes that don't open the drawer.	Çekmeceyi açmayan birkaç kısa kaydırmadan sonra oynayan ipucunu durdurur.
 Closing animation	Kapanma animasyonu
 Shutter	Panjur
 Glide	Süzülme
@@ -2014,13 +1977,9 @@ Calls, contacts, favorites and call recording.	Aramalar, kişiler, favoriler ve 
 Calls, favorites, contacts and recordings	Aramalar, favoriler, kişiler ve kayıtlar
 Dialer settings	Çevirici ayarları
 Theme, sounds and call recording	Tema, sesler ve arama kaydı
-Install the Pixel Suite apps module in your root manager, then restart your phone.	Pixel Suite Apps modülünü root yöneticinize yükleyin, ardından telefonunuzu yeniden başlatın.
 Look for new pages	Yeni sayfaların görünümü
 Open Image to PDF	Görüntüden PDF'ye'yi aç
 Open Pixel dialer	Pixel çeviriciyi aç
-Photograph pages or pick photos	Sayfaları çekin veya fotoğraf seçin
-Photograph pages or pick photos, straighten and tidy them, then save or share them as one PDF.	Sayfaları çekin veya fotoğraf seçin, düzeltip toparlayın, sonra tek PDF olarak kaydedin veya paylaşın.
-Shows Image to PDF with your apps, with its own icon.	Görüntüden PDF'ye'yi kendi simgesiyle uygulamalarınız arasında gösterir.
 The Scan to PDF button on the search bar is set in Pixel search.	Arama çubuğundaki PDF olarak tara düğmesi Pixel Arama'da ayarlanır.
 Turn Pixel dialer on first	Önce Pixel çeviriciyi açın
 Turn each app on or off and change its settings.	Her uygulamayı açıp kapatın ve ayarlarını değiştirin.
@@ -2116,7 +2075,7 @@ Delete these files?	Bu dosyalar silinsin mi?
 Pinned	Sabitlendi
 Up to 5 apps that always come first in Featured apps. Tap an app to unpin it.	Öne çıkan uygulamalarda her zaman önce gelen en fazla 5 uygulama. Sabitlemeyi kaldırmak için uygulamaya dokunun.
 Seconds in the status bar	Durum çubuğunda saniye
-The clock at the top shows seconds. Uses a little more battery.	Üstteki saat saniyeleri gösterir. Biraz daha fazla pil kullanır.
+Shows seconds on the clock. Uses a little more battery.	Üstteki saat saniyeleri gösterir. Biraz daha fazla pil kullanır.
 Pull down at the top of the feed to search. Works even with the search bar off.	Aramak için akışın en üstünde aşağı çekin. Arama çubuğu kapalıyken de çalışır.
 Use Pixel search on the lock screen?	Pixel Arama kilit ekranında kullanılsın mı?
 Touch the fingerprint sensor to turn it on. Opening apps and other results still asks you to unlock.	Açmak için parmak izi sensörüne dokun. Uygulamaları ve diğer sonuçları açmak için yine kilidi açman gerekir.
@@ -2186,24 +2145,18 @@ Clear badge clears the notifications that can be dismissed, and the dot goes awa
 • **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel Başlatıcı** (com.google.android.apps.nexuslauncher) — basılı tutma menüsü\n• **Sistem Çerçevesi** (system) — Durmaya zorla
 Hold the home screen and choose Pixel Suite settings.	Ana ekranı basılı tutup Pixel Suite ayarları'nı seçin.
 One panel	Tek panel
-Show hold menus as one panel instead of Pixel launcher's separate cards.	Basılı tutma menülerini Pixel Başlatıcı'nın ayrı kartları yerine tek panelde gösterin.
-With One panel off, an app's shortcuts get their own card when they aren't hidden.	Tek panel kapalıyken, bir uygulamanın kısayolları gizli değilse kendi kartında görünür.
 Shortcut order	Kısayol sırası
 Pixel launcher's own shortcuts	Pixel launcher'ın kendi kısayolları
 Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	Kısayol sırası, bir uygulamayı basılı tuttuğunuzda Pixel Suite kısayollarının Pixel launcher'ın kendi kısayollarının üstünde mi altında mı görüneceğini belirler.
 Pixel Suite section	Pixel Suite bölümü
-Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Pixel Suite kısayollarını kendi bölümlerine koyun. Açmak veya kapatmak için dokunun.
 Open both at once	İkisini birden aç
-Keep the Pixel Suite section open when you open Shortcuts or Actions.	Kısayollar veya İşlemler'i açtığınızda Pixel Suite bölümü açık kalır.
 Show Pixel Suite shortcuts	Pixel Suite kısayollarını göster
 Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Pixel launcher'ın kendi kısayollarından birini gizlemek için kapatın. Hepsi kapalıyken İşlemler kaybolur.
 Feature health	Özellik sağlığı
 What an update broke, the moment it does	Bir güncellemenin bozduğu şey, anında
 Something stopped working	Bir şey çalışmayı bıraktı
 Everything works	Her şey çalışıyor
-Not marked as good yet	Henüz iyi olarak işaretlenmedi
 No checks yet	Henüz denetim yok
-Mark everything as good	Tümünü iyi olarak işaretle
 Chrome	Chrome
 Pixel Suite	Pixel Suite
 Crash	Çökme
@@ -2228,8 +2181,7 @@ Share report	Raporu paylaş
 Working	Çalışıyor
 Errors	Hatalar
 Normal features	Normal özellikler
-Patreon features	Patreon özellikleri
-Collecting logs…	Günlükler toplanıyor…
+Membership features	Üyelik özellikleri
 Analyzes every feature and finds what needs fixing	Her özelliği analiz eder ve düzeltilmesi gerekenleri bulur
 Health check	Sağlık kontrolü
 Pixel Suite health check	Pixel Suite sağlık kontrolü
@@ -2245,7 +2197,6 @@ Wallet (stock) opens Google Wallet.	Cüzdan (stok) Google Cüzdan'ı açar.
 Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	El fenerini açın veya kapatın, kamerayı ya da Google Cüzdan'ı (stok) açın veya hiçbir şey yapmayın.
 Share the app APK	Uygulamanın APK'sını paylaş
 No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	Hiçbir kişisel veri veya bilgi alınmaz. Yalnızca uygulamanın temel APK'sı paylaşılır, başka hiçbir şey paylaşılmaz. Uyumsuzlukları bulup düzeltmeye yardımcı olur.
-For Android system features, Android's own system file is shared instead.	Android sistem özellikleri için bunun yerine Android'in kendi sistem dosyası paylaşılır.
 Android (system)	Android (sistem)
 Share the Android system file	Android sistem dosyasını paylaş
 No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	Hiçbir kişisel veri veya bilgi alınmaz. Yalnızca Android'in kendi sistem dosyası (services.jar) paylaşılır, başka hiçbir şey paylaşılmaz. Uyumsuzlukları bulup düzeltmeye yardımcı olur.
@@ -2281,8 +2232,8 @@ Shutter speed, ISO, focus and your other manual settings stay as you set them wh
 Shutter speed shortcut	Deklanşör hızı kısayolu
 Your Pixel camera version ({0}) isn't supported yet.	Pixel Kamera sürümünüz ({0}) henüz desteklenmiyor.
 To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	Bir ayarı unutturmak için kamerada onu yeniden Otomatik yapın. Kamerada hepsini sıfırlarsanız hepsi unutulur.
-The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	Kısayol, deklanşör hızı kontrolünün yanında görünür: tek dokunuş o hızı ayarlar. + ve − düğmeleri daha küçük adımlarla değiştirir.
 While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	Bu açıkken Play Store engelleyici, bir güncelleme bunu bozmasın diye Pixel Kamera'nın güncellenmesini engeller.
+The Play Store blocker keeps Android Auto from updating, so an update can't break these features.	Play Store engelleyici, bir güncelleme bu özellikleri bozmasın diye Android Auto'nun güncellenmesini engeller.
 Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	1/ ifadesinden sonraki sayıyı girin (1 ile 100000 arası). 60, saniyenin 1/60'ı demektir.
 Enter a number from 1 to 100000	1 ile 100000 arasında bir sayı girin
 • **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Pixel Kamera** (com.google.android.GoogleCamera)\n\nKapsamını ekledikten sonra kamerayı yeniden açın.
@@ -2309,3 +2260,862 @@ Shortcut speed	Kısayol hızı
 Finer steps	Daha ince adımlar
 The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	+ ve − düğmeleri 1/50, 1/60 ve 1/100 gibi daha fazla hızdan geçer.
 Turning a setting off here forgets it, so the camera uses its own again.	Buradan bir ayarı kapatmak onu unutturur ve kamera yeniden kendi ayarını kullanır.
+Replace the installed app?	Yüklü uygulama değiştirilsin mi?
+This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good.	Bu kayıtlı kopya telefonunuzdaki uygulamadan farklı imzalanmış, bu yüzden onun üzerine kurulamaz. Değiştir önce yüklü uygulamayı kaldırır, sonra kayıtlı kopyayı geri yükler. Yüklü uygulamada şu an olan her şey kalıcı olarak silinir.
+Share APK	APK'yı paylaş
+Getting the APK ready…	APK hazırlanıyor…
+This app isn't installed	Bu uygulama yüklü değil
+Couldn't share this APK	Bu APK paylaşılamadı
+Hold an app and choose Share APK to send it to someone.	Bir uygulamayı basılı tutun ve birine göndermek için APK'yı paylaş'ı seçin.
+Share APK sends an app to someone. Apps made of several parts go out as one .apks file.	APK'yı paylaş bir uygulamayı birine gönderir. Birkaç parçadan oluşan uygulamalar tek bir .apks dosyası olarak gider.
+Root	Root
+Keep root	Root'u koru
+Updating anyway? Turn on {0} first.	Yine de güncelliyor musunuz? Önce {0} seçeneğini açın.
+Keep root through system updates.	Sistem güncellemelerinde root'u koruyun.
+Keep root through system updates	Sistem güncellemelerinde root'u koruyun
+{0} kept through system updates	{0} sistem güncellemelerinde korunur
+Keep root through updates	Güncellemelerde root'u koru
+Keep {0} through updates	Güncellemelerde {0} korunsun
+After a system update, root is put back on the new system before you restart.	Sistem güncellemesinden sonra, yeniden başlatmadan önce root yeni sisteme geri konur.
+APatch isn't supported yet	APatch henüz desteklenmiyor
+No supported root app found	Desteklenen root uygulaması bulunamadı
+Couldn't set this up	Kurulamadı
+Off. An update will remove root	Kapalı. Güncelleme root'u kaldırır
+Testing…	Test ediliyor…
+Installing to the inactive slot…	Etkin olmayan yuvaya yükleniyor…
+Patching the new system…	Yeni sistem yamalanıyor…
+Finishing the update…	Güncelleme tamamlanıyor…
+Getting ready for the update…	Güncellemeye hazırlanıyor…
+Test passed	Test başarılı
+Test failed. Nothing was changed on your system	Test başarısız. Sisteminizde hiçbir şey değişmedi
+Done. Restart to finish	Tamam. Bitirmek için yeniden başlatın
+Couldn't finish. Open {0} before restarting	Tamamlanamadı. Yeniden başlatmadan önce {0} uygulamasını açın
+Update stopped. Root kept on this system	Güncelleme durdu. Root bu sistemde korundu
+Installing the update…	Güncelleme yükleniyor…
+{0} isn't installed the usual way, so it can't be kept	{0} alışılmış şekilde kurulu değil, bu yüzden korunamıyor
+This system's original image wasn't found	Bu sistemin özgün imajı bulunamadı
+Updated with root kept	Root korunarak güncellendi
+Keep root after the update	Güncellemeden sonra root'u koru
+Show or hide details	Ayrıntıları göster veya gizle
+Prepare root for the update	Root'u güncellemeye hazırla
+Install the update	Güncellemeyi yükle
+Patch the new system with {0}	Yeni sistemi {0} ile yamala
+Install to the inactive slot	Etkin olmayan yuvaya yükle
+Check it and arm the bootloop guard	Kontrol et ve önyükleme döngüsü korumasını kur
+your root app	root uygulamanız
+Root app	Root uygulaması
+Found on this phone	Bu telefonda bulundu
+Not on this phone	Bu telefonda yok
+Last update	Son güncelleme
+Updated to {0} with root kept.	Root korunarak {0} sürümüne güncellendi.
+The update didn't start, so the phone went back to the previous system. Root was kept.	Güncelleme başlamadı, bu yüzden telefon önceki sisteme döndü. Root korundu.
+Updated to {0} with root. Some modules were paused to get past a stuck start. Turn them back on in your root app when they support this system.	Root ile {0} sürümüne güncellendi. Takılan açılışı geçmek için bazı modüller duraklatıldı. Bu sistemi desteklediklerinde root uygulamanızdan yeniden açın.
+The new system didn't finish starting, even with modules paused.	Modüller duraklatılmışken bile yeni sistem açılışı tamamlamadı.
+No system update since this was turned on	Bu açıldığından beri sistem güncellemesi olmadı
+Pixel Suite finds your root app by itself. When a system update installs, it patches the new system the same way that app does, before you restart.	Pixel Suite root uygulamanızı kendisi bulur. Sistem güncellemesi yüklenirken, yeniden başlatmadan önce yeni sistemi o uygulamanın yaptığı şekilde yamalar.
+Your current system keeps its root, so the phone can always go back to it. The bootloader is never touched.	Mevcut sisteminiz root'unu korur, böylece telefon her zaman ona dönebilir. Önyükleyiciye asla dokunulmaz.
+Hold the card to run a test. It patches the other slot, checks it and puts the original back.	Test çalıştırmak için karta basılı tutun. Diğer yuvayı yamalar, kontrol eder ve özgün halini geri koyar.
+• **System Framework** (system), so a restart waits until root is on the new system	• **System Framework** (system), yeniden başlatma root yeni sisteme konana kadar beklesin diye
+System report	Sistem raporu
+On all your phones	Tüm telefonlarınızda
+Your speed dial is the same on every phone with Chrome+, with sharp, full icons.	Hızlı aramanız Chrome+ olan her telefonda aynıdır; simgeler net ve eksiksizdir.
+The other slot can't be tested right now. Nothing was changed	Diğer yuva şu anda test edilemiyor. Hiçbir şey değişmedi
+Icon reset	Simge sıfırlandı
+Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.	Bir web sitesine kendi resminizi mi verdiniz? Basılı tutun, Düzenle'ye, ardından Simgeyi sıfırla'ya dokunarak sitenin simgesini geri getirin.
+Date next to the clock	Saatin yanında tarih
+Shows the day or the date next to the time.	Durum çubuğu, saatin yanında günü veya tarihi gösterir.
+Battery power next to the clock	Saatin yanında pil gücü
+Shows how many watts your phone is using or charging with, the battery temperature, or both.	Telefonunuzun kaç watt kullandığı veya kaç wattla şarj olduğu, pil sıcaklığı ya da ikisi birden.
+Clock size	Saat boyutu
+Make the clock smaller or larger.	Durum çubuğundaki saati küçültür veya büyütür.
+Bold clock	Kalın saat
+Makes the clock's numbers thicker.	Durum çubuğundaki saat için daha kalın rakamlar.
+Battery line	Pil çizgisi
+A thin line along the top of the screen shows your battery level: green while charging, orange and then red when it's low.	Üst kenardaki çizgi pilin ne kadar dolu olduğunu gösterir. Şarj olurken yeşil, azaldığında turuncu ve kırmızı.
+Network speed	Ağ hızı
+Shows your download and upload speed in the status bar.	Telefonunuzun şu anki indirme ve yükleme hızı, durum çubuğunda.
+Hide low speeds	Düşük ağ hızını gizle
+Shows the speed only when it's faster than this.	Ağ hızı yalnızca bu değerden yüksek olduğunda görünür.
+Touches	Dokunmalar
+Double tap to turn off the screen	Ekranı kapatmak için çift dokunma
+Double tap the status bar to turn off the screen.	Ekranı kapatmak için durum çubuğuna iki kez dokunun.
+Swipe for brightness	Parlaklık için kaydırma
+Swipe along the status bar to change the brightness.	Parlaklığı değiştirmek için parmağınızı durum çubuğu boyunca kaydırın.
+Notification icons	Bildirim simgeleri
+How many notification icons show before the dot.	Durum çubuğunun noktadan önce kaç bildirim simgesi göstereceği.
+Icons to hide	Gizlenecek simgeler
+Hides the Bluetooth icon.	Bluetooth simgesini gizler.
+Hides the Wi-Fi icon.	Wi-Fi simgesini gizler.
+Mobile signal	Mobil sinyal
+Hides the signal bars.	Sinyal çubuklarını gizler.
+5G and 4G label	5G ve 4G etiketi
+Hides the network type next to the signal bars.	Sinyal çubuklarının yanındaki ağ türünü gizler.
+Roaming	Dolaşım
+Hides the R shown while you're roaming.	Dolaşımdayken görünen R harfini gizler.
+Hides the airplane icon.	Uçak simgesini gizler.
+Hides the VPN icon.	VPN simgesini gizler.
+Hotspot	Hotspot
+Hides the hotspot icon.	Hotspot simgesini gizler.
+Modes and Do Not Disturb	Modlar ve Rahatsız Etmeyin
+Hides the icon of the mode that's on.	Açık olan modun simgesini gizler.
+Silent and vibrate	Sessiz ve titreşim
+Hides the silent and vibrate icon.	Sessiz ve titreşim simgesini gizler.
+Data Saver	Veri Tasarrufu
+Hides the Data Saver icon.	Veri Tasarrufu simgesini gizler.
+Headphones	Kulaklık
+Hides the icon for wired headphones.	Kablolu kulaklık simgesini gizler.
+Connected display	Bağlı ekran
+Hides the icon for a connected screen.	Bağlı bir ekranın simgesini gizler.
+Work profile	İş profili
+Hides the briefcase shown in work apps.	İş uygulamalarında görünen çanta simgesini gizler.
+Alarm icon until it's close	Alarm, yaklaşana kadar
+Shows the alarm icon only when your next alarm is this close.	Alarm simgesi yalnızca sonraki alarmınız bu kadar yakınsa görünür.
+Quick settings	Hızlı Ayarlar
+Picture at the top	Üstte resim
+A picture behind the clock and buttons that fades into the panel.	Saatin ve düğmelerin arkasında, panele karışan bir resim.
+Picture strength	Resmin belirginliği
+How clear the picture is.	Resmin ne kadar net olduğu.
+Mobile data usage	Kullanılan mobil veri
+Shows how much mobile data you've used, under the buttons.	Düğmelerin altında kullandığınız mobil veriyi gösteren tek satır.
+Buttons per row	Bir satırdaki düğmeler
+How many small buttons fit side by side.	Yan yana kaç küçük düğmenin sığacağı.
+Rows per page	Düğme satırları
+How many rows of buttons one page shows.	Hızlı Ayarlar'ın bir sayfasında kaç satır görüneceği.
+Button shape	Düğmelerin şekli
+Choose one shape for every button in Quick settings.	Hızlı Ayarlar'daki her düğme bu şekli alır.
+Show percentages	Kaydırıcılarda yüzde
+Shows the percentage on the brightness and volume sliders.	Parlaklık ve ses kaydırıcıları yüzdelerini gösterir.
+Close after tapping a button	Düğmeye dokununca kapan
+Quick settings closes by itself after you tap a button.	Hızlı Ayarlar, bir düğmeye dokunduktan sonra kendiliğinden kapanır.
+Media player	Medya oynatıcı
+Straight progress bar	Düz ilerleme çubuğu
+Replaces the wavy progress bar with a straight one while music plays.	Müzik çalarken ilerleme çubuğunda dalga olmaz.
+Hide the speaker's name	Yalnızca hoparlör simgesi
+Shows only the icon of your speaker or headphones, so long song names fit better.	Uzun şarkı adları daha iyi sığsın diye hoparlörün veya kulaklığın adını gizler.
+How long pop-ups stay	Açılır bildirimlerin süresi
+How long a new notification stays at the top of the screen.	Üstteki yeni bildirimin kendiliğinden kaybolmasına kadar geçen süre.
+Expanded notifications	Bildirimler tam açılsın
+Shows the whole text of every notification, so you don't have to pull them down one by one.	Bildirimler, tek tek aşağı çekmeden tüm metinlerini gösterir.
+Quiet while you use your phone	Telefonu kullanırken sessiz
+Notifications stay silent while you're using your phone. Calls and alarms still ring.	Ekran açık ve kilitsizken bildirimler çalmaz ve titremez. Aramalar ve alarmlar çalmaya devam eder.
+Charging power and temperature	Şarj gücü ve sıcaklık
+Shows the watts and battery temperature next to the charging text.	Kilit ekranındaki şarj yazısının yanında watt ve pil sıcaklığı.
+Double tap an empty spot on the lock screen.	Kilit ekranında boş bir yere iki kez dokunun.
+Hide the status bar	Durum çubuğunu gizle
+Removes the carrier, icons and battery from the top of the lock screen.	Kilit ekranının üstünde operatör, simge veya pil görünmez.
+Hide the unlock hint	Kilit açma ipucunu gizle
+Hides "Swipe up to open" at the bottom of the lock screen.	Kilit ekranının altındaki "Açmak için yukarı kaydırın" yazısını gizler.
+No PIN every 72 hours	72 saatlik PIN olmadan parmak izi
+Your fingerprint keeps working, without the PIN Android asks for every 3 days. It still asks after a restart.	Parmak iziniz çalışmaya devam eder. Android her 3 günde bir PIN istemez; yeniden başlattıktan sonra yine ister.
+Volume keys	Ses tuşları
+Volume keys control media	Ses tuşları medyayı kontrol etsin
+The volume keys always change the media volume, even when nothing's playing. Calls keep their own volume.	Ses tuşları, hiçbir şey çalmasa bile her zaman medya sesini değiştirir. Aramalar kendi sesini korur.
+First press changes the volume	İlk basış sesi değiştirsin
+The first press changes the volume right away, instead of only showing the slider.	İlk basış yalnızca kaydırıcıyı göstermek yerine sesi hemen değiştirir.
+Media volume steps	Medya sesi adımları
+More steps change the volume less with each press. Restart your phone after you change it.	Adım sayısı arttıkça her basış sesi daha az değiştirir. Değiştirdikten sonra telefonunuzu yeniden başlatın.
+Hold to change songs	Şarkı değiştirmek için basılı tut
+While music plays with the screen off, hold volume up for the next song and volume down for the previous one.	Ekran kapalıyken ve müzik çalarken, sonraki şarkı için ses açma, önceki şarkı için ses kısma tuşunu basılı tutun.
+Screenshots	Ekran görüntüleri
+Silent screenshots	Sessiz ekran görüntüsü
+No camera sound when you take a screenshot.	Ekran görüntüsü alırken kamera sesi çıkmaz.
+No wave when you plug in	Takınca dalga olmasın
+Hides the light that spreads over the screen when your phone starts charging.	Telefon şarj olmaya başlayınca ekrana yayılan ışığı gizler.
+No loud volume warning	Yüksek ses uyarısı olmasın
+Turn your headphones up without the warning. Loud sound over a long time can damage your hearing.	İşitme uyarısı olmadan kulaklığınızın sesini açın. Uzun süre yüksek ses işitmenize zarar verebilir.
+Screen	Ekran
+Rotate upside down	Baş aşağı döndürme
+With auto-rotate on, the screen also turns when your phone is upside down.	Otomatik döndürme açıkken, telefonu baş aşağı tuttuğunuzda ekran da döner.
+Hide the rotate button	Döndürme düğmesini gizle
+Hides the round button that shows up when you turn your phone while rotation is locked.	Döndürme kilitliyken telefonu çevirdiğinizde yuvarlak düğme çıkmaz.
+Size of the gesture bar	Hareket çubuğunun boyutu
+Changes the line at the bottom of the screen. Gestures still work.	Ekranın altındaki çizgi. Hareketler çalışmaya devam eder.
+Color of the gesture bar	Hareket çubuğunun rengi
+Colors the line at the bottom of the screen, in every app.	Ekranın altındaki çizgi her uygulamada bu rengi alır.
+Animation speed	Tüm animasyonların hızı
+How fast windows and pages move, in every app.	Tüm uygulamalarda pencerelerin ve sayfaların ne kadar hızlı hareket ettiği.
+Battery Saver keeps your theme	Pil Tasarrufu temanızı korusun
+Battery Saver won't switch your phone to the dark theme.	Pil Tasarrufu artık koyu temayı açmaz.
+Touch through overlays	Katmanların altına dokunma
+Buttons still work under see-through overlays like screen filters. Android normally blocks those touches.	Düğmeler, ekran filtreleri gibi saydam katmanların altında çalışmaya devam eder. Android bu dokunmaları varsayılan olarak engeller.
+Screenshots without the status bar	Durum çubuğu olmadan ekran görüntüsü
+Leaves the time and icons at the top out of your screenshots.	Üstteki saat ve simgeler ekran görüntülerinizde yer almaz.
+Pop-ups	Açılır pencereler
+No low battery message	Düşük pil mesajı olmasın
+Hides the pop-up when your battery is low. The battery icon still turns red.	Pil azaldığında çıkan mesajı gizler. Pil simgesi yine kırmızıya döner.
+Skip the device log question	Cihaz günlüğü sorusu olmasın
+Apps you've given log access can read logs without asking every time.	Günlük erişimi verdiğiniz uygulamalar, her seferinde soran pencere olmadan günlükleri okur.
+No clipboard message	Pano mesajı olmasın
+Hides the message that says an app pasted from your clipboard.	Bir uygulamanın panonuzdan yapıştırdığını söyleyen mesajı gizler.
+Links and menus	Bağlantılar ve menüler
+Open links in any app	Bağlantılar uygulamalarınızda açılsın
+Links offer every app that can open them, not just the ones the website approved.	Bağlantılar, yalnızca sitenin onayladıklarını değil, onları açabilen her uygulamayı sunar.
+Hide apps from every share menu	Uygulamaları tüm paylaşım menülerinden gizle
+Leave out the apps you never share to.	Hiç paylaşım yapmadığınız uygulamaları seçin.
+Hide apps from Open with	Uygulamaları Birlikte aç'tan gizle
+Leave out the apps you never open files or links with. They still show if nothing else can open a file.	Dosya veya bağlantı açmak için hiç kullanmadığınız uygulamaları seçin. Dosyayı başka hiçbir şey açamıyorsa yine görünürler.
+Hide apps from the text menu	Uygulamaları metin menüsünden gizle
+Leave out the apps that add buttons you don't use when you select text.	Metin seçtiğinizde kullanmadığınız düğmeler ekleyen uygulamaları seçin.
+Workspace	Çalışma alanı
+Swipe diagonally from a bottom corner and your last apps open together: a large one and up to four small ones, all live. Tap a small one to swap it, pull it down to close it, swipe up from the bottom to leave. The assistant then uses the other corner.	Alt köşeden çapraz kaydırın, son uygulamalarınız birlikte açılsın: biri büyük, en fazla dördü küçük, hepsi canlı. Değiştirmek için küçük birine dokunun, kapatmak için aşağı çekin. Çıkmak için alttan yukarı kaydırın. Asistan bu durumda diğer köşeyi kullanır.
+Bubbles	Balonlar
+Always open in a bubble	Her zaman balonda aç
+The apps you choose open in a bubble over whatever you're doing.	Seçtiğiniz uygulamalar, kullandığınız uygulamanın üzerinde bir balonda açılır.
+Links open in a bubble	Bağlantılar balonda açılsın
+Links you tap open in a bubble, so you never leave the app you're in.	Bir uygulamada bağlantıya dokunun, balonda açılsın; siz olduğunuz yerde kalın.
+Share in a bubble	Balonda paylaş
+The app you share to opens in a bubble, so you never leave the app you're in.	Paylaştığınız uygulama balonda açılır; siz olduğunuz yerde kalırsınız.
+Private apps	Özel uygulamalar
+Hide apps from recents	Uygulamaları son kullanılanlardan gizle
+The apps you choose disappear from recents when you leave them.	Seçtiğiniz uygulamalar, onlardan çıktığınızda son kullanılanlarda görünmez.
+Settings app	Ayarlar uygulaması
+Never turn off the screen	Ekranı hiç kapatma
+Adds Never to the screen timeout list in Settings.	Ayarlar'daki ekran zaman aşımı listesine Hiçbir zaman seçeneğini ekler.
+More details in App info	Uygulama bilgisinde daha fazla ayrıntı
+Adds the exact version, the Android it was made for, when it was installed and which app installed it.	Uygulama bilgisinin altında: tam sürüm, hangi Android için yapıldığı, ne zaman ve hangi uygulamayla yüklendiği.
+Straight to the app's permission	Doğrudan uygulamanın iznine
+When an app asks to show over other apps, Settings opens its switch instead of the whole list.	Bir uygulama diğerlerinin üzerinde görünmek istediğinde Ayarlar tüm liste yerine o uygulamanın anahtarını açar.
+Straight to the accessibility switch	Doğrudan erişilebilirlik anahtarına
+When an app asks for accessibility access, Settings opens its page instead of the whole list.	Bir uygulama erişilebilirlik izni istediğinde Ayarlar tüm liste yerine o uygulamanın sayfasını açar.
+Turn off by itself	Kendiliğinden kapanma
+Private DNS with a VPN	VPN ile Özel DNS
+Turns off while a VPN is connected and comes back afterwards.	VPN bağlıyken kapanır, sonra geri açılır.
+Turns off after this long with nothing connected.	Bu süre boyunca hiçbir şey bağlı değilse kapanır.
+Turns off after this long without a connection.	Bu süre boyunca bağlı değilse kapanır.
+Turns off after nobody was connected for this long.	Bu süre boyunca kimse bağlı değilse kapanır.
+Movements	Hareketler
+Shake twice for the flashlight	El feneri için iki kez salla
+Two quick chops with your phone in hand turn the flashlight on or off. With the screen off, pick up your phone first.	Telefon elinizdeyken iki hızlı sallama el fenerini açar veya kapatır. Ekran kapalıysa önce telefonu elinize alın.
+Twist twice for the camera	Kamera için iki kez çevir
+Turn your wrist quickly, twice, and the camera opens, also when your phone is locked.	Bileğinizi hızlıca iki kez çevirin, telefon kilitliyken bile kamera açılsın.
+Movement strength	Hareket ne kadar güçlü olmalı
+Lighter reacts sooner. Stronger avoids accidents.	Hafif daha çabuk tepki verir. Güçlü, yanlışlıkla tepki vermeyi önler.
+Touch lock	Dokunma kilidi
+Add its Quick settings tile. One tap and the screen ignores touches, for children, videos and wet hands. Press the power button to unlock it.	Hızlı Ayarlar kutusunu ekleyin. Tek dokunuşla ekran dokunmaları yok sayar; çocuklar, videolar ve ıslak eller için. Açmak için güç düğmesine basın.
+Day	Gün
+Date	Tarih
+Day and date	Gün ve tarih
+Watts	Watt
+Temperature	Sıcaklık
+Watts and temperature	Watt ve sıcaklık
+Together	Birlikte
+Upload and download	Yükleme ve indirme
+Always shown	Her zaman görünür
+Only a dot	Yalnızca nokta
+1 hour	1 saat
+3 hours	3 saat
+6 hours	6 saat
+12 hours	12 saat
+24 hours	24 saat
+Your wallpaper	Duvar kağıdınız
+Your own picture	Kendi resminiz
+Soft	Hafif
+This week	Bu hafta
+This month	Bu ay
+Rounded	Köşeleri yuvarlak
+Squares	Kare
+Round	Yuvarlak
+2 seconds	2 saniye
+8 seconds	8 saniye
+1 minute	1 dakika
+15 steps	15 adım
+30 steps	30 adım
+50 steps	50 adım
+75 steps	75 adım
+Short	Kısa
+Long	Uzun
+Faster	Daha hızlı
+Much faster	Çok daha hızlı
+Fastest	En hızlı
+Slower	Daha yavaş
+Right corner	Sağ köşe
+Left corner	Sol köşe
+Both corners	Her iki köşe
+Only from its Quick settings button	Yalnızca Hızlı Ayarlar düğmesinden
+Lighter	Daha hafif
+Stronger	Daha güçlü
+Teal	Camgöbeği
+5 minutes	5 dakika
+10 minutes	10 dakika
+30 minutes	30 dakika
+2 hours	2 saat
+Saved. The share menu is shorter now.	Kaydedildi. Paylaşım menüsü artık daha kısa.
+Saved. Open with is shorter now.	Kaydedildi. Birlikte aç artık daha kısa.
+Saved. The menu changes the next time an app opens.	Kaydedildi. Menü, bir uygulama tekrar açıldığında değişir.
+Saved. These apps open in a bubble now.	Kaydedildi. Bu uygulamalar artık balonda açılıyor.
+Saved. These apps no longer show up in recents.	Kaydedildi. Bu uygulamalar artık son kullanılanlarda görünmüyor.
+Privacy & Security stayed empty without a screen lock	Gizlilik ve Güvenlik, ekran kilidi olmadan boş kalıyordu
+Status bar	Durum çubuğu
+Hide icons	Simgeleri gizle
+Quick settings and notifications	Hızlı Ayarlar ve bildirimler
+Sound	Ses
+System	Sistem
+Movements and Touch lock	Hareketler ve Dokunma kilidi
+The clock, network speed, icons and touches at the top.	Üstteki saat, ağ hızı, simgeler ve dokunmalar.
+Choose what the status bar doesn't show.	Durum çubuğunun neleri göstermeyeceğini seçin.
+Your picture at the top, data used, extra buttons and pop-ups.	Üstte resminiz, kullanılan veri, ek düğmeler ve açılır bildirimler.
+Charging info, double tap and your fingerprint.	Şarj bilgisi, çift dokunma ve parmak iziniz.
+Volume keys and headphones.	Ses tuşları ve kulaklık.
+Rotation, gesture bar, animations, pop-ups and menus.	Döndürme, hareket çubuğu, animasyonlar, açılır pencereler ve menüler.
+Shake, twist, and a screen that ignores touches.	Sallama, çevirme ve dokunmaları yok sayan bir ekran.
+Icons	Simgeler
+Choose what the status bar doesn't show	Durum çubuğunun neleri göstermeyeceğini seçin
+Seconds	Saniye
+Your picture	Resminiz
+Choose a picture	Resim seç
+For the top of Quick settings	Hızlı Ayarlar'ın üstü için
+More buttons	Diğer düğmeler
+Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.	Hızlı Ayarlar'ı aşağı çekin, kaleme dokunun ve bunları ekleyin: Dokunma kilidi, Her zaman açık ekran, Ekranı açık tut, Ekranı kapat, Ses çubuğu, Ekran görüntüsü, Özel DNS, Mobil veri, Wi-Fi, Açılır bildirimler, Otomatik senkronizasyon, Uygulama sesi, 5G, Balonda aç ve Çalışma alanı.
+Press the power button. It also ends by itself when a call or an alarm rings.	Güç düğmesine basın. Arama veya alarm çaldığında da kendiliğinden biter.
+Switch (,.) with (<>) on ?123	?123 sayfasında (,.) yerine (<>)
+After tapping ?123, the keys beside space type < and >	?123'e dokunduktan sonra boşluğun yanındaki tuşlar < ve > yazar
+Shake for the flashlight, twist for the camera	El feneri için salla, kamera için çevir
+Clock, network speed, icons and touches	Saat, ağ hızı, simgeler ve dokunmalar
+A picture at the top, data used and pop-ups	Üstte bir resim, kullanılan veri ve açılır bildirimler
+Charging info, double tap and fingerprint	Şarj bilgisi, çift dokunma ve parmak izi
+Volume keys and headphones	Ses tuşları ve kulaklık
+Rotation, animations, pop-ups and menus	Döndürme, animasyonlar, açılır pencereler ve menüler
+Saved. Pull down Quick settings to see it.	Kaydedildi. Görmek için Hızlı Ayarlar'ı aşağı çekin.
+This picture couldn't be opened	Bu resim açılamadı
+Not available on this Android version.	Bu Android sürümünde kullanılamıyor.
+Turn it on in Pixel Suite	Pixel Suite'te açın
+Keep screen on	Ekranı açık tut
+Until you lock your phone	Telefonu kilitleyene kadar
+Volume panel	Ses paneli
+Private DNS	Özel DNS
+Your provider	Sağlayıcınız
+Mobile data	Mobil veri
+Notifications stay quiet	Bildirimler sessiz kalır
+Turn off the screen	Ekranı kapat
+Open in a bubble	Balonda aç
+Touch is locked. Press the power button to unlock it	Dokunma kilitli. Açmak için güç düğmesine basın
+Touch works again	Dokunma yeniden çalışıyor
+Never	Hiçbir zaman
+Version code {0}	Sürüm kodu {0}
+Made for Android {0}, needs {1} or newer	Android {0} için yapıldı, {1} veya üstü gerekir
+Installed {0}	Yüklenme: {0}
+Updated {0}	Güncellenme: {0}
+Installed by {0}	Yükleyen: {0}
+Pixel Suite options	Pixel Suite seçenekleri
+Share, open and text menus	Paylaşma, açma ve metin menüleri
+WhatsApp calls from dialer	Telefon uygulamasından WhatsApp aramaları
+Gboard+ after a restart	Yeniden başlatmadan sonra Gboard+
+Night filter	Gece filtresi
+Nothing happens: the filter blocks the tap	Hiçbir şey olmuyor: filtre dokunmayı engelliyor
+PIN required after 72 hours	72 saat sonra PIN gerekir
+Use this app	Bu uygulamayı kullan
+Display over other apps	Diğer uygulamaların üzerinde göster
+Select some text here	Burada bir metin seçin
+Your music	Müziğiniz
+Swipe up to open	Açmak için yukarı kaydırın
+Listening loudly may damage your hearing	Yüksek sesle dinlemek işitmenize zarar verebilir
+Evening drive	Akşam gezintisi
+Day {0}	{0}. gün
+Opened	Açıldı
+{0} used this week	Bu hafta {0} kullanıldı
+Media	Medya
+First press	İlk basış
+Battery saver	Pil tasarrufu
+Meeting moved to 4 pm	Toplantı saat 16.00'ya alındı
+Open with	Birlikte aç
+{0} used this month	Bu ay {0} kullanıldı
+Ringtone	Zil sesi
+Second press	İkinci basış
+Don't allow	İzin verme
+Allow once	Bir kez izin ver
+Allow access to all device logs?	Tüm cihaz günlüklerine erişime izin verilsin mi?
+pasted from your clipboard	panonuzdan yapıştırdı
+Battery low: 20% left	Pil az: %20 kaldı
+Morning light	Sabah ışığı
+Add an app	Uygulama ekle
+Full screen	Tam ekran
+Close this app	Bu uygulamayı kapat
+Hide icon: Bluetooth	Simgeyi gizle: Bluetooth
+Hide icon: Wi-Fi	Simgeyi gizle: Kablosuz
+Hide icon: Mobile signal	Simgeyi gizle: Mobil sinyal
+Hide icon: Airplane mode	Simgeyi gizle: Uçak modu
+Hide icon: VPN	Simgeyi gizle: VPN
+Hide icon: Hotspot	Simgeyi gizle: Hotspot
+Hide icon: Modes and Do Not Disturb	Simgeyi gizle: Modlar ve Rahatsız Etmeyin
+Hide icon: Silent and vibrate	Simgeyi gizle: Sessiz ve titreşim
+Hide icon: Data Saver	Simgeyi gizle: Veri Tasarrufu
+Hide icon: Headphones	Simgeyi gizle: Kulaklık
+Hide icon: Connected display	Simgeyi gizle: Bağlı ekran
+Hide icon: Work profile	Simgeyi gizle: İş profili
+Side spacing	Kenarlardaki boşluk
+Move the clock and icons closer to the edges of the screen, or further in.	Saati ve simgeleri ekranın kenarlarına yaklaştırır ya da içeri alır.
+Closer to the edges	Kenarlara daha yakın
+Further in	Daha içeride
+Even further in	Çok daha içeride
+Around the camera	Kameranın çevresi
+Camera island	Kamera adası
+Calls, timers, music, the flashlight and charging show around the camera. Tap it for the controls.	Aramalar, zamanlayıcılar, müzik, el feneri ve şarj kameranın çevresinde görünür. Kontroller için dokunun.
+Hides the battery icon. Quick settings still shows it.	Pil simgesini gizler. Hızlı Ayarlar göstermeye devam eder.
+Active button color	Açık düğmelerin rengi
+Buttons you turned on in Quick settings get this color.	Hızlı Ayarlar'da açtığınız düğmeler bu rengi alır.
+Edge light	Kenar ışığı
+Lights up the edge of your screen when a notification arrives.	Bir bildirim belirdiğinde ekranın kenarı ışıldar.
+The app's color	Uygulamanın rengi
+Start recordings instantly	Ekran kayıtları hemen başlar
+Skips the countdown before a screen recording.	Kayıttan önce geri sayım olmaz.
+Each app	Her uygulama
+Volume for each app	Her uygulamanın sesi
+Set how loud every app plays. Add the App volume button to Quick settings, then tap it while something is playing.	Her uygulamanın ne kadar yüksek çalacağını ayarlayın. Uygulama sesi düğmesini Hızlı Ayarlar'a ekleyin ve bir şey çalarken dokunun.
+Back swipe	Geri kaydırma
+Back swipe area	Geri dönmek için nereden kaydırırsınız
+Swipes on the rest of the edge go to the app, for example to open its menu.	Kenarın geri kalanındaki kaydırmalar uygulamaya gider, örneğin menüsünü açmak için.
+The whole side	Tüm kenar
+Lower two thirds	Alttaki üçte iki
+Lower half	Alt yarı
+Upper two thirds	Üstteki üçte iki
+Upper half	Üst yarı
+Back without vibration	Titreşimsiz geri
+Turns off the vibration when you swipe back.	Kaydırarak geri dönmek artık titreşmez.
+App volume	Uygulama sesi
+Play something first. Every app with sound shows up here.	Önce bir şey çalın. Sesi olan her uygulama burada görünür.
+4G is used	4G kullanılıyor
+Hang up	Aramayı bitir
+Hide icon: Battery	Simgeyi gizle: Pil
+Hotspot with USB and files	USB ve dosyalarla hotspot
+While your hotspot is on, a USB cable can share your internet and your files at the same time.	Hotspot açıkken bir USB kablosu internetinizi ve dosyalarınızı aynı anda paylaşır.
+Battery style	Pil stili
+Choose how the battery looks in the status bar.	Pilin durum çubuğunda nasıl göründüğü.
+Circle and percentage	Daire ve yüzde
+Percentage	Yüzde
+{0} (Default)	{0} (Varsayılan)
+Pick your own color	Kendi renginizi seçin
+Color code	Renk kodu
+Use this color	Bu rengi kullan
+Color wheel	Renk çarkı
+Brightness	Parlaklık
+Wallet	Cüzdan
+Hold three fingers to crop	Kırpmak için üç parmağı basılı tutun
+Draw the area with your finger	Alanı parmağınızla çizin
+Share without saving	Kaydetmeden paylaş
+The picture couldn't be saved	Resim kaydedilemedi
+Open picture	Resmi aç
+Colors the buttons that are on, and the brightness slider.	Açık düğmeler ve parlaklık çubuğu bu rengi alır.
+Volume slider color	Ses çubuklarının rengi
+Colors the volume slider and every slider in the volume panel.	Ses çubuğu ve ses panelindeki tüm çubuklar bu rengi alır.
+Hides the wave of light on the lock screen and home screen when you start charging.	Telefonunuz şarj olmaya başladığında ekrana yayılan ışığı gizler (kilit ekranı/ana ekran).
+Every app that's playing gets its own slider. Press a volume key and tap the button above the slider, or tap App volume in Quick settings.	Bir ses tuşuna basıp çubuğun üstündeki düğmeye dokunun ya da Hızlı Ayarlar'da Uygulama sesi'ne dokunun. Ses çalan her uygulama kendi çubuğunu alır.
+Bluetooth button turns it off completely	Bluetooth düğmesi gerçekten kapatır
+Tapping Bluetooth in Quick settings turns it off in Settings too, not just until tomorrow.	Hızlı Ayarlar'da Bluetooth'a dokunmak, yalnızca yarına kadar değil, Ayarlar'daki anahtarı da kapatır.
+Wi-Fi button turns it off completely	Wi-Fi düğmesi gerçekten kapatır
+Tapping Wi-Fi in Quick settings turns it off in Settings too, instead of just leaving the network.	Hızlı Ayarlar'da Wi-Fi'ye dokunmak, yalnızca ağdan ayrılmak yerine Ayarlar'daki anahtarı da kapatır.
+Bluetooth button	Bluetooth düğmesi
+Wi-Fi button	Wi-Fi düğmesi
+Open camera	Kamerayı aç
+Open Wallet	Cüzdan'ı aç
+Shake twice	İki kez salla
+Make two quick chops with your phone in hand. Shake again to turn it off or close it.	Telefon elinizdeyken iki hızlı sallama. Kapatmak için yeniden sallayın.
+Twist twice	İki kez çevir
+Turn your wrist twice, quickly. Twist again to turn it off or close it.	Bileğinizi hızlıca iki kez çevirin. Kapatmak için yeniden çevirin.
+The screen ignores every touch, for kids, videos or wet hands. Add its Quick settings tile to turn it on, and choose below how to end it.	Hızlı Ayarlar düğmesini ekleyin. Tek dokunuşla ekran dokunmaları yok sayar; çocuklar, videolar ve ıslak eller için. Nasıl biteceğini aşağıdan seçin.
+Power button	Güç düğmesi
+One press ends Touch lock.	Dokunma kilidini bitirmek için bir kez basın.
+Power button twice	Güç düğmesi iki kez
+The screen stays on. A single press turns it off as usual, and touch stays locked.	Ekran açık kalır. Tek basış her zamanki gibi kapatır ve dokunma kilitli kalır.
+Volume up twice	Sesi aç iki kez
+Press volume up twice quickly.	Ses açma tuşuna hızlıca iki kez basın.
+Volume down twice	Sesi kıs iki kez
+Press volume down twice quickly.	Ses kısma tuşuna hızlıca iki kez basın.
+Hold three fingers on the screen, pick an area, then save or share just that part.	Üç parmağınızı ekranda basılı tutun, bir alan seçin, sonra yalnızca o kısmı kaydedin veya paylaşın.
+Save without tapping	Dokunmadan çek
+Draw the area with your finger. A second and a half after you let go, it's saved by itself.	Alanı parmağınızla çizin. Bıraktıktan bir buçuk saniye sonra kendiliğinden kaydedilir.
+Google feed on the lock screen	Kilit ekranında Google akışı
+Open stories without unlocking	Haberleri kilidi açmadan aç
+Volume slider	Ses çubuğu
+Run a test	Test çalıştır
+Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.	İstediğiniz kadar hızlı veya yavaş, iki kez sallayın ya da çevirin. Devam ederseniz tekrar tekrar açılıp kapanır.
+Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.	Kamerayı veya Cüzdan'ı kapatmak için yeniden sallayın ya da çevirin. Kilit ekranında da kaldığınız yere dönersiniz.
+With the screen off, pick up your phone first.	Ekran kapalıyken önce telefonunuzu elinize alın.
+Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.	Dokunma kilidi arama veya alarm çaldığında da kendiliğinden biter. Tüm yollar kapalıysa güç düğmesi yine bitirir.
+Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.	El feneri: açıp kapatmak için güç düğmesine iki kez basın, telefon kilitliyken de. Kamera, kamerayı açar.
+Wallet opens Google Wallet.	Cüzdan, Google Cüzdan'ı açar.
+Hide apps	Uygulamaları gizle
+Always loaded, one swipe from your home screen.	Her zaman yüklü, ana ekranınızdan tek kaydırma uzakta.
+The same feed, one swipe from your lock screen.	Aynı akış, kilit ekranınızdan tek kaydırma uzakta.
+Stories on the lock screen	Kilit ekranında haberler
+Stories and apps from the feed open right on the lock screen, in your default browser. Your Google account picture needs unlocking first.	Akıştaki haberler ve uygulamalar doğrudan kilit ekranında, varsayılan tarayıcınızda açılır. Google hesabı resminiz için önce kilidi açmanız gerekir.
+Leaving a story you opened on the lock screen brings you back to the feed.	Kilit ekranında açtığınız bir haberden çıkınca akışa dönersiniz.
+Choose the side for each feed. The Google feed takes the other side.	Her akışın tarafını seçin. Google akışı diğer tarafı alır.
+Shake or twist for the flashlight, camera or Wallet	El feneri, kamera veya Cüzdan için sallayın ya da çevirin
+Always ready, on the home and lock screen	Her zaman hazır, ana ekranda ve kilit ekranında
+More options	Diğer seçenekler
+The same picture as your home screen.	Ana ekranınızdaki resmin aynısı.
+Remove your picture	Resminizi kaldırın
+Touch is locked. Press the power button twice to unlock it	Dokunma kilitli. Açmak için güç düğmesine iki kez basın
+Touch is locked. Press volume up twice to unlock it	Dokunma kilitli. Açmak için ses açma tuşuna iki kez basın
+Touch is locked. Press volume down twice to unlock it	Dokunma kilitli. Açmak için ses kısma tuşuna iki kez basın
+Drag handles	Çekme tutamaçları
+Side of the handle	Tutamacın tarafı
+Both sides	İki taraf
+Height of the handle	Tutamacın yüksekliği
+Bottom	Alt
+Barely visible	Zar zor görünür
+Sensitivity	Hassasiyet
+Longer swipe	Daha uzun kaydırma
+Shorter swipe	Daha kısa kaydırma
+Size of the corner	Köşenin boyutu
+Along the bottom	Alt kenar boyunca
+Corner only	Yalnızca köşe
+To the middle	Ortaya kadar
+Up the side	Yandan yukarı
+Past the middle	Ortanın ötesine
+Pull a dragger from the edge and your apps open side by side, all running. Tap the plus to add one, and it keeps the place you give it. Tap a small app to make it large, pull it down to remove it, or hold it to pin it. Swipe the same way, press Back or swipe up to close.	Tutamaçlarından birini çekin, uygulamalarınız yan yana açılsın, hepsi canlı. Artı ile ekleyin: her biri verdiğiniz yerde kalır. Küçük birine dokunun ya da parmağınızı üzerlerinde kaydırın, öne fırlar. Çıkarmak için aşağı çekin, sabitlemek için basılı tutun. Aynı kaydırma onu yeniden kapatır, Geri ve yukarı kaydırma da öyle. Kaldığınız yere dönersiniz.
+No app found	Uygulama bulunamadı
+Calls	Aramalar
+Who you're talking to and for how long.	Kiminle ne kadar süredir konuştuğunuz.
+Timers and stopwatches	Zamanlayıcılar ve kronometreler
+Music and videos	Müzik ve videolar
+What's playing, with its picture.	Çalan içerik, resmiyle birlikte.
+While your flashlight is on.	El feneriniz açıkken.
+Charging	Şarj
+Your battery level for a moment when you plug in.	Şarja taktığınızda kısa süreliğine pil düzeyi.
+Shows calls, timers, music, the flashlight and charging around the camera. Tap it for controls, and choose below what it shows.	Aramalar, zamanlayıcılar, müzik, el feneri ve şarj kameranın çevresinde görünür. Kontroller için dokunun, neyi göstereceğini aşağıdan seçin.
+Hold three fingers still until the screen dims, drag them over the area and lift them. Then save or share just that part.	Ekran kararana kadar üç parmağınızı sabit tutun, alanın üzerinde sürükleyip kaldırın. Sonra yalnızca o kısmı kaydedin veya paylaşın.
+Drag your fingers over the area	Parmaklarınızı alanın üzerinde sürükleyin
+More steps mean smaller changes with each press. Works right away.	Adım sayısı arttıkça her basış sesi daha az değiştirir. Hemen etkili olur.
+Never turn off	Asla kapatma
+Turns off after this long with nobody connected. Choose Never turn off to keep it on until you turn it off.	Bu süre boyunca kimse bağlı değilse kapanır. "Asla kapatma" seçiliyken siz kapatana kadar açık kalır.
+Feeds	Akışlar
+Your widgets and the Google feed, left and right	Widget'larınız ve Google akışı, solda ve sağda
+A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.	Kendi widget'larınızın olduğu bir sayfa ve Google akışı, ana ekranınızdan ve kilit ekranınızdan bir kaydırma uzakta. İkisini, birini ya da hiçbirini kullanın.
+Enable Widgets feed	Widget akışını etkinleştir
+Enable Google feed	Google akışını etkinleştir
+Without unlocking	Kilidi açmadan
+With both feeds on, they sit on opposite sides. Move one and the other changes sides too.	İki akış da açıkken karşılıklı taraflarda durur. Birini taşırsanız diğeri de taraf değiştirir.
+The Google feed takes the other side.	Google akışı diğer tarafı alır.
+The Google feed comes in from this side.	Google akışı bu taraftan gelir.
+The Widgets feed comes in from this side.	Widget akışı bu taraftan gelir.
+The Widgets feed comes in from this side, the Google feed from the other.	Widget akışı bu taraftan, Google akışı diğer taraftan gelir.
+To close a feed, swipe it back the way it came, go back or swipe up.	Bir akışı kapatmak için geldiği yöne kaydırın, geri gidin veya yukarı kaydırın.
+The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.	Google akışı arka planda hazır bekler, böylece duvar kâğıdınızın üzerinde hiçbir şey olmadan hemen gelir.
+Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.	Google akışındaki haberler ve uygulamalar doğrudan kilit ekranında, varsayılan tarayıcınızda açılır. Google hesabı resminiz için önce kilidi açmanız gerekir.
+Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.	Aramak için akışın en üstünden aşağı çekin. Hesaplama, birim dönüştürme ve aramalar hemen çalışır. Uygulama açmak yine parmak izinizi ister.
+Tap an app to open it	Açmak için bir uygulamaya dokunun
+Keep widgets up to date	Widget'ları güncel tut
+Widgets follow light and dark mode, stay visible while their app updates, and refresh when they're empty.	Her widget açık ve koyu modu izler, uygulaması güncellenirken gösterdiğini korur ve boşsa yeniden istenir.
+Widgets	Widget'lar
+Light mode	Açık mod
+Dark mode, widget too	Koyu mod, widget da
+Dark mode, widget stuck	Koyu mod, widget takıldı
+Lights	Işıklar
+Door	Kapı
+Heating	Isıtma
+All new	Yepyeni
+The NEW Android Auto	YENİ Android Auto
+Google's new look for your car: edge-to-edge maps, widgets, light and dark themes, quick settings and a new Gemini.	Google'ın yepyeni görünümü: kenardan kenara haritalar, widget'lar, açık ve koyu, hızlı ayarlar ve yeni bir Gemini.
+Every app	Her uygulama
+Any app in your car	Arabanda her uygulama
+Every app on your phone opens on your car's screen while you're parked, with its phone layout. Your phone stays free for something else. If you drive off, what you had open comes back when you park again.	Park halindeyken telefonundaki her uygulama, telefon düzeniyle arabanın ekranında açılır. Telefonun başka işler için boş kalır. Yola çıkarsan, açık olan uygulama yeniden park ettiğinde geri gelir.
+My apps	Uygulamalarım
+The apps you choose get their own tab in your car. Needs Any app in your car.	Seçtiğin uygulamalar arabada kendi sekmesine sahip olur. Arabanda her uygulama açık olmalı.
+Saved. Your car shows them right away.	Kaydedildi. Araban onları hemen gösterir.
+My phone in your car	Telefonum arabada
+Your whole phone on your car's screen, and you use it there by touch. It's called My phone, next to your apps. Needs Any app in your car.	Telefonunun tamamı arabanın ekranında, orada dokunarak kullanırsın. Adı Telefonum, uygulamalarının yanında. Arabanda her uygulama açık olmalı.
+Hide car apps	Araba uygulamalarını gizle
+Choose which apps to leave out of your car's app list, even Google's own.	Arabanın uygulama listesinde neyin yer almayacağını seç, Google'ın kendi girişleri dahil.
+Saved. Your car shows it right away.	Kaydedildi. Araban hemen gösterir.
+Landscape apps	Yatay uygulamalar
+The apps you choose start sideways in your car and fill its screen, even if they're made for a phone held upright. Needs Any app in your car.	Seçtiğin uygulamalar arabada yatay başlar ve ekranı doldurur, dik tutulan telefon için yapılmış olsalar bile. Arabanda her uygulama açık olmalı.
+Saved. It counts the next time you open the app in your car.	Kaydedildi. Uygulamayı arabada bir sonraki açışında geçerli olur.
+Pin apps	Uygulama sabitle
+Choose the small apps on your car's bar and put them in any order.	Arabanın çubuğundaki küçük uygulamalar: onları seç ve kendi sırana koy.
+Split view	Bölünmüş görünüm
+Two apps side by side on your car's screen, with one tap. In your car you also make a pair by dropping one app on another. Needs Any app in your car.	Arabanın ekranında tek dokunuşla yan yana iki uygulama. Arabada bir uygulamayı diğerinin üzerine bırakarak da çift yaparsın. Arabanda her uygulama açık olmalı.
+Map card	Harita kartı
+Video while driving	Sürerken video
+In the car	Arabada
+Hotspot in your car	Arabanda hotspot
+Turns on your phone's hotspot when Android Auto connects, and turns it off again when it disconnects.	Android Auto bağlanınca telefonunun hotspot'u açılır, bağlantı kesilince yeniden kapanır.
+Calls with Gemini	Gemini ile aramalar
+Say "Call" and a name, and your own phone app calls.	"Ara" de ve bir isim söyle, kendi telefon uygulaman arar.
+YouTube	YouTube
+No corner, only its button or draggers	Köşe yok, yalnızca düğmesi veya tutamaçları
+Side draggers	Kenarlardaki tutamaçlar
+They light up when you touch them. Pull one out, or just tap it, to open the Workspace.	Dokununca aydınlanırlar. Birini çek, Çalışma alanı parmağınla birlikte çıksın ya da yalnızca dokun.
+Side dragger position	Kenarlardaki tutamaçların yüksekliği
+Curved draggers	Kavisli tutamaçlar
+They follow the round bottom corners of your screen. Pull one out, or just tap it, to open the Workspace.	Ekranın altındaki yuvarlak köşeleri izlerler. Birini çek, Çalışma alanı köşesinden büyüsün ya da yalnızca dokun.
+Dragger length	Tutamaçların uzunluğu
+Dragger transparency	Saydam tutamaçlar
+Time left, or how long it's been running. Works with your Clock app.	Kalan süre ya da ne kadardır çalıştığı. Yalnızca Saat uygulamandan.
+Drag with the same fingers	Aynı parmaklarla sürükle
+After holding, keep your fingers down and drag up or down to mark the full width, as short or as tall as you like. Lift them when it fits.	Basılı tuttuktan sonra kaldırma: yukarı veya aşağı sürükle, bütün genişlik istediğin kadar alçak ya da yüksek işaretlenir. Uyunca kaldır.
+Saves the picture as soon as you let go. Share, edit or delete it from the corner.	Bıraktığında resim kendiliğinden kaydedilir. Köşeden paylaş, düzenle veya sil.
+Drag your fingers up or down	Parmaklarını yukarı veya aşağı sürükle
+Turn on The NEW Android Auto first.	Önce YENİ Android Auto'yu aç.
+Set up Android Auto on your phone first.	Önce telefonunuzda Android Auto'yu kurun.
+Approve it in LSPosed	LSPosed'da onayla
+It asks in a notification. Tap here if you don't see it.	Bir bildirimde sorar. Görmüyorsan buraya dokun.
+Approve it in LSPosed's notification	LSPosed bildiriminde onayla
+Android Auto isn't on this phone	Android Auto bu telefonda yok
+Tap to get it from the Play Store.	Play Store'dan almak için dokun.
+The Play Store isn't on this phone.	Play Store bu telefonda yok.
+Waiting for you	Seni bekliyor
+Not needed now	Şimdilik gerekmiyor
+Contacts and calls for the Google app	Google uygulaması için kişiler ve aramalar
+That's all. No developer mode, no unknown sources, and nothing on your car changes.	Hepsi bu. Geliştirici modu yok, bilinmeyen kaynaklar yok ve arabanda hiçbir şey değişmez.
+Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.	İki uygulama da canlıdır ve dokunmaya yanıt verir. Park halindeyken açılır, yola çıkınca kapanırlar. İki navigasyon uygulaması açık kalır.
+An app only runs there while you're parked. When you drive off, the card shows what it plays instead.	Uygulama orada yalnızca park halindeyken çalışır. Yola çıktığında kart onun yerine çaldığı şeyi gösterir.
+The NEW look is there the next time your phone connects to your car.	YENİ görünüm, telefonun arabana bir sonraki bağlanışında gelir.
+Car widgets	Araba widget'ları
+Pick up to 6 widgets for your car's screen	Arabanın ekranı için en fazla 6 widget seç
+Android Auto settings	Android Auto ayarları
+Your cars, wireless and what shows on the screen	Arabaların, kablosuz bağlantı ve ekranda görünenler
+The first time, connect your phone to your car and follow the steps on both screens.	İlk seferinde telefonunu arabana bağla ve iki ekrandaki adımları izle.
+Android Auto	Android Auto
+Your phone on your car's screen	Telefonun arabanın ekranında
+The small apps on your car's bar, in your order.	Arabanın çubuğundaki küçük uygulamalar, senin sıranla.
+Two apps side by side. Drag the divider, or tap the arrows to swap them.	Yan yana iki uygulama. Ayırıcıyı sürükle ya da yerlerini değiştirmek için oklara dokun.
+The card next to the map, with what you want in it.	Haritanın yanındaki kart, içinde istediğin şeyle.
+Get the NEW Android Auto! Google's all-new look for your car, on your phone today.	YENİ Android Auto'yu al! Google'ın araban için yepyeni görünümü, bugün telefonunda.
+Drop it on another app to open them side by side	Yan yana açmak için başka bir uygulamanın üzerine bırak
+Twelve of them fit. Remove one in Pixel Suite first.	On iki tane sığar. Önce Pixel Suite'te birini kaldır.
+That didn't work. Try again.	Olmadı. Tekrar dene.
+It's in My apps	Uygulamalarım'da
+New pair	Yeni çift
+Your pinned apps. Hold one to move it, tap an app below to pin it.	Sabitlediğin uygulamalar. Taşımak için birini basılı tut, sabitlemek için aşağıdaki bir uygulamaya dokun.
+Tap an app below to pin it	Sabitlemek için aşağıdaki bir uygulamaya dokun
+Car apps	Araba uygulamaları
+Your phone's apps	Telefonundaki uygulamalar
+Turn on Any app in your car first	Önce Arabanda her uygulama'yı aç
+Two apps	İki uygulama
+Phone app	Telefon uygulaması
+Car app	Araba uygulaması
+Six apps fit on the bar. Take one off first.	Çubuğa altı uygulama sığar. Önce birini çıkar.
+Your car's screen. Every option below shows on it.	Arabanın ekranı. Aşağıdaki her seçenek onda görünür.
+Your car's screen	Arabanın ekranı
+Android Auto is off	Android Auto kapalı
+Pick an app	Uygulama seç
+No favorite contacts yet	Henüz favori kişi yok
+Parked	Park halinde
+Driving	Yolda
+My phone	Telefonum
+The hotspot turns on with your car	Hotspot arabanla birlikte açılır
+The hotspot stays as it is	Hotspot olduğu gibi kalır
+You have these two already	Bu ikisi zaten var
+Twelve pairs fit. Remove one first.	On iki çift sığar. Önce birini kaldır.
+Recents	Son kullanılanlar
+Turn on Android Auto to start.	Başlamak için Android Auto'yu aç.
+The first tab is what the dots open.	Noktalar ilk sekmeyi açar.
+The keyboard keeps this size in your car.	Klavye arabanda bu boyutta kalır.
+Drop it where you want it.	İstediğin yere bırak.
+Let go to open them side by side.	Yan yana açmak için bırak.
+Drop it on the screen to bring it back.	Geri getirmek için ekrana bırak.
+Drop it on the screen to add it.	Eklemek için ekrana bırak.
+Drop it down here to add it to My apps.	Uygulamalarım'a eklemek için buraya, aşağıya bırak.
+Drop it anywhere, or down here to hide it.	İstediğin yere bırak ya da gizlemek için buraya, aşağıya.
+Drop it anywhere, or down here to remove it.	İstediğin yere bırak ya da kaldırmak için buraya, aşağıya.
+Let go to hide it from your car.	Arabandan gizlemek için bırak.
+Let go to remove it.	Kaldırmak için bırak.
+Let go to bring it back.	Geri getirmek için bırak.
+Let go to add it.	Eklemek için bırak.
+Drag the divider, or tap the arrows to swap the two.	Ayırıcıyı sürükle ya da ikisinin yerini değiştirmek için oklara dokun.
+Your favorite contacts. Hold one to move it.	Favori kişilerin. Taşımak için birini basılı tut.
+Drag the keyboard's upper corners to resize it.	Boyutunu değiştirmek için klavyenin üst köşelerini sürükle.
+Tap the app to see the keyboard.	Klavyeyi görmek için uygulamaya dokun.
+Apps close when you drive off. Navigation stays open.	Yola çıkınca uygulamalar kapanır. Navigasyon açık kalır.
+Hold an app or a tab to move it. Drop an app down here to hide it.	Taşımak için bir uygulamayı veya sekmeyi basılı tut. Gizlemek için uygulamayı buraya, aşağıya bırak.
+Hidden from your car. Tap an app to bring it back.	Arabandan gizlendi. Geri getirmek için bir uygulamaya dokun.
+Tap an app to add it, or hold it and drag it where you want it.	Eklemek için bir uygulamaya dokun ya da basılı tutup istediğin yere sürükle.
+Hold an app on the screen and drop it here to add it to My apps.	Uygulamalarım'a eklemek için ekrandaki bir uygulamayı basılı tut ve buraya bırak.
+Your apps. Hold one on the screen and drop it here to add it.	Uygulamaların. Eklemek için ekranda birini basılı tut ve buraya bırak.
+Car apps opens first	Önce Araba uygulamaları açılır
+My apps opens first	Önce Uygulamalarım açılır
+All apps opens first	Önce Tüm uygulamalar açılır
+Opens when you're parked	Park halindeyken açılır
+Closed while you drive	Sürerken kapalı
+Nothing is playing	Hiçbir şey çalmıyor
+New	Yeni
+Text	Metin
+On your car's bar	Arabanın çubuğunda
+One tap away, on the left side	Bir dokunuş uzakta, sol tarafta
+Remove this pair	Bu çifti kaldır
+Tap again to remove it	Kaldırmak için tekrar dokun
+Two apps side by side in your car. Pick a pair, or make a new one.	Arabanda yan yana iki uygulama. Bir çift seç ya da yenisini yap.
+Your pairs	Çiftlerin
+Pick two apps	İki uygulama seç
+Change an app	Uygulamayı değiştir
+This pair	Bu çift
+Open My phone on your car's screen.	Telefonum'u arabanın ekranında aç.
+Turn on My phone in Pixel Suite.	Pixel Suite'te Telefonum'u aç.
+These two apps aren't together anymore.	Bu iki uygulama artık birlikte değil.
+Open it on your car's screen.	Arabanın ekranında aç.
+Open again	Yeniden aç
+Android Auto's own	Android Auto'nunki
+Your music app, as always	Her zamanki gibi müzik uygulaman
+What's playing on your phone	Telefonunda çalan
+Its picture, title and buttons, from any app	Herhangi bir uygulamanın resmi, başlığı ve düğmeleri
+An app	Bir uygulama
+Runs in the card while you're parked	Park halindeyken kartta çalışır
+What the card next to the map shows.	Haritanın yanındaki kartın gösterdiği.
+From which app	Hangi uygulamadan
+Which app	Hangi uygulama
+Any app	Herhangi bir uygulama
+Gemini no longer opens with a swipe from the corner you use here. Everywhere else it works as usual.	Burada kullandığın köşeden kaydırınca Gemini artık açılmaz. Diğer her yerde her zamanki gibi çalışır.
+Sets	Setler
+Set 2	Set 2
+Set 3	Set 3
+Set 4	Set 4
+Set 5	Set 5
+Set 6	Set 6
+Your sets	Setlerin
+Opens from	Nereden açılır
+Draggers	Tutamaçlar
+Swipe from a corner	Köşeden kaydırma
+Work	İş
+Different apps for work, home or anything else	İş, ev ya da başka her şey için farklı uygulamalar
+Your apps side by side, in sets with their own name	Uygulamaların yan yana, kendi adı olan setlerde
+Your apps side by side, one swipe away.	Uygulamaların yan yana, tek kaydırmayla.
+A name and apps for each one, and what opens it.	Her birinin adı, uygulamaları ve onu neyin açtığı.
+Tap an app to open it large. Hold it to move it.	Büyük açmak için uygulamaya dokun. Taşımak için basılı tut.
+Add an app below	Aşağıdan uygulama ekle
+The app you tap opens here	Dokunduğun uygulama burada açılır
+Remove this set	Bu seti kaldır
+Four apps fit. Take one out first.	Dört uygulama sığar. Önce birini çıkar.
+Six sets fit. Remove one first.	Altı set olabilir. Önce birini kaldır.
+Left dragger	Sol tutamaç
+Right dragger	Sağ tutamaç
+Left curve	Sol kavis
+Right curve	Sağ kavis
+Quick settings button	Hızlı ayarlar düğmesi
+The sets of your Workspace. Pick one, or make a new one.	Çalışma alanının setleri. Birini seç ya da yenisini oluştur.
+Name of this set. Tap to change it.	Bu setin adı. Değiştirmek için dokun.
+New set	Yeni set
+Pick your favorites and they get their own tab in your car.	Seçtiğin uygulamalar arabada kendi sekmesine sahip olur.
+Use your whole phone on your car's screen, by touch. You'll find it next to your apps as My phone.	Telefonunun tamamı arabanın ekranında, orada dokunarak kullanırsın. Adı Telefonum, uygulamalarının yanında.
+The apps you pick open sideways and fill your car's screen, even ones made for upright phones.	Seçtiğin uygulamalar arabada yatay başlar ve ekranı doldurur, dik tutulan telefon için yapılmış olsalar bile.
+Open two apps side by side with one tap. You can also make a pair in your car: just drop one app on another.	Arabanın ekranında tek dokunuşla yan yana iki uygulama. Arabada bir uygulamayı diğerinin üzerine bırakarak da çift yaparsın.
+Show more than your music app next to the map: whatever's playing on your phone, or any app you like.	Haritanın yanındaki kart, müzik uygulaman yerine istediğini gösterir: telefonunda çalan şeyi ya da herhangi bir uygulamayı.
+Open any app from your phone on your car's screen while you're parked. It closes when you drive off and comes back when you park again. Swipe left or right to switch tabs.	Park halindeyken telefonundaki her uygulama, telefon düzeniyle arabanın ekranında açılır. Yola çıkarsan, açık olan uygulama yeniden park ettiğinde geri gelir. Sekme değiştirmek için sola veya sağa kaydırın.
+Apps in your car	Arabanda uygulamalar
+Turned on for you	Senin için açılanlar
+Nothing to set here. These turn on by themselves when an option above needs them.	Burada ayarlanacak bir şey yok. Yukarıdaki bir seçenek gerektirdiğinde bunlar kendiliğinden açılır.
+LSPosed asks you once. Tap Approve.	LSPosed bir kez sorar. Approve'a dokun.
+So you can say "Call" and a name to Gemini.	Gemini'ye "Ara" ve bir isim söyleyebilmen için.
+Only with Hotspot in your car.	Yalnızca "Arabanda hotspot" ile.
+Use it at your own risk	Riski sana ait
+RovianDev isn't responsible for any damage, accident or fine it may cause. If you turn it on, you're responsible.	Yol açabileceği hiçbir hasar, kaza veya cezadan RovianDev sorumlu değildir. Açarsan sorumluluk sendedir.
+Turn on Video while driving?	"Sürerken video" açılsın mı?
+Apps on your car's screen stay on while you drive, videos too. Please drive safely.	Arabanın ekranındaki uygulamalar sürüş sırasında da açık kalır, videolar dahil. Lütfen güvenli sür.
+Back button above the dots	Noktaların üstünde Geri düğmesi
+Adds a Back button to your car's bar, right above the dots. It works like Back on your phone.	Aracınızın çubuğunda noktaların hemen üstünde, telefonunuzdaki uygulamalar için bir Geri düğmesi. Telefondaki Geri gibi çalışır.
+Maps next to another app	Başka bir uygulamanın yanında Haritalar
+While you navigate, Maps keeps its map on your car's screen.	Navigasyon sırasında Haritalar, haritasını araç ekranında tutar.
+So it keeps its map next to another app.	Başka bir uygulamanın yanında da haritası kalsın diye.
+Fast app list in your car	Aracınızda hızlı uygulama listesi
+Steady picture in your car	Arabanda kararlı görüntü
+Always show the buttons	Düğmeler hep orada
+Back and the dots stay on your car's screen, even over full-screen videos.	Geri düğmesi ve noktalar, bir video tam ekrandayken bile arabanın ekranından hiç gitmez.
+They stay, in full screen too	Kalırlar, tam ekranda da
+In full screen they go away	Tam ekranda giderler
+Drop on another app to pair, or on the bin to remove	Eşleştirmek için başka bir uygulamanın üzerine, kaldırmak için çöp kutusuna bırakın
+Could not remove this shortcut	Bu kısayol kaldırılamadı
+Drag either corner for width or the middle handle for height.	Genişlik için bir köşeyi, yükseklik için orta tutamacı sürükleyin.
+Car keyboard	Araç klavyesi
+A keyboard made for your car, with your Gboard languages and colors	Gboard dilleriniz, tema ve serbest tutamaçlarla özel araç klavyesi
+A keyboard made for your car's screen, with your Gboard languages, and the size and look you like.	Gboard dilleriniz, tema ve serbest tutamaçlarla araç ekranınıza özel bir klavye.
+Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.	Yalnızca araç ekranında görünür. Telefon klavyeniz değişmez ve etkin Gboard dilleriniz otomatik senkronize olur.
+Choose how your car keyboard looks and works.	Özel Android Auto araç klavyenizi özelleştirin.
+Appearance	Görünüm
+System accent color	Sistem vurgu rengi
+Uses your phone's colors	Telefonunuzun dinamik temasını izler
+Background	Arka plan
+Glass	Cam
+Key shape	Tuş şekli
+Sharp	Keskin
+Pill	Hap
+Key borders	Tuş kenarlıkları
+Size and draggers	Boyut ve tutamaçlar
+Letters and icons	Harfler ve simgeler
+Corners	Köşeler
+Free position	Serbest konum
+Drag the keyboard anywhere on your car screen	Klavyeyi araç ekranında istediğiniz yere sürükleyin
+Reset size and position	Boyut ve konumu sıfırla
+Keyboard size and position reset	Klavye boyutu ve konumu sıfırlandı
+Typing and layout	Yazma ve düzen
+Number row	Rakam satırı
+Always show 1–0 above the letters	Harflerin üstünde her zaman 1–0 göster
+Key pop-ups	Tuş açılır pencereleri
+Haptic feedback	Dokunsal geri bildirim
+Languages from Gboard	Gboard dilleri
+Manage languages in Gboard	Gboard'da dilleri yönet
+Your car keyboard uses every language you turn on in Gboard	Araç klavyeniz Gboard'da etkinleştirdiğiniz her dili takip eder
+Open Gboard settings to manage languages.	Dilleri yönetmek için Gboard ayarlarını açın.
+Tap keys to test	Test etmek için tuşlara dokunun
+Tap to open keyboard	Klavyeyi açmak için dokunun
+Type on the keys to test	Test etmek için tuşlarla yazın
+Drag any corner or handle to resize, or type to test.	Boyutlandırmak için herhangi bir köşeyi veya tutamacı sürükleyin ya da test için yazın.
+Patreon sign-in	Patreon girişi
+No favorites in your dialer yet. Hold the search bar to add contacts	Telefon uygulamanda henüz favori yok. Kişi eklemek için arama çubuğunu basılı tut
+No junk on YouTube	YouTube'da gereksiz şeyler yok
+Hides Shorts and community posts with their photos, polls and comments, so only videos and playlists are left. YouTube restarts when you change this. Supports both YouTube & Morphe YouTube.	Shorts'u ve fotoğrafları, anketleri ve yorumlarıyla topluluk gönderilerini gizler; geriye yalnızca videolar ve oynatma listeleri kalır. Bunu değiştirdiğinizde YouTube yeniden başlar. Hem YouTube hem de Morphe YouTube desteklenir.
+Only with No junk on YouTube. Supports both YouTube & Morphe YouTube.	Yalnızca YouTube'da gereksiz şeyler yok açıkken. Hem YouTube hem de Morphe YouTube desteklenir.
+Lock the slider	Kaydırıcıyı kilitle
+Unlock Pixel Suite	Pixel Suite kilidini aç
+Where did you join?	Nereden üye oldun?
+Sign in the same way, and everything unlocks.	Aynı şekilde giriş yap, her şey açılsın.
+Both unlock everything. Choose where you'd like to join.	İkisi de her şeyi açar. Nereden üye olmak istediğini seç.
+Already a member? Unlock	Zaten üye misin? Kilidi aç
+Choose your plan	Planını seç
+On the page, tap Join and choose Pay annually or Pay monthly.	Sayfada Join'e dokun, yıllık veya aylık ödemeyi seç.
+Unlock your membership	Üyeliğinin kilidini aç
+Enter your code	Kodunu gir
+Check your inbox and Junk/Spam folder. No code? Make sure it's the address you joined with.	Gelen kutuna ve spam klasörüne bak. Kod yok mu? Üye olduğun adres olduğundan emin ol.
+Send code	Kod gönder
+Send a new code	Yeni kod gönder
+1 month free	1 ay ücretsiz
+{0} months free	{0} ay ücretsiz
+Save {0}%	%{0} tasarruf et
+Yearly	Yıllık
+Monthly	Aylık
+a year	yılda
+a month	ayda
+Only {0} a month	Ayda yalnızca {0}
+Cancel anytime	İstediğin zaman iptal et
+Join or sign in	Üye ol veya giriş yap
+See the plans	Planları gör
+Sign in with Buy Me a Coffee	Buy Me a Coffee ile giriş yap
+Member ✓	Üye ✓
+Member verified	Üyelik doğrulandı
+Account	Hesap
+Thank you for supporting Pixel Suite. Everything is unlocked.	Pixel Suite'i desteklediğin için teşekkürler. Her şey açık.
+Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙	Her şeyi açmak için Patreon veya Buy Me a Coffee'de üye ol. Projeyi yaşattığın için teşekkürler. 💙
+Sign-in expired. Please sign in again.	Oturumun süresi doldu. Lütfen yeniden giriş yap.
+The code is incorrect or expired. Request a new code.	Kod yanlış veya süresi dolmuş. Yeni bir kod iste.
+This membership is no longer active.	Bu üyelik artık etkin değil.
+Couldn’t send the email. Please try again in a minute.	E-posta gönderilemedi. Bir dakika sonra yeniden dene.
+Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.	Üyeler arabanda her uygulamayla YENİ Android Auto'yu, Widgets feed'i, Pixel search'ü, Chrome+ ve Gboard+'ı, reklam engelleyici ve VPN'i, arama kaydıyla Pixel dialer'ı ve reklamsız Google akışını açar. Her destek doğrudan uygulamaya döner: Android ve Google güncellemelerine yetişmek, bozduklarını düzeltmek ve yeni özellikler geliştirmek.
+Unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+, Gboard+, the Ad Blocker, VPN, call recording and an ad-free Google feed.	Arabanda her uygulamayla YENİ Android Auto'yu, Widgets feed'i, Pixel search'ü, Chrome+'ı, Gboard+'ı, reklam engelleyiciyi, VPN'i, arama kaydını ve reklamsız Google akışını aç.
+Upgrade to yearly	Yıllığa yükselt
+Only for members: pay for {0} months, get {1}.	Yalnızca üyelere: {0} ay öde, {1} ay kullan.
+On Patreon, choose Annual and confirm. We add the extra month for you.	Patreon'da yıllık ödemeyi seçip onayla. Ek ayı senin için biz ekleriz.
+for {0} months	{0} ay için
+Yearly member ✓	Yıllık üye ✓
+Unsafe versions	Güvensiz sürümler
+Some features may not work with these versions. Tap the green one to get the version that was tested.	Bazı özellikler bu sürümlerle çalışmayabilir. Test edilen sürümü almak için yeşil olana dokunun.
+Join the members' Telegram	Üyelerin Telegram'ına katıl
+Opening Telegram…	Telegram açılıyor…
+Install Telegram first.	Önce Telegram'ı yükleyin.
+The members' Telegram opens soon.	Üyelerin Telegram'ı yakında açılıyor.
+This group is for members.	Bu grup üyeler içindir.
+Sign in again, then try once more.	Yeniden oturum açıp tekrar deneyin.
+Your membership couldn't be checked. Try again shortly.	Üyeliğiniz kontrol edilemedi. Birazdan tekrar deneyin.
+Try again in an hour.	Bir saat sonra tekrar deneyin.
+Member since {0}	{0} tarihinden beri üye
+Renews on {0}	{0} tarihinde yenilenir
+Paid until {0}	{0} tarihine kadar ödendi
+If you stop, you get 1 more month for free.	Bırakırsanız 1 ay daha ücretsiz kullanırsınız.
+Monthly or yearly	Aylık veya yıllık
+One plan, everything unlocked	Tek plan, her şey açık
+Prefer to pay yearly? {0} a year on Buy Me a Coffee	Yıllık ödemek ister misiniz? Buy Me a Coffee'de yılda {0}
+Don't share your code with anyone. It also works on a new phone, and using it signs you out on your other phones.	Kodunu kimseyle paylaşma. Yeni bir telefonda da çalışır ve kullanınca diğer telefonlarındaki oturumun kapanır.
+Use an email address instead	Bunun yerine e-posta adresi kullan
+Enter the email address you joined with on Buy Me a Coffee, or your exclusive code.	Buy Me a Coffee'de katıldığın e-posta adresini veya özel kodunu gir.
+Check your exclusive code and try again.	Özel kodunu kontrol edip yeniden dene.
+Code found	Kod bulundu
+Do you want to sign in?	Giriş yapmak ister misin?
+Sign in	Giriş yap

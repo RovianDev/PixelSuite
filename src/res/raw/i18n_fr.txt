@@ -5,7 +5,7 @@ Blocks ads in Chrome, Google News and other apps. The lists update daily.	Bloque
 Fewer ads.\nFaster pages.	Moins de pubs.\nDes pages plus rapides.
 Preparing ad protection…	Préparation de la protection contre les pubs…
 Restart the phone once to start blocking.	Redémarrez le téléphone une fois pour commencer le blocage.
-Unlock with Patreon	Débloquer avec Patreon
+Unlock with a membership	Débloquer avec une adhésion
 Update lists	Mettre à jour les listes
 Updating…	Mise à jour…
 Works in every app and browser, also with Private DNS.	Fonctionne dans toutes les applis et tous les navigateurs, même avec le DNS privé.
@@ -26,7 +26,7 @@ Couldn't save site settings. Try again.	Impossible d'enregistrer les paramètres
 Default for all websites	Par défaut pour tous les sites
 Enter a domain or an http/https URL	Saisissez un domaine ou une URL http/https
 Filtering level	Niveau de filtrage
-Included with your Patreon unlock	Inclus avec votre déblocage Patreon
+Included with your membership	Inclus dans votre adhésion
 Loading site settings…	Chargement des paramètres des sites…
 No allowed websites	Aucun site autorisé
 No filtering	Aucun filtrage
@@ -41,7 +41,7 @@ Reset all site settings	Réinitialiser tous les paramètres des sites
 Reset all site settings?	Réinitialiser tous les paramètres des sites ?
 Saving…	Enregistrement…
 Tap a website to change its level or use the default.	Appuyez sur un site pour changer son niveau ou utiliser celui par défaut.
-Unlock ad blocking with Patreon	Débloquer le blocage des pubs avec Patreon
+Unlock ad blocking with a membership	Débloquer le blocage des pubs avec une adhésion
 \nDefault for all websites	\nPar défaut pour tous les sites
 Close	Fermer
 Clear search	Effacer la recherche
@@ -242,7 +242,7 @@ This purchase pass is not valid for this phone.	Ce pass d'achat n'est pas valide
 This purchase was revoked or moved to another phone.	Cet achat a été révoqué ou transféré sur un autre téléphone.
 Unlock	Débloquer
 Unlocking…	Déblocage…
-Yours to keep on this phone. Patreon is not required.	À vous pour de bon sur ce téléphone. Patreon n'est pas nécessaire.
+Yours to keep on this phone. No membership needed.	À vous pour de bon sur ce téléphone. Aucune adhésion nécessaire.
 • **Chrome** (com.android.chrome) — Dark pages\n\nRestart Chrome after adding its scope.	• **Chrome** (com.android.chrome) — Pages sombres\n\nRedémarrez Chrome après avoir ajouté son champ d'application.
 • **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.	• **Chrome** (com.android.chrome) — nettoyage des encarts pub dans les articles ouverts avec Chrome\n\nGoogle Actualités (com.google.android.apps.magazines) n'a pas besoin de champ d'application. Le blocage des domaines publicitaires utilise le bloqueur système.
 • **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.	• **Chrome** (com.android.chrome) — nettoyage des encarts pub vides\n\nRedémarrez Chrome après avoir ajouté son champ d'application. Le blocage des domaines publicitaires n'en a pas besoin.
@@ -450,8 +450,8 @@ Welcome back!	Bon retour !
 ✨ Quest Complete!	✨ Quête terminée !
 📜 A Quest for the Kind-Hearted	📜 Une quête pour les cœurs généreux
 Google apps	Applis Google
-Patreon feature	Fonctionnalité Patreon
-Unlock this feature with Patreon	Débloquer cette fonctionnalité avec Patreon
+Membership feature	Fonctionnalité de l'adhésion
+Unlock this feature with a membership	Débloquer cette fonctionnalité avec une adhésion
 Android didn't allow the VPN. Open the VPN page and tap Connect.	Android n'a pas autorisé le VPN. Ouvrez la page VPN et appuyez sur Se connecter.
 Another VPN took over	Un autre VPN a pris le relais
 Checking that websites open…	Vérification de l'ouverture des sites…
@@ -467,7 +467,7 @@ Open-source volunteer server	Serveur bénévole open source
 No server answered	Aucun serveur n'a répondu
 Server stopped answering	Le serveur ne répond plus
 Trying the faster UDP connection (up to 30 s)…	Essai de la connexion UDP plus rapide (jusqu'à 30 s)…
-VPN is a Patreon feature	Le VPN est une fonctionnalité Patreon
+VPN is a membership feature	Le VPN est une fonctionnalité de l'adhésion
 connections refused	connexions refusées
 no answer	pas de réponse
 Circle to Search isn't available	Circle to Search n'est pas disponible
@@ -515,17 +515,14 @@ Call ended	Appel terminé
 Call log: Alex · Blocked	Journal d'appels : Alex · Bloqué
 Call recording	Enregistrement des appels
 Camera (stock)	Appareil photo (d'origine)
-Centered labels. Clearer view.	Libellés centrés. Vue plus claire.
 Change icon → Icon pack	Changer l'icône → Pack d'icônes
 Change icons	Changer les icônes
 Choose Icon pack	Choisir un pack d'icônes
 Choose a pack	Choisir un pack
-Choose an image	Choisir une image
 Cleaner articles in Chrome	Des articles plus clairs dans Chrome
 Clear all	Tout effacer
 Collections	Collections
 Connected	Connecté
-Controls within reach	Commandes à portée de main
 Create	Créer
 Crop	Recadrer
 Crop freely	Recadrage libre
@@ -536,7 +533,6 @@ Discover	Discover
 Display & touch	Affichage et écran tactile
 Do Not Disturb	Ne pas déranger
 Done	OK
-Dot cleared	Point effacé
 Downloads	Téléchargements
 Drag to make a folder	Faites glisser pour créer un dossier
 Edit photo	Modifier la photo
@@ -547,12 +543,10 @@ Erase all data	Effacer toutes les données
 Every tab in view	Tous les onglets en vue
 Example app	Appli exemple
 Example pack	Pack exemple
-Factory reset locked	Réinitialisation verrouillée
 Father	Père
 Fill	Remplir
 Flashlight	Lampe de poche
 Folder	Dossier
-For you	Pour vous
 Fri, Oct 16	ven. 16 oct.
 Friday, Oct 16	vendredi 16 oct.
 Friend	Ami
@@ -566,35 +560,25 @@ Hide several apps	Masquer plusieurs applis
 Hold	Maintenir
 Hold and drag pinned apps	Maintenir et faire glisser les applis épinglées
 Hold to unhide	Maintenez pour afficher
-How about this spot?	Et cet emplacement ?
 Incoming call declined	Appel entrant refusé
 Incoming call deflected	Appel entrant redirigé
-Incoming calls quiet	Appels entrants silencieux
 Internet	Internet
-Keep Notes	Keep Notes
-Let's find a new place.	Trouvons un nouvel emplacement.
 Lock	Verrouiller
 Manage suggested contacts	Gérer les contacts suggérés
 Message	Message
 Minus hides the contacts row	Le moins masque la ligne des contacts
-Mobile bookmarks	Favoris sur mobile
 Mobile network	Réseau mobile
 More of your feed	Plus de votre flux
 My folder	Mon dossier
 New tab	Nouvel onglet
 Newest first	Plus récents d'abord
 News article	Article d'actualité
-No empty ad boxes	Plus d'encarts pub vides
 No recent apps	Aucune appli récente
-No sponsored gaps	Plus de trous sponsorisés
 Notifications	Notifications
 OTA blocker	Bloqueur OTA
 Oct 12, 10:20	12 oct., 10:20
 Oct 8, 08:10	8 oct., 08:10
-One app. Your choice.	Une appli. Votre choix.
 Open. Swipe. Close.	Ouvrir. Balayer. Fermer.
-Order saved	Ordre enregistré
-Other bookmarks	Autres favoris
 Packages blocked	Paquets bloqués
 Perfect. See you there!	Parfait. À tout à l'heure !
 Phone	Téléphone
@@ -615,18 +599,15 @@ Recorded	Enregistré
 Recording	Enregistrement
 Recording saved	Enregistrement sauvegardé
 Recordings / Calls	Recordings / Calls
-Restricted packages	Paquets restreints
 Scan QR code	Scanner un code QR
 Scan your carrier's code	Scanner le code de votre opérateur
 Screenshot	Capture d'écran
 Screenshot saved	Capture d'écran enregistrée
-Scroll to continue	Faites défiler pour continuer
 Search the web	Rechercher sur le Web
 Select	Sélectionner
 Select apps	Sélectionner des applis
 Sep 30, 21:00	30 sept., 21:00
 Share or restore hidden apps	Partager ou restaurer les applis masquées
-Show touches	Afficher les appuis
 Sites	Sites
 Software updates	Mises à jour logicielles
 Sort  ⌄	Trier  ⌄
@@ -658,7 +639,6 @@ Yes! A coffee sounds good.	Oui ! Un café, bonne idée.
 Yesterday	Hier
 Yesterday 18:30	Hier 18:30
 Your Pixel. Your way.	Votre Pixel. À votre façon.
-Your tabs	Vos onglets
 ‹ Back	‹ Retour
 ↓ Move to bottom	↓ Placer en bas
 Lock folder	Verrouiller le dossier
@@ -767,12 +747,12 @@ Ad blocker	Bloqueur de pubs
 Ad blocking for news browsing	Blocage des pubs pour la lecture des actus
 Add-ons for Chrome+.	Modules pour Chrome+.
 Adds Scan QR code to Mobile network when your carrier isn't listed	Ajoute Scanner un code QR à Réseau mobile quand votre opérateur n'est pas listé
-All of Gboard+ at once. Your choices are kept while it's off	Tout Gboard+ d'un coup. Vos choix sont conservés quand il est désactivé
+Turns all of Gboard+ on or off. Your choices are kept	Tout Gboard+ d'un coup. Vos choix sont conservés quand il est désactivé
 Allow screenshots of secure screens	Autoriser les captures des écrans sécurisés
 Allow update notifications	Autoriser les notifications de mise à jour
 Always show Clear all	Toujours afficher Tout effacer
 Always-on display	Écran toujours allumé
-Always-on display while plugged in	Écran toujours allumé pendant la charge
+Keeps the always-on display on while your phone is plugged in	Écran toujours allumé pendant la charge
 Apps & folders lock	Verrouillage des applis et dossiers
 App drawer	Panneau des applis
 App drawer folders	Dossiers du panneau des applis
@@ -792,7 +772,7 @@ Backup & Restore keeps every saved version, also of uninstalled apps.	Sauvegarde
 Backup restored	Sauvegarde restaurée
 Backup saved	Sauvegarde enregistrée
 Battery saver can still turn it off.	L'économiseur de batterie peut toujours le désactiver.
-Block ads, with filtering per site	Bloquer les pubs, avec filtrage par site
+Blocks ads, with its own level for each site	Bloquer les pubs, avec filtrage par site
 Blocks ads while you read the news.	Bloque les pubs pendant la lecture des actus.
 Blur Off	Sans flou
 Blur Off\nNo blur, solid surfaces.\n\nStock\nThe system's own look.\n\nFrosted Glass (Default)\nBlurs what's behind folders, menus and messages.	Sans flou\nPas de flou, surfaces opaques.\n\nD'origine\nL'apparence du système.\n\nVerre dépoli (par défaut)\nFloute ce qui est derrière les dossiers, menus et messages.
@@ -866,7 +846,7 @@ Draw on screenshots and photos.	Dessinez sur les captures d'écran et les photos
 Draw shapes and arrows on screenshots.	Dessinez des formes et des flèches sur les captures d'écran.
 Draw shapes on photos: Edit → Doodles. They stay editable.	Dessinez des formes sur vos photos : Modifier → Griffonnages. Elles restent modifiables.
 Ends	Fin
-Erase all data is greyed out in Settings while OTA blocker is on.	Effacer toutes les données est grisé dans les paramètres quand le bloqueur OTA est activé.
+Greys out Erase all data in Settings while OTA blocker is on.	Effacer toutes les données est grisé dans les paramètres quand le bloqueur OTA est activé.
 Every feature, fix and release	Chaque fonctionnalité, correction et version
 Feature preview	Aperçu de la fonctionnalité
 Features preview	Aperçu des fonctionnalités
@@ -880,13 +860,13 @@ Folder grid	Grille des dossiers
 Folder sorting	Tri des dossiers
 Folders	Dossiers
 Folders first, then your newest files.	Les dossiers d'abord, puis vos fichiers les plus récents.
-Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu.	Les dossiers s'agrandissent selon le nombre d'applis. Choisissez une grille dans le menu à trois points de chaque dossier.
+Folders grow as you add apps. Pick a grid from each folder's three-dot menu.	Les dossiers s'agrandissent selon le nombre d'applis. Choisissez une grille dans le menu à trois points de chaque dossier.
 Folders, dragging and app shortcuts	Dossiers, glisser-déposer et raccourcis d'applis
 Folders, dragging and app shortcuts.	Dossiers, glisser-déposer et raccourcis d'applis.
 Folders, drawer, names, search bar and recents	Dossiers, panneau, noms, barre de recherche et applis récentes
 Folders, names, search bar and recents.	Dossiers, noms, barre de recherche et applis récentes.
 Follows your dark theme schedule. In light theme, normal colors and blur come back.	Suit la programmation de votre thème sombre. En thème clair, les couleurs normales et le flou reviennent.
-For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.	Pour une Pixel Watch avec son propre forfait mobile : son réseau se coupe aussi. Nécessite l'appli Pixel Suite pour montre.
+If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.	Pour une Pixel Watch avec son propre forfait mobile : son réseau se coupe aussi. Nécessite l'appli Pixel Suite pour montre.
 For fingerprint or PIN protection, use Privacy & Security.	Pour une protection par empreinte ou code, utilisez Confidentialité et sécurité.
 Free screenshot crop	Recadrage libre des captures d'écran
 From Chrome to Chrome+	De Chrome à Chrome+
@@ -1006,10 +986,10 @@ Quick actions from your phone's buttons.	Actions rapides depuis les boutons de v
 Recent	Récents
 Record and save calls	Enregistrer et sauvegarder les appels
 Record calls in the Phone app, in any country, without the announcement	Enregistrez les appels dans l'appli Téléphone, dans tous les pays, sans l'annonce
-Reduce screenshot delay	Réduire le délai des captures d'écran
+Faster screenshots	Réduire le délai des captures d'écran
 Refresh rate slider	Curseur de fréquence d'actualisation
 Removes sponsored cards from your feed, with no gaps left	Retire les fiches sponsorisées de votre flux, sans laisser de trous
-Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space.	Retire la barre de recherche en bas de l'écran d'accueil. Le dock descend et les applis profitent de la place.
+Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space.	Retire la barre de recherche en bas de l'écran d'accueil. Le dock descend et les applis profitent de la place.
 Removing apps from the home screen doesn't uninstall them.	Retirer des applis de l'écran d'accueil ne les désinstalle pas.
 Rename apps	Renommer les applis
 Reopen Settings to see the change.	Rouvrez les paramètres pour voir le changement.
@@ -1047,8 +1027,8 @@ Show toasts	Afficher les messages toast
 Shows right away everywhere. Tap the reset arrow for the original icon.	S'affiche tout de suite partout. Appuyez sur la flèche de réinitialisation pour l'icône d'origine.
 Shows right away everywhere. Work profile and Private Space apps keep their names.	S'affiche tout de suite partout. Les applis du profil professionnel et de l'Espace privé gardent leur nom.
 Silence	Silence
-Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.	Silence, Ne pas déranger et Ne me dérange pas s'activent par un appui long et se désactivent au suivant. Sans dérangement fait les trois ensemble.
-Silences calls and keeps you connected. Add its Quick Settings tile.	Rend les appels silencieux et vous garde connecté. Ajoutez sa tuile dans les Réglages rapides.
+Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.	Silence, Ne pas déranger et Ne me dérange pas s'activent par un appui long et se désactivent au suivant. Sans dérangement fait les trois et coupe aussi tout le reste, contenus multimédias compris. Seules vos alarmes sonnent encore. Appuyez à nouveau longuement : le son revient comme avant, et Ne pas déranger et Ne me dérange pas sont désactivés.
+Silences calls and keeps you connected. Add its Quick settings tile.	Rend les appels silencieux et vous garde connecté. Ajoutez sa tuile dans les Réglages rapides.
 Single tap	Appui simple
 Small fixes, simple controls.	Petits correctifs, commandes simples.
 Smoother hand-crafted animations, built-in extensions, bottom controls and a custom speed dial.	Des animations faites main plus fluides, des modules intégrés, des commandes en bas et un accès rapide personnalisé.
@@ -1075,7 +1055,7 @@ Take a screenshot	Faire une capture d'écran
 Tap Extensions on Chrome's new tab page to use them. Tap one for its settings, or hold it to pin it to the toolbar.	Appuyez sur Modules sur la page Nouvel onglet de Chrome pour les utiliser. Appuyez sur un module pour ses paramètres, ou maintenez-le pour l'épingler à la barre d'outils.
 Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.	Appuyez sur Modules sur la page Nouvel onglet pour les utiliser. Maintenez-en un pour l'épingler à la barre d'outils.
 Tap an app to see its saved versions.	Appuyez sur une appli pour voir ses versions enregistrées.
-Tap or Double-tap to wake	Appuyer une ou deux fois pour activer l'écran
+Tap or double tap to wake	Appuyer une ou deux fois pour activer l'écran
 Text size	Taille du texte
 That isn't a Pixel Suite backup	Ce n'est pas une sauvegarde Pixel Suite
 The 3 newest versions of each app are kept.	Les 3 versions les plus récentes de chaque appli sont conservées.
@@ -1174,7 +1154,7 @@ Unexpected APK size	Taille d'APK inattendue
 Update could not be downloaded or verified. Check your connection and try again.	Impossible de télécharger ou de vérifier la mise à jour. Vérifiez votre connexion et réessayez.
 Verified. Opening Android installer…	Vérifié. Ouverture du programme d'installation d'Android…
 Verifying the official releases…	Vérification des versions officielles…
-Add the VPN tile to Quick Settings to connect with one tap.	Ajoutez la tuile VPN aux Réglages rapides pour vous connecter d'un appui.
+Add the VPN tile to Quick settings to connect with one tap.	Ajoutez la tuile VPN aux Réglages rapides pour vous connecter d'un appui.
 Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.	Chrome uniquement : activez le VPN depuis les Modules de Chrome. Seul Chrome l'utilise, et les sites voient ce pays.
 Connect	Se connecter
 Couldn't connect	Connexion impossible
@@ -1194,7 +1174,7 @@ Refresh servers	Actualiser les serveurs
 Tap Refresh servers	Appuyez sur Actualiser les serveurs
 Turn off	Désactiver
 Use for all apps	Utiliser pour toutes les applis
-VPN is part of Patreon premium	Le VPN fait partie de Patreon premium
+VPN is part of the membership	Le VPN fait partie de l'adhésion
 Couldn't ask for VPN permission	Impossible de demander l'autorisation VPN
 VPN permission is needed to connect	L'autorisation VPN est nécessaire pour se connecter
 Russia	Russie
@@ -1229,7 +1209,7 @@ just now	à l'instant
 1 hour ago	il y a 1 heure
 1 day ago	il y a 1 jour
 Ad lists: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite's own blocker.	Listes de pubs : <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Le bloqueur de Pixel Suite.
-The Ad blocker is part of Pixel Suite's Patreon features	Le bloqueur de pubs fait partie des fonctions Patreon de Pixel Suite
+The Ad blocker is part of the Pixel Suite membership	Le bloqueur de pubs fait partie de l'adhésion Pixel Suite
 Root access is needed	L'accès root est nécessaire
 Off: ads are no longer blocked	Désactivé : les pubs ne sont plus bloquées
 Couldn't download the ad lists (no connection?). The current list stays.	Impossible de télécharger les listes (pas de connexion ?). La liste actuelle reste.
@@ -1388,7 +1368,7 @@ Reboot to finish updating. Long-press to hide.	Redémarrez pour terminer la mise
 Couldn't reboot: root access needed	Impossible de redémarrer : accès root nécessaire
 Search in Chrome	Rechercher dans Chrome
 Couldn't refresh: root access needed	Impossible d'actualiser : accès root nécessaire
-See-through keyboard background, with rims	Fond du clavier translucide, avec contours
+A see-through keyboard with glowing edges	Fond du clavier translucide, avec contours
 The keyboard's background turns to frosted glass: what's behind it shows through, blurred, with the rims. The keys stay as they are.	Le fond du clavier devient du verre dépoli : ce qui se trouve derrière transparaît, flouté, avec des contours. Les touches ne changent pas.
 Frosted Gboard	Gboard dépoli
 Follows the phone language	Comme la langue du téléphone
@@ -1607,7 +1587,6 @@ Extra life	Vie en plus
 Bigger blast	Explosion plus grande
 Speed up	Plus rapide
 Portal open!	Portail ouvert !
-Weapon upgrade!	Arme améliorée !
 Rockets!	Roquettes !
 Double points	Points doublés
 Poison bombs!	Bombes toxiques !
@@ -1682,7 +1661,7 @@ Shown	Affichée
 Hidden	Masquée
 Swipe gestures still work, also with the gesture bar hidden.	Les gestes de balayage fonctionnent toujours, même avec la barre de gestes masquée.
 Hide At a Glance	Masquer Aperçu
-Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets.	Retire Aperçu du haut de l'écran d'accueil. La ligne est libre pour vos applis, dossiers et widgets.
+Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets.	Retire Aperçu du haut de l'écran d'accueil. La ligne est libre pour vos applis, dossiers et widgets.
 Hold an app, folder or widget and drop it in the free row.	Maintenez une appli, un dossier ou un widget et déposez-le dans la ligne libre.
 For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.	Pour Android 16 et versions antérieures. Les versions plus récentes permettent de retirer Aperçu depuis l'écran d'accueil.
 Code autofill	Saisie automatique des codes
@@ -1710,8 +1689,6 @@ Invisible	Invisible
 Solid	Opaque
 How much of the feed's background shows. The status bar and home bar follow it.	La part de l'arrière-plan du flux qui est visible. La barre d'état et la barre d'accueil s'y adaptent.
 Hold a widget to move, resize or remove widgets, then tap the check mark.	Maintenez un widget appuyé pour déplacer, redimensionner ou retirer des widgets, puis touchez la coche.
-Ditch the Google feed. Build your own.	Oubliez le flux Google. Créez le vôtre.
-Strip out the Google feed completely and replace it with a fully customizable page of your own widgets.	Supprimez complètement le flux Google et remplacez-le par une page entièrement personnalisable de vos propres widgets.
 Home screen	Écran d'accueil
 Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.	Vos widgets, à un balayage de l'écran de verrouillage. N'importe quelle appli, n'importe quelle taille, sans déverrouiller votre téléphone.
 How much of the feed's background shows.	La part de l'arrière-plan du flux qui est visible.
@@ -1721,22 +1698,16 @@ Couldn't add that widget	Impossible d'ajouter ce widget
 Open apps without unlocking	Ouvrir les applis sans déverrouiller
 Saved.	Enregistré.
 Pixel Suite and Settings always ask to unlock.	Pixel Suite et les Paramètres demandent toujours le déverrouillage.
-Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.	Les applis que vous choisissez s'ouvrent directement sur l'écran de verrouillage, sans empreinte, alors choisissez-les avec soin. Quitter l'appli vous ramène à l'écran de verrouillage.
+The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.	Les applis que vous choisissez s'ouvrent directement sur l'écran de verrouillage, sans empreinte, alors choisissez-les avec soin. Quitter l'appli vous ramène à l'écran de verrouillage.
 Apps that open without unlocking	Applis qui s'ouvrent sans déverrouiller
 Choose which apps open from the lock screen	Choisissez quelles applis s'ouvrent depuis l'écran de verrouillage
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking. Swipe right to go back.	Sur l'écran de verrouillage, une appli demande d'abord le déverrouillage, sauf si vous l'avez choisie dans Ouvrir les applis sans déverrouiller. Balayez vers la droite pour revenir.
 Your widgets, the weather and the date, one swipe from your home screen.	Vos widgets, la météo et la date, à un balayage de votre écran d'accueil.
 Side	Côté
-The feed comes in from this side of your home screen.	Le flux arrive de ce côté de votre écran d'accueil.
-The feed comes in from this side of the lock screen.	Le flux arrive de ce côté de l'écran de verrouillage.
 Keep the Google feed	Garder le flux Google
 Swipe the other way for the Google feed.	Balayez dans l'autre sens pour le flux Google.
-Choose the side for each feed. On the home screen, the Google feed can stay on the other side.	Choisissez le côté de chaque flux. Sur l'écran d'accueil, le flux Google peut rester de l'autre côté.
 Tap the date for your calendar and the weather for the forecast.	Touchez la date pour votre agenda et la météo pour les prévisions.
-To close a feed, swipe it back the way it came.	Pour fermer un flux, balayez-le vers le côté d'où il est venu.
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.	Sur l'écran de verrouillage, une appli demande d'abord le déverrouillage, sauf si vous l'avez choisie dans Ouvrir les applis sans déverrouiller.
-A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.	Une page entièrement personnalisable de vos propres widgets, du côté de votre choix. Gardez le flux Google de l'autre côté, ou passez-vous-en.
-Your own widgets, left or right.	Vos propres widgets, à gauche ou à droite.
 Left	Gauche
 Right	Droite
 Google feed	Flux Google
@@ -1748,7 +1719,7 @@ Quick USB modes	Modes USB rapides
 Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.	Passez en Transfert de fichiers, en partage de connexion USB et dans les autres modes USB sans empreinte ni code tant que votre téléphone est déverrouillé.
 More USB options	Plus d'options USB
 Block WhatsApp calls	Bloquer les appels WhatsApp
-While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.	Tant que Ne me dérange pas est activé, les appels WhatsApp ne vous parviennent pas et l'appelant voit Impossible d'appeler. Les messages et vos propres appels fonctionnent normalement.
+WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.	Tant que Ne me dérange pas est activé, les appels WhatsApp ne vous parviennent pas et l'appelant voit Impossible d'appeler. Les messages et vos propres appels fonctionnent normalement.
 WhatsApp call turned away by Do Not Annoy	Appel WhatsApp refusé par Ne me dérange pas
 Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.	Refuse les appels WhatsApp tant que Ne me dérange pas est activé, avec Bloquer les appels WhatsApp activé. Redémarrez WhatsApp après avoir ajouté cette portée.
 Opens folders with thousands of files quickly, in every app, without empty folders after going back. Reboot after adding this scope.	Ouvre rapidement les dossiers contenant des milliers de fichiers, dans toutes les applis, sans dossiers vides après un retour. Redémarrez après avoir ajouté cette portée.
@@ -1802,7 +1773,6 @@ Demon Twins	Jumeaux démons
 Glitch Emperor	Empereur des Glitchs
 What each extension does	Ce que fait chaque module
 Kept from updates while {0} is on, so an update can't break it. Turn that off to let it update.	Reste sans mises à jour tant que {0} est activé, pour qu’une mise à jour ne le casse pas. Désactivez-le pour autoriser la mise à jour.
-Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.	Les options qui agissent dans une app, comme « Bloquer les appels WhatsApp », empêchent sa mise à jour tant qu’elles sont activées. Elle apparaît ici verrouillée.
 Its data wasn't found	Ses données sont introuvables
 Its saved data is incomplete	Ses données enregistrées sont incomplètes
 The app isn't installed	L'appli n'est pas installée
@@ -1818,10 +1788,7 @@ A new search bar on your home screen. Find apps, contacts, files, settings and m
 Look	Apparence
 Color	Couleur
 Blurs what's behind the bar, with glowing edges.	Floute ce qui se trouve derrière la barre, avec des bords lumineux.
-How much of the outer bar shows.	Visibilité de la barre extérieure.
-How much of the search box and side buttons shows.	Visibilité du champ de recherche et des boutons latéraux.
 Voice search, Google Lens, Song search	Recherche vocale, Google Lens, Rechercher un titre
-Choose and order what shows up	Choisissez ce qui s'affiche et dans quel ordre
 Web search	Recherche web
 What to search	Où chercher
 Search inside files	Rechercher dans les fichiers
@@ -1851,9 +1818,7 @@ Shortcut	Raccourci
 Add a button	Ajouter un bouton
 Choose an app	Choisissez une appli
 Couldn't open your contacts	Impossible d'ouvrir vos contacts
-Getting the app's shortcuts…	Récupération des raccourcis de l'appli…
 Go to your home screen once, then try again.	Allez une fois sur votre écran d'accueil, puis réessayez.
-In the search box	Dans le champ de recherche
 Left side	Côté gauche
 Right side	Côté droit
 Looking through your files…	Parcours de vos fichiers…
@@ -1864,8 +1829,6 @@ Move right	Déplacer à droite
 Move up	Monter
 No buttons	Aucun bouton
 Preview	Aperçu
-Results show in this order. Turn off what you don't need.	Les résultats s'affichent dans cet ordre. Désactivez ce dont vous n'avez pas besoin.
-That side is full	Ce côté est plein
 This app has no shortcuts	Cette appli n'a pas de raccourcis
 This contact has no phone number	Ce contact n'a pas de numéro de téléphone
 Turn Pixel search off and on again to allow searching your files.	Désactivez puis réactivez Recherche Pixel pour autoriser la recherche dans vos fichiers.
@@ -1957,7 +1920,7 @@ Added to favorite contacts	Ajouté aux contacts favoris
 Hold the search bar and add contacts first	Maintenez d'abord la barre de recherche et ajoutez des contacts
 No favorites in your dialer yet	Pas encore de favoris dans votre téléphone
 Hide swipe-up hint	Masquer l'indice de balayage vers le haut
-Stops the hint that plays after a few short swipes that don't open the drawer.	Empêche l'indice qui s'affiche après quelques balayages courts qui n'ouvrent pas le tiroir.
+Stops the hint that shows after a few short swipes that don't open the drawer.	Empêche l'indice qui s'affiche après quelques balayages courts qui n'ouvrent pas le tiroir.
 Closing animation	Animation de fermeture
 Shutter	Volet
 Glide	Glissé
@@ -2014,13 +1977,9 @@ Calls, contacts, favorites and call recording.	Appels, contacts, favoris et enre
 Calls, favorites, contacts and recordings	Appels, favoris, contacts et enregistrements
 Dialer settings	Réglages du téléphone
 Theme, sounds and call recording	Thème, sons et enregistrement des appels
-Install the Pixel Suite apps module in your root manager, then restart your phone.	Installez le module Pixel Suite Apps dans votre gestionnaire root, puis redémarrez votre téléphone.
 Look for new pages	Rendu des nouvelles pages
 Open Image to PDF	Ouvrir Image vers PDF
 Open Pixel dialer	Ouvrir Téléphone Pixel
-Photograph pages or pick photos	Photographiez des pages ou choisissez des photos
-Photograph pages or pick photos, straighten and tidy them, then save or share them as one PDF.	Photographiez des pages ou choisissez des photos, redressez-les et nettoyez-les, puis enregistrez-les ou partagez-les en un seul PDF.
-Shows Image to PDF with your apps, with its own icon.	Affiche Image vers PDF parmi vos applis, avec sa propre icône.
 The Scan to PDF button on the search bar is set in Pixel search.	Le bouton Numériser en PDF de la barre de recherche se règle dans Recherche Pixel.
 Turn Pixel dialer on first	Activez d'abord Téléphone Pixel
 Turn each app on or off and change its settings.	Activez ou désactivez chaque appli et modifiez ses réglages.
@@ -2116,7 +2075,7 @@ Delete these files?	Supprimer ces fichiers ?
 Pinned	Épinglée
 Up to 5 apps that always come first in Featured apps. Tap an app to unpin it.	Jusqu'à 5 applis toujours en tête des applis à la une. Touchez une appli pour la détacher.
 Seconds in the status bar	Secondes dans la barre d'état
-The clock at the top shows seconds. Uses a little more battery.	L'horloge en haut affiche les secondes. Consomme un peu plus de batterie.
+Shows seconds on the clock. Uses a little more battery.	L'horloge en haut affiche les secondes. Consomme un peu plus de batterie.
 Pull down at the top of the feed to search. Works even with the search bar off.	Tirez vers le bas en haut du flux pour rechercher. Fonctionne même avec la barre de recherche désactivée.
 Use Pixel search on the lock screen?	Utiliser Recherche Pixel sur l'écran de verrouillage ?
 Touch the fingerprint sensor to turn it on. Opening apps and other results still asks you to unlock.	Touchez le lecteur d'empreinte pour l'activer. Ouvrir des applis et d'autres résultats demande toujours de déverrouiller.
@@ -2186,24 +2145,18 @@ Clear badge clears the notifications that can be dismissed, and the dot goes awa
 • **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Lanceur Pixel** (com.google.android.apps.nexuslauncher) — le menu d'appui prolongé\n• **Framework système** (system) — Forcer l'arrêt
 Hold the home screen and choose Pixel Suite settings.	Maintenez l'écran d'accueil et choisissez Paramètres Pixel Suite.
 One panel	Un seul panneau
-Show hold menus as one panel instead of Pixel launcher's separate cards.	Affiche les menus d'appui prolongé dans un seul panneau au lieu des cartes séparées du Lanceur Pixel.
-With One panel off, an app's shortcuts get their own card when they aren't hidden.	Quand Un seul panneau est désactivé, les raccourcis d'une appli ont leur propre carte s'ils ne sont pas masqués.
 Shortcut order	Ordre des raccourcis
 Pixel launcher's own shortcuts	Raccourcis de Pixel launcher
 Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	L'ordre des raccourcis définit où apparaissent ceux de Pixel Suite quand vous maintenez une appli : au-dessus ou en dessous de ceux de Pixel launcher.
 Pixel Suite section	Section Pixel Suite
-Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Regroupez les raccourcis de Pixel Suite dans une section à part. Appuyez dessus pour l'ouvrir ou la fermer.
 Open both at once	Ouvrir les deux à la fois
-Keep the Pixel Suite section open when you open Shortcuts or Actions.	Garde la section Pixel Suite ouverte quand vous ouvrez Raccourcis ou Actions.
 Show Pixel Suite shortcuts	Afficher les raccourcis Pixel Suite
 Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Désactivez n'importe quel raccourci de Pixel launcher pour le masquer. S'ils sont tous désactivés, Actions disparaît.
 Feature health	État des fonctionnalités
 What an update broke, the moment it does	Ce qu’une mise à jour casse, à l’instant même
 Something stopped working	Quelque chose ne fonctionne plus
 Everything works	Tout fonctionne
-Not marked as good yet	Pas encore marqué comme correct
 No checks yet	Aucune vérification pour l’instant
-Mark everything as good	Tout marquer comme correct
 Chrome	Chrome
 Pixel Suite	Pixel Suite
 Crash	Plantage
@@ -2228,8 +2181,7 @@ Share report	Partager le rapport
 Working	Fonctionne
 Errors	Erreurs
 Normal features	Fonctionnalités normales
-Patreon features	Fonctionnalités Patreon
-Collecting logs…	Collecte des journaux…
+Membership features	Fonctionnalités de l'adhésion
 Analyzes every feature and finds what needs fixing	Analyse chaque fonctionnalité et repère ce qui doit être corrigé
 Health check	Bilan de santé
 Pixel Suite health check	Bilan de santé de Pixel Suite
@@ -2245,7 +2197,6 @@ Wallet (stock) opens Google Wallet.	Wallet (d’origine) ouvre Google Wallet.
 Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	Allumez ou éteignez la lampe, ouvrez l’appareil photo ou Google Wallet (d’origine), ou ne faites rien.
 Share the app APK	Partager l’APK de l’appli
 No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	Aucune donnée ni information personnelle n’est extraite. Seul l’APK de base de l’appli est partagé, rien d’autre. Cela aide à trouver toute incompatibilité et à la corriger.
-For Android system features, Android's own system file is shared instead.	Pour les fonctions du système Android, c’est le fichier système d’Android qui est partagé à la place.
 Android (system)	Android (système)
 Share the Android system file	Partager le fichier système d’Android
 No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	Aucune donnée ni information personnelle n’est extraite. Seul le fichier système d’Android (services.jar) est partagé, rien d’autre. Cela aide à trouver toute incompatibilité et à la corriger.
@@ -2281,8 +2232,8 @@ Shutter speed, ISO, focus and your other manual settings stay as you set them wh
 Shutter speed shortcut	Raccourci de vitesse d'obturation
 Your Pixel camera version ({0}) isn't supported yet.	Votre version d'Appareil photo Pixel ({0}) n'est pas encore prise en charge.
 To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	Pour oublier un réglage, remettez-le sur Auto dans l'appareil photo. Les réinitialiser tous dans l'appareil photo les oublie tous.
-The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	Le raccourci s'affiche à côté de la commande de vitesse d'obturation : un appui règle cette vitesse. Ses boutons + et − avancent par plus petits pas.
 While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	Tant que cette option est activée, le Bloqueur du Play Store empêche la mise à jour d'Appareil photo Pixel, pour qu'une mise à jour ne casse rien.
+The Play Store blocker keeps Android Auto from updating, so an update can't break these features.	Le Bloqueur du Play Store empêche la mise à jour d'Android Auto, pour qu'une mise à jour ne casse pas ces fonctionnalités.
 Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	Saisissez le nombre après 1/ (de 1 à 100000). 60 donne 1/60 de seconde.
 Enter a number from 1 to 100000	Saisissez un nombre de 1 à 100000
 • **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Appareil photo Pixel** (com.google.android.GoogleCamera)\n\nRouvrez l'appareil photo après avoir ajouté son champ d'application.
@@ -2309,3 +2260,862 @@ Shortcut speed	Vitesse du raccourci
 Finer steps	Pas plus fins
 The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	Les boutons + et − passent par plus de vitesses, comme 1/50, 1/60 et 1/100.
 Turning a setting off here forgets it, so the camera uses its own again.	Désactiver un réglage ici l'oublie, et l'appareil photo reprend le sien.
+Replace the installed app?	Remplacer l'application installée ?
+This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good.	Cette copie enregistrée est signée différemment de l'application sur votre téléphone, elle ne peut donc pas s'installer par-dessus. Remplacer supprime d'abord l'application installée, puis remet la copie enregistrée. Tout ce que contient l'application installée est supprimé définitivement.
+Share APK	Partager l'APK
+Getting the APK ready…	Préparation de l'APK…
+This app isn't installed	Cette appli n'est pas installée
+Couldn't share this APK	Impossible de partager cet APK
+Hold an app and choose Share APK to send it to someone.	Maintenez une appli et choisissez Partager l'APK pour l'envoyer à quelqu'un.
+Share APK sends an app to someone. Apps made of several parts go out as one .apks file.	Partager l'APK envoie une appli à quelqu'un. Les applis en plusieurs parties partent en un seul fichier .apks.
+Root	Root
+Keep root	Garder le root
+Updating anyway? Turn on {0} first.	Vous mettez à jour quand même ? Activez d'abord {0}.
+Keep root through system updates.	Gardez le root après les mises à jour système.
+Keep root through system updates	Gardez le root après les mises à jour système
+{0} kept through system updates	{0} est conservé après les mises à jour système
+Keep root through updates	Garder le root lors des mises à jour
+Keep {0} through updates	Garder {0} lors des mises à jour
+After a system update, root is put back on the new system before you restart.	Après une mise à jour système, le root est remis sur le nouveau système avant le redémarrage.
+APatch isn't supported yet	APatch n'est pas encore pris en charge
+No supported root app found	Aucune appli root prise en charge trouvée
+Couldn't set this up	Configuration impossible
+Off. An update will remove root	Désactivé. Une mise à jour supprimera le root
+Testing…	Test en cours…
+Installing to the inactive slot…	Installation sur le slot inactif…
+Patching the new system…	Patch du nouveau système…
+Finishing the update…	Fin de la mise à jour…
+Getting ready for the update…	Préparation de la mise à jour…
+Test passed	Test réussi
+Test failed. Nothing was changed on your system	Test échoué. Rien n'a été modifié sur votre système
+Done. Restart to finish	Terminé. Redémarrez pour finir
+Couldn't finish. Open {0} before restarting	Inachevé. Ouvrez {0} avant de redémarrer
+Update stopped. Root kept on this system	Mise à jour arrêtée. Root conservé sur ce système
+Installing the update…	Installation de la mise à jour…
+{0} isn't installed the usual way, so it can't be kept	{0} n'est pas installé de la façon habituelle, il ne peut donc pas être conservé
+This system's original image wasn't found	L'image d'origine de ce système est introuvable
+Updated with root kept	Mis à jour, root conservé
+Keep root after the update	Garder le root après la mise à jour
+Show or hide details	Afficher ou masquer les détails
+Prepare root for the update	Préparer le root pour la mise à jour
+Install the update	Installer la mise à jour
+Patch the new system with {0}	Patcher le nouveau système avec {0}
+Install to the inactive slot	Installer sur le slot inactif
+Check it and arm the bootloop guard	Vérifier et armer la protection anti-bootloop
+your root app	votre appli root
+Root app	Appli root
+Found on this phone	Trouvée sur ce téléphone
+Not on this phone	Pas sur ce téléphone
+Last update	Dernière mise à jour
+Updated to {0} with root kept.	Mis à jour vers {0}, root conservé.
+The update didn't start, so the phone went back to the previous system. Root was kept.	La mise à jour n'a pas démarré, le téléphone est donc revenu au système précédent. Le root a été conservé.
+Updated to {0} with root. Some modules were paused to get past a stuck start. Turn them back on in your root app when they support this system.	Mis à jour vers {0} avec root. Certains modules ont été mis en pause pour passer un démarrage bloqué. Réactivez-les dans votre appli root quand ils prendront en charge ce système.
+The new system didn't finish starting, even with modules paused.	Le nouveau système n'a pas fini de démarrer, même avec les modules en pause.
+No system update since this was turned on	Aucune mise à jour système depuis l'activation
+Pixel Suite finds your root app by itself. When a system update installs, it patches the new system the same way that app does, before you restart.	Pixel Suite trouve votre appli root tout seul. Quand une mise à jour système s'installe, il patche le nouveau système comme le fait cette appli, avant le redémarrage.
+Your current system keeps its root, so the phone can always go back to it. The bootloader is never touched.	Votre système actuel garde son root, le téléphone peut donc toujours y revenir. Le bootloader n'est jamais touché.
+Hold the card to run a test. It patches the other slot, checks it and puts the original back.	Maintenez la carte pour lancer un test. Il patche l'autre slot, le vérifie et remet l'original.
+• **System Framework** (system), so a restart waits until root is on the new system	• **System Framework** (system), pour qu'un redémarrage attende que le root soit sur le nouveau système
+System report	Rapport système
+On all your phones	Sur tous vos téléphones
+Your speed dial is the same on every phone with Chrome+, with sharp, full icons.	Votre accès rapide est le même sur chaque téléphone avec Chrome+, avec des icônes nettes et complètes.
+The other slot can't be tested right now. Nothing was changed	L'autre slot ne peut pas être testé pour l'instant. Rien n'a été modifié
+Icon reset	Icône réinitialisée
+Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.	Vous avez mis votre propre image sur un site ? Maintenez-le, touchez Modifier, puis Réinitialiser l'icône pour retrouver l'icône du site.
+Date next to the clock	Date à côté de l'heure
+Shows the day or the date next to the time.	La barre d'état affiche le jour ou la date à côté de l'heure.
+Battery power next to the clock	Puissance de la batterie à côté de l'heure
+Shows how many watts your phone is using or charging with, the battery temperature, or both.	Combien de watts votre téléphone utilise ou reçoit en charge, la température de sa batterie, ou les deux.
+Clock size	Taille de l'heure
+Make the clock smaller or larger.	Rend l'heure de la barre d'état plus petite ou plus grande.
+Bold clock	Heure en gras
+Makes the clock's numbers thicker.	Des chiffres plus épais pour l'heure de la barre d'état.
+Battery line	Ligne de batterie
+A thin line along the top of the screen shows your battery level: green while charging, orange and then red when it's low.	Une ligne sur le bord supérieur indique le niveau de la batterie. Verte en charge, orange et rouge quand il est faible.
+Network speed	Vitesse du réseau
+Shows your download and upload speed in the status bar.	La vitesse à laquelle votre téléphone télécharge et envoie en ce moment, dans la barre d'état.
+Hide low speeds	Masquer la vitesse réseau faible
+Shows the speed only when it's faster than this.	La vitesse du réseau ne s'affiche que si elle dépasse cette valeur.
+Touches	Gestes tactiles
+Double tap to turn off the screen	Appuyer deux fois pour éteindre l'écran
+Double tap the status bar to turn off the screen.	Appuyez deux fois sur la barre d'état pour éteindre l'écran.
+Swipe for brightness	Glisser pour la luminosité
+Swipe along the status bar to change the brightness.	Faites glisser votre doigt sur la barre d'état pour changer la luminosité.
+Notification icons	Icônes de notification
+How many notification icons show before the dot.	Le nombre d'icônes de notification que la barre d'état affiche avant le point.
+Icons to hide	Icônes à masquer
+Hides the Bluetooth icon.	Masque l'icône Bluetooth.
+Hides the Wi-Fi icon.	Masque l'icône Wi-Fi.
+Mobile signal	Signal mobile
+Hides the signal bars.	Masque les barres de signal.
+5G and 4G label	Libellé 5G et 4G
+Hides the network type next to the signal bars.	Masque le type de réseau à côté des barres de signal.
+Roaming	Itinérance
+Hides the R shown while you're roaming.	Masque le R affiché en itinérance.
+Hides the airplane icon.	Masque l'icône de l'avion.
+Hides the VPN icon.	Masque l'icône VPN.
+Hotspot	Point d'accès
+Hides the hotspot icon.	Masque l'icône du point d'accès.
+Modes and Do Not Disturb	Modes et Ne pas déranger
+Hides the icon of the mode that's on.	Masque l'icône du mode activé.
+Silent and vibrate	Silencieux et vibreur
+Hides the silent and vibrate icon.	Masque l'icône du silencieux et du vibreur.
+Data Saver	Économiseur de données
+Hides the Data Saver icon.	Masque l'icône de l'Économiseur de données.
+Headphones	Écouteurs
+Hides the icon for wired headphones.	Masque l'icône des écouteurs filaires.
+Connected display	Écran connecté
+Hides the icon for a connected screen.	Masque l'icône d'un écran connecté.
+Work profile	Profil professionnel
+Hides the briefcase shown in work apps.	Masque la mallette affichée dans les applis professionnelles.
+Alarm icon until it's close	Alarme, jusqu'à ce qu'elle approche
+Shows the alarm icon only when your next alarm is this close.	L'icône d'alarme ne s'affiche que si votre prochaine alarme est aussi proche.
+Quick settings	Réglages rapides
+Picture at the top	Image en haut
+A picture behind the clock and buttons that fades into the panel.	Une image derrière l'heure et les boutons, qui se fond dans le panneau.
+Picture strength	Intensité de l'image
+How clear the picture is.	La netteté de l'image.
+Mobile data usage	Données mobiles utilisées
+Shows how much mobile data you've used, under the buttons.	Une ligne sous les boutons avec les données mobiles que vous avez utilisées.
+Buttons per row	Boutons par rangée
+How many small buttons fit side by side.	Le nombre de petits boutons qui tiennent côte à côte.
+Rows per page	Rangées de boutons
+How many rows of buttons one page shows.	Le nombre de rangées qu'affiche une page des Réglages rapides.
+Button shape	Forme des boutons
+Choose one shape for every button in Quick settings.	Tous les boutons des Réglages rapides prennent cette forme.
+Show percentages	Pourcentages sur les curseurs
+Shows the percentage on the brightness and volume sliders.	Les curseurs de luminosité et de volume affichent leur pourcentage.
+Close after tapping a button	Fermer après un appui sur un bouton
+Quick settings closes by itself after you tap a button.	Les Réglages rapides se ferment d'eux-mêmes après un appui sur un bouton.
+Media player	Lecteur multimédia
+Straight progress bar	Barre de progression droite
+Replaces the wavy progress bar with a straight one while music plays.	Pas de vague sur la barre de progression pendant la lecture.
+Hide the speaker's name	Seulement l'icône du haut-parleur
+Shows only the icon of your speaker or headphones, so long song names fit better.	Masque le nom du haut-parleur ou des écouteurs, pour laisser de la place aux longs titres.
+How long pop-ups stay	Durée des notifications en haut
+How long a new notification stays at the top of the screen.	Le temps avant qu'une nouvelle notification disparaisse d'elle-même en haut.
+Expanded notifications	Notifications ouvertes en entier
+Shows the whole text of every notification, so you don't have to pull them down one by one.	Les notifications affichent tout leur texte sans les dérouler une par une.
+Quiet while you use your phone	Discret quand vous utilisez le téléphone
+Notifications stay silent while you're using your phone. Calls and alarms still ring.	Les notifications ne sonnent pas et ne vibrent pas quand l'écran est allumé et déverrouillé. Les appels et les alarmes, si.
+Charging power and temperature	Puissance de charge et température
+Shows the watts and battery temperature next to the charging text.	Les watts et la température de la batterie à côté du texte de charge sur l'écran de verrouillage.
+Double tap an empty spot on the lock screen.	Appuyez deux fois sur un endroit vide de l'écran de verrouillage.
+Hide the status bar	Masquer la barre d'état
+Removes the carrier, icons and battery from the top of the lock screen.	Pas d'opérateur, d'icônes ni de batterie en haut de l'écran de verrouillage.
+Hide the unlock hint	Masquer l'aide au déverrouillage
+Hides "Swipe up to open" at the bottom of the lock screen.	Masque « Balayer vers le haut pour ouvrir » en bas de l'écran de verrouillage.
+No PIN every 72 hours	Empreinte sans le code des 72 heures
+Your fingerprint keeps working, without the PIN Android asks for every 3 days. It still asks after a restart.	Votre empreinte continue de fonctionner. Android ne demandera pas votre code tous les 3 jours, mais toujours après un redémarrage.
+Volume keys	Touches de volume
+Volume keys control media	Les touches de volume règlent le multimédia
+The volume keys always change the media volume, even when nothing's playing. Calls keep their own volume.	Les touches de volume changent toujours le volume multimédia, même quand rien n'est en lecture. Les appels gardent leur propre volume.
+First press changes the volume	Le premier appui change le volume
+The first press changes the volume right away, instead of only showing the slider.	Le premier appui change déjà le volume, au lieu d'afficher seulement le curseur.
+Media volume steps	Niveaux du volume multimédia
+More steps change the volume less with each press. Restart your phone after you change it.	Avec plus de niveaux, chaque appui change moins le volume. Redémarrez votre téléphone après l'avoir modifié.
+Hold to change songs	Maintenir pour changer de morceau
+While music plays with the screen off, hold volume up for the next song and volume down for the previous one.	Écran éteint et musique en lecture, maintenez volume + pour le morceau suivant et volume - pour le précédent.
+Screenshots	Captures d'écran
+Silent screenshots	Captures d'écran sans son
+No camera sound when you take a screenshot.	Pas de bruit d'appareil photo lors d'une capture d'écran.
+No wave when you plug in	Pas de vague au branchement
+Hides the light that spreads over the screen when your phone starts charging.	Masque la lumière qui se répand sur l'écran quand la charge commence.
+No loud volume warning	Pas d'alerte de volume élevé
+Turn your headphones up without the warning. Loud sound over a long time can damage your hearing.	Montez le son de vos écouteurs sans l'alerte auditive. Un son fort pendant longtemps peut abîmer votre audition.
+Screen	Écran
+Rotate upside down	Rotation à l'envers
+With auto-rotate on, the screen also turns when your phone is upside down.	Avec la rotation automatique, l'écran tourne aussi quand vous tenez le téléphone à l'envers.
+Hide the rotate button	Masquer le bouton de rotation
+Hides the round button that shows up when you turn your phone while rotation is locked.	Aucun bouton rond n'apparaît quand vous tournez le téléphone avec la rotation verrouillée.
+Size of the gesture bar	Taille de la barre de gestes
+Changes the line at the bottom of the screen. Gestures still work.	La ligne en bas de l'écran. Les gestes continuent de fonctionner.
+Color of the gesture bar	Couleur de la barre de gestes
+Colors the line at the bottom of the screen, in every app.	La ligne en bas de l'écran prend cette couleur dans toutes les applis.
+Animation speed	Vitesse de toutes les animations
+How fast windows and pages move, in every app.	La vitesse des fenêtres et des pages dans toutes les applis.
+Battery Saver keeps your theme	L'Économiseur de batterie garde votre thème
+Battery Saver won't switch your phone to the dark theme.	L'Économiseur de batterie n'active plus le thème sombre.
+Touch through overlays	Appuyer à travers les superpositions
+Buttons still work under see-through overlays like screen filters. Android normally blocks those touches.	Les boutons fonctionnent sous les superpositions transparentes, comme les filtres d'écran. Android bloque ces appuis par défaut.
+Screenshots without the status bar	Captures sans la barre d'état
+Leaves the time and icons at the top out of your screenshots.	L'heure et les icônes du haut n'apparaissent pas dans vos captures.
+Pop-ups	Fenêtres pop-up
+No low battery message	Pas de message de batterie faible
+Hides the pop-up when your battery is low. The battery icon still turns red.	Masque le message quand la batterie est faible. L'icône de la batterie devient toujours rouge.
+Skip the device log question	Pas de question sur les journaux
+Apps you've given log access can read logs without asking every time.	Les applis autorisées à lire les journaux le font sans la fenêtre à chaque fois.
+No clipboard message	Pas de message du presse-papiers
+Hides the message that says an app pasted from your clipboard.	Masque le message indiquant qu'une appli a collé depuis votre presse-papiers.
+Links and menus	Liens et menus
+Open links in any app	Les liens s'ouvrent dans vos applis
+Links offer every app that can open them, not just the ones the website approved.	Les liens proposent toutes les applis capables de les ouvrir, pas seulement celles approuvées par le site.
+Hide apps from every share menu	Masquer des applis de tous les menus de partage
+Leave out the apps you never share to.	Choisissez les applis avec lesquelles vous ne partagez jamais.
+Hide apps from Open with	Masquer des applis de « Ouvrir avec »
+Leave out the apps you never open files or links with. They still show if nothing else can open a file.	Choisissez les applis avec lesquelles vous n'ouvrez jamais de fichiers ou de liens. Si aucune autre ne peut ouvrir un fichier, elles s'affichent quand même.
+Hide apps from the text menu	Masquer des applis du menu de texte
+Leave out the apps that add buttons you don't use when you select text.	Choisissez les applis qui ajoutent des boutons inutiles quand vous sélectionnez du texte.
+Workspace	Espace de travail
+Swipe diagonally from a bottom corner and your last apps open together: a large one and up to four small ones, all live. Tap a small one to swap it, pull it down to close it, swipe up from the bottom to leave. The assistant then uses the other corner.	Balayez en diagonale depuis un coin inférieur et vos dernières applis s'ouvrent ensemble : une grande et jusqu'à quatre petites, toutes actives. Appuyez sur une petite pour l'échanger, tirez-la vers le bas pour la fermer. Balayez vers le haut depuis le bas pour quitter. L'assistant utilise alors l'autre coin.
+Bubbles	Bulles
+Always open in a bubble	Toujours ouvrir dans une bulle
+The apps you choose open in a bubble over whatever you're doing.	Les applis choisies s'ouvrent dans une bulle au-dessus de l'appli que vous utilisez.
+Links open in a bubble	Liens dans une bulle
+Links you tap open in a bubble, so you never leave the app you're in.	Appuyez sur un lien dans une appli : il s'ouvre dans une bulle et vous restez où vous étiez.
+Share in a bubble	Partager dans une bulle
+The app you share to opens in a bubble, so you never leave the app you're in.	L'appli avec laquelle vous partagez s'ouvre dans une bulle et vous restez où vous étiez.
+Private apps	Applis privées
+Hide apps from recents	Masquer des applis des récentes
+The apps you choose disappear from recents when you leave them.	Les applis choisies n'apparaissent plus dans les récentes une fois que vous les quittez.
+Settings app	Appli Paramètres
+Never turn off the screen	Ne jamais éteindre l'écran
+Adds Never to the screen timeout list in Settings.	Ajoute Jamais à la liste de mise en veille de l'écran dans les Paramètres.
+More details in App info	Plus de détails dans Infos sur l'appli
+Adds the exact version, the Android it was made for, when it was installed and which app installed it.	En bas des infos sur l'appli : la version exacte, l'Android visé, quand elle a été installée et par quelle appli.
+Straight to the app's permission	Directement à l'autorisation de l'appli
+When an app asks to show over other apps, Settings opens its switch instead of the whole list.	Quand une appli demande à s'afficher par-dessus les autres, les Paramètres ouvrent son bouton au lieu de toute la liste.
+Straight to the accessibility switch	Directement au bouton d'accessibilité
+When an app asks for accessibility access, Settings opens its page instead of the whole list.	Quand une appli demande l'accès à l'accessibilité, les Paramètres ouvrent sa page au lieu de toute la liste.
+Turn off by itself	Se désactive tout seul
+Private DNS with a VPN	DNS privé avec un VPN
+Turns off while a VPN is connected and comes back afterwards.	Se désactive tant qu'un VPN est connecté, puis revient.
+Turns off after this long with nothing connected.	Se désactive quand rien n'est connecté pendant cette durée.
+Turns off after this long without a connection.	Se désactive quand il n'est pas connecté pendant cette durée.
+Turns off after nobody was connected for this long.	Se désactive quand personne n'est connecté pendant cette durée.
+Movements	Mouvements
+Shake twice for the flashlight	Secouer deux fois pour la lampe
+Two quick chops with your phone in hand turn the flashlight on or off. With the screen off, pick up your phone first.	Deux coups rapides, téléphone en main, allument ou éteignent la lampe. Écran éteint, prenez d'abord votre téléphone en main.
+Twist twice for the camera	Tourner deux fois pour l'appareil photo
+Turn your wrist quickly, twice, and the camera opens, also when your phone is locked.	Tournez vite le poignet, deux fois, et l'appareil photo s'ouvre, même téléphone verrouillé.
+Movement strength	Force du mouvement
+Lighter reacts sooner. Stronger avoids accidents.	Plus léger réagit plus vite. Plus fort évite les déclenchements par accident.
+Touch lock	Verrouillage tactile
+Add its Quick settings tile. One tap and the screen ignores touches, for children, videos and wet hands. Press the power button to unlock it.	Ajoutez sa tuile dans les Réglages rapides. Un appui et l'écran ignore les touchers, pour les enfants, les vidéos et les mains mouillées. Appuyez sur le bouton Marche/Arrêt pour le déverrouiller.
+Day	Jour
+Date	Date
+Day and date	Jour et date
+Watts	Watts
+Temperature	Température
+Watts and temperature	Watts et température
+Together	Ensemble
+Upload and download	Envoi et réception
+Always shown	Toujours affichée
+Only a dot	Seulement un point
+1 hour	1 heure
+3 hours	3 heures
+6 hours	6 heures
+12 hours	12 heures
+24 hours	24 heures
+Your wallpaper	Votre fond d'écran
+Your own picture	Votre propre image
+Soft	Douce
+This week	Cette semaine
+This month	Ce mois-ci
+Rounded	Arrondie
+Squares	Carrés
+Round	Ronde
+2 seconds	2 secondes
+8 seconds	8 secondes
+1 minute	1 minute
+15 steps	15 niveaux
+30 steps	30 niveaux
+50 steps	50 niveaux
+75 steps	75 niveaux
+Short	Courte
+Long	Longue
+Faster	Plus rapide
+Much faster	Beaucoup plus rapide
+Fastest	Le plus rapide
+Slower	Plus lent
+Right corner	Coin droit
+Left corner	Coin gauche
+Both corners	Les deux coins
+Only from its Quick settings button	Seulement depuis son bouton des Réglages rapides
+Lighter	Plus léger
+Stronger	Plus fort
+Teal	Bleu canard
+5 minutes	5 minutes
+10 minutes	10 minutes
+30 minutes	30 minutes
+2 hours	2 heures
+Saved. The share menu is shorter now.	Enregistré. Le menu de partage est plus court.
+Saved. Open with is shorter now.	Enregistré. « Ouvrir avec » est plus court.
+Saved. The menu changes the next time an app opens.	Enregistré. Le menu change à la prochaine ouverture d'une appli.
+Saved. These apps open in a bubble now.	Enregistré. Ces applis s'ouvrent maintenant dans une bulle.
+Saved. These apps no longer show up in recents.	Enregistré. Ces applis n'apparaissent plus dans les récentes.
+Privacy & Security stayed empty without a screen lock	Confidentialité et sécurité restait vide sans verrouillage de l'écran
+Status bar	Barre d'état
+Hide icons	Masquer des icônes
+Quick settings and notifications	Réglages rapides et notifications
+Sound	Son
+System	Système
+Movements and Touch lock	Mouvements et verrouillage tactile
+The clock, network speed, icons and touches at the top.	L'heure, la vitesse du réseau, les icônes et les gestes tactiles en haut.
+Choose what the status bar doesn't show.	Choisissez ce que la barre d'état n'affiche pas.
+Your picture at the top, data used, extra buttons and pop-ups.	Votre image en haut, les données utilisées, d'autres boutons et les notifications en haut.
+Charging info, double tap and your fingerprint.	Infos de charge, double appui et votre empreinte.
+Volume keys and headphones.	Touches de volume et écouteurs.
+Rotation, gesture bar, animations, pop-ups and menus.	Rotation, barre de gestes, animations, pop-ups et menus.
+Shake, twist, and a screen that ignores touches.	Secouer, tourner, et un écran qui ignore les touchers.
+Icons	Icônes
+Choose what the status bar doesn't show	Choisissez ce que la barre d'état n'affiche pas
+Seconds	Secondes
+Your picture	Votre image
+Choose a picture	Choisir une image
+For the top of Quick settings	Pour le haut des Réglages rapides
+More buttons	Plus de boutons
+Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.	Déroulez les Réglages rapides, appuyez sur le crayon et ajoutez-les : Verrouillage tactile, Écran toujours allumé, Garder l'écran allumé, Éteindre l'écran, Curseur de volume, Capture d'écran, DNS privé, Données mobiles, Wi-Fi, Notifications en haut, Synchronisation auto, Volume des applis, 5G, Ouvrir dans une bulle et Espace de travail.
+Press the power button. It also ends by itself when a call or an alarm rings.	Appuyez sur le bouton Marche/Arrêt. Il se termine aussi tout seul quand un appel ou une alarme sonne.
+Switch (,.) with (<>) on ?123	Remplacer (,.) par (<>) sur ?123
+After tapping ?123, the keys beside space type < and >	Après un appui sur ?123, les touches à côté d'espace tapent < et >
+Shake for the flashlight, twist for the camera	Secouer pour la lampe, tourner pour l'appareil photo
+Clock, network speed, icons and touches	Heure, vitesse du réseau, icônes et gestes tactiles
+A picture at the top, data used and pop-ups	Une image en haut, les données utilisées et les notifications en haut
+Charging info, double tap and fingerprint	Infos de charge, double appui et empreinte
+Volume keys and headphones	Touches de volume et écouteurs
+Rotation, animations, pop-ups and menus	Rotation, animations, pop-ups et menus
+Saved. Pull down Quick settings to see it.	Enregistré. Déroulez les Réglages rapides pour la voir.
+This picture couldn't be opened	Impossible d'ouvrir cette image
+Not available on this Android version.	Non disponible sur cette version d'Android.
+Turn it on in Pixel Suite	Activez-le dans Pixel Suite
+Keep screen on	Garder l'écran allumé
+Until you lock your phone	Jusqu'au verrouillage du téléphone
+Volume panel	Panneau du volume
+Private DNS	DNS privé
+Your provider	Votre fournisseur
+Mobile data	Données mobiles
+Notifications stay quiet	Les notifications restent silencieuses
+Turn off the screen	Éteindre l'écran
+Open in a bubble	Ouvrir dans une bulle
+Touch is locked. Press the power button to unlock it	L'écran tactile est verrouillé. Appuyez sur le bouton Marche/Arrêt pour le déverrouiller
+Touch works again	L'écran tactile fonctionne à nouveau
+Never	Jamais
+Version code {0}	Code de version {0}
+Made for Android {0}, needs {1} or newer	Conçue pour Android {0}, nécessite {1} ou plus récent
+Installed {0}	Installée {0}
+Updated {0}	Mise à jour {0}
+Installed by {0}	Installée par {0}
+Pixel Suite options	Options de Pixel Suite
+Share, open and text menus	Menus de partage, d'ouverture et de texte
+WhatsApp calls from dialer	Appels WhatsApp depuis le téléphone
+Gboard+ after a restart	Gboard+ après un redémarrage
+Night filter	Filtre de nuit
+Nothing happens: the filter blocks the tap	Rien ne se passe : le filtre bloque l'appui
+PIN required after 72 hours	Code requis après 72 heures
+Use this app	Utiliser cette appli
+Display over other apps	Afficher par-dessus d'autres applis
+Select some text here	Sélectionnez du texte ici
+Your music	Votre musique
+Swipe up to open	Balayer vers le haut pour ouvrir
+Listening loudly may damage your hearing	Écouter fort peut abîmer votre audition
+Evening drive	Balade du soir
+Day {0}	Jour {0}
+Opened	Ouverte
+{0} used this week	{0} utilisés cette semaine
+Media	Multimédia
+First press	Premier appui
+Battery saver	Économiseur de batterie
+Meeting moved to 4 pm	Réunion déplacée à 16 h
+Open with	Ouvrir avec
+{0} used this month	{0} utilisés ce mois-ci
+Ringtone	Sonnerie
+Second press	Deuxième appui
+Don't allow	Ne pas autoriser
+Allow once	Autoriser une fois
+Allow access to all device logs?	Autoriser l'accès à tous les journaux de l'appareil ?
+pasted from your clipboard	a collé depuis votre presse-papiers
+Battery low: 20% left	Batterie faible : il reste 20 %
+Morning light	Lumière du matin
+Add an app	Ajouter une appli
+Full screen	Plein écran
+Close this app	Fermer cette appli
+Hide icon: Bluetooth	Masquer l'icône : Bluetooth
+Hide icon: Wi-Fi	Masquer l'icône : Wi-Fi
+Hide icon: Mobile signal	Masquer l'icône : Signal mobile
+Hide icon: Airplane mode	Masquer l'icône : Mode Avion
+Hide icon: VPN	Masquer l'icône : VPN
+Hide icon: Hotspot	Masquer l'icône : Point d'accès
+Hide icon: Modes and Do Not Disturb	Masquer l'icône : Modes et Ne pas déranger
+Hide icon: Silent and vibrate	Masquer l'icône : Silencieux et vibreur
+Hide icon: Data Saver	Masquer l'icône : Économiseur de données
+Hide icon: Headphones	Masquer l'icône : Écouteurs
+Hide icon: Connected display	Masquer l'icône : Écran connecté
+Hide icon: Work profile	Masquer l'icône : Profil professionnel
+Side spacing	Espace sur les côtés
+Move the clock and icons closer to the edges of the screen, or further in.	Rapproche l'heure et les icônes des bords de l'écran, ou les éloigne vers l'intérieur.
+Closer to the edges	Plus près des bords
+Further in	Plus à l'intérieur
+Even further in	Encore plus à l'intérieur
+Around the camera	Autour de l'appareil photo
+Camera island	Îlot de l'appareil photo
+Calls, timers, music, the flashlight and charging show around the camera. Tap it for the controls.	Les appels, les minuteurs, la musique, la lampe torche et la charge s'affichent autour de l'appareil photo. Appuyez dessus pour les commandes.
+Hides the battery icon. Quick settings still shows it.	Masque l'icône de la batterie. Les Réglages rapides l'affichent toujours.
+Active button color	Couleur des boutons activés
+Buttons you turned on in Quick settings get this color.	Les boutons activés dans les Réglages rapides prennent cette couleur.
+Edge light	Lumière sur les bords
+Lights up the edge of your screen when a notification arrives.	Le bord de l'écran s'illumine quand une notification apparaît.
+The app's color	La couleur de l'appli
+Start recordings instantly	Les enregistrements d'écran démarrent aussitôt
+Skips the countdown before a screen recording.	Pas de compte à rebours avant l'enregistrement.
+Each app	Chaque appli
+Volume for each app	Volume de chaque appli
+Set how loud every app plays. Add the App volume button to Quick settings, then tap it while something is playing.	Réglez le volume de chaque appli. Ajoutez le bouton Volume des applis aux Réglages rapides, puis appuyez dessus pendant la lecture.
+Back swipe	Balayage de retour
+Back swipe area	Où balayer pour revenir
+Swipes on the rest of the edge go to the app, for example to open its menu.	Les balayages sur le reste du côté vont à l'appli, par exemple pour ouvrir son menu.
+The whole side	Tout le côté
+Lower two thirds	Deux tiers du bas
+Lower half	Moitié du bas
+Upper two thirds	Deux tiers du haut
+Upper half	Moitié du haut
+Back without vibration	Retour sans vibration
+Turns off the vibration when you swipe back.	Revenir en balayant ne vibre plus.
+App volume	Volume des applis
+Play something first. Every app with sound shows up here.	Lancez d'abord une lecture. Toutes les applis qui ont du son apparaissent ici.
+4G is used	4G utilisée
+Hang up	Raccrocher
+Hide icon: Battery	Masquer l'icône : Batterie
+Hotspot with USB and files	Point d'accès avec USB et fichiers
+While your hotspot is on, a USB cable can share your internet and your files at the same time.	Quand votre point d'accès est activé, un câble USB partage à la fois votre connexion Internet et vos fichiers.
+Battery style	Style de la batterie
+Choose how the battery looks in the status bar.	L'apparence de la batterie dans la barre d'état.
+Circle and percentage	Cercle et pourcentage
+Percentage	Pourcentage
+{0} (Default)	{0} (Par défaut)
+Pick your own color	Choisir votre propre couleur
+Color code	Code couleur
+Use this color	Utiliser cette couleur
+Color wheel	Roue des couleurs
+Brightness	Luminosité
+Wallet	Wallet
+Hold three fingers to crop	Maintenir trois doigts pour rogner
+Draw the area with your finger	Tracez la zone avec le doigt
+Share without saving	Partager sans enregistrer
+The picture couldn't be saved	Impossible d'enregistrer l'image
+Open picture	Ouvrir l'image
+Colors the buttons that are on, and the brightness slider.	Les boutons activés et le curseur de luminosité prennent cette couleur.
+Volume slider color	Couleur des curseurs de volume
+Colors the volume slider and every slider in the volume panel.	Le curseur de volume et tous ceux du panneau du volume prennent cette couleur.
+Hides the wave of light on the lock screen and home screen when you start charging.	Masque la lumière qui se répand sur l'écran quand le téléphone commence à charger (écran de verrouillage/écran d'accueil).
+Every app that's playing gets its own slider. Press a volume key and tap the button above the slider, or tap App volume in Quick settings.	Appuyez sur une touche de volume puis sur le bouton au-dessus du curseur, ou sur Volume des applis dans les Réglages rapides. Chaque appli qui joue du son a son propre curseur.
+Bluetooth button turns it off completely	Le bouton Bluetooth le désactive vraiment
+Tapping Bluetooth in Quick settings turns it off in Settings too, not just until tomorrow.	Toucher Bluetooth dans les Réglages rapides désactive aussi l'interrupteur dans les Paramètres, pas seulement jusqu'à demain.
+Wi-Fi button turns it off completely	Le bouton Wi-Fi le désactive vraiment
+Tapping Wi-Fi in Quick settings turns it off in Settings too, instead of just leaving the network.	Toucher Wi-Fi dans les Réglages rapides désactive aussi l'interrupteur dans les Paramètres, au lieu de seulement quitter le réseau.
+Bluetooth button	Bouton Bluetooth
+Wi-Fi button	Bouton Wi-Fi
+Open camera	Ouvrir l'appareil photo
+Open Wallet	Ouvrir Wallet
+Shake twice	Secouer deux fois
+Make two quick chops with your phone in hand. Shake again to turn it off or close it.	Deux secousses rapides, téléphone en main. Secouez encore pour éteindre ou fermer.
+Twist twice	Tourner deux fois
+Turn your wrist twice, quickly. Twist again to turn it off or close it.	Tournez vite le poignet deux fois. Tournez encore pour éteindre ou fermer.
+The screen ignores every touch, for kids, videos or wet hands. Add its Quick settings tile to turn it on, and choose below how to end it.	Ajoutez son bouton aux Réglages rapides. D'un appui, l'écran ignore le toucher, pour les enfants, les vidéos et les mains mouillées. Choisissez ci-dessous comment en sortir.
+Power button	Bouton Marche/Arrêt
+One press ends Touch lock.	Appuyez une fois pour mettre fin au verrouillage tactile.
+Power button twice	Bouton Marche/Arrêt deux fois
+The screen stays on. A single press turns it off as usual, and touch stays locked.	L'écran reste allumé. Un seul appui l'éteint comme d'habitude et le tactile reste verrouillé.
+Volume up twice	Volume + deux fois
+Press volume up twice quickly.	Appuyez vite deux fois sur Volume +.
+Volume down twice	Volume − deux fois
+Press volume down twice quickly.	Appuyez vite deux fois sur Volume −.
+Hold three fingers on the screen, pick an area, then save or share just that part.	Maintenez trois doigts sur l'écran, choisissez une zone, puis enregistrez ou partagez juste cette partie.
+Save without tapping	Capturer sans appuyer
+Draw the area with your finger. A second and a half after you let go, it's saved by itself.	Tracez la zone avec le doigt. Une seconde et demie après avoir relâché, elle s'enregistre toute seule.
+Google feed on the lock screen	Flux Google sur l'écran de verrouillage
+Open stories without unlocking	Ouvrir les articles sans déverrouiller
+Volume slider	Curseur de volume
+Run a test	Lancer un test
+Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.	Secouez ou tournez deux fois, aussi vite ou lentement que vous voulez. Continuez et cela s'allume et s'éteint encore.
+Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.	Secouez ou tournez encore pour fermer l'appareil photo ou Wallet. Vous revenez où vous étiez, aussi sur l'écran de verrouillage.
+With the screen off, pick up your phone first.	Si l'écran est éteint, prenez d'abord le téléphone en main.
+Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.	Le verrouillage tactile s'arrête aussi tout seul quand un appel ou une alarme sonne. Si tout est désactivé, le bouton Marche/Arrêt y met toujours fin.
+Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.	Lampe de poche : appuyez deux fois sur Marche/Arrêt pour l'allumer ou l'éteindre, même verrouillé. Appareil photo ouvre l'appareil photo.
+Wallet opens Google Wallet.	Wallet ouvre Google Wallet.
+Hide apps	Masquer des applis
+Always loaded, one swipe from your home screen.	Toujours chargé, à un balayage de votre écran d'accueil.
+The same feed, one swipe from your lock screen.	Le même flux, à un balayage de votre écran de verrouillage.
+Stories on the lock screen	Articles sur l'écran de verrouillage
+Stories and apps from the feed open right on the lock screen, in your default browser. Your Google account picture needs unlocking first.	Les articles et applis du flux s'ouvrent directement sur l'écran de verrouillage, dans votre navigateur par défaut. La photo de votre compte Google demande d'abord de déverrouiller.
+Leaving a story you opened on the lock screen brings you back to the feed.	En quittant un article ouvert sur l'écran de verrouillage, vous revenez au flux.
+Choose the side for each feed. The Google feed takes the other side.	Choisissez le côté de chaque flux. Le Flux Google prend l'autre côté.
+Shake or twist for the flashlight, camera or Wallet	Secouez ou tournez pour la lampe, l'appareil photo ou Wallet
+Always ready, on the home and lock screen	Toujours prêt, sur l'écran d'accueil et de verrouillage
+More options	Plus d'options
+The same picture as your home screen.	La même image que votre écran d'accueil.
+Remove your picture	Supprimer votre image
+Touch is locked. Press the power button twice to unlock it	L'écran tactile est verrouillé. Appuyez deux fois sur le bouton Marche/Arrêt pour le déverrouiller
+Touch is locked. Press volume up twice to unlock it	L'écran tactile est verrouillé. Appuyez deux fois sur Volume + pour le déverrouiller
+Touch is locked. Press volume down twice to unlock it	L'écran tactile est verrouillé. Appuyez deux fois sur Volume − pour le déverrouiller
+Drag handles	Poignées
+Side of the handle	Côté de la poignée
+Both sides	Les deux côtés
+Height of the handle	Hauteur de la poignée
+Bottom	En bas
+Barely visible	À peine visible
+Sensitivity	Sensibilité
+Longer swipe	Balayage plus long
+Shorter swipe	Balayage plus court
+Size of the corner	Taille du coin
+Along the bottom	Le long du bas
+Corner only	Coin seulement
+To the middle	Jusqu'au milieu
+Up the side	Le long du côté
+Past the middle	Au-delà du milieu
+Pull a dragger from the edge and your apps open side by side, all running. Tap the plus to add one, and it keeps the place you give it. Tap a small app to make it large, pull it down to remove it, or hold it to pin it. Swipe the same way, press Back or swipe up to close.	Tirez l'une de ses poignées et vos applis s'ouvrent côte à côte, toutes actives. Ajoutez-les avec le plus : chacune garde la place que vous lui donnez. Appuyez sur une petite ou glissez le doigt dessus et elle passe au premier plan, tirez-la vers le bas pour la retirer, maintenez-la pour l'épingler. Le même geste le referme, Retour et un glissement vers le haut aussi. Vous revenez là où vous étiez.
+No app found	Aucune appli trouvée
+Calls	Appels
+Who you're talking to and for how long.	Avec qui vous parlez et depuis combien de temps.
+Timers and stopwatches	Minuteurs et chronomètres
+Music and videos	Musique et vidéos
+What's playing, with its picture.	Ce qui est en lecture, avec son image.
+While your flashlight is on.	Quand votre lampe torche est allumée.
+Charging	Charge
+Your battery level for a moment when you plug in.	Le niveau de batterie un instant quand vous branchez le chargeur.
+Shows calls, timers, music, the flashlight and charging around the camera. Tap it for controls, and choose below what it shows.	Les appels, les minuteurs, la musique, la lampe torche et la charge s'affichent autour de l'appareil photo. Appuyez dessus pour les commandes et choisissez ci-dessous ce qui s'affiche.
+Hold three fingers still until the screen dims, drag them over the area and lift them. Then save or share just that part.	Gardez trois doigts immobiles jusqu'à ce que l'écran s'assombrisse, faites-les glisser sur la zone et levez-les. Enregistrez ou partagez ensuite juste cette partie.
+Drag your fingers over the area	Faites glisser vos doigts sur la zone
+More steps mean smaller changes with each press. Works right away.	Avec plus de niveaux, chaque appui change moins le volume. Effet immédiat.
+Never turn off	Ne jamais désactiver
+Turns off after this long with nobody connected. Choose Never turn off to keep it on until you turn it off.	Se désactive quand personne n'est connecté pendant cette durée. Avec « Ne jamais désactiver », il reste actif jusqu'à ce que vous le désactiviez.
+Feeds	Flux
+Your widgets and the Google feed, left and right	Vos widgets et le flux Google, à gauche et à droite
+A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.	Une page de vos propres widgets et le flux Google, à un balayage de l'écran d'accueil et de l'écran de verrouillage. Utilisez les deux, un seul ou aucun.
+Enable Widgets feed	Activer le flux de widgets
+Enable Google feed	Activer le flux Google
+Without unlocking	Sans déverrouiller
+With both feeds on, they sit on opposite sides. Move one and the other changes sides too.	Quand les deux flux sont activés, ils sont de chaque côté. Déplacez-en un et l'autre change aussi de côté.
+The Google feed takes the other side.	Le flux Google prend l'autre côté.
+The Google feed comes in from this side.	Le flux Google arrive de ce côté.
+The Widgets feed comes in from this side.	Le flux de widgets arrive de ce côté.
+The Widgets feed comes in from this side, the Google feed from the other.	Le flux de widgets arrive de ce côté, le flux Google de l'autre.
+To close a feed, swipe it back the way it came, go back or swipe up.	Pour fermer un flux, repoussez-le d'où il vient, revenez en arrière ou balayez vers le haut.
+The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.	Le flux Google reste prêt en arrière-plan : il arrive aussitôt, sans rien par-dessus votre fond d'écran.
+Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.	Les articles et applis du flux Google s'ouvrent sur l'écran de verrouillage, dans votre navigateur par défaut. Votre photo de compte Google demande d'abord de déverrouiller.
+Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.	Tirez vers le bas en haut du flux pour rechercher. Calculs, conversions et appels fonctionnent aussitôt. Ouvrir une appli demande toujours votre empreinte.
+Tap an app to open it	Appuyez sur une appli pour l'ouvrir
+Keep widgets up to date	Garder les widgets à jour
+Widgets follow light and dark mode, stay visible while their app updates, and refresh when they're empty.	Chaque widget suit le mode clair et sombre, garde ce qu'il affiche pendant la mise à jour de son appli et est redemandé s'il est vide.
+Widgets	Widgets
+Light mode	Mode clair
+Dark mode, widget too	Mode sombre, le widget aussi
+Dark mode, widget stuck	Mode sombre, widget bloqué
+Lights	Lumières
+Door	Porte
+Heating	Chauffage
+All new	Tout nouveau
+The NEW Android Auto	Le NOUVEL Android Auto
+Google's new look for your car: edge-to-edge maps, widgets, light and dark themes, quick settings and a new Gemini.	Le tout nouveau style de Google : cartes bord à bord, widgets, clair et sombre, réglages rapides et un nouveau Gemini.
+Every app	Toutes les applis
+Any app in your car	N'importe quelle appli dans la voiture
+Every app on your phone opens on your car's screen while you're parked, with its phone layout. Your phone stays free for something else. If you drive off, what you had open comes back when you park again.	Chaque appli de votre téléphone s'ouvre sur l'écran de la voiture quand vous êtes garé, avec sa présentation de téléphone. Votre téléphone reste libre pour autre chose. Si vous repartez, ce qui était ouvert revient dès que vous vous garez à nouveau.
+My apps	Mes applis
+The apps you choose get their own tab in your car. Needs Any app in your car.	Les applis choisies ont leur propre onglet dans la voiture. Nécessite « N'importe quelle appli dans la voiture ».
+Saved. Your car shows them right away.	Enregistré. Votre voiture les affiche aussitôt.
+My phone in your car	Mon téléphone dans la voiture
+Your whole phone on your car's screen, and you use it there by touch. It's called My phone, next to your apps. Needs Any app in your car.	Tout votre téléphone sur l'écran de la voiture, et vous l'y utilisez au toucher. Il s'appelle « Mon téléphone », à côté de vos applis. Nécessite « N'importe quelle appli dans la voiture ».
+Hide car apps	Masquer des applis de la voiture
+Choose which apps to leave out of your car's app list, even Google's own.	Choisissez ce que la liste d'applis de la voiture laisse de côté, y compris les entrées de Google.
+Saved. Your car shows it right away.	Enregistré. Votre voiture l'affiche aussitôt.
+Landscape apps	Applis en paysage
+The apps you choose start sideways in your car and fill its screen, even if they're made for a phone held upright. Needs Any app in your car.	Les applis choisies démarrent à l'horizontale dans la voiture et remplissent l'écran, même si elles sont faites pour un téléphone tenu droit. Nécessite « N'importe quelle appli dans la voiture ».
+Saved. It counts the next time you open the app in your car.	Enregistré. Valable la prochaine fois que vous ouvrez l'appli dans la voiture.
+Pin apps	Épingler des applis
+Choose the small apps on your car's bar and put them in any order.	Les petites applis de la barre de votre voiture : choisissez-les et rangez-les dans votre ordre.
+Split view	Écran partagé
+Two apps side by side on your car's screen, with one tap. In your car you also make a pair by dropping one app on another. Needs Any app in your car.	Deux applis côte à côte sur l'écran de la voiture, en un geste. Dans la voiture, vous formez aussi une paire en déposant une appli sur une autre. Nécessite « N'importe quelle appli dans la voiture ».
+Map card	Fiche de la carte
+Video while driving	Vidéo en conduisant
+In the car	Dans la voiture
+Hotspot in your car	Point d'accès dans la voiture
+Turns on your phone's hotspot when Android Auto connects, and turns it off again when it disconnects.	Le point d'accès de votre téléphone s'active quand Android Auto se connecte et se coupe quand il se déconnecte.
+Calls with Gemini	Appels avec Gemini
+Say "Call" and a name, and your own phone app calls.	Dites « Appelle » et un nom, et votre propre appli Téléphone appelle.
+YouTube	YouTube
+No corner, only its button or draggers	Pas de coin, seulement son bouton ou les poignées
+Side draggers	Poignées sur les côtés
+They light up when you touch them. Pull one out, or just tap it, to open the Workspace.	Elles s'illuminent quand vous les touchez. Tirez-en une et l'espace de travail sort avec votre doigt, ou touchez-la simplement.
+Side dragger position	Hauteur des poignées sur les côtés
+Curved draggers	Poignées courbes
+They follow the round bottom corners of your screen. Pull one out, or just tap it, to open the Workspace.	Elles suivent les coins arrondis du bas de l'écran. Tirez-en une et l'espace de travail grandit depuis son coin, ou touchez-la simplement.
+Dragger length	Longueur des poignées
+Dragger transparency	Poignées transparentes
+Time left, or how long it's been running. Works with your Clock app.	Le temps restant, ou depuis combien de temps ça tourne. Uniquement depuis votre appli Horloge.
+Drag with the same fingers	Glisser avec les mêmes doigts
+After holding, keep your fingers down and drag up or down to mark the full width, as short or as tall as you like. Lift them when it fits.	Ne les levez pas après l'appui : glissez vers le haut ou le bas et toute la largeur est marquée, aussi basse ou haute que vous voulez. Levez-les quand c'est bon.
+Saves the picture as soon as you let go. Share, edit or delete it from the corner.	L'image s'enregistre toute seule dès que vous relâchez. Partagez-la, modifiez-la ou supprimez-la dans le coin.
+Drag your fingers up or down	Glissez les doigts vers le haut ou le bas
+Turn on The NEW Android Auto first.	Activez d'abord « Le NOUVEL Android Auto ».
+Set up Android Auto on your phone first.	Configurez d'abord Android Auto sur votre téléphone.
+Approve it in LSPosed	Approuvez dans LSPosed
+It asks in a notification. Tap here if you don't see it.	La question arrive dans une notification. Touchez ici si vous ne la voyez pas.
+Approve it in LSPosed's notification	Approuvez dans la notification de LSPosed
+Android Auto isn't on this phone	Android Auto n'est pas sur ce téléphone
+Tap to get it from the Play Store.	Touchez pour l'obtenir sur le Play Store.
+The Play Store isn't on this phone.	Le Play Store n'est pas sur ce téléphone.
+Waiting for you	En attente de vous
+Not needed now	Pas nécessaire pour l'instant
+Contacts and calls for the Google app	Contacts et appels pour l'appli Google
+That's all. No developer mode, no unknown sources, and nothing on your car changes.	C'est tout. Pas de mode développeur, pas de sources inconnues, et rien ne change dans votre voiture.
+Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.	Les deux applis sont en direct et réagissent au toucher. Elles s'ouvrent quand vous êtes garé et se ferment quand vous partez. Deux applis de navigation restent ouvertes.
+An app only runs there while you're parked. When you drive off, the card shows what it plays instead.	Une appli n'y fonctionne que quand vous êtes garé. Quand vous partez, la fiche affiche à la place ce qu'elle joue.
+The NEW look is there the next time your phone connects to your car.	Le NOUVEAU style est là dès la prochaine connexion de votre téléphone à la voiture.
+Car widgets	Widgets de la voiture
+Pick up to 6 widgets for your car's screen	Choisissez jusqu'à 6 widgets pour l'écran de la voiture
+Android Auto settings	Paramètres d'Android Auto
+Your cars, wireless and what shows on the screen	Vos voitures, le sans-fil et ce qui s'affiche à l'écran
+The first time, connect your phone to your car and follow the steps on both screens.	La première fois, connectez votre téléphone à la voiture et suivez les étapes sur les deux écrans.
+Android Auto	Android Auto
+Your phone on your car's screen	Votre téléphone sur l'écran de la voiture
+The small apps on your car's bar, in your order.	Les petites applis de la barre de votre voiture, dans votre ordre.
+Two apps side by side. Drag the divider, or tap the arrows to swap them.	Deux applis côte à côte. Faites glisser le séparateur, ou touchez les flèches pour les échanger.
+The card next to the map, with what you want in it.	La fiche à côté de la carte, avec ce que vous voulez dedans.
+Get the NEW Android Auto! Google's all-new look for your car, on your phone today.	Obtenez le NOUVEL Android Auto ! Le tout nouveau style de Google pour votre voiture, dès aujourd'hui sur votre téléphone.
+Drop it on another app to open them side by side	Déposez-la sur une autre appli pour les ouvrir côte à côte
+Twelve of them fit. Remove one in Pixel Suite first.	Il y a de la place pour douze. Retirez-en d'abord une dans Pixel Suite.
+That didn't work. Try again.	Ça n'a pas marché. Réessayez.
+It's in My apps	Elle est dans « Mes applis »
+New pair	Nouvelle paire
+Your pinned apps. Hold one to move it, tap an app below to pin it.	Vos applis épinglées. Maintenez-en une pour la déplacer, touchez une appli plus bas pour l'épingler.
+Tap an app below to pin it	Touchez une appli plus bas pour l'épingler
+Car apps	Applis de la voiture
+Your phone's apps	Applis de votre téléphone
+Turn on Any app in your car first	Activez d'abord « N'importe quelle appli dans la voiture »
+Two apps	Deux applis
+Phone app	Appli du téléphone
+Car app	Appli de la voiture
+Six apps fit on the bar. Take one off first.	La barre a de la place pour six applis. Retirez-en d'abord une.
+Your car's screen. Every option below shows on it.	L'écran de votre voiture. Chaque option ci-dessous s'y affiche.
+Your car's screen	L'écran de votre voiture
+Android Auto is off	Android Auto est désactivé
+Pick an app	Choisissez une appli
+No favorite contacts yet	Pas encore de contacts favoris
+Parked	Garé
+Driving	En route
+My phone	Mon téléphone
+The hotspot turns on with your car	Le point d'accès s'active avec votre voiture
+The hotspot stays as it is	Le point d'accès reste comme il est
+You have these two already	Vous avez déjà ces deux-là
+Twelve pairs fit. Remove one first.	Il y a de la place pour douze paires. Retirez-en d'abord une.
+Recents	Récents
+Turn on Android Auto to start.	Activez Android Auto pour commencer.
+The first tab is what the dots open.	Les points ouvrent le premier onglet.
+The keyboard keeps this size in your car.	Le clavier garde cette taille dans votre voiture.
+Drop it where you want it.	Déposez-la où vous voulez.
+Let go to open them side by side.	Relâchez pour les ouvrir côte à côte.
+Drop it on the screen to bring it back.	Déposez-la sur l'écran pour la faire revenir.
+Drop it on the screen to add it.	Déposez-la sur l'écran pour l'ajouter.
+Drop it down here to add it to My apps.	Déposez-la ici en bas pour l'ajouter à « Mes applis ».
+Drop it anywhere, or down here to hide it.	Déposez-la où vous voulez, ou ici en bas pour la masquer.
+Drop it anywhere, or down here to remove it.	Déposez-la où vous voulez, ou ici en bas pour la retirer.
+Let go to hide it from your car.	Relâchez pour la masquer dans votre voiture.
+Let go to remove it.	Relâchez pour la retirer.
+Let go to bring it back.	Relâchez pour la faire revenir.
+Let go to add it.	Relâchez pour l'ajouter.
+Drag the divider, or tap the arrows to swap the two.	Faites glisser le séparateur, ou touchez les flèches pour échanger les deux.
+Your favorite contacts. Hold one to move it.	Vos contacts favoris. Maintenez-en un pour le déplacer.
+Drag the keyboard's upper corners to resize it.	Tirez les coins supérieurs du clavier pour changer sa taille.
+Tap the app to see the keyboard.	Touchez l'appli pour voir le clavier.
+Apps close when you drive off. Navigation stays open.	Les applis se ferment quand vous partez. La navigation reste ouverte.
+Hold an app or a tab to move it. Drop an app down here to hide it.	Maintenez une appli ou un onglet pour le déplacer. Déposez une appli ici en bas pour la masquer.
+Hidden from your car. Tap an app to bring it back.	Masquées dans votre voiture. Touchez une appli pour la faire revenir.
+Tap an app to add it, or hold it and drag it where you want it.	Touchez une appli pour l'ajouter, ou maintenez-la et glissez-la où vous voulez.
+Hold an app on the screen and drop it here to add it to My apps.	Maintenez une appli sur l'écran et déposez-la ici pour l'ajouter à « Mes applis ».
+Your apps. Hold one on the screen and drop it here to add it.	Vos applis. Maintenez-en une sur l'écran et déposez-la ici pour l'ajouter.
+Car apps opens first	« Applis de la voiture » s'ouvre en premier
+My apps opens first	« Mes applis » s'ouvre en premier
+All apps opens first	« Toutes les applis » s'ouvre en premier
+Opens when you're parked	S'ouvre quand vous êtes garé
+Closed while you drive	Fermée pendant que vous conduisez
+Nothing is playing	Aucune lecture en cours
+New	Nouvelle
+Text	Texte
+On your car's bar	Sur la barre de votre voiture
+One tap away, on the left side	À un toucher, sur le côté gauche
+Remove this pair	Retirer cette paire
+Tap again to remove it	Touchez encore pour la retirer
+Two apps side by side in your car. Pick a pair, or make a new one.	Deux applis côte à côte dans votre voiture. Choisissez une paire ou créez-en une.
+Your pairs	Vos paires
+Pick two apps	Choisissez deux applis
+Change an app	Changer une appli
+This pair	Cette paire
+Open My phone on your car's screen.	Ouvrez « Mon téléphone » sur l'écran de la voiture.
+Turn on My phone in Pixel Suite.	Activez « Mon téléphone » dans Pixel Suite.
+These two apps aren't together anymore.	Ces deux applis ne sont plus ensemble.
+Open it on your car's screen.	Ouvrez-la sur l'écran de la voiture.
+Open again	Rouvrir
+Android Auto's own	Celle d'Android Auto
+Your music app, as always	Votre appli de musique, comme toujours
+What's playing on your phone	Ce qui passe sur votre téléphone
+Its picture, title and buttons, from any app	Son image, son titre et ses boutons, depuis n'importe quelle appli
+An app	Une appli
+Runs in the card while you're parked	Fonctionne dans la fiche quand vous êtes garé
+What the card next to the map shows.	Ce qu'affiche la fiche à côté de la carte.
+From which app	Depuis quelle appli
+Which app	Quelle appli
+Any app	N'importe quelle appli
+Gemini no longer opens with a swipe from the corner you use here. Everywhere else it works as usual.	Gemini ne s'ouvre plus en balayant depuis le coin utilisé ici. Partout ailleurs, il fonctionne comme d'habitude.
+Sets	Ensembles
+Set 2	Ensemble 2
+Set 3	Ensemble 3
+Set 4	Ensemble 4
+Set 5	Ensemble 5
+Set 6	Ensemble 6
+Your sets	Vos ensembles
+Opens from	S'ouvre depuis
+Draggers	Poignées
+Swipe from a corner	Balayer depuis un coin
+Work	Travail
+Different apps for work, home or anything else	Des applis différentes pour le travail, la maison ou autre chose
+Your apps side by side, in sets with their own name	Vos applis côte à côte, dans des ensembles qui ont leur nom
+Your apps side by side, one swipe away.	Vos applis côte à côte, en un seul geste.
+A name and apps for each one, and what opens it.	Un nom et des applis pour chacun, et ce qui l'ouvre.
+Tap an app to open it large. Hold it to move it.	Touchez une appli pour l'ouvrir en grand. Maintenez-la pour la déplacer.
+Add an app below	Ajoutez une appli ci-dessous
+The app you tap opens here	L'appli que vous touchez s'ouvre ici
+Remove this set	Retirer cet ensemble
+Four apps fit. Take one out first.	Il y a de la place pour quatre applis. Retirez-en d'abord une.
+Six sets fit. Remove one first.	Il y a de la place pour six ensembles. Retirez-en d'abord un.
+Left dragger	Poignée gauche
+Right dragger	Poignée droite
+Left curve	Courbe gauche
+Right curve	Courbe droite
+Quick settings button	Bouton des Réglages rapides
+The sets of your Workspace. Pick one, or make a new one.	Les ensembles de votre espace de travail. Choisissez-en un ou créez-en un.
+Name of this set. Tap to change it.	Nom de cet ensemble. Touchez pour le changer.
+New set	Nouvel ensemble
+Pick your favorites and they get their own tab in your car.	Les applis choisies ont leur propre onglet dans la voiture.
+Use your whole phone on your car's screen, by touch. You'll find it next to your apps as My phone.	Tout votre téléphone sur l'écran de la voiture, et vous l'y utilisez au toucher. Il s'appelle « Mon téléphone », à côté de vos applis.
+The apps you pick open sideways and fill your car's screen, even ones made for upright phones.	Les applis choisies démarrent à l'horizontale dans la voiture et remplissent l'écran, même si elles sont faites pour un téléphone tenu droit.
+Open two apps side by side with one tap. You can also make a pair in your car: just drop one app on another.	Deux applis côte à côte sur l'écran de la voiture, en un geste. Dans la voiture, vous formez aussi une paire en déposant une appli sur une autre.
+Show more than your music app next to the map: whatever's playing on your phone, or any app you like.	La fiche à côté de la carte affiche ce que vous voulez au lieu de votre appli de musique : ce qui passe sur votre téléphone, ou n'importe quelle appli.
+Open any app from your phone on your car's screen while you're parked. It closes when you drive off and comes back when you park again. Swipe left or right to switch tabs.	Chaque appli de votre téléphone s'ouvre sur l'écran de la voiture quand vous êtes garé, avec sa présentation de téléphone. Si vous repartez, ce qui était ouvert revient dès que vous vous garez à nouveau. Balayez vers la gauche ou la droite pour changer d'onglet.
+Apps in your car	Applis dans votre voiture
+Turned on for you	Activé pour vous
+Nothing to set here. These turn on by themselves when an option above needs them.	Rien à régler ici. Ces éléments s'activent seuls quand une option ci-dessus en a besoin.
+LSPosed asks you once. Tap Approve.	LSPosed vous demande une fois. Touchez Approve.
+So you can say "Call" and a name to Gemini.	Pour dire « Appelle » et un nom à Gemini.
+Only with Hotspot in your car.	Seulement avec « Point d'accès dans la voiture ».
+Use it at your own risk	À vos risques et périls
+RovianDev isn't responsible for any damage, accident or fine it may cause. If you turn it on, you're responsible.	RovianDev n'est responsable d'aucun dommage, accident ou amende que cette option pourrait causer. Si vous l'activez, vous en êtes responsable.
+Turn on Video while driving?	Activer « Vidéo en conduisant » ?
+Apps on your car's screen stay on while you drive, videos too. Please drive safely.	Les applis sur l'écran de la voiture restent allumées pendant que vous conduisez, les vidéos aussi. Conduisez prudemment.
+Back button above the dots	Bouton Retour au-dessus des points
+Adds a Back button to your car's bar, right above the dots. It works like Back on your phone.	Un bouton Retour juste au-dessus des points dans la barre de votre voiture, pour les applis de votre téléphone. Il fonctionne comme Retour sur le téléphone.
+Maps next to another app	Maps à côté d'une autre appli
+While you navigate, Maps keeps its map on your car's screen.	Pendant la navigation, Maps garde sa carte sur l'écran de votre voiture.
+So it keeps its map next to another app.	Pour qu'il garde sa carte à côté d'une autre appli.
+Fast app list in your car	Liste d'applis rapide dans la voiture
+Steady picture in your car	Image stable dans votre voiture
+Always show the buttons	Boutons toujours visibles
+Back and the dots stay on your car's screen, even over full-screen videos.	Le bouton retour et les points ne quittent jamais l'écran de votre voiture, même quand une vidéo est en plein écran.
+They stay, in full screen too	Ils restent, même en plein écran
+In full screen they go away	En plein écran, ils disparaissent
+Drop on another app to pair, or on the bin to remove	Déposez sur une autre appli pour l'associer, ou sur la corbeille pour la retirer
+Could not remove this shortcut	Impossible de retirer ce raccourci
+Drag either corner for width or the middle handle for height.	Faites glisser un coin pour la largeur ou la poignée centrale pour la hauteur.
+Car keyboard	Clavier de voiture
+A keyboard made for your car, with your Gboard languages and colors	Clavier auto dédié avec vos langues Gboard, le thème et des poignées libres
+A keyboard made for your car's screen, with your Gboard languages, and the size and look you like.	Un clavier dédié à l'écran de votre voiture avec vos langues Gboard, le thème et des poignées libres.
+Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.	S'affiche uniquement sur l'écran de votre voiture. Le clavier du téléphone reste intact et vos langues Gboard se synchronisent automatiquement.
+Choose how your car keyboard looks and works.	Personnalisez votre clavier dédié Android Auto.
+Appearance	Apparence
+System accent color	Couleur d'accentuation système
+Uses your phone's colors	Suit le thème dynamique de votre téléphone
+Background	Arrière-plan
+Glass	Verre
+Key shape	Forme des touches
+Sharp	Droit
+Pill	Pilule
+Key borders	Bordures des touches
+Size and draggers	Taille et poignées
+Letters and icons	Lettres et icônes
+Corners	Coins
+Free position	Position libre
+Drag the keyboard anywhere on your car screen	Déplacez le clavier n'importe où sur l'écran
+Reset size and position	Réinitialiser la taille et la position
+Keyboard size and position reset	Taille et position du clavier réinitialisées
+Typing and layout	Saisie et disposition
+Number row	Ligne de chiffres
+Always show 1–0 above the letters	Toujours afficher 1–0 au-dessus des lettres
+Key pop-ups	Aperçu des touches
+Haptic feedback	Retour haptique
+Languages from Gboard	Langues depuis Gboard
+Manage languages in Gboard	Gérer les langues dans Gboard
+Your car keyboard uses every language you turn on in Gboard	Votre clavier auto suit chaque langue activée dans Gboard
+Open Gboard settings to manage languages.	Ouvrez les paramètres de Gboard pour gérer les langues.
+Tap keys to test	Appuyez sur les touches pour tester
+Tap to open keyboard	Appuyez pour ouvrir le clavier
+Type on the keys to test	Tapez sur les touches pour tester
+Drag any corner or handle to resize, or type to test.	Faites glisser un coin ou une poignée pour redimensionner, ou tapez pour tester.
+Patreon sign-in	Connexion à Patreon
+No favorites in your dialer yet. Hold the search bar to add contacts	Aucun favori dans votre appli Téléphone pour l'instant. Maintenez la barre de recherche pour ajouter des contacts
+No junk on YouTube	YouTube sans superflu
+Hides Shorts and community posts with their photos, polls and comments, so only videos and playlists are left. YouTube restarts when you change this. Supports both YouTube & Morphe YouTube.	Masque les Shorts et les posts de la communauté avec leurs photos, sondages et commentaires, pour ne garder que les vidéos et les playlists. YouTube redémarre quand vous changez ce réglage. Compatible avec YouTube et Morphe YouTube.
+Only with No junk on YouTube. Supports both YouTube & Morphe YouTube.	Uniquement avec YouTube sans superflu. Compatible avec YouTube et Morphe YouTube.
+Lock the slider	Verrouiller le curseur
+Unlock Pixel Suite	Débloquer Pixel Suite
+Where did you join?	Où as-tu adhéré ?
+Sign in the same way, and everything unlocks.	Connecte-toi de la même façon et tout se débloque.
+Both unlock everything. Choose where you'd like to join.	Les deux débloquent tout. Choisis où tu veux adhérer.
+Already a member? Unlock	Déjà membre ? Débloquer
+Choose your plan	Choisis ta formule
+On the page, tap Join and choose Pay annually or Pay monthly.	Sur la page, touche Join puis choisis le paiement annuel ou mensuel.
+Unlock your membership	Débloquer ton adhésion
+Enter your code	Saisis ton code
+Check your inbox and Junk/Spam folder. No code? Make sure it's the address you joined with.	Regarde ta boîte de réception et tes spams. Pas de code ? Vérifie que c'est l'adresse de ton adhésion.
+Send code	Envoyer le code
+Send a new code	Envoyer un nouveau code
+1 month free	1 mois offert
+{0} months free	{0} mois offerts
+Save {0}%	Économise {0} %
+Yearly	Annuel
+Monthly	Mensuel
+a year	par an
+a month	par mois
+Only {0} a month	Seulement {0} par mois
+Cancel anytime	Annulable à tout moment
+Join or sign in	Adhérer ou se connecter
+See the plans	Voir les formules
+Sign in with Buy Me a Coffee	Se connecter avec Buy Me a Coffee
+Member ✓	Membre ✓
+Member verified	Adhésion vérifiée
+Account	Compte
+Thank you for supporting Pixel Suite. Everything is unlocked.	Merci de soutenir Pixel Suite. Tout est débloqué.
+Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙	Rejoins Patreon ou Buy Me a Coffee pour tout débloquer, et merci de faire vivre le projet. 💙
+Sign-in expired. Please sign in again.	Session expirée. Reconnecte-toi.
+The code is incorrect or expired. Request a new code.	Le code est incorrect ou expiré. Demandes-en un nouveau.
+This membership is no longer active.	Cette adhésion n'est plus active.
+Couldn’t send the email. Please try again in a minute.	L'e-mail n'a pas pu être envoyé. Réessaie dans une minute.
+Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.	Les membres débloquent le NOUVEL Android Auto avec n'importe quelle appli dans ta voiture, Widgets feed, Pixel search, Chrome+ et Gboard+, le bloqueur de pub et le VPN, Pixel dialer avec enregistrement des appels et un fil Google sans pub. Chaque soutien revient à l'appli : suivre les mises à jour d'Android et de Google, réparer ce qu'elles cassent et créer de nouvelles fonctions.
+Unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+, Gboard+, the Ad Blocker, VPN, call recording and an ad-free Google feed.	Débloque le NOUVEL Android Auto avec n'importe quelle appli dans ta voiture, Widgets feed, Pixel search, Chrome+, Gboard+, le bloqueur de pub, le VPN, l'enregistrement des appels et un fil Google sans pub.
+Upgrade to yearly	Passer à l'annuel
+Only for members: pay for {0} months, get {1}.	Réservé aux membres : paie {0} mois, profites-en {1}.
+On Patreon, choose Annual and confirm. We add the extra month for you.	Sur Patreon, choisis le paiement annuel et confirme. Nous ajoutons le mois en plus pour toi.
+for {0} months	pour {0} mois
+Yearly member ✓	Membre annuel ✓
+Unsafe versions	Versions non sûres
+Some features may not work with these versions. Tap the green one to get the version that was tested.	Certaines fonctions peuvent ne pas marcher avec ces versions. Touchez la verte pour obtenir la version testée.
+Join the members' Telegram	Rejoindre le Telegram des membres
+Opening Telegram…	Ouverture de Telegram…
+Install Telegram first.	Installez d’abord Telegram.
+The members' Telegram opens soon.	Le Telegram des membres ouvre bientôt.
+This group is for members.	Ce groupe est réservé aux membres.
+Sign in again, then try once more.	Reconnectez-vous, puis réessayez.
+Your membership couldn't be checked. Try again shortly.	Votre adhésion n’a pas pu être vérifiée. Réessayez dans un instant.
+Try again in an hour.	Réessayez dans une heure.
+Member since {0}	Membre depuis le {0}
+Renews on {0}	Renouvellement le {0}
+Paid until {0}	Payé jusqu’au {0}
+If you stop, you get 1 more month for free.	Si vous arrêtez, vous avez 1 mois gratuit de plus.
+Monthly or yearly	Mensuel ou annuel
+One plan, everything unlocked	Une formule, tout est débloqué
+Prefer to pay yearly? {0} a year on Buy Me a Coffee	Vous préférez payer à l’année ? {0} par an sur Buy Me a Coffee
+Don't share your code with anyone. It also works on a new phone, and using it signs you out on your other phones.	Ne partage ton code avec personne. Il marche aussi sur un nouveau téléphone, et l’utiliser te déconnecte de tes autres téléphones.
+Use an email address instead	Utiliser une adresse e-mail à la place
+Enter the email address you joined with on Buy Me a Coffee, or your exclusive code.	Saisis l’adresse e-mail utilisée sur Buy Me a Coffee, ou ton code exclusif.
+Check your exclusive code and try again.	Vérifie ton code exclusif et réessaie.
+Code found	Code trouvé
+Do you want to sign in?	Veux-tu te connecter ?
+Sign in	Se connecter

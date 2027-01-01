@@ -5,7 +5,7 @@ Blocks ads in Chrome, Google News and other apps. The lists update daily.	拦截
 Fewer ads.\nFaster pages.	广告更少。\n网页更快。
 Preparing ad protection…	正在准备广告防护…
 Restart the phone once to start blocking.	请重启手机一次以开始拦截。
-Unlock with Patreon	通过 Patreon 解锁
+Unlock with a membership	开通会员解锁
 Update lists	更新列表
 Updating…	正在更新…
 Works in every app and browser, also with Private DNS.	适用于所有应用和浏览器，开启私人 DNS 时也可使用。
@@ -26,7 +26,7 @@ Couldn't save site settings. Try again.	无法保存网站设置。请重试。
 Default for all websites	所有网站的默认设置
 Enter a domain or an http/https URL	输入域名或 http/https 网址
 Filtering level	过滤级别
-Included with your Patreon unlock	包含在你的 Patreon 解锁中
+Included with your membership	包含在你的会员中
 Loading site settings…	正在加载网站设置…
 No allowed websites	没有允许的网站
 No filtering	不过滤
@@ -41,7 +41,7 @@ Reset all site settings	重置所有网站设置
 Reset all site settings?	要重置所有网站设置吗？
 Saving…	正在保存…
 Tap a website to change its level or use the default.	点按网站即可更改其级别或使用默认设置。
-Unlock ad blocking with Patreon	通过 Patreon 解锁广告拦截
+Unlock ad blocking with a membership	开通会员以解锁广告拦截
 \nDefault for all websites	\n所有网站的默认设置
 Close	关闭
 Clear search	清除搜索
@@ -242,7 +242,7 @@ This purchase pass is not valid for this phone.	此购买通行证对这部手�
 This purchase was revoked or moved to another phone.	此购买已被撤销或转移到另一部手机。
 Unlock	解锁
 Unlocking…	正在解锁…
-Yours to keep on this phone. Patreon is not required.	在这部手机上永久归你所有，无需 Patreon。
+Yours to keep on this phone. No membership needed.	在这部手机上永久归你所有，无需会员。
 • **Chrome** (com.android.chrome) — Dark pages\n\nRestart Chrome after adding its scope.	• **Chrome** (com.android.chrome) — 深色网页\n\n添加作用域后请重启 Chrome。
 • **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.	• **Chrome** (com.android.chrome) — 清理 Chrome 打开的文章中的广告框\n\nGoogle 新闻（com.google.android.apps.magazines）无需作用域。广告域名拦截使用全系统拦截器。
 • **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.	• **Chrome** (com.android.chrome) — 清理空白广告框\n\n添加作用域后请重启 Chrome。广告域名拦截无需作用域。
@@ -450,8 +450,8 @@ Welcome back!	欢迎回来！
 ✨ Quest Complete!	✨ 任务完成！
 📜 A Quest for the Kind-Hearted	📜 善心者的任务
 Google apps	Google 应用
-Patreon feature	Patreon 功能
-Unlock this feature with Patreon	使用 Patreon 解锁此功能
+Membership feature	会员功能
+Unlock this feature with a membership	开通会员以解锁此功能
 Android didn't allow the VPN. Open the VPN page and tap Connect.	Android 未允许 VPN。请打开 VPN 页面并点按“连接”。
 Another VPN took over	另一个 VPN 已接管
 Checking that websites open…	正在检查网站能否打开…
@@ -467,7 +467,7 @@ Open-source volunteer server	开源志愿者服务器
 No server answered	没有服务器响应
 Server stopped answering	服务器停止响应
 Trying the faster UDP connection (up to 30 s)…	正在尝试更快的 UDP 连接（最多 30 秒）…
-VPN is a Patreon feature	VPN 是 Patreon 功能
+VPN is a membership feature	VPN 是会员功能
 connections refused	连接被拒绝
 no answer	无响应
 Circle to Search isn't available	“圈定即搜”不可用
@@ -515,17 +515,14 @@ Call ended	通话已结束
 Call log: Alex · Blocked	通话记录：Alex · 已屏蔽
 Call recording	通话录音
 Camera (stock)	相机（原生）
-Centered labels. Clearer view.	标签居中，显示更清晰。
 Change icon → Icon pack	更换图标 → 图标包
 Change icons	更换图标
 Choose Icon pack	选择图标包
 Choose a pack	选择图标包
-Choose an image	选择图片
 Cleaner articles in Chrome	Chrome 中更清爽的文章
 Clear all	全部清除
 Collections	收藏集
 Connected	已连接
-Controls within reach	控件触手可及
 Create	创建
 Crop	剪裁
 Crop freely	自由剪裁
@@ -536,7 +533,6 @@ Discover	探索
 Display & touch	显示和触控
 Do Not Disturb	勿扰模式
 Done	完成
-Dot cleared	圆点已清除
 Downloads	下载
 Drag to make a folder	拖动以创建文件夹
 Edit photo	编辑照片
@@ -547,12 +543,10 @@ Erase all data	清除所有数据
 Every tab in view	所有标签页一览无余
 Example app	示例应用
 Example pack	示例图标包
-Factory reset locked	恢复出厂设置已锁定
 Father	父亲
 Fill	填充
 Flashlight	手电筒
 Folder	文件夹
-For you	为你推荐
 Fri, Oct 16	10月16日 周五
 Friday, Oct 16	10月16日 星期五
 Friend	朋友
@@ -566,35 +560,25 @@ Hide several apps	隐藏多个应用
 Hold	保持
 Hold and drag pinned apps	按住并拖动固定的应用
 Hold to unhide	按住以取消隐藏
-How about this spot?	这个位置怎么样？
 Incoming call declined	已拒接来电
 Incoming call deflected	已转接来电
-Incoming calls quiet	来电静音
 Internet	互联网
-Keep Notes	Keep 记事
-Let's find a new place.	我们来找个新位置。
 Lock	锁定
 Manage suggested contacts	管理推荐联系人
 Message	信息
 Minus hides the contacts row	减号可隐藏联系人行
-Mobile bookmarks	移动设备书签
 Mobile network	移动网络
 More of your feed	更多信息流内容
 My folder	我的文件夹
 New tab	新标签页
 Newest first	最新优先
 News article	新闻文章
-No empty ad boxes	没有空白广告框
 No recent apps	没有最近使用的应用
-No sponsored gaps	没有赞助空隙
 Notifications	通知
 OTA blocker	OTA 拦截器
 Oct 12, 10:20	10月12日 10:20
 Oct 8, 08:10	10月8日 08:10
-One app. Your choice.	一个应用，由你选择。
 Open. Swipe. Close.	打开。滑动。关闭。
-Order saved	顺序已保存
-Other bookmarks	其他书签
 Packages blocked	已阻止的软件包
 Perfect. See you there!	太好了，到时见！
 Phone	电话
@@ -615,18 +599,15 @@ Recorded	已录音
 Recording	正在录音
 Recording saved	录音已保存
 Recordings / Calls	Recordings / Calls
-Restricted packages	受限制的软件包
 Scan QR code	扫描二维码
 Scan your carrier's code	扫描运营商的二维码
 Screenshot	屏幕截图
 Screenshot saved	屏幕截图已保存
-Scroll to continue	滚动以继续
 Search the web	搜索网页
 Select	选择
 Select apps	选择应用
 Sep 30, 21:00	9月30日 21:00
 Share or restore hidden apps	分享或恢复已隐藏的应用
-Show touches	显示点按操作反馈
 Sites	网站
 Software updates	软件更新
 Sort  ⌄	排序  ⌄
@@ -658,7 +639,6 @@ Yes! A coffee sounds good.	好啊！喝杯咖啡不错。
 Yesterday	昨天
 Yesterday 18:30	昨天 18:30
 Your Pixel. Your way.	你的 Pixel，你的方式。
-Your tabs	你的标签页
 ‹ Back	‹ 返回
 ↓ Move to bottom	↓ 移到底部
 Lock folder	锁定文件夹
@@ -767,12 +747,12 @@ Ad blocker	广告拦截器
 Ad blocking for news browsing	浏览新闻时拦截广告
 Add-ons for Chrome+.	Chrome+ 的附加功能。
 Adds Scan QR code to Mobile network when your carrier isn't listed	运营商不在列表中时，在“移动网络”中添加“扫描二维码”
-All of Gboard+ at once. Your choices are kept while it's off	一次开关全部 Gboard+。关闭期间会保留你的选择
+Turns all of Gboard+ on or off. Your choices are kept	一次开关全部 Gboard+。关闭期间会保留你的选择
 Allow screenshots of secure screens	允许截取安全屏幕
 Allow update notifications	允许更新通知
 Always show Clear all	始终显示“全部清除”
 Always-on display	息屏显示
-Always-on display while plugged in	充电时息屏显示
+Keeps the always-on display on while your phone is plugged in	充电时息屏显示
 Apps & folders lock	应用和文件夹锁
 App drawer	应用抽屉
 App drawer folders	应用抽屉文件夹
@@ -792,7 +772,7 @@ Backup & Restore keeps every saved version, also of uninstalled apps.	备份和�
 Backup restored	已恢复备份
 Backup saved	已保存备份
 Battery saver can still turn it off.	省电模式仍可能将其关闭。
-Block ads, with filtering per site	拦截广告，并可按网站过滤
+Blocks ads, with its own level for each site	拦截广告，并可按网站过滤
 Blocks ads while you read the news.	阅读新闻时拦截广告。
 Blur Off	关闭模糊
 Blur Off\nNo blur, solid surfaces.\n\nStock\nThe system's own look.\n\nFrosted Glass (Default)\nBlurs what's behind folders, menus and messages.	关闭模糊\n无模糊，实色表面。\n\n原生\n系统自带外观。\n\n磨砂玻璃（默认）\n模糊文件夹、菜单和消息后方的内容。
@@ -866,7 +846,7 @@ Draw on screenshots and photos.	在屏幕截图和照片上绘图。
 Draw shapes and arrows on screenshots.	在屏幕截图上绘制形状和箭头。
 Draw shapes on photos: Edit → Doodles. They stay editable.	在照片上绘制形状：编辑 → 涂鸦。之后仍可编辑。
 Ends	结束
-Erase all data is greyed out in Settings while OTA blocker is on.	OTA 拦截器开启时，设置中的“清除所有数据”会显示为灰色。
+Greys out Erase all data in Settings while OTA blocker is on.	OTA 拦截器开启时，设置中的“清除所有数据”会显示为灰色。
 Every feature, fix and release	每项功能、修复和版本
 Feature preview	功能预览
 Features preview	功能预览
@@ -880,13 +860,13 @@ Folder grid	文件夹网格
 Folder sorting	文件夹排序
 Folders	文件夹
 Folders first, then your newest files.	先显示文件夹，再显示最新文件。
-Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu.	文件夹会随应用数量变大。可从每个文件夹的三点菜单中选择网格。
+Folders grow as you add apps. Pick a grid from each folder's three-dot menu.	文件夹会随应用数量变大。可从每个文件夹的三点菜单中选择网格。
 Folders, dragging and app shortcuts	文件夹、拖动和应用快捷方式
 Folders, dragging and app shortcuts.	文件夹、拖动和应用快捷方式。
 Folders, drawer, names, search bar and recents	文件夹、抽屉、名称、搜索栏和最近使用
 Folders, names, search bar and recents.	文件夹、名称、搜索栏和最近使用。
 Follows your dark theme schedule. In light theme, normal colors and blur come back.	跟随深色主题时间表。在浅色主题下，会恢复正常颜色和模糊效果。
-For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.	适用于有独立移动套餐的 Pixel Watch：其网络也会关闭。需要 Pixel Suite 手表应用。
+If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.	适用于有独立移动套餐的 Pixel Watch：其网络也会关闭。需要 Pixel Suite 手表应用。
 For fingerprint or PIN protection, use Privacy & Security.	如需指纹或 PIN 码保护，请使用“隐私和安全”。
 Free screenshot crop	屏幕截图自由剪裁
 From Chrome to Chrome+	从 Chrome 到 Chrome+
@@ -1006,10 +986,10 @@ Quick actions from your phone's buttons.	通过手机按键快速操作。
 Recent	最近使用
 Record and save calls	录制并保存通话
 Record calls in the Phone app, in any country, without the announcement	在电话应用中录制通话，任何国家/地区均可，且无提示音
-Reduce screenshot delay	减少截屏延迟
+Faster screenshots	减少截屏延迟
 Refresh rate slider	刷新率滑块
 Removes sponsored cards from your feed, with no gaps left	移除信息流中的赞助卡片，不留空隙
-Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space.	移除主屏幕底部的搜索栏。Dock 会下移，应用可使用腾出的空间。
+Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space.	移除主屏幕底部的搜索栏。Dock 会下移，应用可使用腾出的空间。
 Removing apps from the home screen doesn't uninstall them.	从主屏幕移除应用不会卸载应用。
 Rename apps	重命名应用
 Reopen Settings to see the change.	重新打开设置即可看到更改。
@@ -1047,8 +1027,8 @@ Show toasts	显示提示消息
 Shows right away everywhere. Tap the reset arrow for the original icon.	立即在所有位置显示。点按重置箭头可恢复原始图标。
 Shows right away everywhere. Work profile and Private Space apps keep their names.	立即在所有位置显示。工作资料和私密空间中的应用保留各自的名称。
 Silence	静音
-Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.	静音、勿扰模式和 别烦我 长按一次开启，再长按一次关闭。无干扰 会同时开启三者。
-Silences calls and keeps you connected. Add its Quick Settings tile.	让来电静音并保持连接。请添加其快捷设置图块。
+Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.	静音、勿扰模式和 别烦我 长按一次开启，再长按一次关闭。无干扰 会同时开启三者，并把其他声音也静音，包括媒体。只有您的闹钟仍会响。再次长按：声音恢复原样，勿扰模式和 别烦我 都会关闭。
+Silences calls and keeps you connected. Add its Quick settings tile.	让来电静音并保持连接。请添加其快捷设置图块。
 Single tap	点按一次
 Small fixes, simple controls.	小修复，简单控制。
 Smoother hand-crafted animations, built-in extensions, bottom controls and a custom speed dial.	更流畅的手工动画、内置附加功能、底部控件和自定义快速拨号。
@@ -1075,7 +1055,7 @@ Take a screenshot	截屏
 Tap Extensions on Chrome's new tab page to use them. Tap one for its settings, or hold it to pin it to the toolbar.	在 Chrome 的新标签页上点按“附加功能”即可使用。点按某项可打开其设置，按住可固定到工具栏。
 Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.	在新标签页上点按“附加功能”即可使用。按住某项可固定到工具栏。
 Tap an app to see its saved versions.	点按应用即可查看其已保存的版本。
-Tap or Double-tap to wake	点按或点按两次唤醒
+Tap or double tap to wake	点按或点按两次唤醒
 Text size	文字大小
 That isn't a Pixel Suite backup	这不是 Pixel Suite 备份
 The 3 newest versions of each app are kept.	每个应用保留最新的 3 个版本。
@@ -1174,7 +1154,7 @@ Unexpected APK size	APK 大小异常
 Update could not be downloaded or verified. Check your connection and try again.	无法下载或验证更新。请检查网络连接后重试。
 Verified. Opening Android installer…	已验证。正在打开 Android 安装程序…
 Verifying the official releases…	正在验证官方版本…
-Add the VPN tile to Quick Settings to connect with one tap.	将 VPN 图块添加到快捷设置，点按一下即可连接。
+Add the VPN tile to Quick settings to connect with one tap.	将 VPN 图块添加到快捷设置，点按一下即可连接。
 Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.	仅限 Chrome：在 Chrome 的“附加功能”中开启 VPN。只有 Chrome 使用它，网站看到的是该国家/地区。
 Connect	连接
 Couldn't connect	无法连接
@@ -1194,7 +1174,7 @@ Refresh servers	刷新服务器
 Tap Refresh servers	点按“刷新服务器”
 Turn off	关闭
 Use for all apps	用于所有应用
-VPN is part of Patreon premium	VPN 属于 Patreon 高级版
+VPN is part of the membership	VPN 包含在会员中
 Couldn't ask for VPN permission	无法请求 VPN 权限
 VPN permission is needed to connect	需要 VPN 权限才能连接
 Russia	俄罗斯
@@ -1229,7 +1209,7 @@ just now	刚刚
 1 hour ago	1 小时前
 1 day ago	1 天前
 Ad lists: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite's own blocker.	广告列表：<a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0)。Pixel Suite 自己的拦截器。
-The Ad blocker is part of Pixel Suite's Patreon features	广告拦截器是 Pixel Suite 的 Patreon 功能之一
+The Ad blocker is part of the Pixel Suite membership	广告拦截器包含在 Pixel Suite 会员中
 Root access is needed	需要 root 权限
 Off: ads are no longer blocked	已关闭：不再拦截广告
 Couldn't download the ad lists (no connection?). The current list stays.	无法下载广告列表（没有网络？）。将继续使用当前列表。
@@ -1388,7 +1368,7 @@ Reboot to finish updating. Long-press to hide.	重启以完成更新。长按可
 Couldn't reboot: root access needed	无法重启：需要 root 权限
 Search in Chrome	在 Chrome 中搜索
 Couldn't refresh: root access needed	无法刷新：需要 root 权限
-See-through keyboard background, with rims	通透的键盘背景，带边框
+A see-through keyboard with glowing edges	通透的键盘背景，带边框
 The keyboard's background turns to frosted glass: what's behind it shows through, blurred, with the rims. The keys stay as they are.	键盘背景变为磨砂玻璃：后面的内容会模糊地透出来，并带有边框。按键保持不变。
 Frosted Gboard	磨砂 Gboard
 Follows the phone language	跟随手机语言
@@ -1607,7 +1587,6 @@ Extra life	额外生命
 Bigger blast	爆炸范围变大
 Speed up	速度提升
 Portal open!	传送门已开启！
-Weapon upgrade!	武器升级！
 Rockets!	火箭弹！
 Double points	双倍得分
 Poison bombs!	毒气炸弹！
@@ -1682,7 +1661,7 @@ Shown	显示
 Hidden	隐藏
 Swipe gestures still work, also with the gesture bar hidden.	即使隐藏手势栏，滑动手势仍可使用。
 Hide At a Glance	隐藏“概览”
-Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets.	移除主屏幕顶部的“概览”。这一行可用于放置应用、文件夹和微件。
+Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets.	移除主屏幕顶部的“概览”。这一行可用于放置应用、文件夹和微件。
 Hold an app, folder or widget and drop it in the free row.	按住应用、文件夹或微件，然后拖放到空出的那一行。
 For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.	适用于 Android 16 及更低版本。较新版本可直接在主屏幕上移除“概览”。
 Code autofill	验证码自动填充
@@ -1710,8 +1689,6 @@ Invisible	不可见
 Solid	不透明
 How much of the feed's background shows. The status bar and home bar follow it.	信息流背景显示多少。状态栏和主屏幕条会随之变化。
 Hold a widget to move, resize or remove widgets, then tap the check mark.	按住小部件可移动、调整大小或移除小部件，然后点按对勾。
-Ditch the Google feed. Build your own.	告别 Google 信息流，打造你自己的。
-Strip out the Google feed completely and replace it with a fully customizable page of your own widgets.	彻底移除 Google 信息流，换成完全可自定义的专属小部件页面。
 Home screen	主屏幕
 Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.	从锁屏轻轻一滑，就是你的小部件。任何应用、任何尺寸，无需解锁手机。
 How much of the feed's background shows.	信息流背景显示多少。
@@ -1721,22 +1698,16 @@ Couldn't add that widget	无法添加该小部件
 Open apps without unlocking	无需解锁即可打开应用
 Saved.	已保存。
 Pixel Suite and Settings always ask to unlock.	Pixel Suite 和设置始终要求解锁。
-Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.	你选择的应用会直接在锁定屏幕上打开，无需指纹，所以请谨慎选择。退出应用后会回到锁定屏幕。
+The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.	你选择的应用会直接在锁定屏幕上打开，无需指纹，所以请谨慎选择。退出应用后会回到锁定屏幕。
 Apps that open without unlocking	无需解锁即可打开的应用
 Choose which apps open from the lock screen	选择可从锁定屏幕打开的应用
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking. Swipe right to go back.	在锁定屏幕上，除非你已在“无需解锁即可打开应用”中选择了某个应用，否则它会先要求解锁。向右滑动即可返回。
 Your widgets, the weather and the date, one swipe from your home screen.	小部件、天气和日期，在主屏幕上轻轻一滑即可看到。
 Side	位置
-The feed comes in from this side of your home screen.	信息流从主屏幕的这一侧滑入。
-The feed comes in from this side of the lock screen.	信息流从锁定屏幕的这一侧滑入。
 Keep the Google feed	保留 Google 信息流
 Swipe the other way for the Google feed.	向另一侧滑动即可查看 Google 信息流。
-Choose the side for each feed. On the home screen, the Google feed can stay on the other side.	为每个信息流选择所在的一侧。在主屏幕上，Google 信息流可以保留在另一侧。
 Tap the date for your calendar and the weather for the forecast.	点按日期可打开日历，点按天气可查看预报。
-To close a feed, swipe it back the way it came.	要关闭信息流，请将它朝来的方向滑回去。
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.	在锁定屏幕上，除非你已在“无需解锁即可打开应用”中选择了某个应用，否则它会先要求解锁。
-A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.	完全可自定义的专属小部件页面，放在你选择的一侧。可将 Google 信息流保留在另一侧，也可以不要它。
-Your own widgets, left or right.	专属小部件，可放左侧或右侧。
 Left	左侧
 Right	右侧
 Google feed	Google 信息流
@@ -1748,7 +1719,7 @@ Quick USB modes	快速切换 USB 模式
 Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.	手机解锁时，无需指纹或 PIN 码即可切换到文件传输、USB 网络共享等 USB 模式。
 More USB options	更多 USB 选项
 Block WhatsApp calls	屏蔽 WhatsApp 通话
-While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.	开启“别烦我”时，WhatsApp 来电不会打扰你，对方会看到“无法通话”。消息和你主动拨出的通话照常使用。
+WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.	开启“别烦我”时，WhatsApp 来电不会打扰你，对方会看到“无法通话”。消息和你主动拨出的通话照常使用。
 WhatsApp call turned away by Do Not Annoy	“别烦我”已拒接一个 WhatsApp 来电
 Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.	开启“别烦我”且打开“屏蔽 WhatsApp 通话”时，拒接 WhatsApp 来电。添加此作用域后请重启 WhatsApp。
 Opens folders with thousands of files quickly, in every app, without empty folders after going back. Reboot after adding this scope.	在所有应用中快速打开包含数千个文件的文件夹，返回后也不会出现空文件夹。添加此作用域后请重启手机。
@@ -1802,7 +1773,6 @@ Demon Twins	恶魔双子
 Glitch Emperor	故障皇帝
 What each extension does	每个附加功能的作用
 Kept from updates while {0} is on, so an update can't break it. Turn that off to let it update.	开启“{0}”期间不会更新，以免更新导致其失效。关闭后即可更新。
-Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.	在应用内运作的选项（例如“屏蔽 WhatsApp 通话”）开启期间，该应用不会更新，并在此处显示为锁定。
 Its data wasn't found	找不到它的数据
 Its saved data is incomplete	它保存的数据不完整
 The app isn't installed	未安装该应用
@@ -1818,10 +1788,7 @@ A new search bar on your home screen. Find apps, contacts, files, settings and m
 Look	外观
 Color	颜色
 Blurs what's behind the bar, with glowing edges.	模糊搜索栏后面的内容，并带有发光边缘。
-How much of the outer bar shows.	外框显示的程度。
-How much of the search box and side buttons shows.	搜索框和两侧按钮显示的程度。
 Voice search, Google Lens, Song search	语音搜索、Google 智能镜头、歌曲搜索
-Choose and order what shows up	选择要显示的内容并排序
 Web search	网页搜索
 What to search	搜索范围
 Search inside files	搜索文件内容
@@ -1851,9 +1818,7 @@ Shortcut	快捷方式
 Add a button	添加按钮
 Choose an app	选择应用
 Couldn't open your contacts	无法打开通讯录
-Getting the app's shortcuts…	正在获取应用的快捷方式…
 Go to your home screen once, then try again.	请先回到主屏幕一次，然后重试。
-In the search box	搜索框内
 Left side	左侧
 Right side	右侧
 Looking through your files…	正在查看您的文件…
@@ -1864,8 +1829,6 @@ Move right	右移
 Move up	上移
 No buttons	无按钮
 Preview	预览
-Results show in this order. Turn off what you don't need.	结果按此顺序显示。关闭您不需要的项目。
-That side is full	这一侧已满
 This app has no shortcuts	此应用没有快捷方式
 This contact has no phone number	此联系人没有电话号码
 Turn Pixel search off and on again to allow searching your files.	关闭再重新开启 Pixel 搜索，即可允许搜索您的文件。
@@ -1957,7 +1920,7 @@ Added to favorite contacts	已添加到常用联系人
 Hold the search bar and add contacts first	请先长按搜索栏并添加联系人
 No favorites in your dialer yet	拨号器中还没有收藏联系人
 Hide swipe-up hint	隐藏上滑提示
-Stops the hint that plays after a few short swipes that don't open the drawer.	在几次未能打开抽屉的短滑动后，不再播放提示动画。
+Stops the hint that shows after a few short swipes that don't open the drawer.	在几次未能打开抽屉的短滑动后，不再播放提示动画。
 Closing animation	关闭动画
 Shutter	卷帘
 Glide	滑入
@@ -2014,13 +1977,9 @@ Calls, contacts, favorites and call recording.	通话、联系人、收藏和通
 Calls, favorites, contacts and recordings	通话、收藏、联系人和录音
 Dialer settings	拨号设置
 Theme, sounds and call recording	主题、声音和通话录音
-Install the Pixel Suite apps module in your root manager, then restart your phone.	在你的 root 管理器中安装 Pixel Suite Apps 模块，然后重启手机。
 Look for new pages	新页面的效果
 Open Image to PDF	打开图片转 PDF
 Open Pixel dialer	打开 Pixel 拨号
-Photograph pages or pick photos	拍摄页面或选择照片
-Photograph pages or pick photos, straighten and tidy them, then save or share them as one PDF.	拍摄页面或选择照片，拉直并整理，然后保存或分享为一个 PDF。
-Shows Image to PDF with your apps, with its own icon.	在你的应用中显示图片转 PDF，带有自己的图标。
 The Scan to PDF button on the search bar is set in Pixel search.	搜索栏上的“扫描为 PDF”按钮在“Pixel 搜索”中设置。
 Turn Pixel dialer on first	请先开启 Pixel 拨号
 Turn each app on or off and change its settings.	开启或关闭每个应用并更改其设置。
@@ -2116,7 +2075,7 @@ Delete these files?	删除这些文件？
 Pinned	已固定
 Up to 5 apps that always come first in Featured apps. Tap an app to unpin it.	最多 5 个应用，始终排在精选应用最前面。点按应用即可取消固定。
 Seconds in the status bar	状态栏显示秒
-The clock at the top shows seconds. Uses a little more battery.	顶部的时钟会显示秒。耗电略有增加。
+Shows seconds on the clock. Uses a little more battery.	顶部的时钟会显示秒。耗电略有增加。
 Pull down at the top of the feed to search. Works even with the search bar off.	在信息流顶部向下拉即可搜索。即使关闭搜索栏也能用。
 Use Pixel search on the lock screen?	在锁定屏幕上使用 Pixel 搜索？
 Touch the fingerprint sensor to turn it on. Opening apps and other results still asks you to unlock.	轻触指纹传感器即可开启。打开应用和其他结果时仍需解锁。
@@ -2186,24 +2145,18 @@ Clear badge clears the notifications that can be dismissed, and the dot goes awa
 • **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel 启动器** (com.google.android.apps.nexuslauncher) — 长按菜单\n• **系统框架** (system) — 强行停止
 Hold the home screen and choose Pixel Suite settings.	按住主屏幕，然后选择“Pixel Suite 设置”。
 One panel	单一面板
-Show hold menus as one panel instead of Pixel launcher's separate cards.	将长按菜单显示为一个面板，而不是 Pixel 启动器的独立卡片。
-With One panel off, an app's shortcuts get their own card when they aren't hidden.	关闭“单一面板”时，未隐藏的应用快捷方式会显示在单独的卡片中。
 Shortcut order	快捷方式顺序
 Pixel launcher's own shortcuts	Pixel 启动器自带的快捷方式
 Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	快捷方式顺序决定按住应用时 Pixel Suite 的快捷方式显示在 Pixel 启动器自带快捷方式的上方还是下方。
 Pixel Suite section	Pixel Suite 分区
-Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	将 Pixel Suite 的快捷方式放在单独的分区中。点按即可展开或收起。
 Open both at once	同时展开两者
-Keep the Pixel Suite section open when you open Shortcuts or Actions.	打开“快捷方式”或“操作”时，Pixel Suite 分区保持展开。
 Show Pixel Suite shortcuts	显示 Pixel Suite 快捷方式
 Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	关闭 Pixel 启动器自带的任意快捷方式即可将其隐藏。全部关闭后，“操作”会消失。
 Feature health	功能健康
 What an update broke, the moment it does	更新一旦破坏了什么，立即可见
 Something stopped working	有功能停止工作
 Everything works	一切正常
-Not marked as good yet	尚未标记为正常
 No checks yet	尚无检查
-Mark everything as good	全部标记为正常
 Chrome	Chrome
 Pixel Suite	Pixel Suite
 Crash	崩溃
@@ -2228,8 +2181,7 @@ Share report	分享报告
 Working	正常
 Errors	错误
 Normal features	普通功能
-Patreon features	Patreon 功能
-Collecting logs…	正在收集日志…
+Membership features	会员功能
 Analyzes every feature and finds what needs fixing	分析每项功能，找出需要修复的地方
 Health check	健康检查
 Pixel Suite health check	Pixel Suite 健康检查
@@ -2245,7 +2197,6 @@ Wallet (stock) opens Google Wallet.	钱包（原生）会打开 Google 钱包。
 Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	开关手电筒、打开相机或 Google 钱包（原生），或不执行任何操作。
 Share the app APK	分享应用 APK
 No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	不会提取任何个人数据或信息。只会分享应用的基础 APK，不附带其他任何内容。它有助于找出不兼容之处并加以修复。
-For Android system features, Android's own system file is shared instead.	对于 Android 系统功能，则会分享 Android 自身的系统文件。
 Android (system)	Android（系统）
 Share the Android system file	分享 Android 系统文件
 No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	不会提取任何个人数据或信息。只会分享 Android 自身的系统文件（services.jar），不附带其他任何内容。它有助于找出不兼容之处并加以修复。
@@ -2281,8 +2232,8 @@ Shutter speed, ISO, focus and your other manual settings stay as you set them wh
 Shutter speed shortcut	快门速度快捷按钮
 Your Pixel camera version ({0}) isn't supported yet.	尚不支持你的 Pixel 相机版本（{0}）。
 To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	要忘记某项设置，请在相机中把它调回自动。在相机中全部重置会忘记所有设置。
-The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	快捷按钮显示在快门速度控件旁边：点一下即可设为该速度。它的 + 和 − 按钮以更小的步进调整。
 While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	开启期间，Play 商店拦截器会阻止 Pixel 相机更新，以免更新导致它失效。
+The Play Store blocker keeps Android Auto from updating, so an update can't break these features.	Play 商店拦截器会阻止 Android Auto 更新，以免更新导致这些功能失效。
 Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	输入 1/ 后面的数字（1 到 100000）。60 表示 1/60 秒。
 Enter a number from 1 to 100000	请输入 1 到 100000 之间的数字
 • **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Pixel 相机** (com.google.android.GoogleCamera)\n\n添加作用域后请重新打开相机。
@@ -2309,3 +2260,862 @@ Shortcut speed	快捷速度
 Finer steps	更细的步进
 The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	+ 和 − 按钮可切换更多速度，例如 1/50、1/60 和 1/100。
 Turning a setting off here forgets it, so the camera uses its own again.	在这里关闭某项设置会将其忘记，相机会重新使用自己的设置。
+Replace the installed app?	要替换已安装的应用吗？
+This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good.	这个保存的副本与你手机上的应用签名不同，因此无法覆盖安装。替换会先移除已安装的应用，再恢复保存的副本。已安装的应用现在保存的所有内容都会被永久删除。
+Share APK	分享 APK
+Getting the APK ready…	正在准备 APK…
+This app isn't installed	未安装此应用
+Couldn't share this APK	无法分享此 APK
+Hold an app and choose Share APK to send it to someone.	长按应用并选择“分享 APK”，即可发送给别人。
+Share APK sends an app to someone. Apps made of several parts go out as one .apks file.	“分享 APK”可把应用发送给别人。由多个部分组成的应用会作为一个 .apks 文件发出。
+Root	Root
+Keep root	保留 Root
+Updating anyway? Turn on {0} first.	仍要更新？请先开启{0}。
+Keep root through system updates.	系统更新后保留 Root。
+Keep root through system updates	系统更新后保留 Root
+{0} kept through system updates	系统更新后保留 {0}
+Keep root through updates	更新后保留 Root
+Keep {0} through updates	更新后保留 {0}
+After a system update, root is put back on the new system before you restart.	系统更新后，会在重启前把 Root 装回新系统。
+APatch isn't supported yet	暂不支持 APatch
+No supported root app found	未找到支持的 Root 应用
+Couldn't set this up	无法完成设置
+Off. An update will remove root	已关闭。更新会移除 Root
+Testing…	正在测试…
+Installing to the inactive slot…	正在安装到非活动分区…
+Patching the new system…	正在修补新系统…
+Finishing the update…	正在完成更新…
+Getting ready for the update…	正在为更新做准备…
+Test passed	测试通过
+Test failed. Nothing was changed on your system	测试失败。你的系统没有任何改动
+Done. Restart to finish	完成。重启以结束
+Couldn't finish. Open {0} before restarting	未能完成。重启前请打开 {0}
+Update stopped. Root kept on this system	更新已停止。当前系统的 Root 已保留
+Installing the update…	正在安装更新…
+{0} isn't installed the usual way, so it can't be kept	{0} 不是以常规方式安装的，因此无法保留
+This system's original image wasn't found	未找到此系统的原始镜像
+Updated with root kept	已更新并保留 Root
+Keep root after the update	更新后保留 Root
+Show or hide details	显示或隐藏详情
+Prepare root for the update	为更新准备 Root
+Install the update	安装更新
+Patch the new system with {0}	用 {0} 修补新系统
+Install to the inactive slot	安装到非活动分区
+Check it and arm the bootloop guard	检查并启用防卡开机保护
+your root app	你的 Root 应用
+Root app	Root 应用
+Found on this phone	已在此手机上找到
+Not on this phone	此手机上没有
+Last update	上次更新
+Updated to {0} with root kept.	已更新到 {0} 并保留 Root。
+The update didn't start, so the phone went back to the previous system. Root was kept.	更新未能启动，手机已回到之前的系统。Root 已保留。
+Updated to {0} with root. Some modules were paused to get past a stuck start. Turn them back on in your root app when they support this system.	已带 Root 更新到 {0}。为了通过卡住的启动，部分模块已暂停。等它们支持此系统后，请在 Root 应用中重新开启。
+The new system didn't finish starting, even with modules paused.	即使暂停了模块，新系统仍未完成启动。
+No system update since this was turned on	开启后还没有系统更新
+Pixel Suite finds your root app by itself. When a system update installs, it patches the new system the same way that app does, before you restart.	Pixel Suite 会自动找到你的 Root 应用。安装系统更新时，它会在重启前按该应用的方式修补新系统。
+Your current system keeps its root, so the phone can always go back to it. The bootloader is never touched.	当前系统会保留 Root，手机随时可以回到它。绝不触碰引导加载程序。
+Hold the card to run a test. It patches the other slot, checks it and puts the original back.	长按卡片可运行测试。它会修补另一个分区、检查，然后恢复原样。
+• **System Framework** (system), so a restart waits until root is on the new system	• **System Framework** (system)，让重启等到 Root 装入新系统之后
+System report	系统报告
+On all your phones	在你的所有手机上
+Your speed dial is the same on every phone with Chrome+, with sharp, full icons.	在每部装有 Chrome+ 的手机上，你的快速拨号都一样，图标清晰完整。
+The other slot can't be tested right now. Nothing was changed	另一个分区现在无法测试。没有任何改动
+Icon reset	图标已重置
+Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.	给网站设置了自己的图片？长按它，点按“编辑”，再点“重置图标”即可恢复网站图标。
+Date next to the clock	时钟旁显示日期
+Shows the day or the date next to the time.	状态栏在时间旁显示星期或日期。
+Battery power next to the clock	时钟旁显示电池功率
+Shows how many watts your phone is using or charging with, the battery temperature, or both.	手机的耗电或充电功率（瓦）、电池温度，或两者都显示。
+Clock size	时钟大小
+Make the clock smaller or larger.	缩小或放大状态栏的时钟。
+Bold clock	粗体时钟
+Makes the clock's numbers thicker.	让状态栏时钟的数字更粗。
+Battery line	电量线
+A thin line along the top of the screen shows your battery level: green while charging, orange and then red when it's low.	顶部边缘的一条线显示剩余电量。充电时为绿色，电量低时为橙色和红色。
+Network speed	网速
+Shows your download and upload speed in the status bar.	在状态栏显示手机当前的下载和上传速度。
+Hide low speeds	隐藏低网速
+Shows the speed only when it's faster than this.	仅当网速高于此值时才显示。
+Touches	触摸
+Double tap to turn off the screen	点按两次关闭屏幕
+Double tap the status bar to turn off the screen.	点按两次状态栏即可关闭屏幕。
+Swipe for brightness	滑动调节亮度
+Swipe along the status bar to change the brightness.	用手指沿状态栏滑动来调节亮度。
+Notification icons	通知图标
+How many notification icons show before the dot.	状态栏在圆点之前显示多少个通知图标。
+Icons to hide	要隐藏的图标
+Hides the Bluetooth icon.	隐藏蓝牙图标。
+Hides the Wi-Fi icon.	隐藏 Wi-Fi 图标。
+Mobile signal	移动信号
+Hides the signal bars.	隐藏信号格。
+5G and 4G label	5G 和 4G 标签
+Hides the network type next to the signal bars.	隐藏信号格旁的网络类型。
+Roaming	漫游
+Hides the R shown while you're roaming.	隐藏漫游时显示的 R。
+Hides the airplane icon.	隐藏飞机图标。
+Hides the VPN icon.	隐藏 VPN 图标。
+Hotspot	热点
+Hides the hotspot icon.	隐藏热点图标。
+Modes and Do Not Disturb	模式和勿扰
+Hides the icon of the mode that's on.	隐藏已开启模式的图标。
+Silent and vibrate	静音和振动
+Hides the silent and vibrate icon.	隐藏静音和振动图标。
+Data Saver	流量节省程序
+Hides the Data Saver icon.	隐藏流量节省程序图标。
+Headphones	耳机
+Hides the icon for wired headphones.	隐藏有线耳机图标。
+Connected display	已连接的显示屏
+Hides the icon for a connected screen.	隐藏已连接屏幕的图标。
+Work profile	工作资料
+Hides the briefcase shown in work apps.	隐藏工作应用中显示的公文包。
+Alarm icon until it's close	闹钟，临近时才显示
+Shows the alarm icon only when your next alarm is this close.	仅当下一个闹钟在此时间内响起时才显示闹钟图标。
+Quick settings	快捷设置
+Picture at the top	顶部图片
+A picture behind the clock and buttons that fades into the panel.	时钟和按钮后面的图片，会渐渐融入面板。
+Picture strength	图片强度
+How clear the picture is.	图片的清晰程度。
+Mobile data usage	已用移动数据
+Shows how much mobile data you've used, under the buttons.	按钮下方用一行显示您已使用的移动数据。
+Buttons per row	每行按钮数
+How many small buttons fit side by side.	并排显示多少个小按钮。
+Rows per page	按钮行数
+How many rows of buttons one page shows.	快捷设置每页显示多少行。
+Button shape	按钮形状
+Choose one shape for every button in Quick settings.	快捷设置中的每个按钮都采用此形状。
+Show percentages	滑块上的百分比
+Shows the percentage on the brightness and volume sliders.	亮度和音量滑块会显示百分比。
+Close after tapping a button	点按按钮后关闭
+Quick settings closes by itself after you tap a button.	点按按钮后，快捷设置会自动关闭。
+Media player	媒体播放器
+Straight progress bar	直线进度条
+Replaces the wavy progress bar with a straight one while music plays.	播放音乐时进度条没有波浪。
+Hide the speaker's name	仅显示扬声器图标
+Shows only the icon of your speaker or headphones, so long song names fit better.	隐藏扬声器或耳机的名称，让较长的歌名显示得更完整。
+How long pop-ups stay	弹出通知停留时间
+How long a new notification stays at the top of the screen.	顶部的新通知自动消失前的时间。
+Expanded notifications	完整展开通知
+Shows the whole text of every notification, so you don't have to pull them down one by one.	通知直接显示全文，无需逐条下拉。
+Quiet while you use your phone	使用手机时保持安静
+Notifications stay silent while you're using your phone. Calls and alarms still ring.	屏幕亮起且已解锁时，通知不响铃也不振动。来电和闹钟照常。
+Charging power and temperature	充电功率和温度
+Shows the watts and battery temperature next to the charging text.	在锁定屏幕的充电文字旁显示瓦数和电池温度。
+Double tap an empty spot on the lock screen.	在锁定屏幕的空白处点按两次。
+Hide the status bar	隐藏状态栏
+Removes the carrier, icons and battery from the top of the lock screen.	锁定屏幕顶部不显示运营商、图标或电池。
+Hide the unlock hint	隐藏解锁提示
+Hides "Swipe up to open" at the bottom of the lock screen.	隐藏锁定屏幕底部的“向上滑动即可打开”。
+No PIN every 72 hours	指纹无需 72 小时 PIN 码
+Your fingerprint keeps working, without the PIN Android asks for every 3 days. It still asks after a restart.	指纹会一直有效。Android 不再每 3 天要求输入 PIN 码；重启后仍会要求。
+Volume keys	音量键
+Volume keys control media	音量键控制媒体
+The volume keys always change the media volume, even when nothing's playing. Calls keep their own volume.	音量键始终调节媒体音量，即使没有播放内容。通话保持自己的音量。
+First press changes the volume	首次按下即改变音量
+The first press changes the volume right away, instead of only showing the slider.	第一次按下就改变音量，而不只是显示滑块。
+Media volume steps	媒体音量级数
+More steps change the volume less with each press. Restart your phone after you change it.	级数越多，每次按下的变化越小。更改后请重启手机。
+Hold to change songs	长按切换歌曲
+While music plays with the screen off, hold volume up for the next song and volume down for the previous one.	屏幕关闭且正在播放音乐时，长按音量加键播放下一首，长按音量减键播放上一首。
+Screenshots	屏幕截图
+Silent screenshots	截图无声
+No camera sound when you take a screenshot.	截图时没有相机声音。
+No wave when you plug in	插入充电器时无波纹
+Hides the light that spreads over the screen when your phone starts charging.	隐藏手机开始充电时在屏幕上扩散的光。
+No loud volume warning	无高音量警告
+Turn your headphones up without the warning. Loud sound over a long time can damage your hearing.	调高耳机音量时不再显示听力警告。长时间听大音量可能损伤听力。
+Screen	屏幕
+Rotate upside down	倒置旋转
+With auto-rotate on, the screen also turns when your phone is upside down.	开启自动旋转后，倒拿手机时屏幕也会旋转。
+Hide the rotate button	隐藏旋转按钮
+Hides the round button that shows up when you turn your phone while rotation is locked.	锁定旋转时转动手机，不会出现圆形按钮。
+Size of the gesture bar	手势条大小
+Changes the line at the bottom of the screen. Gestures still work.	屏幕底部的线条。手势照常可用。
+Color of the gesture bar	手势条颜色
+Colors the line at the bottom of the screen, in every app.	屏幕底部的线条在所有应用中都使用此颜色。
+Animation speed	所有动画的速度
+How fast windows and pages move, in every app.	所有应用中窗口和页面的移动速度。
+Battery Saver keeps your theme	省电模式保留您的主题
+Battery Saver won't switch your phone to the dark theme.	省电模式不再开启深色主题。
+Touch through overlays	穿透悬浮层触摸
+Buttons still work under see-through overlays like screen filters. Android normally blocks those touches.	按钮在屏幕滤镜等透明悬浮层下仍可使用。Android 默认会屏蔽这些触摸。
+Screenshots without the status bar	截图不含状态栏
+Leaves the time and icons at the top out of your screenshots.	顶部的时间和图标不会出现在截图中。
+Pop-ups	弹出窗口
+No low battery message	无低电量消息
+Hides the pop-up when your battery is low. The battery icon still turns red.	隐藏电量低时的消息。电池图标仍会变红。
+Skip the device log question	无设备日志询问
+Apps you've given log access can read logs without asking every time.	已获得日志权限的应用读取日志时，不再每次弹出询问。
+No clipboard message	无剪贴板消息
+Hides the message that says an app pasted from your clipboard.	隐藏“某应用已从您的剪贴板粘贴”的消息。
+Links and menus	链接和菜单
+Open links in any app	链接在您的应用中打开
+Links offer every app that can open them, not just the ones the website approved.	链接会列出所有能打开它的应用，而不只是网站批准的应用。
+Hide apps from every share menu	从所有分享菜单中隐藏应用
+Leave out the apps you never share to.	选择您从不分享到的应用。
+Hide apps from Open with	从“打开方式”中隐藏应用
+Leave out the apps you never open files or links with. They still show if nothing else can open a file.	选择您从不用来打开文件或链接的应用。如果没有其他应用能打开文件，它们仍会显示。
+Hide apps from the text menu	从文字菜单中隐藏应用
+Leave out the apps that add buttons you don't use when you select text.	选择在您选中文字时添加无用按钮的应用。
+Workspace	工作区
+Swipe diagonally from a bottom corner and your last apps open together: a large one and up to four small ones, all live. Tap a small one to swap it, pull it down to close it, swipe up from the bottom to leave. The assistant then uses the other corner.	从底部角落沿对角线滑动，最近的应用会一起打开：一个大窗口和最多四个小窗口，全部实时运行。点按小窗口可互换，向下拉可关闭。从底部向上滑即可退出。此时助理改用另一个角落。
+Bubbles	气泡
+Always open in a bubble	始终在气泡中打开
+The apps you choose open in a bubble over whatever you're doing.	您选择的应用会在当前应用上方的气泡中打开。
+Links open in a bubble	链接在气泡中打开
+Links you tap open in a bubble, so you never leave the app you're in.	点按应用中的链接，它会在气泡中打开，您仍停留在原处。
+Share in a bubble	在气泡中分享
+The app you share to opens in a bubble, so you never leave the app you're in.	您分享到的应用会在气泡中打开，您仍停留在原处。
+Private apps	私密应用
+Hide apps from recents	从最近用过的应用中隐藏
+The apps you choose disappear from recents when you leave them.	离开您选择的应用后，它们不会显示在最近用过的应用中。
+Settings app	“设置”应用
+Never turn off the screen	永不关闭屏幕
+Adds Never to the screen timeout list in Settings.	在“设置”的屏幕超时列表中添加“永不”。
+More details in App info	应用信息显示更多详情
+Adds the exact version, the Android it was made for, when it was installed and which app installed it.	在应用信息底部显示：准确版本、面向的 Android 版本、安装时间以及由哪个应用安装。
+Straight to the app's permission	直达应用的权限
+When an app asks to show over other apps, Settings opens its switch instead of the whole list.	应用请求显示在其他应用上层时，“设置”直接打开该应用的开关，而不是整个列表。
+Straight to the accessibility switch	直达无障碍开关
+When an app asks for accessibility access, Settings opens its page instead of the whole list.	应用请求无障碍权限时，“设置”直接打开该应用的页面，而不是整个列表。
+Turn off by itself	自动关闭
+Private DNS with a VPN	VPN 与私人 DNS
+Turns off while a VPN is connected and comes back afterwards.	连接 VPN 时关闭，断开后恢复。
+Turns off after this long with nothing connected.	在此时间内没有任何设备连接时关闭。
+Turns off after this long without a connection.	在此时间内未连接时关闭。
+Turns off after nobody was connected for this long.	在此时间内无人连接时关闭。
+Movements	动作
+Shake twice for the flashlight	摇两下打开手电筒
+Two quick chops with your phone in hand turn the flashlight on or off. With the screen off, pick up your phone first.	手持手机快速甩动两下即可打开或关闭手电筒。屏幕关闭时，请先拿起手机。
+Twist twice for the camera	转两下打开相机
+Turn your wrist quickly, twice, and the camera opens, also when your phone is locked.	快速转动手腕两次即可打开相机，手机锁定时也可以。
+Movement strength	动作需要多大力度
+Lighter reacts sooner. Stronger avoids accidents.	较轻时反应更快。较重时可避免误触发。
+Touch lock	触摸锁
+Add its Quick settings tile. One tap and the screen ignores touches, for children, videos and wet hands. Press the power button to unlock it.	将其添加到快捷设置。点按一下，屏幕便忽略触摸，适合儿童、看视频和手湿时使用。按电源按钮即可解锁。
+Day	星期
+Date	日期
+Day and date	星期和日期
+Watts	瓦数
+Temperature	温度
+Watts and temperature	瓦数和温度
+Together	合并显示
+Upload and download	上传和下载
+Always shown	始终显示
+Only a dot	仅一个圆点
+1 hour	1 小时
+3 hours	3 小时
+6 hours	6 小时
+12 hours	12 小时
+24 hours	24 小时
+Your wallpaper	您的壁纸
+Your own picture	您自己的图片
+Soft	柔和
+This week	本周
+This month	本月
+Rounded	圆角
+Squares	方形
+Round	圆形
+2 seconds	2 秒
+8 seconds	8 秒
+1 minute	1 分钟
+15 steps	15 级
+30 steps	30 级
+50 steps	50 级
+75 steps	75 级
+Short	短
+Long	长
+Faster	较快
+Much faster	快得多
+Fastest	最快
+Slower	较慢
+Right corner	右侧角落
+Left corner	左侧角落
+Both corners	两侧角落
+Only from its Quick settings button	仅通过快捷设置按钮
+Lighter	较轻
+Stronger	较重
+Teal	青色
+5 minutes	5 分钟
+10 minutes	10 分钟
+30 minutes	30 分钟
+2 hours	2 小时
+Saved. The share menu is shorter now.	已保存。分享菜单现在更短了。
+Saved. Open with is shorter now.	已保存。“打开方式”现在更短了。
+Saved. The menu changes the next time an app opens.	已保存。下次打开应用时菜单会改变。
+Saved. These apps open in a bubble now.	已保存。这些应用现在在气泡中打开。
+Saved. These apps no longer show up in recents.	已保存。这些应用不再显示在最近用过的应用中。
+Privacy & Security stayed empty without a screen lock	没有屏幕锁定时，“隐私和安全”一直为空
+Status bar	状态栏
+Hide icons	隐藏图标
+Quick settings and notifications	快捷设置和通知
+Sound	声音
+System	系统
+Movements and Touch lock	动作和触摸锁
+The clock, network speed, icons and touches at the top.	顶部的时钟、网速、图标和触摸。
+Choose what the status bar doesn't show.	选择状态栏不显示的内容。
+Your picture at the top, data used, extra buttons and pop-ups.	顶部图片、已用数据、更多按钮和弹出通知。
+Charging info, double tap and your fingerprint.	充电信息、点按两次和您的指纹。
+Volume keys and headphones.	音量键和耳机。
+Rotation, gesture bar, animations, pop-ups and menus.	旋转、手势条、动画、弹出窗口和菜单。
+Shake, twist, and a screen that ignores touches.	摇动、转动，以及忽略触摸的屏幕。
+Icons	图标
+Choose what the status bar doesn't show	选择状态栏不显示的内容
+Seconds	秒
+Your picture	您的图片
+Choose a picture	选择图片
+For the top of Quick settings	用于快捷设置顶部
+More buttons	更多按钮
+Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.	下拉快捷设置，点按铅笔图标并添加：触摸锁、息屏显示、保持屏幕开启、关闭屏幕、音量滑块、屏幕截图、私人 DNS、移动数据、Wi-Fi、弹出通知、自动同步、应用音量、5G、在气泡中打开和工作区。
+Press the power button. It also ends by itself when a call or an alarm rings.	按电源按钮。来电或闹钟响起时也会自动结束。
+Switch (,.) with (<>) on ?123	在 ?123 中将 (,.) 换成 (<>)
+After tapping ?123, the keys beside space type < and >	点按 ?123 后，空格旁的按键会输入 < 和 >
+Shake for the flashlight, twist for the camera	摇动开手电筒，转动开相机
+Clock, network speed, icons and touches	时钟、网速、图标和触摸
+A picture at the top, data used and pop-ups	顶部图片、已用数据和弹出通知
+Charging info, double tap and fingerprint	充电信息、点按两次和指纹
+Volume keys and headphones	音量键和耳机
+Rotation, animations, pop-ups and menus	旋转、动画、弹出窗口和菜单
+Saved. Pull down Quick settings to see it.	已保存。下拉快捷设置即可查看。
+This picture couldn't be opened	无法打开此图片
+Not available on this Android version.	此 Android 版本不支持。
+Turn it on in Pixel Suite	请在 Pixel Suite 中开启
+Keep screen on	保持屏幕开启
+Until you lock your phone	直到您锁定手机
+Volume panel	音量面板
+Private DNS	私人 DNS
+Your provider	您的提供商
+Mobile data	移动数据
+Notifications stay quiet	通知保持静音
+Turn off the screen	关闭屏幕
+Open in a bubble	在气泡中打开
+Touch is locked. Press the power button to unlock it	触摸已锁定。按电源按钮即可解锁
+Touch works again	触摸已恢复
+Never	永不
+Version code {0}	版本代码 {0}
+Made for Android {0}, needs {1} or newer	面向 Android {0}，需要 {1} 或更高版本
+Installed {0}	安装于 {0}
+Updated {0}	更新于 {0}
+Installed by {0}	由 {0} 安装
+Pixel Suite options	Pixel Suite 选项
+Share, open and text menus	分享、打开和文字菜单
+WhatsApp calls from dialer	从电话应用拨打 WhatsApp 通话
+Gboard+ after a restart	重启后的 Gboard+
+Night filter	夜间滤镜
+Nothing happens: the filter blocks the tap	没有反应：滤镜屏蔽了点按
+PIN required after 72 hours	72 小时后需要 PIN 码
+Use this app	使用此应用
+Display over other apps	显示在其他应用上层
+Select some text here	在此选择一些文字
+Your music	您的音乐
+Swipe up to open	向上滑动即可打开
+Listening loudly may damage your hearing	大音量聆听可能损伤听力
+Evening drive	傍晚兜风
+Day {0}	第 {0} 天
+Opened	已打开
+{0} used this week	本周已用 {0}
+Media	媒体
+First press	第一次按下
+Battery saver	省电模式
+Meeting moved to 4 pm	会议改到下午 4 点
+Open with	打开方式
+{0} used this month	本月已用 {0}
+Ringtone	铃声
+Second press	第二次按下
+Don't allow	不允许
+Allow once	仅允许一次
+Allow access to all device logs?	要允许访问所有设备日志吗？
+pasted from your clipboard	已从您的剪贴板粘贴
+Battery low: 20% left	电量低：剩余 20%
+Morning light	晨光
+Add an app	添加应用
+Full screen	全屏
+Close this app	关闭此应用
+Hide icon: Bluetooth	隐藏图标：蓝牙
+Hide icon: Wi-Fi	隐藏图标：WLAN
+Hide icon: Mobile signal	隐藏图标：移动信号
+Hide icon: Airplane mode	隐藏图标：飞行模式
+Hide icon: VPN	隐藏图标：VPN
+Hide icon: Hotspot	隐藏图标：热点
+Hide icon: Modes and Do Not Disturb	隐藏图标：模式和勿扰
+Hide icon: Silent and vibrate	隐藏图标：静音和振动
+Hide icon: Data Saver	隐藏图标：流量节省程序
+Hide icon: Headphones	隐藏图标：耳机
+Hide icon: Connected display	隐藏图标：已连接的显示屏
+Hide icon: Work profile	隐藏图标：工作资料
+Side spacing	两侧间距
+Move the clock and icons closer to the edges of the screen, or further in.	让时钟和图标更靠近屏幕边缘，或更靠里。
+Closer to the edges	更靠近边缘
+Further in	靠里一些
+Even further in	更靠里
+Around the camera	摄像头周围
+Camera island	摄像头岛
+Calls, timers, music, the flashlight and charging show around the camera. Tap it for the controls.	通话、计时器、音乐、手电筒和充电会显示在摄像头周围。点按即可控制。
+Hides the battery icon. Quick settings still shows it.	隐藏电池图标。快捷设置中仍会显示。
+Active button color	已开启按钮的颜色
+Buttons you turned on in Quick settings get this color.	在快捷设置中开启的按钮会使用这种颜色。
+Edge light	边缘亮光
+Lights up the edge of your screen when a notification arrives.	通知弹出时，屏幕边缘会亮起。
+The app's color	应用的颜色
+Start recordings instantly	屏幕录制立即开始
+Skips the countdown before a screen recording.	录制前没有倒计时。
+Each app	各个应用
+Volume for each app	各个应用的音量
+Set how loud every app plays. Add the App volume button to Quick settings, then tap it while something is playing.	设置每个应用的音量大小。将“应用音量”按钮添加到快捷设置，然后在播放时点按它。
+Back swipe	返回滑动
+Back swipe area	在哪里滑动返回
+Swipes on the rest of the edge go to the app, for example to open its menu.	在侧边其余位置滑动会交给应用，例如打开它的菜单。
+The whole side	整个侧边
+Lower two thirds	下方三分之二
+Lower half	下半部分
+Upper two thirds	上方三分之二
+Upper half	上半部分
+Back without vibration	返回时不振动
+Turns off the vibration when you swipe back.	滑动返回时不再振动。
+App volume	应用音量
+Play something first. Every app with sound shows up here.	请先播放内容。所有有声音的应用都会显示在这里。
+4G is used	正在使用 4G
+Hang up	挂断
+Hide icon: Battery	隐藏图标：电池
+Hotspot with USB and files	热点同时支持 USB 和文件
+While your hotspot is on, a USB cable can share your internet and your files at the same time.	热点开启时，USB 数据线可同时共享网络和您的文件。
+Battery style	电池样式
+Choose how the battery looks in the status bar.	电池在状态栏中的外观。
+Circle and percentage	圆环和百分比
+Percentage	百分比
+{0} (Default)	{0}（默认）
+Pick your own color	选择您自己的颜色
+Color code	颜色代码
+Use this color	使用此颜色
+Color wheel	色轮
+Brightness	亮度
+Wallet	钱包
+Hold three fingers to crop	三指长按截取局部
+Draw the area with your finger	用手指画出区域
+Share without saving	不保存直接分享
+The picture couldn't be saved	无法保存图片
+Open picture	打开图片
+Colors the buttons that are on, and the brightness slider.	已开启的按钮和亮度滑块会使用此颜色。
+Volume slider color	音量滑块的颜色
+Colors the volume slider and every slider in the volume panel.	音量滑块和音量面板中的所有滑块都会使用此颜色。
+Hides the wave of light on the lock screen and home screen when you start charging.	隐藏手机开始充电时在屏幕上扩散的光效（锁定屏幕/主屏幕）。
+Every app that's playing gets its own slider. Press a volume key and tap the button above the slider, or tap App volume in Quick settings.	按音量键后点按滑块上方的按钮，或在快捷设置中点按“应用音量”。每个正在播放的应用都有自己的滑块。
+Bluetooth button turns it off completely	蓝牙按钮真正关闭蓝牙
+Tapping Bluetooth in Quick settings turns it off in Settings too, not just until tomorrow.	在快捷设置中点按蓝牙时，“设置”中的开关也会关闭，而不是只关到明天。
+Wi-Fi button turns it off completely	WLAN 按钮真正关闭 WLAN
+Tapping Wi-Fi in Quick settings turns it off in Settings too, instead of just leaving the network.	在快捷设置中点按 WLAN 时，“设置”中的开关也会关闭，而不是只断开网络。
+Bluetooth button	蓝牙按钮
+Wi-Fi button	WLAN 按钮
+Open camera	打开相机
+Open Wallet	打开钱包
+Shake twice	甩动两次
+Make two quick chops with your phone in hand. Shake again to turn it off or close it.	手持手机快速甩动两下。再次甩动即可关闭。
+Twist twice	转动两次
+Turn your wrist twice, quickly. Twist again to turn it off or close it.	快速转动手腕两次。再次转动即可关闭。
+The screen ignores every touch, for kids, videos or wet hands. Add its Quick settings tile to turn it on, and choose below how to end it.	在快捷设置中添加它的图块。点按一下，屏幕便不再响应触摸，适合孩子、看视频和手湿时使用。在下方选择如何结束。
+Power button	电源按钮
+One press ends Touch lock.	按一次即可结束触摸锁。
+Power button twice	按两次电源按钮
+The screen stays on. A single press turns it off as usual, and touch stays locked.	屏幕保持亮起。只按一次会照常关闭屏幕，触摸仍保持锁定。
+Volume up twice	按两次音量加
+Press volume up twice quickly.	快速按两次音量加键。
+Volume down twice	按两次音量减
+Press volume down twice quickly.	快速按两次音量减键。
+Hold three fingers on the screen, pick an area, then save or share just that part.	三指长按屏幕，选择区域，然后只保存或分享这一部分。
+Save without tapping	无需点按即可截取
+Draw the area with your finger. A second and a half after you let go, it's saved by itself.	用手指画出区域。松开一秒半后会自动保存。
+Google feed on the lock screen	锁定屏幕上的 Google 信息流
+Open stories without unlocking	无需解锁即可打开资讯
+Volume slider	音量滑块
+Run a test	运行测试
+Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.	甩动或转动两次，快慢随意。继续下去便会反复开关。
+Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.	再次甩动或转动即可关闭相机或钱包。您会回到原来的位置，在锁定屏幕上也一样。
+With the screen off, pick up your phone first.	屏幕关闭时，请先拿起手机。
+Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.	来电或闹钟响起时，触摸锁也会自动结束。即使所有方式都关闭，电源按钮仍可结束它。
+Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.	手电筒：按两次电源按钮即可打开或关闭，锁定时也可以。“相机”会打开相机。
+Wallet opens Google Wallet.	“钱包”会打开 Google 钱包。
+Hide apps	隐藏应用
+Always loaded, one swipe from your home screen.	始终就绪，从主屏幕一滑即达。
+The same feed, one swipe from your lock screen.	同一个信息流，从锁定屏幕一滑即达。
+Stories on the lock screen	锁定屏幕上的资讯
+Stories and apps from the feed open right on the lock screen, in your default browser. Your Google account picture needs unlocking first.	信息流中的资讯和应用会直接在锁定屏幕上用您的默认浏览器打开。Google 帐号头像需要先解锁。
+Leaving a story you opened on the lock screen brings you back to the feed.	离开在锁定屏幕上打开的资讯后，会回到信息流。
+Choose the side for each feed. The Google feed takes the other side.	为每个信息流选择一侧。Google 信息流会占用另一侧。
+Shake or twist for the flashlight, camera or Wallet	甩动或转动以打开手电筒、相机或钱包
+Always ready, on the home and lock screen	随时就绪，主屏幕和锁定屏幕均可用
+More options	更多选项
+The same picture as your home screen.	与主屏幕相同的图片。
+Remove your picture	移除您的图片
+Touch is locked. Press the power button twice to unlock it	触摸已锁定。按两次电源按钮即可解锁
+Touch is locked. Press volume up twice to unlock it	触摸已锁定。按两次音量加即可解锁
+Touch is locked. Press volume down twice to unlock it	触摸已锁定。按两次音量减即可解锁
+Drag handles	拖动手柄
+Side of the handle	手柄位置
+Both sides	两侧
+Height of the handle	手柄高度
+Bottom	底部
+Barely visible	几乎看不见
+Sensitivity	灵敏度
+Longer swipe	滑动更长
+Shorter swipe	滑动更短
+Size of the corner	角落大小
+Along the bottom	沿底部
+Corner only	仅角落
+To the middle	到中间
+Up the side	沿侧边向上
+Past the middle	超过中间
+Pull a dragger from the edge and your apps open side by side, all running. Tap the plus to add one, and it keeps the place you give it. Tap a small app to make it large, pull it down to remove it, or hold it to pin it. Swipe the same way, press Back or swipe up to close.	拉动其中一个拉手，您的应用会并排打开，全部实时运行。用加号添加：每个应用都留在您给它的位置。点按小窗口或用手指滑过它们，它就会跳出来，向下拉可移除，长按可固定。同样的滑动会再次关闭它，返回和向上滑动也可以。您会回到原来的界面。
+No app found	未找到应用
+Calls	通话
+Who you're talking to and for how long.	通话对象和通话时长。
+Timers and stopwatches	计时器和秒表
+Music and videos	音乐和视频
+What's playing, with its picture.	正在播放的内容及其图片。
+While your flashlight is on.	手电筒开启时。
+Charging	充电
+Your battery level for a moment when you plug in.	接上充电器时短暂显示电量。
+Shows calls, timers, music, the flashlight and charging around the camera. Tap it for controls, and choose below what it shows.	通话、计时器、音乐、手电筒和充电会显示在摄像头周围。点按即可控制，并可在下方选择显示哪些内容。
+Hold three fingers still until the screen dims, drag them over the area and lift them. Then save or share just that part.	三指按住不动直到屏幕变暗，拖过所选区域后抬起，然后只保存或分享这一部分。
+Drag your fingers over the area	将手指拖过所选区域
+More steps mean smaller changes with each press. Works right away.	级数越多，每次按下的变化越小。立即生效。
+Never turn off	永不关闭
+Turns off after this long with nobody connected. Choose Never turn off to keep it on until you turn it off.	在此时间内无人连接时关闭。选择“永不关闭”后会一直开启，直到你手动关闭。
+Feeds	信息流
+Your widgets and the Google feed, left and right	你的小部件和 Google 信息流，分列左右
+A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.	你自己的小部件页面和 Google 信息流，从主屏幕和锁屏滑动一下即可打开。可以两个都用、只用一个或都不用。
+Enable Widgets feed	启用小部件信息流
+Enable Google feed	启用 Google 信息流
+Without unlocking	无需解锁
+With both feeds on, they sit on opposite sides. Move one and the other changes sides too.	两个信息流都开启时位于相对的两侧。移动其中一个，另一个也会换边。
+The Google feed takes the other side.	Google 信息流使用另一侧。
+The Google feed comes in from this side.	Google 信息流从这一侧滑入。
+The Widgets feed comes in from this side.	小部件信息流从这一侧滑入。
+The Widgets feed comes in from this side, the Google feed from the other.	小部件信息流从这一侧滑入，Google 信息流从另一侧滑入。
+To close a feed, swipe it back the way it came, go back or swipe up.	要关闭信息流，可沿来的方向滑回、返回或向上滑动。
+The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.	Google 信息流在后台保持就绪，因此会立即滑入，壁纸上方不会出现任何东西。
+Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.	Google 信息流中的文章和应用会直接在锁屏上用默认浏览器打开。你的 Google 账号头像需要先解锁。
+Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.	在信息流顶部下拉即可搜索。计算、单位换算和通话可立即使用。打开应用仍需指纹。
+Tap an app to open it	点按应用即可打开
+Keep widgets up to date	保持小部件最新
+Widgets follow light and dark mode, stay visible while their app updates, and refresh when they're empty.	每个小部件都会跟随浅色和深色模式，在应用更新时保留显示的内容，内容为空时会重新请求。
+Widgets	小部件
+Light mode	浅色模式
+Dark mode, widget too	深色模式，小部件同步
+Dark mode, widget stuck	深色模式，小部件未变
+Lights	灯光
+Door	门
+Heating	暖气
+All new	全新
+The NEW Android Auto	全新 Android Auto
+Google's new look for your car: edge-to-edge maps, widgets, light and dark themes, quick settings and a new Gemini.	Google 的全新外观：全屏地图、微件、浅色和深色、快捷设置，以及全新的 Gemini。
+Every app	所有应用
+Any app in your car	车上打开任意应用
+Every app on your phone opens on your car's screen while you're parked, with its phone layout. Your phone stays free for something else. If you drive off, what you had open comes back when you park again.	停车时，手机上的每个应用都能以手机布局在车载屏幕上打开。手机仍可做别的事。开车离开后，再次停车时会重新显示之前打开的内容。
+My apps	我的应用
+The apps you choose get their own tab in your car. Needs Any app in your car.	您选择的应用在车上有自己的标签页。需要“车上打开任意应用”。
+Saved. Your car shows them right away.	已保存。车上会立即显示。
+My phone in your car	车上使用我的手机
+Your whole phone on your car's screen, and you use it there by touch. It's called My phone, next to your apps. Needs Any app in your car.	整部手机显示在车载屏幕上，并可在那里触摸操作。它叫“我的手机”，在您的应用旁边。需要“车上打开任意应用”。
+Hide car apps	隐藏车载应用
+Choose which apps to leave out of your car's app list, even Google's own.	选择车载应用列表中不显示的内容，包括 Google 自带的项目。
+Saved. Your car shows it right away.	已保存。车上会立即生效。
+Landscape apps	横屏应用
+The apps you choose start sideways in your car and fill its screen, even if they're made for a phone held upright. Needs Any app in your car.	您选择的应用在车上横向启动并铺满屏幕，即使它是为竖屏手机设计的。需要“车上打开任意应用”。
+Saved. It counts the next time you open the app in your car.	已保存。下次在车上打开该应用时生效。
+Pin apps	固定应用
+Choose the small apps on your car's bar and put them in any order.	车载栏上的小应用：选择它们并按您的顺序排列。
+Split view	分屏
+Two apps side by side on your car's screen, with one tap. In your car you also make a pair by dropping one app on another. Needs Any app in your car.	一点即可在车载屏幕上并排显示两个应用。在车上把一个应用放到另一个上也能组成一对。需要“车上打开任意应用”。
+Map card	地图卡片
+Video while driving	开车时的视频
+In the car	在车上
+Hotspot in your car	车上热点
+Turns on your phone's hotspot when Android Auto connects, and turns it off again when it disconnects.	Android Auto 连接时手机热点自动开启，断开后再关闭。
+Calls with Gemini	用 Gemini 打电话
+Say "Call" and a name, and your own phone app calls.	说“打电话给”加名字，就会用您自己的电话应用拨打。
+YouTube	YouTube
+No corner, only its button or draggers	不用角落，仅用按钮或拉手
+Side draggers	两侧的拉手
+They light up when you touch them. Pull one out, or just tap it, to open the Workspace.	触摸时会亮起。拉动它，工作区会随手指出来，或者直接点按。
+Side dragger position	两侧拉手的高度
+Curved draggers	弧形拉手
+They follow the round bottom corners of your screen. Pull one out, or just tap it, to open the Workspace.	它们贴合屏幕底部的圆角。拉动它，工作区会从角落展开，或者直接点按。
+Dragger length	拉手的长度
+Dragger transparency	拉手透明度
+Time left, or how long it's been running. Works with your Clock app.	剩余时间或已运行的时间。仅来自您的时钟应用。
+Drag with the same fingers	用同样的手指拖动
+After holding, keep your fingers down and drag up or down to mark the full width, as short or as tall as you like. Lift them when it fits.	按住后不要抬起：向上或向下拖动即可标记整个宽度，高低随意。合适时抬起。
+Saves the picture as soon as you let go. Share, edit or delete it from the corner.	松手后图片会自动保存。可在角落分享、编辑或删除。
+Drag your fingers up or down	向上或向下拖动手指
+Turn on The NEW Android Auto first.	请先开启“全新 Android Auto”。
+Set up Android Auto on your phone first.	请先在手机上设置 Android Auto。
+Approve it in LSPosed	在 LSPosed 中批准
+It asks in a notification. Tap here if you don't see it.	它会在通知中询问。如果没看到，请点按这里。
+Approve it in LSPosed's notification	请在 LSPosed 的通知中批准
+Android Auto isn't on this phone	此手机上没有 Android Auto
+Tap to get it from the Play Store.	点按即可从 Play 商店获取。
+The Play Store isn't on this phone.	此手机上没有 Play 商店。
+Waiting for you	等待您操作
+Not needed now	目前不需要
+Contacts and calls for the Google app	Google 应用的通讯录和通话权限
+That's all. No developer mode, no unknown sources, and nothing on your car changes.	就这些。不需要开发者模式，不需要未知来源，您的车也不会有任何改变。
+Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.	两个应用都是实时的，可触摸操作。停车时打开，开车后关闭。两个导航应用会保持打开。
+An app only runs there while you're parked. When you drive off, the card shows what it plays instead.	应用只在停车时于此运行。开车后，卡片改为显示它正在播放的内容。
+The NEW look is there the next time your phone connects to your car.	下次手机连接到车时就会显示全新外观。
+Car widgets	车载微件
+Pick up to 6 widgets for your car's screen	为车载屏幕最多选择 6 个微件
+Android Auto settings	Android Auto 设置
+Your cars, wireless and what shows on the screen	您的车、无线连接以及屏幕上显示的内容
+The first time, connect your phone to your car and follow the steps on both screens.	第一次使用时，请将手机连接到车，并按两个屏幕上的步骤操作。
+Android Auto	Android Auto
+Your phone on your car's screen	手机显示在车载屏幕上
+The small apps on your car's bar, in your order.	车载栏上的小应用，按您的顺序排列。
+Two apps side by side. Drag the divider, or tap the arrows to swap them.	两个应用并排显示。拖动分隔线，或点按箭头互换位置。
+The card next to the map, with what you want in it.	地图旁的卡片，内容由您决定。
+Get the NEW Android Auto! Google's all-new look for your car, on your phone today.	获取全新 Android Auto！Google 为您的车带来的全新外观，今天就在您的手机上。
+Drop it on another app to open them side by side	放到另一个应用上即可并排打开
+Twelve of them fit. Remove one in Pixel Suite first.	最多可放十二个。请先在 Pixel Suite 中移除一个。
+That didn't work. Try again.	未成功，请重试。
+It's in My apps	已在“我的应用”中
+New pair	新的一对
+Your pinned apps. Hold one to move it, tap an app below to pin it.	您固定的应用。按住可移动，点按下方的应用可固定。
+Tap an app below to pin it	点按下方的应用即可固定
+Car apps	车载应用
+Your phone's apps	手机上的应用
+Turn on Any app in your car first	请先开启“车上打开任意应用”
+Two apps	两个应用
+Phone app	手机应用
+Car app	车载应用
+Six apps fit on the bar. Take one off first.	栏上可放六个应用。请先取下一个。
+Your car's screen. Every option below shows on it.	您的车载屏幕。下面的每个选项都会显示在上面。
+Your car's screen	您的车载屏幕
+Android Auto is off	Android Auto 已关闭
+Pick an app	选择应用
+No favorite contacts yet	还没有常用联系人
+Parked	已停车
+Driving	行驶中
+My phone	我的手机
+The hotspot turns on with your car	热点随车开启
+The hotspot stays as it is	热点保持不变
+You have these two already	您已经有这两个了
+Twelve pairs fit. Remove one first.	最多可放十二对。请先移除一对。
+Recents	最近
+Turn on Android Auto to start.	开启 Android Auto 即可开始。
+The first tab is what the dots open.	圆点会打开第一个标签页。
+The keyboard keeps this size in your car.	键盘在车上保持此大小。
+Drop it where you want it.	放到您想要的位置。
+Let go to open them side by side.	松手即可并排打开。
+Drop it on the screen to bring it back.	放到屏幕上即可恢复。
+Drop it on the screen to add it.	放到屏幕上即可添加。
+Drop it down here to add it to My apps.	放到下方即可添加到“我的应用”。
+Drop it anywhere, or down here to hide it.	可放到任意位置，或放到下方以隐藏。
+Drop it anywhere, or down here to remove it.	可放到任意位置，或放到下方以移除。
+Let go to hide it from your car.	松手即可在车上隐藏。
+Let go to remove it.	松手即可移除。
+Let go to bring it back.	松手即可恢复。
+Let go to add it.	松手即可添加。
+Drag the divider, or tap the arrows to swap the two.	拖动分隔线，或点按箭头互换两者。
+Your favorite contacts. Hold one to move it.	您的常用联系人。按住可移动。
+Drag the keyboard's upper corners to resize it.	拖动键盘上方的两个角可调整大小。
+Tap the app to see the keyboard.	点按应用可查看键盘。
+Apps close when you drive off. Navigation stays open.	开车后应用会关闭，导航保持打开。
+Hold an app or a tab to move it. Drop an app down here to hide it.	按住应用或标签页可移动。把应用放到下方可隐藏。
+Hidden from your car. Tap an app to bring it back.	已在车上隐藏。点按应用可恢复。
+Tap an app to add it, or hold it and drag it where you want it.	点按应用即可添加，或按住并拖到您想要的位置。
+Hold an app on the screen and drop it here to add it to My apps.	按住屏幕上的应用并放到这里，即可添加到“我的应用”。
+Your apps. Hold one on the screen and drop it here to add it.	您的应用。按住屏幕上的应用并放到这里即可添加。
+Car apps opens first	首先打开“车载应用”
+My apps opens first	首先打开“我的应用”
+All apps opens first	首先打开“所有应用”
+Opens when you're parked	停车时打开
+Closed while you drive	行驶时关闭
+Nothing is playing	没有正在播放的内容
+New	新建
+Text	文字
+On your car's bar	在车载栏上
+One tap away, on the left side	在左侧，一点即开
+Remove this pair	移除这一对
+Tap again to remove it	再点一次即可移除
+Two apps side by side in your car. Pick a pair, or make a new one.	在车上并排显示两个应用。选择一对或新建一对。
+Your pairs	您的组合
+Pick two apps	选择两个应用
+Change an app	更换应用
+This pair	这一对
+Open My phone on your car's screen.	请在车载屏幕上打开“我的手机”。
+Turn on My phone in Pixel Suite.	请在 Pixel Suite 中开启“我的手机”。
+These two apps aren't together anymore.	这两个应用已不再是一对。
+Open it on your car's screen.	请在车载屏幕上打开。
+Open again	重新打开
+Android Auto's own	Android Auto 自带
+Your music app, as always	您的音乐应用，一如既往
+What's playing on your phone	手机上正在播放的内容
+Its picture, title and buttons, from any app	来自任意应用的图片、标题和按钮
+An app	某个应用
+Runs in the card while you're parked	停车时在卡片中运行
+What the card next to the map shows.	地图旁的卡片显示什么。
+From which app	来自哪个应用
+Which app	哪个应用
+Any app	任意应用
+Gemini no longer opens with a swipe from the corner you use here. Everywhere else it works as usual.	在您此处使用的角落滑动不再打开 Gemini。其他位置照常使用。
+Sets	套组
+Set 2	套组 2
+Set 3	套组 3
+Set 4	套组 4
+Set 5	套组 5
+Set 6	套组 6
+Your sets	您的套组
+Opens from	打开方式
+Draggers	拉手
+Swipe from a corner	从角落滑动
+Work	工作
+Different apps for work, home or anything else	工作、家里或其他场合，各用不同的应用
+Your apps side by side, in sets with their own name	您的应用并排显示，分成有名字的套组
+Your apps side by side, one swipe away.	您的应用并排显示，轻轻一滑即可打开。
+A name and apps for each one, and what opens it.	每组都有自己的名字和应用，以及打开方式。
+Tap an app to open it large. Hold it to move it.	点按应用可放大打开，按住可移动。
+Add an app below	在下方添加应用
+The app you tap opens here	您点按的应用会在这里打开
+Remove this set	移除这个套组
+Four apps fit. Take one out first.	可放四个应用。请先取出一个。
+Six sets fit. Remove one first.	可放六个套组。请先移除一个。
+Left dragger	左侧拉手
+Right dragger	右侧拉手
+Left curve	左侧弧形
+Right curve	右侧弧形
+Quick settings button	快捷设置按钮
+The sets of your Workspace. Pick one, or make a new one.	您工作区的套组。选择一个，或新建一个。
+Name of this set. Tap to change it.	此套组的名称。点按即可更改。
+New set	新套组
+Pick your favorites and they get their own tab in your car.	您选择的应用在车上有自己的标签页。
+Use your whole phone on your car's screen, by touch. You'll find it next to your apps as My phone.	整部手机显示在车载屏幕上，并可在那里触摸操作。它叫“我的手机”，在您的应用旁边。
+The apps you pick open sideways and fill your car's screen, even ones made for upright phones.	您选择的应用在车上横向启动并铺满屏幕，即使它是为竖屏手机设计的。
+Open two apps side by side with one tap. You can also make a pair in your car: just drop one app on another.	一点即可在车载屏幕上并排显示两个应用。在车上把一个应用放到另一个上也能组成一对。
+Show more than your music app next to the map: whatever's playing on your phone, or any app you like.	地图旁的卡片显示您喜欢的内容，而不是音乐应用：手机上正在播放的内容，或任意应用。
+Open any app from your phone on your car's screen while you're parked. It closes when you drive off and comes back when you park again. Swipe left or right to switch tabs.	停车时，手机上的每个应用都能以手机布局在车载屏幕上打开。开车离开后，再次停车时会重新显示之前打开的内容。左右滑动即可切换标签页。
+Apps in your car	车内的应用
+Turned on for you	自动为你开启
+Nothing to set here. These turn on by themselves when an option above needs them.	这里无需设置。当上面的选项需要时，它们会自动开启。
+LSPosed asks you once. Tap Approve.	LSPosed 会询问你一次。点按 Approve。
+So you can say "Call" and a name to Gemini.	这样你就可以对 Gemini 说“呼叫”加名字。
+Only with Hotspot in your car.	仅在开启“车上热点”时。
+Use it at your own risk	风险自负
+RovianDev isn't responsible for any damage, accident or fine it may cause. If you turn it on, you're responsible.	对于它可能造成的任何损坏、事故或罚款，RovianDev 概不负责。一旦开启，责任由您承担。
+Turn on Video while driving?	要开启“开车时的视频”吗？
+Apps on your car's screen stay on while you drive, videos too. Please drive safely.	开车时，车内屏幕上的应用会保持开启，视频也一样。请安全驾驶。
+Back button above the dots	圆点上方的返回按钮
+Adds a Back button to your car's bar, right above the dots. It works like Back on your phone.	在车载栏的圆点正上方显示返回按钮，用于手机上的应用。它的作用与手机上的返回相同。
+Maps next to another app	地图与其他应用并排
+While you navigate, Maps keeps its map on your car's screen.	导航时，地图会继续在车载屏幕上显示。
+So it keeps its map next to another app.	这样在其他应用旁边也会保留地图。
+Fast app list in your car	车载应用列表快速打开
+Steady picture in your car	车内稳定的画面
+Always show the buttons	按钮始终显示
+Back and the dots stay on your car's screen, even over full-screen videos.	返回按钮和圆点始终留在车载屏幕上，视频全屏时也一样。
+They stay, in full screen too	它们会保留，全屏时也是
+In full screen they go away	全屏时它们会消失
+Drop on another app to pair, or on the bin to remove	拖到另一个应用上可配对，拖到垃圾桶可移除
+Could not remove this shortcut	无法移除此快捷方式
+Drag either corner for width or the middle handle for height.	拖动任意角落调整宽度，拖动中间手柄调整高度。
+Car keyboard	车载键盘
+A keyboard made for your car, with your Gboard languages and colors	专属车载键盘，同步 Gboard 语言、系统主题与自由缩放拖动手柄
+A keyboard made for your car's screen, with your Gboard languages, and the size and look you like.	专为车载屏幕打造的独立键盘，自动同步 Gboard 语言、系统主题，支持自由拖动缩放。
+Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.	仅显示在车载屏幕上。手机键盘保持不变，已启用的 Gboard 语言会自动同步。
+Choose how your car keyboard looks and works.	自定义专属 Android Auto 车载键盘。
+Appearance	外观
+System accent color	系统强调色
+Uses your phone's colors	跟随手机的动态取色主题
+Background	背景
+Glass	玻璃
+Key shape	按键形状
+Sharp	方角
+Pill	胶囊
+Key borders	按键边框
+Size and draggers	尺寸与拖动手柄
+Letters and icons	字母与图标
+Corners	仅边角
+Free position	自由定位
+Drag the keyboard anywhere on your car screen	将键盘拖动到车载屏幕的任意位置
+Reset size and position	重置大小与位置
+Keyboard size and position reset	已重置键盘大小与位置
+Typing and layout	输入与布局
+Number row	数字行
+Always show 1–0 above the letters	始终在字母上方显示 1–0
+Key pop-ups	按键气泡提示
+Haptic feedback	触感反馈
+Languages from Gboard	来自 Gboard 的语言
+Manage languages in Gboard	在 Gboard 中管理语言
+Your car keyboard uses every language you turn on in Gboard	车载键盘自动同步你在 Gboard 中启用的所有语言
+Open Gboard settings to manage languages.	请打开 Gboard 设置以管理语言。
+Tap keys to test	点击按键进行测试
+Tap to open keyboard	点击打开键盘
+Type on the keys to test	点击按键测试输入
+Drag any corner or handle to resize, or type to test.	拖动任意边角或手柄即可缩放，或直接打字测试。
+Patreon sign-in	Patreon 登录
+No favorites in your dialer yet. Hold the search bar to add contacts	拨号应用中还没有收藏。长按搜索栏即可添加联系人
+No junk on YouTube	YouTube 去除杂项
+Hides Shorts and community posts with their photos, polls and comments, so only videos and playlists are left. YouTube restarts when you change this. Supports both YouTube & Morphe YouTube.	隐藏 Shorts 以及社区帖子(包括图片、投票和评论),只留下视频和播放列表。更改后 YouTube 会重新启动。同时支持 YouTube 和 Morphe YouTube。
+Only with No junk on YouTube. Supports both YouTube & Morphe YouTube.	仅在开启“YouTube 去除杂项”时。同时支持 YouTube 和 Morphe YouTube。
+Lock the slider	锁定滑块
+Unlock Pixel Suite	解锁 Pixel Suite
+Where did you join?	你是在哪里加入的？
+Sign in the same way, and everything unlocks.	用同样的方式登录，即可解锁全部功能。
+Both unlock everything. Choose where you'd like to join.	两者都能解锁全部功能。选择你想加入的平台。
+Already a member? Unlock	已是会员？解锁
+Choose your plan	选择方案
+On the page, tap Join and choose Pay annually or Pay monthly.	在页面上点按 Join，然后选择按年或按月付款。
+Unlock your membership	解锁你的会员
+Enter your code	输入验证码
+Check your inbox and Junk/Spam folder. No code? Make sure it's the address you joined with.	请查看收件箱和垃圾邮件。没有收到？请确认这是你加入时使用的邮箱。
+Send code	发送验证码
+Send a new code	重新发送验证码
+1 month free	免费 1 个月
+{0} months free	免费 {0} 个月
+Save {0}%	节省 {0}%
+Yearly	按年
+Monthly	按月
+a year	每年
+a month	每月
+Only {0} a month	每月仅 {0}
+Cancel anytime	随时取消
+Join or sign in	加入或登录
+See the plans	查看方案
+Sign in with Buy Me a Coffee	使用 Buy Me a Coffee 登录
+Member ✓	会员 ✓
+Member verified	会员已验证
+Account	账号
+Thank you for supporting Pixel Suite. Everything is unlocked.	感谢你支持 Pixel Suite。全部功能已解锁。
+Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙	在 Patreon 或 Buy Me a Coffee 加入即可解锁全部功能，感谢你让这个项目延续下去。💙
+Sign-in expired. Please sign in again.	登录已过期，请重新登录。
+The code is incorrect or expired. Request a new code.	验证码不正确或已过期，请重新获取。
+This membership is no longer active.	此会员已失效。
+Couldn’t send the email. Please try again in a minute.	邮件发送失败，请一分钟后重试。
+Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.	会员可解锁全新的 Android Auto（车上可用任何应用）、Widgets feed、Pixel search、Chrome+ 和 Gboard+、广告拦截器和 VPN、带通话录音的 Pixel dialer，以及无广告的 Google 信息流。所有支持都会回到应用本身：跟进 Android 和 Google 应用的更新、修复被破坏的功能、开发新功能。
+Unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+, Gboard+, the Ad Blocker, VPN, call recording and an ad-free Google feed.	解锁全新的 Android Auto（车上可用任何应用）、Widgets feed、Pixel search、Chrome+、Gboard+、广告拦截器、VPN、通话录音和无广告的 Google 信息流。
+Upgrade to yearly	升级到年付
+Only for members: pay for {0} months, get {1}.	仅限会员：付 {0} 个月，享 {1} 个月。
+On Patreon, choose Annual and confirm. We add the extra month for you.	在 Patreon 上选择年付并确认，额外的一个月由我们为你加上。
+for {0} months	共 {0} 个月
+Yearly member ✓	年度会员 ✓
+Unsafe versions	不安全的版本
+Some features may not work with these versions. Tap the green one to get the version that was tested.	这些版本可能会让部分功能无法使用。点按绿色版本即可获取已测试的版本。
+Join the members' Telegram	加入会员 Telegram
+Opening Telegram…	正在打开 Telegram…
+Install Telegram first.	请先安装 Telegram。
+The members' Telegram opens soon.	会员 Telegram 即将开放。
+This group is for members.	此群组仅限会员。
+Sign in again, then try once more.	请重新登录后再试一次。
+Your membership couldn't be checked. Try again shortly.	无法核实您的会员资格。请稍后重试。
+Try again in an hour.	请一小时后重试。
+Member since {0}	{0} 起成为会员
+Renews on {0}	将于 {0} 续订
+Paid until {0}	已付费至 {0}
+If you stop, you get 1 more month for free.	如果停止订阅，您可再免费使用 1 个月。
+Monthly or yearly	按月或按年
+One plan, everything unlocked	一个方案，全部解锁
+Prefer to pay yearly? {0} a year on Buy Me a Coffee	想按年付费？在 Buy Me a Coffee 每年 {0}
+Don't share your code with anyone. It also works on a new phone, and using it signs you out on your other phones.	请勿与任何人分享您的代码。它也可用于新手机，使用后您的其他手机将退出登录。
+Use an email address instead	改用电子邮箱
+Enter the email address you joined with on Buy Me a Coffee, or your exclusive code.	输入您在 Buy Me a Coffee 加入时使用的邮箱，或您的专属代码。
+Check your exclusive code and try again.	请检查您的专属代码后重试。
+Code found	已找到代码
+Do you want to sign in?	要登录吗？
+Sign in	登录

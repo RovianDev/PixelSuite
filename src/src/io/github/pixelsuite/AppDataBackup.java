@@ -121,12 +121,14 @@ final class AppDataBackup {
         return -1;
     }
 
-    static String restore(String pkg, long code, boolean withData, final Progress progress) {
+    static String restore(String pkg, long code, boolean withData, final Progress progress) { return restore(pkg, code, withData, false, progress); }
+
+    static String restore(String pkg, long code, boolean withData, boolean replace, final Progress progress) {
         if (!StoreBackup.isSafe(pkg)) return "Unknown app";
         final boolean[] installing = {true};
         final float[] at = {0f};
         Thread tick = null;
-        if (installedCode(pkg) != code) {
+        if (replace || installedCode(pkg) != code) {
             tick = new Thread(new Runnable() { public void run() {
                 long start = System.currentTimeMillis();
                 while (installing[0]) {
@@ -137,7 +139,7 @@ final class AppDataBackup {
                 }
             }});
             tick.start();
-            String error = StoreBackup.restore(pkg, code);
+            String error = StoreBackup.restore(pkg, code, replace);
             installing[0] = false;
             try { tick.join(200); } catch (InterruptedException ignored) { }
             if (error != null) return error;

@@ -21,14 +21,16 @@ final class Feature {
     private Feature() {}
 
     static int defaultFor(String key) {
+        if(PixelKit.owns(key)){PixelKit.Option o=PixelKit.get(key);return o!=null&&"1".equals(o.fallback)&&o.kind==PixelKit.TOGGLE?1:0;}
         if(DarkPages.known(key))return DarkPages.defaultFor(key);
         if(LauncherFeatures.LABEL_LEVEL.equals(key))return 2;
         if(SurfaceStyle.KEY.equals(key))return SurfaceStyle.FROSTED;
         if(LauncherFeatures.GRID_SIZE.equals(key)||LauncherFeatures.DRAWER_GRID_SIZE.equals(key))return 3;
 
-        if(MenuSection.KEY.equals(key))return 1;
+        if(MenuSection.KEY.equals(key)||SideFeed.LINKS.equals(key))return 1;
 
         if(PixelCamera.SHORTCUT_KEY.equals(key)||PixelCamera.STEPS_KEY.equals(key)||java.util.Arrays.asList(PixelCamera.KEEP_KEYS).contains(key))return 1;
+        if(ShareApk.KEY.equals(key)||RootKeep.KEY.equals(key))return 0;
         if(!Defaults.legacy())return 0;
         if(LauncherFeatures.HIDE_SEARCH.equals(key)||LauncherHideGlance.KEY.equals(key)||GboardMain.KEY.equals(key)||OtpFill.KEY.equals(key)||OtpFill.AUTO_KEY.equals(key)||UsbTop.KEY.equals(key)||WidgetPanel.KEY.equals(key)||WidgetPanel.HEADER_KEY.equals(key)||WidgetPanel.LOCK_KEY.equals(key)||WidgetPanel.LOCK_HEADER_KEY.equals(key)||WidgetPanel.LOCK_OPEN_KEY.equals(key)||PixelSearch.FEED_PULL_KEY.equals(key)||PixelSearch.FEED_LOCK_KEY.equals(key)||PixelSearch.LOCK_CLIP_KEY.equals(key)||PixelCamera.KEY.equals(key))return 0;
         if(ChromeLayout.KEY.equals(key)||DOUBLE_TAP_SLEEP.equals(key)||TAP_CHECK.equals(key)||NavButtons.KEY.equals(key)||VOLDOWN_CAMERA.equals(key)||FLASHLIGHT.equals(key)||PrivacyLock.GRACE_KEY.equals(key)||AodPlus.KEY_CHARGING.equals(key)||AodPlus.KEY_AFTER.equals(key)||PinAuto.KEY.equals(key)||PowerHold.KEY_LOCKED_GEMINI.equals(key)||ClearAll.KEY_ONLY.equals(key)||MiscOptions.defaultOff(key))return 0;

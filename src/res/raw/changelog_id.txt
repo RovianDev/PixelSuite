@@ -1,3 +1,169 @@
+## v4.0.0
+🎆 **Selamat Tahun Baru!** Terima kasih untuk tahun yang luar biasa. Ini update terbesar saya sejauh ini, dan ini hadiah Tahun Baru dari saya untuk Anda.
+
+**💎 Patreon**
+
+🚗 Android Auto baru
+• **Desain baru**: Dapatkan desain baru Android Auto dari Google hari ini, dengan peta yang memenuhi layar dan widget.
+• **Aplikasi apa pun di mobil**: Buka aplikasi apa pun dari ponsel di layar mobil saat Anda parkir, seperti YouTube, browser, atau game.
+• **Layar terpisah**: Gunakan dua aplikasi berdampingan. Tarik garis di antaranya untuk mengubah ukuran. Dua video bisa diputar bersamaan.
+• **Video saat berkendara**: Aplikasi tetap di layar mobil saat Anda mengemudi. Secara default nonaktif dan risikonya Anda tanggung sendiri. Harap berkendara dengan aman.
+• **Ponsel Anda di mobil**: Menampilkan seluruh ponsel di layar mobil, dan Anda mengontrolnya dengan menyentuh layar mobil.
+• **Keyboard mobil**: Keyboard yang dibuat untuk layar mobil, dengan bahasa Gboard Anda. Ukurannya bisa diubah dan posisinya bisa dipindah.
+• **Kartu peta**: Kartu di samping peta bisa menampilkan apa yang diputar di ponsel, atau satu aplikasi penuh.
+• **Aplikasi saya**: Tab yang hanya berisi aplikasi pilihan Anda, jadi tidak perlu menggulir semuanya.
+• **Sematkan aplikasi**: Pilih aplikasi yang tetap di bilah mobil, dan urutannya.
+• **Atur ulang urutan**: Pindahkan tab, aplikasi, dan kontak favorit ke tempat yang Anda mau.
+• **Sembunyikan aplikasi**: Hapus aplikasi yang tidak ingin Anda lihat di mobil.
+• **Aplikasi lanskap**: Pilih aplikasi yang terbuka mendatar, agar memenuhi layar mobil.
+• **Geser antartab**: Geser ke kiri atau kanan untuk berganti tab di daftar aplikasi dan halaman telepon.
+• **Tombol nomor di mobil**: Halaman telepon punya tab Dial yang langsung membuka tombol nomor, dengan tombol bulat yang lebih mudah ditekan.
+• **Tombol kembali**: Menambahkan tombol kembali di bilah mobil yang berfungsi seperti di ponsel.
+• **Hotspot otomatis**: Hotspot menyala saat ponsel terhubung ke mobil, dan mati saat Anda pergi.
+• **YouTube tanpa gangguan**: Menghapus Shorts dan postingan komunitas, jadi Anda hanya melihat video dan playlist. Berfungsi di mobil dan di ponsel.
+• **Tiga video sebaris**: YouTube menampilkan tiga video berdampingan di layar terpisah, bukan dua.
+• **Tanpa getaran**: Ponsel tidak bergetar setiap kali Anda menyentuh layar mobil.
+• **Pratinjau langsung**: Halaman setelan menampilkan layar mobil Anda, jadi setiap perubahan terlihat sebelum Anda berkendara.
+• **Tanpa update mendadak**: Play Store tidak bisa mengupdate Android Auto atau YouTube dengan sendirinya, karena versi baru bisa merusak fitur-fitur ini.
+
+🧩 Feed baru, Chrome+, Gboard+, dan lainnya
+• **Feed Google di kedua sisi**: Buka feed Google dari kiri atau kanan, di layar utama dan layar kunci.
+• **Cara baru membuka feed Google**: Saya membuat teknik baru untuk membuka feed Google. Jauh lebih lancar dan konsisten daripada milik Google sendiri.
+• **Halaman feed**: Setelan widget dan feed Google kini ada di satu halaman.
+• **Feed lebih lancar**: Layar beralih secara dinamis hingga 120 Hz hanya saat Anda menggeser ke feed Google, lalu turun lagi untuk menghemat baterai. Widget Anda kini juga terbuka lancar sejak geseran pertama.
+• **Sinkronisasi speed dial Chrome+**: Tambahkan situs ke speed dial di satu ponsel dan situs itu muncul di ponsel Anda yang lain.
+• **Ikon Chrome+**: Situs punya ikon yang lebih tajam, dan tombol baru Reset ikon mengembalikan yang asli. Foto akun Anda juga tampil di Chrome.
+• **Gboard+**: Kaca buram lebih jernih, tombol bisa tembus pandang, dan Anda bisa menaruh < dan > di samping spasi di halaman ?123.
+• **Pencarian Pixel**: Kini latar belakangnya bisa dibuat tembus pandang tanpa Kaca Buram juga.
+• **Pixel PDF**: Perbesar dan geser halaman ke segala arah dengan dua jari.
+
+📞 Pixel dialer 1.4 baru
+• **Dua jalur**: Jika Anda punya dua SIM, tahan tombol panggil untuk memilih SIM yang dipakai.
+• **Rekaman salinan**: Salin rekaman lama ke ponsel dan rekaman itu muncul di aplikasi dengan nama, tanggal, dan durasinya.
+• **Panggilan WhatsApp**: Video panggilan WhatsApp Anda punya album sendiri di galeri.
+• **Rekaman lebih cepat**: Daftar dimuat dalam hitungan detik, bahkan dengan ribuan rekaman.
+
+💛 Keanggotaan baru
+• **Buy Me a Coffee**: Kini Anda juga bisa menjadi anggota di sana, $5 per bulan atau $50 per tahun. Fitur yang terbuka sama dengan Patreon.
+• **Terbuka otomatis**: Bayar di Buy Me a Coffee dengan akun Google yang ada di ponsel Anda, lalu Pixel Suite terbuka dan membuka kunci fitur dengan sendirinya. Berlaku untuk satu ponsel pada satu waktu.
+• **Kode eksklusif**: Setiap anggota Buy Me a Coffee mendapat kode yang tidak pernah berubah. Gunakan untuk masuk lagi dengan sekali ketuk, atau pindah ke ponsel baru.
+• **Tanggal keanggotaan**: Lihat kapan Anda bergabung dan kapan keanggotaan diperpanjang.
+• **Telegram anggota**: Grup pribadi untuk anggota, yang bisa Anda ikuti dari aplikasi.
+
+✨ Fitur baru
+• **Ruang kerja**: Gunakan lima aplikasi di satu layar. Satu besar dan empat lainnya berjalan di bawahnya. Ketuk aplikasi kecil untuk menukarnya dengan yang besar. Anda bisa menyimpan hingga enam kelompok aplikasi, misalnya satu untuk kerja dan satu untuk game.
+• **Pulau kamera**: Panggilan, timer, musik, senter, dan pengisian daya tampil dalam gelembung kecil di sekitar kamera depan. Ketuk untuk mengontrolnya.
+• **Potong dengan tiga jari**: Tahan tiga jari di layar, gambar garis di sekeliling bagian yang Anda mau, lalu simpan atau bagikan hanya bagian itu.
+• **Kunci sentuh**: Mengunci layar sentuh saat video tetap diputar, agar anak Anda atau tangan basah tidak menekan apa pun. Tekan tombol daya atau volume untuk membukanya.
+• **Goyang atau putar**: Goyangkan atau putar ponsel dua kali untuk menyalakan senter, atau membuka kamera atau Wallet. Lakukan lagi untuk menutupnya.
+• **Volume aplikasi**: Setiap aplikasi yang memutar suara punya penggeser volume sendiri, jadi Anda bisa mengecilkan game dan tetap mendengar musik dengan keras.
+• **Hotspot dengan USB**: Sambungkan ponsel ke komputer untuk berbagi internet sambil tetap menyalin file lewat kabel yang sama.
+• **Cahaya tepi**: Tepi layar bercahaya saat notifikasi masuk. Anda yang memilih warnanya.
+• **Pertahankan root**: Pasang update sistem tanpa kehilangan root. Pixel Suite mengembalikannya sebelum Anda memulai ulang.
+• **Bagikan APK**: Tahan aplikasi apa pun di layar utama dan kirim APK-nya ke teman.
+
+📶 Status bar baru
+• **Jam**: Tampilkan hari atau tanggal di samping jam, ubah ukurannya, atau buat tebal.
+• **Daya pengisian**: Lihat berapa watt ponsel Anda mengisi atau memakai daya, dan seberapa hangat suhunya.
+• **Gaya baterai**: Ubah ikon baterai menjadi lingkaran, lingkaran dengan persentase, atau persentase saja.
+• **Garis baterai**: Garis tipis di bagian atas layar memendek seiring baterai berkurang.
+• **Kecepatan jaringan**: Lihat kecepatan download dan upload secara langsung.
+• **Geser untuk kecerahan**: Geser jari di sepanjang status bar untuk mengubah kecerahan.
+• **Ketuk dua kali untuk mematikan layar**: Ketuk dua kali status bar dan ponsel Anda terkunci.
+• **Jarak samping**: Geser jam dan ikon lebih dekat ke tepi atau menjauh darinya.
+• **Ikon notifikasi**: Pilih berapa ikon yang tampil sebelum berubah menjadi titik.
+• **Sembunyikan ikon**: Hapus ikon yang tidak ingin Anda lihat, seperti Bluetooth, VPN, atau roaming. Ikon alarm bisa tetap tersembunyi sampai alarm hampir berbunyi.
+
+🎛️ Setelan Cepat dan notifikasi baru
+• **Gambar di bagian atas**: Pasang wallpaper atau foto apa pun di belakang jam dan tombol.
+• **15 tombol baru**: Nyalakan dan matikan berbagai hal dari panel, seperti Kunci sentuh, Ruang kerja, Volume aplikasi, Screenshot, 5G, Data seluler, dan DNS Pribadi.
+• **Tata letak tombol**: Pilih berapa tombol dan baris yang tampil, bentuk, dan warnanya.
+• **Warna penggeser volume**: Beri penggeser volume warna apa pun yang Anda suka.
+• **Persentase**: Lihat kecerahan dan volume yang tepat sebagai angka di penggeser.
+• **Data seluler**: Lihat berapa data yang sudah terpakai, tepat di bawah tombol.
+• **Pemutar media**: Mengganti bilah progres bergelombang dengan yang lurus dan mengecilkan tombol speaker.
+• **Lama tampil**: Pilih berapa lama notifikasi tetap di layar, dari 2 detik sampai 1 menit.
+• **Notifikasi terbuka**: Notifikasi terbuka penuh dengan sendirinya, jadi Anda bisa membacanya tanpa menariknya ke bawah.
+• **Senyap saat memakai ponsel**: Notifikasi tidak berbunyi atau bergetar saat Anda memakai ponsel. Panggilan dan alarm tetap berbunyi.
+
+🔒 Layar kunci baru
+• **Info pengisian daya**: Menampilkan watt dan suhu di samping teks pengisian daya.
+• **Layar kunci lebih bersih**: Sembunyikan status bar dan petunjuk geser untuk membuka kunci.
+• **Tanpa PIN setiap 72 jam**: Android meminta PIN setiap 3 hari meskipun Anda memakai sidik jari. Fitur ini menghentikannya.
+• **Tanpa animasi pengisian daya**: Menghapus gelombang yang melintas di layar saat Anda menyambungkan pengisi daya.
+
+🔊 Opsi suara baru
+• **Tombol volume selalu mengontrol media**: Tombol mengubah volume media meskipun tidak ada yang diputar.
+• **Tekanan pertama mengubah volume**: Biasanya tekanan pertama hanya menampilkan penggeser. Sekarang volume langsung berubah.
+• **Tingkat volume**: Pilih berapa kali menekan dari senyap sampai penuh, untuk kontrol yang lebih halus.
+• **Tahan untuk ganti lagu**: Saat layar mati, tahan volume naik untuk lagu berikutnya atau volume turun untuk lagu sebelumnya.
+• **Tanpa peringatan volume tinggi**: Menghapus pesan yang menghentikan Anda saat menaikkan volume headphone.
+
+⚙️ Opsi sistem baru
+• **Usap kembali**: Pilih bagian tepi mana yang berfungsi untuk kembali, dan matikan getarannya.
+• **Bilah gestur**: Ubah ukuran dan warna garis di bagian bawah layar.
+• **Kecepatan animasi**: Buat animasi lebih cepat atau lebih lambat.
+• **Rotasi**: Biarkan layar berputar terbalik, dan sembunyikan tombol putar kecil.
+• **Perekaman layar**: Langsung mulai, tanpa hitung mundur 3 detik.
+• **Screenshot**: Ambil tanpa suara dan tanpa status bar di gambar.
+• **Balon**: Pilih aplikasi yang selalu terbuka dalam balon mengambang. Link juga bisa dibuka di dalamnya.
+• **Buka link di aplikasi apa pun**: Ketuk link dan pilih dari semua aplikasi yang bisa membukanya.
+• **Menu lebih bersih**: Hapus aplikasi yang tidak pernah Anda pakai dari menu berbagi, menu Buka dengan, dan menu teks.
+• **Sembunyikan aplikasi dari terbaru**: Aplikasi yang dipilih tidak tampil di aplikasi terbaru.
+• **Mati otomatis**: Bluetooth, Wi-Fi, dan hotspot mati sendiri saat tidak ada yang terhubung selama beberapa waktu.
+• **Tombol Wi-Fi dan Bluetooth**: Android menyalakannya lagi keesokan harinya. Sekarang yang mati tetap mati.
+• **Jaga widget tetap terbaru**: Widget tidak lagi kosong setelah aplikasi diupdate, dan mengikuti mode terang dan gelap.
+• **Lebih sedikit pop-up**: Menyembunyikan pesan baterai lemah, log perangkat, dan papan klip.
+• **Penghemat Baterai mempertahankan tema**: Ponsel Anda tetap dalam mode terang saat Penghemat Baterai menyala.
+• **Sentuh menembus lapisan**: Tombol tetap berfungsi saat aplikasi seperti filter cahaya biru menutupi layar.
+• **Aplikasi Setelan**: Menambahkan "Tidak pernah" ke waktu tunggu layar dan menampilkan lebih banyak detail tiap aplikasi.
+
+🔄 Diubah
+• **Tanpa Gangguan**: Sekarang membisukan seluruh ponsel, termasuk media. Hanya alarm yang tetap berbunyi.
+• **Versi aman**: Jika sebuah aplikasi memakai versi yang belum saya uji, aplikasi itu ditandai Tidak aman dengan warna merah, dengan link hijau ke versi yang aman.
+• **Kunci penggeser**: Ketuk gembok di penggeser agar tidak tergeser tanpa sengaja saat menggulir.
+• **Setelan lebih sederhana**: Saya menulis ulang lebih dari seratus nama dan deskripsi, dan Anda tidak perlu lagi mengetuk panah untuk melihat opsi sebuah fitur.
+
+🎨 Lebih cepat dan lancar
+• **Pixel Suite**: Halaman terbuka hampir seketika, dan aplikasi memakai lebih sedikit memori.
+• **Halaman memantul**: Setiap halaman dan daftar melentur di atas dan bawah lalu memantul kembali.
+• **Folder**: Menunya membuka dan menutup selancar menu aplikasi.
+• **Pemeriksaan kesehatan**: Memeriksa setiap fitur baru dan memberi tahu jika update aplikasi merusak salah satunya.
+
+🛠️ Perbaikan Patreon
+• **Login**: Memperbaiki masalah Anda harus kembali sendiri ke Pixel Suite setelah login.
+• **Login**: Memperbaiki masalah, sesekali, fitur tetap terkunci setelah login.
+• **Layar utama**: Memperbaiki masalah Pixel dialer dan Pixel PDF kehilangan tempatnya setelah Anda bergabung lagi.
+• **Gboard+**: Memperbaiki masalah keyboard kaca buram berubah warna saat membuka atau menutup.
+• **Gboard+**: Memperbaiki masalah sebagian fiturnya hilang setelah mulai ulang.
+• **Chrome+**: Memperbaiki masalah Chrome terbaru menampilkan dua bilah di bagian bawah.
+• **Chrome+**: Memperbaiki masalah kembali dari sebuah situs menutup Chrome.
+• **Chrome+**: Memperbaiki masalah situs tetap ada di speed dial setelah dipindahkan ke folder.
+• **Pencarian Pixel**: Memperbaiki masalah hitungan panjang seperti 2500-120-35 tidak memberi jawaban.
+• **Pencarian Pixel**: Memperbaiki masalah kontak favorit menampilkan huruf, bukan fotonya.
+• **Pixel dialer**: Memperbaiki masalah panggilan WhatsApp membuka WhatsApp tetapi tidak pernah dimulai.
+• **Pixel dialer**: Memperbaiki masalah rekaman lama tidak bisa diputar atau dibagikan.
+• **Pixel dialer**: Memperbaiki masalah rekaman di dalam folder lain tidak muncul.
+• **Pixel dialer**: Memperbaiki masalah tombol suara menampilkan Telepon saat jam tangan atau headset terhubung.
+• **Pixel dialer**: Memperbaiki masalah balon panggilan tetap di atas layar panggilan.
+• **Pixel dialer**: Memperbaiki masalah nama kontak baru lama muncul di daftar panggilan.
+
+🛠️ Diperbaiki
+• **Jangan Ganggu Saya**: Memperbaiki masalah panggilan WhatsApp tetap berdering di versi WhatsApp yang lebih baru.
+• **Jangan Ganggu Saya**: Memperbaiki masalah menelepon balik nomor yang diblokir menanyakan aplikasi mana yang dipakai.
+• **Pencadangan & Pemulihan**: Memperbaiki masalah aplikasi tidak bisa dipulihkan jika cadangannya punya tanda tangan berbeda.
+• **Tekan dua kali tombol daya**: Memperbaiki masalah tekanan pertama mematikan layar.
+• **Pemblokir Play Store**: Memperbaiki masalah jumlah aplikasi yang diblokir ditampilkan salah.
+• **Folder**: Memperbaiki masalah folder dan menunya berbeda warna setelah update Desember.
+• **Perekam layar**: Memperbaiki masalah "Video disimpan" tampil sesaat dengan warna yang salah.
+• **Pesan singkat**: Memperbaiki masalah pesan kecil terlihat abu-abu saat muncul.
+• **Setelan**: Memperbaiki masalah tombol "Gunakan SIM ini" berkedip saat menggulir.
+• **Privasi & Keamanan**: Memperbaiki masalah halaman tertutup sendiri di ponsel tanpa kunci layar.
+• **Pemeriksaan kesehatan**: Memperbaiki masalah, sesekali, ada masalah yang terlewat setelah mulai ulang.
+• **Arab, Persia, dan Ibrani**: Memperbaiki masalah kata-kata di beberapa teks tampil dengan urutan yang salah.
+
+Opsi baru nonaktif sampai Anda mengaktifkannya. Mulai ulang ponsel setelah memasang.
+
 ## v3.2.8
 ✨ Baru
 • **Kamera Pixel menyimpan setelan manual Anda**: kecepatan rana, ISO, fokus, white balance, eksposur, dan bayangan tetap seperti yang Anda atur saat kamera dibuka lagi. Tidak perlu lagi mengatur 1/60 setiap kali di bawah lampu yang berkedip. Kembalikan setelan ke Otomatis di kamera untuk melupakannya. (Lain-lain › Kamera Pixel)
@@ -33,248 +199,5 @@ Pasang di atas versi Anda saat ini lalu mulai ulang.
 
 🧪 Upaya perbaikan
 • **Ketuk dua kali untuk mengunci** mematikan layar saat Anda mengetik PIN di layar "PIN diperlukan untuk keamanan tambahan" (masalah GitHub #5). (Gestur › Ketuk atau ketuk dua kali untuk membangunkan)
-
-Pasang di atas versi Anda saat ini lalu mulai ulang.
-
-## v3.2.6
-🔄 Perubahan menu tahan
-• **Buka keduanya sekaligus** dan **Satu panel** dihapus: saya berniat menghapusnya di 3.2.5, tetapi lupa mengeluarkannya dari build tersebut. Kini setiap menu tahan memakai kartu terpisah Peluncur Pixel, sesuai tampilan Anda. (Dulu ada di Peluncur Pixel › Menu tahan)
-• **Bagian Pixel Suite**: tombolnya kini ada di samping **Pintasan Pixel Suite** di bagian atas halaman, dan aktif untuk semua orang. Matikan, dan pintasan Pixel Suite cukup tampil di daftar menu. (Peluncur Pixel › Menu tahan)
-
-🐞 Perbaikan Pixel Suite
-• **Pemblokir Play Store**: dengan **Buka kunci aplikasi OEM** aktif, Anda bisa menghapus centang WhatsApp dan membiarkannya diperbarui. Sebelumnya WhatsApp tetap terkunci dan centangnya tidak bisa dihapus selama **Blokir panggilan WhatsApp** aktif. (Pemblokir OTA & Store › Pemblokir Play Store › Pilih aplikasi)
-• **Persia, Arab, Ibrani**: di halaman Pixel Suite, teks setiap opsi kembali berada di samping ikonnya, tidak lagi masuk ke bawahnya.
-
-Pasang di atas versi Anda saat ini lalu mulai ulang.
-
-## v3.2.5
-Pemeriksaan kesehatan, menu tahan yang Anda atur sendiri, sinkronisasi Keep sesuai keinginan Anda dan kartu panggilan yang tetap di atas di Dialer Pixel, Google Wallet di tombol daya, dan banyak perbaikan.
-
-✨ Baru
-• **Pemeriksaan kesehatan** (di bagian bawah halaman utama Pixel Suite): setiap fitur kini memeriksa dirinya sendiri, jadi Anda langsung melihat apa yang berfungsi di ponsel Anda (hijau), apa yang tidak (merah), apa yang tidak didukung versi aplikasi Anda (kuning), dan fitur Patreon Anda (biru). Ketuk fitur untuk melihat di mana fitur itu berjalan. Sudah Anda coba sendiri dan baik-baik saja? Ketuk **!** di sebelahnya lalu pilih **Tandai normal**. Masalah yang sudah diperbaiki oleh pembaruan hilang dengan sendirinya begitu Anda memasangnya. Ini juga memberi tahu saat LSPosed dalam mode aman.
-• **Bagikan laporan**: ada yang tidak berfungsi? Cukup ketuk **Bagikan laporan** lalu kirim. Ini satu file berisi semua yang diperlukan untuk memperbaikinya, termasuk log LSPosed dan log sistem lengkap, jadi tidak ada yang perlu dibagikan dari LSPosed, dan Anda melihat apa yang sedang dilakukannya saat menyiapkan file (Mengumpulkan log sistem…, Mengekstrak APK…).
-• **Menemukan bug? Beri tahu saya di Telegram**: selalu bagikan masalah dan bug, bersama laporan Anda, di **[Bug reports](https://t.me/RovianDev/5)**, dan tanyakan apa saja di **[Help](https://t.me/RovianDev/7)**.
-• **Hanya yang diperlukan**: laporan hanya berisi log yang berkaitan dengan perbaikan, dan tidak ada data atau informasi pribadi yang dikumpulkan. Saat sebuah fitur rusak dengan versi aplikasi Anda, APK aplikasi itu ikut dikirim agar bisa diperbaiki; sakelar **Bagikan APK aplikasi saat diperlukan** yang menentukan, dan tetap aktif untuk laporan pertama Anda.
-• **Atur menu tahan Anda**: dua daftar, Pintasan Pixel Suite dan Pintasan Pixel launcher (Info aplikasi, Jeda aplikasi, Widget, Hapus, Balon). Setiap pintasan punya sakelar untuk menyembunyikannya dan pegangan untuk menyeretnya ke tempatnya. (Peluncur Pixel › Menu tahan)
-• **Bagian Pixel Suite**: simpan pintasan Pixel Suite di bagian tersendiri dalam menu tahan; ketuk untuk membuka atau menutupnya, dan pilih apakah bagian itu boleh tetap terbuka bersama Pintasan. (Peluncur Pixel › Menu tahan)
-• **Buka Google Wallet dengan menekan dua kali tombol daya**: cukup pilih **Wallet (bawaan)**. (Tombol › Tekan dua kali tombol daya)
-
-💎 Patreon
-• **Dialer Pixel: sinkronisasi Keep sesuai keinginan Anda**: satu sakelar: aktif, catatan masuk ke Keep dengan sendirinya; nonaktif, hanya saat Anda mengetuk ikon sinkronisasi di catatan. Setiap catatan punya ikon sinkronisasi dan tempat sampah, dan tempat sampah bertanya "Delete from Keep note?", jadi Anda yang menentukan apakah Keep menyimpan salinannya. Catatan Anda selalu tetap di Dialer Pixel, dan sinkronisasi butuh kurang dari 2 detik. (Dialer Pixel › Settings › Sync to Keep automatically / manually)
-• **Keep menunjukkan saat sedang menyinkronkan**: ikon Keep mendapat tanda jeda dan "Menyinkronkan catatan dialer" selama Dialer Pixel menulis catatan, lalu bisa dibuka lagi begitu selesai.
-• **Dialer Pixel: panggilan Anda tetap di atas**: panggilan masuk atau yang sedang berlangsung tampil di panel notifikasi sebagai kartu yang sama dengan tombol-tombolnya (jawab dengan speaker, tolak, jawab, suara, tutup), di atas semua notifikasi lain.
-• **Dialer Pixel: pilih di mana Anda mendengar panggilan**: tahan tombol suara dan Telepon, Speaker, serta jam tangan atau headphone Anda muncul dari tombol itu; ketuk salah satunya atau geser ke sana. Atau beri jam tangan Anda tombolnya sendiri sebagai pengganti Tahan. (Dialer Pixel › Settings › Sound during calls)
-• **Dialer Pixel: jawab dengan speaker**: kartu panggilan punya tombol speaker di sebelah Jawab. Ketuk untuk menjawab dengan speaker, atau tahan untuk memilih jam tangan Anda.
-• **Dialer Pixel: atur tombol panggilan**: pindahkan Bisukan, Tombol angka, Catatan, Tahan, Suara, dan Rekam ke tempat yang Anda mau. (Dialer Pixel › Settings › In-call buttons)
-• **Feed widget**: menarik ke bawah untuk Pencarian Pixel terasa lebih rapi: tombol menu mengikuti jari Anda, dan pencarian terbuka dari tombol itu dalam satu gerakan mulus saat Anda melepas. Bisa dari mana saja di feed, bahkan dari tanggal atau cuaca.
-• **Dialer Pixel**: menggeser tombol pencarian dan tombol angka untuk menyembunyikannya (dan memunculkannya lagi) terasa lebih mulus: keduanya mengikuti jari Anda tanpa gepeng, dan tersimpan dalam satu gerakan rapi saat Anda melepas.
-• **Dialer Pixel**: mulus di layar 120 Hz, tanpa patah-patah kecil saat sesuatu terbuka dan tertutup.
-• **Dialer Pixel**: tombol suara berubah tepat saat Anda mengetuknya, secepat apa pun Anda mengetuk.
-
-🪄 Penyempurnaan
-• **Gaya permukaan bawaan**: menu folder, Satu panel, dan menu tahan layar utama memakai warna kartu yang sama dengan menu milik Peluncur Pixel.
-• **Menu layar utama**: tepi Kaca Buram, seperti menu lainnya.
-• **Setelan Pixel Suite di menu tahan layar utama**: aktifkan atau nonaktifkan dengan sakelar baru di bagian atas halaman Peluncur Pixel, di sebelah judul. (Peluncur Pixel)
-• **Halaman Menu tahan** dirapikan: opsinya dikelompokkan menurut apa yang Anda tahan (aplikasi, pintasan aplikasi, folder, layar utama). (Peluncur Pixel › Menu tahan)
-• **Pesan singkat**: pesan yang terbagi menjadi dua baris kini rata tengah.
-
-🛠️ Perbaikan Patreon
-• **Feed Google** (bug Google sendiri, diperbaiki sebagai bagian dari dukungan Patreon): menggeser kembali ke layar utama tepat setelah membuka feed selalu berhasil, mulus dan tanpa feed memuat ulang, dan pada bahasa kanan-ke-kiri usapan kembali berjalan ke arah yang benar. Menggeser ke feed tidak lagi menggelapkan layar utama atau menampilkan panel putih sebelum kartu muncul, dan feed bergerak seperti Feed widget: mengikuti jari Anda, dengan animasi yang sama saat Anda melepas. Semua perubahan Pixel Suite pada feed Google kini menjadi bagian dari Patreon; tanpa Patreon, feed bekerja persis seperti buatan Google.
-• **Feed Google dalam tampilan gelap**: membukanya tepat setelah aplikasi Google dimulai tidak lagi memunculkan halaman hitam kosong sesaat; kartu-kartu muncul perlahan dengan mulus.
-• **Chrome+**: ambil screenshot di Chrome dan opsi **screenshot bergulir** selalu ada, bahkan setelah Chrome berada di latar belakang (bug Chrome sendiri, diperbaiki sebagai bagian dari dukungan Patreon).
-• **Gboard+**: pintasan di bawah toolbar tidak lagi hilang setelah Anda menyalin sesuatu atau mengganti bahasa dengan tombol bola dunia, dan ikon papan klip membuka papan klip meski teks yang disalin, sandi, atau saran lain sedang tampil di atas keyboard.
-• **Feed widget di layar kunci**: membuka kunci dengan pola berfungsi lagi saat feed aktif.
-• **Pencarian Pixel**: kalkulator bisa mengurangi (1318-896), memindahkan tab di Yang dicari tidak lagi menutup Pixel Suite, ikon bilah status berganti ke warna layar utama begitu pencarian tertutup, dan panel Edit bilah pencarian tidak lagi terbuka dengan baris yang terpotong setengah.
-• **Dialer Pixel**: berpindah antara Telepon, Speaker, dan jam tangan atau earbud Anda selalu sampai ke yang Anda ketuk, tombol angka menutup tanpa tepinya menyembul, setelah memindahkan panggilan ke jam tangan Anda bisa kembali ke ponsel, bilah pencarian dan kedua tombol berwarna hitam di tema Hitam dan Super Gelap, dan mencari nama Arab tidak lagi memisahkan hurufnya.
-• **Pixel PDF**: Smart Scan tidak pernah menyimpan atau membagikan PDF kosong, dan daftar PDF tidak lagi bergulir ke ruang kosong yang besar.
-• **Pemblokir iklan**: "Blokir iklan di semua aplikasi" tetap aktif saat Anda mengaktifkannya.
-• **Patreon**: setelah keluar dan masuk lagi, Perekaman panggilan dan Sembunyikan iklan di feed Google kembali seperti yang Anda atur.
-
-🐞 Perbaikan Pixel Suite
-• **Kaca Buram mengikuti warna tema Anda**: setiap permukaan buram (pesan singkat, bilah pencarian, pil, folder, menu, panel, strip di atas laci aplikasi, dan gradasi lembut di atas dan bawah halaman) memakai warna tema Anda, bukan nada biru tetap. Super Gelap tetap hitam pekat.
-• **Bilah status**: jam dan ikon tidak lagi berkedip putih sesaat saat Anda berpindah dari halaman ke halaman, di aplikasi mana pun.
-• **Pemblokir Play Store**: aplikasi dengan pembaruan tertunda menampilkannya lagi (versi terpasang Aman berwarna hijau, yang baru Tidak aman berwarna merah).
-• **Tekan dua kali volume turun**: kamera tidak lagi sesekali tersembunyi di balik layar kunci. (Tombol › Tekan dua kali volume turun)
-• **Folder laci aplikasi**: folder yang diseret ke layar utama tetap menyimpan aplikasinya setelah dimulai ulang, dan usapan kembali yang dibatalkan tidak lagi menutup folder yang terbuka.
-• **Menu tahan**: dengan Satu panel, menu aplikasi yang letaknya tinggi di layar utama terbuka di bawah aplikasi, bukan di bawah bilah status; menu yang dibuka pada hasil pencarian tidak lagi tersembunyi di balik keyboard; semua menu tahan punya warna yang sama di setiap tampilan, hitam pekat di Super Gelap. Dengan Satu panel nonaktif, tidak ada lagi bayangan gelap di atas ikon di balik celah antar kartu, dan tepi kartu tidak lagi berkedip saat satu kartu membuka atau menutup.
-• **Perekam layar**: pesan "Video disimpan" kembali terbaca dalam mode terang dan serasi dengan tampilan Anda.
-• **Google Foto**: dalam tema terang, pesan "Menyimpan video…" di editor terang dan mudah dibaca (sebelumnya gelap dengan teks hitam).
-• **Ganti bahasa**: nama aplikasi di layar utama dan laci aplikasi langsung mengikuti bahasa baru.
-• **Arab, Persia, Ibrani**: di menu tahan, Paksa berhenti, Ganti ikon, Ganti nama, Kunci aplikasi, dan Buat folder tidak lagi menimpa ikonnya, menu folder punya ikon di kanan, dan daftar pilihan disusun dari kanan ke kiri.
-• **Aplikasi Pixel Suite**: dalam tema terang, jam dan ikon bilah status tidak lagi menjadi putih dan tak terbaca saat panel pilihan terbuka.
-
-Pasang di atas versi Anda saat ini lalu mulai ulang.
-
-## v3.2.2
-Pilih isi menu tahan, Satu panel, pintasan untuk Dialer Pixel dan Pixel PDF, menu yang lebih mulus di laci aplikasi, dan banyak perbaikan.
-
-✨ Baru
-• **Menu tahan sesuai keinginan Anda**: pilih apa yang muncul saat Anda menahan aplikasi, folder, atau layar utama. Cukup aktifkan Hapus badge, Paksa berhenti, Ganti nama folder, Urutkan folder, atau Setelan Pixel Suite. (Peluncur Pixel › Menu tahan)
-• **Satu panel**: lebih suka menu tahan asli Peluncur Pixel? Cukup matikan Satu panel: Info aplikasi, Jeda aplikasi, dan Balon kembali sebagai baris sendiri, dan pintasan aplikasi mendapat kartu sendiri seperti milik Google, semuanya dengan tampilan Anda. (Peluncur Pixel › Menu tahan)
-• **Semua di satu tempat**: menyembunyikan pintasan aplikasi (di layar utama atau di laci aplikasi) dan Sembunyikan Daftar aplikasi kini ada di halaman Menu tahan, di samping opsi menu dan Satu panel. (Peluncur Pixel › Menu tahan)
-
-💎 Patreon
-• **Pintasan Dialer Pixel**: tahan ikon Dialer Pixel untuk langsung menelepon favorit, atau membuka papan tombol, Rekaman, Panggilan, atau Kontak. Favorit Anda juga muncul di penelusuran peluncur.
-• **Pintasan Pixel PDF**: tahan ikon Pixel PDF untuk langsung ke Pindai Pintar, Gambar ke PDF, Gabung PDF, atau file Anda.
-
-🪄 Penyempurnaan
-• **Menu lebih mulus di laci aplikasi**: dengan Kaca Buram aktif, menahan aplikasi di laci aplikasi jauh lebih mulus.
-• **Permintaan sidik jari**: saat Anda mengunci atau membuka kunci aplikasi atau folder, permintaannya mengikuti tampilan Anda: kaca buram dengan bingkai, hitam di Mode Super Gelap. (Privasi & Keamanan › Kunci aplikasi & folder)
-• **Menu tahan folder**: setiap ikon cocok dengan warna menu.
-
-🐞 Perbaikan Pixel Suite
-• **Tekan dua kali volume turun (keamanan)**: saat ponsel terkunci, selalu membuka kamera terkunci, dan Kembali kembali ke layar kunci. Sebelumnya, tepat setelah Anda mematikan layar, bisa membuka kamera biasa, dan Kembali menuju layar utama tanpa PIN Anda. (Tombol › Tekan dua kali volume turun)
-• **Kembali menutup menu dulu**: saat menu aplikasi terbuka di layar utama, di folder, atau di laci aplikasi, Kembali hanya menutup menu, dan Kembali lagi menutup folder atau laci.
-• **Menu tahan tidak lagi menutupi aplikasi yang Anda tahan**, bahkan di baris kedua folder.
-• **Sembunyikan kotak penelusuran** hanya menyembunyikan kotak penelusuran Google, dan Pencarian Pixel tetap ada, bahkan setelah peluncur dimulai ulang. (Peluncur Pixel › Sembunyikan kotak penelusuran)
-• **Pencarian Pixel** mempertahankan tema yang Anda pilih: Gelap tetap gelap bahkan dengan Mode Super Gelap. (Aplikasi Pixel Suite › Pencarian Pixel)
-• **Layar kunci**: mengetuk jam, alarm, cuaca, atau tanggal tidak melakukan apa pun saat ponsel terkunci, dan ketuk dua kali mematikan layar. (Gestur › Ketuk atau ketuk dua kali untuk membangunkan › Perilaku layar kunci › Pixel Suite)
-• **Ketuk dua kali untuk membangunkan**: mengetuk jam, alarm, atau cuaca di layar selalu aktif tidak lagi membukanya, dan ketuk untuk membangunkan langsung berfungsi setelah Anda mematikan layar dengan ketuk dua kali.
-• **Ketuk dua kali untuk tidur** tidak lagi mematikan layar saat Anda mengetuk ikon sidik jari dua kali.
-• **Rekaman layar**: tombol X dan Mulai tidak lagi melompat saat panel terbuka, dan semua teks kini rata tengah.
-• **Kunci aplikasi** dan **Kunci folder** hanya muncul di menu tahan saat Kunci aplikasi & folder aktif. (Privasi & Keamanan › Kunci aplikasi & folder)
-
-Pasang di atas versi Anda saat ini lalu mulai ulang.
-
-
-## v3.2.1
-Dukungan penuh untuk pembaruan November, Pencarian Pixel, Dialer Pixel, Pixel PDF, menu folder di layar utama, Paksa berhenti, Cek ponsel, dan banyak perbaikan.
-
-📱 Pembaruan November
-• **Android 17 QPR2 (pembaruan November)**: Pixel Suite berjalan di build baru, dan build lama tetap berjalan seperti sebelumnya. Pembaruan ini merusak semua ini, dan semuanya kembali berfungsi:
-• **Mode Super Gelap**: hitam pekat lagi di panel notifikasi, panel aplikasi, folder, dan di mana pun mode ini berlaku, juga setelah memulai ulang, tanpa layar abu-abu saat membuka kunci. (Tema › Mode Super Gelap)
-• **Menu aplikasi**: menahan aplikasi di layar utama atau panel aplikasi selalu membuka menunya, sebagai satu panel buram dengan bingkai, pintasannya, dan opsi Pixel Suite.
-• **Folder**: folder di layar utama terbuka dengan tampilan buram, blur, dan bingkai yang sama seperti folder di panel aplikasi, dan efek saat menghapus folder kembali.
-• **Beberapa ikon sekaligus**: menjatuhkan beberapa ikon pilihan ke Hapus menghapus semuanya (Urungkan mengembalikan semuanya), dan memindahkannya ke halaman lain tidak lagi meninggalkan aslinya.
-• **Screenshot**: suara rana kembali, mengikuti volume dering.
-• **Kunci aplikasi & folder**: aplikasi terkunci meminta sidik jari sebelum terbuka, bukan setelahnya, dan menghapus aplikasi atau folder terkunci dari layar utama kembali meminta sidik jari.
-• **Ketuk dua kali untuk mengunci**: mengetuk dua kali alarm, cuaca, atau tanggal di layar kunci mematikan layar alih-alih membukanya, dan mengetik PIN tidak lagi mematikan layar. (Gestur › Ketuk atau ketuk dua kali untuk membangunkan › Perilaku layar kunci › Pixel Suite)
-• **Panel perekaman layar**: terbuka bersih, tanpa Setelan Cepat terlihat di belakangnya, tanpa kilatan atau kartu pucat, dan tombolnya tetap di tempatnya.
-• **Menu berbagi**: aplikasi berbagi yang disembunyikan kembali tetap tersembunyi, dan tombol Edit kembali saat berbagi dari Google Foto.
-• **Toast**: "Video disimpan", "Video dihapus", dan pesan sistem lain kembali menjadi satu pil yang mengikuti tema Anda, termasuk Super Dark.
-• **Juga kembali**: baris dan ikon Pixel Suite di menu tahan layar utama, gaya permintaan sidik jari, bentuk ikon, Hapus semua untuk pasangan aplikasi, dan menyembunyikan pintasan di menu panel aplikasi.
-
-✨ Baru
-• **Animasi baru untuk Pixel Suite**: halaman, dialog, dan menu terbuka dan tertutup dengan animasi yang benar-benar baru, jauh lebih mulus dan dibuat dengan teknik baru.
-• **Cek ponsel**: ketuk **!** di kiri atas halaman utama untuk melihat ponsel Anda, versi Android dan pembaruan keamanan, serta apakah Pixel Suite **Aman**, **Belum diuji**, atau **Tidak aman** di ponsel itu, dengan tautan cepat ke Pemblokir OTA dan Telegram.
-• **Menu folder di layar utama**: tahan folder untuk mengganti nama, mengurutkan (A–Z atau urutan Anda sendiri), mengunci, atau menghapusnya, dengan menu yang sama seperti folder di panel aplikasi.
-• **Paksa berhenti**: tahan aplikasi apa pun dan pilih Paksa berhenti untuk menutupnya sepenuhnya.
-• **Sembunyikan pintasan aplikasi di layar utama, di panel aplikasi, atau keduanya**. (Peluncur Pixel › Pintasan aplikasi)
-• **Aplikasi yang dijeda**: menahan aplikasi yang Anda jeda membuka menunya beserta pintasannya.
-• **Versi aman dan tidak aman**: saat aplikasi punya pembaruan yang menunggu, versi terpasang Anda tampil hijau sebagai Aman dan versi yang menunggu merah sebagai Tidak aman. Ketuk versi aman untuk mengunduh versi itu persis. (Pemblokir OTA & Store › Pemblokir Play Store)
-• **Sembunyikan Daftar aplikasi** dari menu yang muncul saat Anda menahan tempat kosong di layar utama. (Peluncur Pixel › Sembunyikan Daftar aplikasi)
-• **Sembunyikan petunjuk geser ke atas**: tidak ada lagi petunjuk setelah beberapa kali gagal menggeser untuk membuka panel aplikasi. (Panel aplikasi › Sembunyikan petunjuk geser ke atas)
-• **Detik di jam bilah status**. (Lain-lain › Detik di bilah status)
-• **Mulai bersih**: pada pemasangan baru semua fitur dimulai dalam keadaan mati, jadi Anda hanya menyalakan yang Anda mau. Memperbarui tetap menyimpan pengaturan Anda.
-
-💎 Patreon
-• **Aplikasi Pixel Suite**: Pencarian Pixel, Dialer Pixel, dan Pixel PDF, yang sudah lama saya kerjakan, akhirnya hadir, semuanya di satu tempat. (Aplikasi Pixel Suite)
-• **Pencarian Pixel**: ganti sepenuhnya bilah pencarian Google yang tidak berguna dengan bilah yang benar-benar mencari di ponsel Anda. Aplikasi, kontak, pengaturan, dan file, semuanya ditemukan di ponsel (hanya pencarian web yang online). Bahkan kata dan angka di dalam PDF serta file Word, Excel, dan PowerPoint Anda juga ditemukan. Tahan bilah untuk mengubah ukuran, warna, tema, dan tombolnya. (Aplikasi Pixel Suite › Pencarian Pixel)
-• **Pencarian Pixel, lengkap di dalamnya**: Favorit dan kontak favorit di balik hati, konversi mata uang dengan bendera, kalkulator yang juga mengonversi satuan (seperti 5 km ke mil), aplikasi unggulan dan pencarian terbaru, pin dan tombol mesin pencari di bilah, saran kata dari keyboard Anda, animasi tutup yang Anda pilih dari pratinjau langsung, dan widget layar utama. File menampilkan kapan terakhir diubah dan langsung muncul saat ditambahkan; tahan file untuk membagikan, menampilkan di foldernya, atau menghapusnya.
-• **Pencarian Pixel di Feed widget**: keduanya bekerja bersama. Tarik ke bawah di Feed widget dan Pencarian Pixel terbuka di atas feed yang diburamkan. (Feed widget › Pencarian Pixel) Juga berfungsi di layar kunci, tempat perhitungan dan mata uang bisa dipakai tanpa membuka kunci. (Feed widget › panah di samping Pencarian Pixel › Cari di layar kunci)
-• **Dialer Pixel**: aplikasi telepon lengkap yang dibuat untuk Pixel Suite. Merekam setiap panggilan secara otomatis, kedua sisi, dengan kualitas pilihan Anda, dan juga **merekam panggilan suara dan video WhatsApp**, disimpan sebagai video panggilan dengan suara kedua sisi. Catatan yang Anda ketik saat panggilan disimpan ke Google Keep, satu catatan per orang. Tab Favorit, Panggilan, Kontak, dan Rekaman, jawab dengan ketukan atau geseran, dan tampilan Pixel Suite, termasuk Super Dark. (Aplikasi Pixel Suite › Dialer Pixel) ***(Merekam seseorang tanpa sepengetahuannya bisa melanggar hukum di tempat Anda tinggal. Anda bertanggung jawab atas rekaman Anda dan cara menggunakannya, bukan RovianDev.)***
-• **Pixel PDF**: aplikasi PDF lengkap. Pindai dokumen dan kartu identitas, ubah gambar serta file Word dan PowerPoint menjadi PDF, dan PDF menjadi Word, PowerPoint, atau JPG. Gabungkan, kompres, kunci, dan buka kunci PDF, tambahkan teks, tanda tangani dan gambar di atasnya, cetak, dan buka PDF dari aplikasi lain. (Aplikasi Pixel Suite › Pixel PDF)
-• **Feed widget di layar kunci** pada pembaruan November: layar kunci bergerak seperti halaman, dan Anda bisa membuka feed dengan menggeser dari hampir mana saja, bahkan di bawah notifikasi, tanpa menarik panel notifikasi atau memicu papan PIN, panah kembali, atau sensor sidik jari. Ia memantul seperti di layar utama saat berhenti dan saat Anda menggeser melewati widget. (Feed widget)
-• **Layar kunci dan sidik jari**: setelah keluar dari Feed widget, ikon sidik jari langsung muncul (tidak pernah gembok) dan sidik jari Anda langsung membuka kunci. Menyentuh titik sidik jari tepat setelah memakai feed tidak membuka kunci secara tidak sengaja.
-
-🛠️ Perbaikan Patreon
-• **Feed widget di layar kunci**: saat papan PIN terbuka, menggeser ke samping tidak lagi memasukkan feed di belakangnya, dan feed tidak lagi mengunci ponsel tepat setelah Anda membukanya dengan sidik jari.
-• **Gboard+**: mengetuk ikon papan klip kembali berfungsi tepat setelah menyalin sesuatu, tombol keyboard kembali setelah menutup panel alat, mengetik dengan suara berfungsi dalam bahasa Arab dan bahasa lain dan tidak lagi membuat bilah alat kosong dan biru, geseran tidak lagi menekan tombol bilah alat atau menghalangi gestur kembali, dan keyboard mengambang mempertahankan tata letaknya, juga di atas layar, dengan sudut membulat dan bilah alat yang memenuhinya.
-• **Chrome+**: tab terbuka tanpa menunggu setelah diketuk, gambar tab tidak lagi memudar ke halaman kosong, dan tab yang tidur mempertahankan gambarnya sampai halaman selesai digambar.
-
-🐞 Perbaikan Pixel Suite
-• **Isi otomatis OTP**: kode ada di awal baris saran keyboard, tidak pernah di atas layar atau di atas saran kode milik Google. Berfungsi dengan keyboard mengambang, hilang setelah kode diketik, dan kode yang hanya berisi huruf juga ditemukan.
-• **Bagikan ke Telegram** kembali di Pixel Stack, Pixel Blast, dan Pixel Siege: setelah bermain, bagikan skor Anda ke grup Telegram.
-• **Layar kunci**: geseran ke samping atau diagonal tidak lagi menarik panel notifikasi sesaat.
-• **Papan PIN**: menggeser di atas angka tidak lagi membuatnya tetap tersorot.
-• **Folder panel aplikasi**: menu tahan muncul tepat di samping folder, bahkan di dekat bagian bawah panel.
-• **Jangan Ganggu Saya**: "Tidak dapat menjangkau jam Anda" tidak lagi muncul tanpa Pixel Watch dengan LTE, atau saat opsi itu mati.
-
-Pasang di atas versi Anda saat ini lalu mulai ulang.
-
-
-## v3.2.0
-Feed widget, Isi otomatis OTP, Blokir panggilan WhatsApp, Pixel Arcade yang jauh lebih besar, film fitur, dan banyak perbaikan.
-
-✨ Baru
-• **Isi otomatis OTP**: kode sekali pakai dari SMS, aplikasi chat, dan email (termasuk Outlook) muncul di atas keyboard dan terisi dengan sekali ketuk, atau terisi sendiri jika Anda mengaktifkannya. Kode berisi huruf dan angka juga bisa. (Isi otomatis OTP)
-• **Blokir panggilan WhatsApp**: selama Jangan Ganggu Saya aktif, panggilan WhatsApp tidak pernah berdering dan penelepon melihat Tidak dapat menelepon. Notifikasi memberi tahu siapa yang menelepon, dengan tombol Telepon untuk menelepon balik. Panggilan yang diblokir tetap muncul di tab Panggilan WhatsApp, dan pesan serta panggilan Anda sendiri tetap berjalan seperti biasa. (Jangan Ganggu Saya)
-• **USB di atas**: notifikasi USB tetap tersemat di atas dan memilih Transfer file saat ponsel tidak terkunci, dengan debugging USB tepat di bawahnya. (Lain-lain › USB di atas)
-• **Mode USB cepat**: beralih ke Transfer file tanpa sidik jari atau PIN, selama ponsel tidak terkunci. (Lain-lain › USB di atas)
-• **Aman dari pembaruan**: opsi yang bekerja di dalam sebuah aplikasi (seperti Blokir panggilan WhatsApp) mencegah aplikasi itu diperbarui selama opsi aktif, agar pembaruan tidak merusaknya. (Pemblokir OTA & Store › Pemblokir Play Store)
-• **Daftar aplikasi**: daftar tempat Anda memilih aplikasi kini punya bilah pencarian sungguhan dan kotak Pilih semua.
-• **Cakupan LSPosed**: External Storage dan WhatsApp kini muncul sebagai yang direkomendasikan, karena File dan Blokir panggilan WhatsApp membutuhkannya.
-• **Mode lanskap**: halaman Pixel Suite kini pas saat ponsel dimiringkan.
-• **Film fitur**: setiap halaman fitur kini dibuka dengan film singkat yang menunjukkan fungsinya.
-
-💎 Patreon
-• **Feed widget**: halaman widget milik Anda sendiri di samping layar utama dan layar kunci. Tambahkan widget dari pemilih yang biasa, pindahkan dan ubah ukurannya, serta pilih sisinya dan seberapa transparan. Biarkan Feed Google di sisi lain, atau tiadakan. Di layar kunci, widget dapat membuka aplikasi yang Anda pilih tanpa membuka kunci, jadi pilihlah dengan hati-hati. (Feed widget)
-• **Tab Chrome+**: membuka tab kini selalu zoom dengan mulus, bukan memudar, dan saat kembali ke kisi tab, tab tetap memiliki bingkai utuh sambil mengecil ke tempatnya, pada kecepatan bingkai penuh. Warna mengikuti tab, dan kartu tab saat ini tidak pernah terpotong oleh bilah bawah. (Chrome+)
-• **Kembali dan maju di Chrome+**: panah di bilah bawah mengikuti riwayat halaman, jadi panah yang redup berarti tidak ada tujuan. (Chrome+)
-• **Pengalih tab Chrome+**: ruang lebih lega antara tombol plus dan grup tab di bilah bawah. (Chrome+)
-• **Tombol Arab di Gboard+**: atas permintaan anggota Patreon, huruf ر dan ى kini bertukar tempat di baris ketiga agar lebih mudah mengetik. (Gboard+)
-
-🛠️ Perbaikan Patreon
-• **Chrome+**: tombol ekstensi yang disematkan tidak lagi hilang saat halaman digulir, lingkaran pemuatan tidak lagi tertinggal di feed halaman tab baru, dan bilah bawah tetap turun di halaman tab tidak aktif, dan situs yang dibuka dari folder speed dial kembali terbuka di tab yang sama, jadi kembali akan membawa Anda ke halaman tab baru, bukan keluar dari Chrome.
-• **Gboard+**: kode, isi otomatis, dan teks yang disalin kembali muncul di atas keyboard saat Sembunyikan chip saran aktif. Pintasan toolbar tidak lagi berhenti merespons ketukan, "Hapus papan klip?" tidak lagi menutup keyboard di Chrome, chip teks yang disalin tidak lagi keluar dari tepi, dan panah kembali papan klip lebih mudah diketuk.
-
-🕹️ Pixel Arcade
-• **Dukungan lanskap**: ketiga game bisa dimainkan dalam mode lanskap, dan usapan dari samping tidak lagi menutup game tanpa sengaja.
-• **Layar kecil**: kartu game kini muat di layar yang lebih kecil dan dengan teks besar.
-• **Malaikat atau Iblis** (Pixel Blast): pilih satu pihak di altar dan naikkan hingga level 10. Mata laser malaikat dan napas api iblis mengalahkan lebih banyak hantu dalam sekali serang di setiap level dan semua hantu di level 10, menghantam bos dengan keras, dan menembus pilar (laser menghancurkannya, api melelehkannya), makin kuat dan makin keren seiring kemajuan Anda.
-• **Petir atau Inferno** (Pixel Siege): pasang inti setelah satu tahap dan naikkan hingga level 10. Kilat Petir dan roket Inferno mengalahkan lebih banyak tank dalam sekali serang di setiap level dan semua tank di level 10 (kecuali bos dan panglima perang), dan drone pembantu serta perisai tambahan Anda berubah sesuai jalan Anda.
-• **100 tahap**: bos baru bernama setiap 5 tahap dan musuh yang makin unik semakin jauh Anda melangkah. Pixel Siege juga mendapat pintu antartahap, tank musuh yang digambar ulang, dan 14 medan dengan drum bahan bakar.
-• **Markas Pixel Siege**: makin kuat seiring naiknya level Anda, dengan bilah nyawa, sudut baja, dan lampu polisi saat terkena serangan.
-• **Layar penuh**: bilah status dan bilah beranda tersembunyi saat bermain, dan keluar memerlukan usapan kedua agar Anda tidak keluar tanpa sengaja. Menu game tetap menampilkan kedua bilah.
-• **Tombol jeda dan keluar**, angka kerusakan di setiap serangan, dan judul naik level. Mengetuk arena kini hanya mengambil power-up.
-• **Menu baru**: menu game memantul seperti pegas, dan setiap game memainkan nadanya sendiri saat jari Anda melewatinya. Gelembung yang Anda tahan kini lebih bulat dan besar, bergetar, dan punya suara baru.
-• **Perbaikan**: Anda bisa kembali setelah kehilangan nyawa, game yang dijeda tidak lagi terbuka kosong, setiap tahap punya hantunya dan setiap tahap bos punya bosnya, hantu di tahap lanjut tidak lagi tampak dan bergerak sama, kedua jari selalu terhitung pada kontrol, bos tidak lagi terkena serangan dari setiap ledakan yang bertumpuk sekaligus, dan tahap baru tidak lagi dimulai dengan Anda bergerak atau menembak sendiri.
-
-🪄 Penyempurnaan
-• **Ikon unik**: baris yang dulu berbagi ikon kini masing-masing punya ikon sendiri.
-
-🐞 Perbaikan Pixel Suite
-• **Tombol navigasi**: keyboard tidak lagi menutupi yang Anda ketik di beberapa aplikasi, seperti komentar Instagram.
-• **Kurangi jeda screenshot**: tidak lagi membuat proses screenshot System UI berhenti saat System UI tidak dicentang di cakupan Pixel Suite.
-• **Tekan dua kali volume turun**: kini hanya panggilan sungguhan yang menghentikannya, bukan aplikasi yang membiarkan ponsel dalam mode panggilan atau audio yang dijeda.
-• **File › Terbaru dulu**: kembali ke folder tidak lagi menampilkannya kosong.
-• **Pencarian**: hasil yang panjang kini berakhir di kata yang utuh, tidak terpotong di tengah kata.
-
-🔧 Perbaikan Google
-• **File**: folder berisi ribuan file (seperti folder Download atau Camera yang besar) kini terbuka dalam sekitar satu detik, bukan tetap kosong. Untuk ini, centang External Storage di cakupan Pixel Suite di LSPosed.
-• **Feed Google**: mengusap ke arahnya tepat setelah menutupnya tidak lagi tanpa hasil. Feed terbuka dan mengikuti jari Anda.
-• **Feed Google**: usapan dari tepi tidak lagi menutupnya sebagai gestur kembali, dan tepat setelah ditutup, panah kembali tidak lagi muncul tanpa melakukan apa pun.
-
-Pasang di atas versi Anda saat ini lalu mulai ulang.
-
-## v3.1.2
-Dua game baru hadir di Pixel Arcade! Ditambah Pixel Stack yang dirombak, Sembunyikan Sekilas, opsi baru Tombol navigasi, dan perbaikan.
-
-🕹️ Pixel Arcade: dua game lagi ditambahkan!
-• **Tahan logo** di bagian atas halaman utama Pixel Suite lalu pilih game Anda. Setiap kartu menampilkan gamenya sedang dimainkan langsung!
-• **Pixel Blast (baru!)**: ledakkan jalan Anda melewati peti dan hantu! Tendang bom, kumpulkan permata, kalahkan bos setiap 5 level, dan jadilah Evil atau Angelic, masing-masing dengan kekuatan liarnya sendiri.
-• **Pixel Siege (baru!)**: pertahankan logo dengan tank Anda! Tank berkembang lewat lima level, bos datang setiap 5 level, dan hadiah legendaris seperti Airstrike, Shockwave, dan Nuke menunggu di tombol di atas kontrol Anda.
-• **Pixel Stack, dirombak!** Tiga hati, balok emas, gigi lebih cepat setiap 100 poin, dan setiap balok memainkan nada berikutnya dari lagu piano.
-• **Jeda dan lanjutkan**: keluar kapan saja dan lanjutkan tepat di tempat Anda berhenti, bahkan setelah mulai ulang. Cadangan menyimpan skor terbaik dan game yang dijeda.
-• **Pamerkan skor Anda!** Setiap game punya kartu skor sendiri untuk komunitas Telegram kami.
-
-✨ Baru
-• 🧹 **Sembunyikan Sekilas** (Android 16 dan yang lebih lama): menghapus Sekilas dari layar utama dan membebaskan barisnya untuk aplikasi, folder, dan widget Anda. (Peluncur Pixel)
-• 🧭 **Tombol navigasi**: pilih seberapa jauh tombol dari bilah gestur, dan sembunyikan bilah gestur sementara gesturnya tetap berfungsi. (Gestur › Tombol navigasi)
-
-💎 Patreon
-• 🌙 **Halaman gelap**: nomor kartu terbaca di halaman pembayaran yang memaksakan teks gelap.
-
-🪄 Penyempurnaan
-• 🔠 **Persia**: Pixel Suite kini memakai font Vazirmatn, dengan susunan kata yang lebih alami di seluruh aplikasi.
-• ✂️ **Pangkas screenshot bebas dan coretan Pixel Studio**: diredupkan, dengan catatan, di ponsel tanpa editor screenshot (Pixel 9 dan yang lebih baru memilikinya).
-• 🏷️ **Baris cakupan LSPosed**: nama aplikasi tetap seperti yang ditampilkan LSPosed, di setiap bahasa.
-
-🐞 Perbaikan bug
-• 🧭 **Tombol navigasi**: Pixel Launcher bisa mogok di versi yang lebih baru saat tombol aktif, dan tombol tetap di layar pada video lanskap layar penuh.
-• 🗂️ **Panel aplikasi**: aplikasi yang ditarik keluar dari folder yang terbuka masih bisa muncul di folder lama.
-• 📦 **Pixel Launcher Android 16**: memindahkan beberapa aplikasi memunculkan "Tidak ada ruang di halaman ini", dan folder Panel aplikasi tidak berfungsi.
-• 🔢 **Konfirmasi otomatis PIN 4 digit**: kini berfungsi di layar kunci yang lebih baru.
-• 🔍 **Sembunyikan kotak penelusuran**: berfungsi di lebih banyak versi Pixel Launcher yang menyebutnya tidak didukung.
 
 Pasang di atas versi Anda saat ini lalu mulai ulang.

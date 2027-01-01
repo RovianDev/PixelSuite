@@ -173,6 +173,8 @@ final class SearchOverlay extends Dialog implements Choreographer.FrameCallback 
         if (feed) bubble = new FeedPull.Bubble(c, look);
         frosty = PixelSearch.number(c, PixelSearch.FROST_KEY, 1) == 1;
         veil = Math.max(0, Math.min(100, PixelSearch.number(c, PixelSearch.FEED_BACKDROP_KEY, look.dark ? 44 : 38)));
+        plainVeil = Math.max(0, Math.min(100, PixelSearch.number(c, PixelSearch.PLAIN_FEED_BACKDROP_KEY, 100)));
+        plainBackdrop = Math.max(0, Math.min(100, PixelSearch.number(c, PixelSearch.PLAIN_BACKDROP_KEY, 100)));
         surfaceColor = feed ? feedColor() : look.surface;
         if (behind != null) behind.plain(!frosty);
         from = feed ? origin : dock.shellOnScreen();
@@ -272,7 +274,7 @@ final class SearchOverlay extends Dialog implements Choreographer.FrameCallback 
         try {
             SearchOverlay o = new SearchOverlay(dock);
             shown = new WeakReference<SearchOverlay>(o);
-            o.show();
+            o.show(); FeedHome.over(o.getWindow() == null ? null : o.getWindow().getDecorView());
         } catch (Throwable t) { android.util.Log.w(TAG, "search: open", t); dock.setHidden(0); }
     }
 
@@ -288,7 +290,7 @@ final class SearchOverlay extends Dialog implements Choreographer.FrameCallback 
     static boolean openPrepared(SearchOverlay o) {
         SearchOverlay old = shown.get();
         if (old != null && old.isShowing()) return false;
-        try { shown = new WeakReference<SearchOverlay>(o); o.show(); return true; }
+        try { shown = new WeakReference<SearchOverlay>(o); o.show(); FeedHome.over(o.getWindow() == null ? null : o.getWindow().getDecorView()); return true; }
         catch (Throwable t) { android.util.Log.w(TAG, "search: open prepared", t); return false; }
     }
 
@@ -1365,6 +1367,7 @@ final class SearchOverlay extends Dialog implements Choreographer.FrameCallback 
         String digits = n.replaceAll("[^0-9]", "");
         boolean allDigits = digits.length() >= 2 && digits.length() == n.replace(" ", "").length();
         if (scopes.contains("tools")) {
+            SearchCalc.check();
             String calc = SearchCalc.calculate(q.replaceAll("(?<=[0-9)])\\s*[xX\u00d7]\\s*(?=[0-9(.])", "*").replace('\u00f7', '/'));
             String conv = calc == null ? SearchCalc.convert(q) : null;
             String[] money = calc == null && conv == null ? SearchMoney.convert(c, q) : null;
@@ -2531,7 +2534,10 @@ final class SearchOverlay extends Dialog implements Choreographer.FrameCallback 
         return base | (Math.round(255 * shade() / 100f) << 24);
     }
 
-    private int shade() { return !frosty ? 100 : feed ? veil : backdrop; }
+    private int shade() { return !frosty ? plainShade() : feed ? veil : backdrop; }
+    private int plainVeil = 100, plainBackdrop = 100;
+    private int plainShade() { return feed ? plainVeil : plainBackdrop; }
+    private final Runnable savePlain = () -> { try { android.content.ContentResolver r = getContext().getContentResolver(); android.provider.Settings.Secure.putInt(r, PixelSearch.PLAIN_FEED_BACKDROP_KEY, plainVeil); android.provider.Settings.Secure.putInt(r, PixelSearch.PLAIN_BACKDROP_KEY, plainBackdrop); } catch (Throwable ignored) { } };
 
     private final Runnable saveVeil = () -> { try { android.provider.Settings.Secure.putInt(getContext().getContentResolver(), PixelSearch.FEED_BACKDROP_KEY, veil); } catch (Throwable ignored) { } };
 
@@ -2544,7 +2550,7 @@ final class SearchOverlay extends Dialog implements Choreographer.FrameCallback 
         View glassRow = menuRow(card, new Panes(look.text), I18n.cs("Frosted Glass"), false, () -> {
             frosty = !frosty;
             toggle.set(frosty);
-            for (View v : shading) if (v != null) { v.setEnabled(frosty); v.animate().alpha(frosty ? 1f : .38f).setDuration(180).start(); }
+            if (shading[1] instanceof OpacitySlider) ((OpacitySlider) shading[1]).show(shade(), true);
             if (feed) { surfaceColor = feedColor(); if (behind != null) behind.plain(!frosty); blurStep = -1; wallBlur(1f); }
             root.invalidate();
             tintTexts();
@@ -2555,10 +2561,10 @@ final class SearchOverlay extends Dialog implements Choreographer.FrameCallback 
         OpacitySlider slider = new OpacitySlider(getContext(), look.dark ? look.chipOn : look.accent, look.dark ? 0x33ffffff : 0x22000000);
         shading[1] = slider;
         slider.setOnTouchListener((v, e) -> !v.isEnabled());
-        for (View v : shading) { v.setEnabled(frosty); v.setAlpha(frosty ? 1f : .38f); }
-        slider.show(feed ? veil : backdrop, false);
+        slider.show(shade(), false);
         slider.listen(percent -> {
-            if (feed) { veil = percent; surfaceColor = feedColor(); root.invalidate(); tintTexts(); MAIN.removeCallbacks(saveVeil); MAIN.postDelayed(saveVeil, 250); }
+            if (!frosty) { if (feed) { plainVeil = percent; surfaceColor = feedColor(); } else plainBackdrop = percent; blurStep = -1; wallBlur(1f); root.invalidate(); tintTexts(); MAIN.removeCallbacks(savePlain); MAIN.postDelayed(savePlain, 250); }
+            else if (feed) { veil = percent; surfaceColor = feedColor(); root.invalidate(); tintTexts(); MAIN.removeCallbacks(saveVeil); MAIN.postDelayed(saveVeil, 250); }
             else { backdrop = percent; root.invalidate(); tintTexts(); MAIN.removeCallbacks(saveBackdrop); MAIN.postDelayed(saveBackdrop, 250); }
         });
         LinearLayout.LayoutParams sp = new LinearLayout.LayoutParams(-1, dp(40)); sp.setMargins(dp(8), 0, dp(8), dp(4));

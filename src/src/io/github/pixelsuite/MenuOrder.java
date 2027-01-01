@@ -15,7 +15,7 @@ final class MenuOrder {
     static final String HIDDEN = "pixelsuite_menu_hidden";
     static final String SEEN = "pixelsuite_menu_actions";
     static final String PREFIX = "stock:";
-    static final String[] DEFAULT = {"pixelsuite_badge", "pixelsuite_force_stop", STOCK, "pixelsuite_create", "pixelsuite_icon", "pixelsuite_rename", "pixelsuite_privacy"};
+    static final String[] DEFAULT = {"pixelsuite_badge", "pixelsuite_force_stop", ShareApk.TAG, STOCK, "pixelsuite_create", "pixelsuite_icon", "pixelsuite_rename", "pixelsuite_privacy"};
 
     static List<String> read(Context c) {
         String v = null;
@@ -64,7 +64,7 @@ final class MenuOrder {
     }
 
     static String ownKey(String tag) {
-        return "pixelsuite_badge".equals(tag) ? LauncherFeatures.CLEAR_BADGE_MENU : "pixelsuite_force_stop".equals(tag) ? LauncherFeatures.FORCE_STOP_MENU : null;
+        return "pixelsuite_badge".equals(tag) ? LauncherFeatures.CLEAR_BADGE_MENU : "pixelsuite_force_stop".equals(tag) ? LauncherFeatures.FORCE_STOP_MENU : ShareApk.TAG.equals(tag) ? ShareApk.KEY : null;
     }
 
     static String token(Object item, android.content.res.Resources res) {
@@ -127,6 +127,7 @@ final class MenuOrder {
         switch (tag) {
             case "pixelsuite_badge": return "Clear badge";
             case "pixelsuite_force_stop": return "Force stop";
+            case "pixelsuite_share_apk": return "Share APK";
             case "pixelsuite_create": return "Create folder";
             case "pixelsuite_icon": return "Change icon";
             case "pixelsuite_rename": return "Rename";

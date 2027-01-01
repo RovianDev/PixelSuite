@@ -358,6 +358,7 @@ final class PrivacyLock {
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(ENABLED_KEY), false, reload);
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(PROTECT_KEY), false, reload);
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(StoreBlocker.UNLOCK_KEY), false, reload);
+            c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(PatronGate.KEY), false, new ContentObserver(h) { @Override public void onChange(boolean self) { h.postDelayed(load, 3500); } });
         } catch (Throwable error) { Health.caught(error); }
         try {
             c.registerReceiver(new BroadcastReceiver() {

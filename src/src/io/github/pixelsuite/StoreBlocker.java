@@ -36,13 +36,21 @@ final class StoreBlocker {
             "com.android.chrome",
             "com.google.android.apps.magazines",
             "com.google.android.apps.wear.companion",
+            "com.google.android.projection.gearhead",
+            TubeShorts.APP,
             "org.futo.inputmethod.latin",
             "org.futo.inputmethod.latin.playstore",
             "org.futo.inputmethod.latin.unstable" };
+
+    static final Set<String> MEMBERS = Collections.unmodifiableSet(new HashSet<String>(java.util.Arrays.asList(TubeShorts.APP, AutoAny.CAR)));
+    static boolean member() { return PatronGate.ok(null); }
+
+    static Set<String> core() { Set<String> out = new HashSet<String>(); Collections.addAll(out, CORE); if (!member()) out.removeAll(MEMBERS); return out; }
     private static final long FAR_AHEAD = Integer.MAX_VALUE - 1;
 
     static final String[][] FEATURE_APPS = {
             { DoNotAnnoyWhatsApp.KEY, "0", "Block WhatsApp calls", "com.whatsapp", "com.whatsapp.w4b" },
+            { TubeShorts.KEY, "0", "No junk on YouTube", TubeShorts.APP },
 
             { PixelCamera.KEY, "0", "Keep manual settings", PixelCamera.PACKAGE },
     };
@@ -71,6 +79,8 @@ final class StoreBlocker {
         sAllowCode = code; sAllowUntil = until; sAllowPkg = pkg;
     }
 
+    static boolean yours(ContentResolver cr, String pkg) { String v = Settings.Secure.getString(cr, StoreBackup.ALLOW_KEY); String[] a = v == null ? new String[0] : v.split(":"); try { return a.length == 3 && a[0].equals(pkg) && System.currentTimeMillis() < Long.parseLong(a[2]); } catch (NumberFormatException e) { return false; } }
+
     private static boolean allowed(String pkg, long real) {
         String a = sAllowPkg;
         return a != null && a.equals(pkg) && real == sAllowCode && System.currentTimeMillis() < sAllowUntil;
@@ -80,9 +90,9 @@ final class StoreBlocker {
         Set<String> out = new HashSet<String>();
         String list = null, unlock = null;
         try { list = Settings.Secure.getString(cr, KEY); unlock = Settings.Secure.getString(cr, UNLOCK_KEY); } catch (Throwable ignored) { }
-        if (list == null) Collections.addAll(out, CORE);
+        if (list == null) out.addAll(core());
         else for (String p : list.split(",")) if (!p.trim().isEmpty()) out.add(p.trim());
-        if (!"1".equals(unlock)) Collections.addAll(out, CORE);
+        if (!"1".equals(unlock)) out.addAll(core());
         Set<String> released = released(cr, unlock);
         for (String pkg : featureApps(cr).keySet()) if (!released.contains(pkg)) out.add(pkg);
         return Collections.unmodifiableSet(out);
@@ -101,8 +111,7 @@ final class StoreBlocker {
         String unlock = null;
         try { unlock = Settings.Secure.getString(cr, UNLOCK_KEY); } catch (Throwable ignored) { }
         if ("1".equals(unlock)) return Collections.emptySet();
-        Set<String> out = new HashSet<String>(); Collections.addAll(out, CORE);
-        return Collections.unmodifiableSet(out);
+        return Collections.unmodifiableSet(core());
     }
 
     static void install(ClassLoader cl) {
@@ -111,12 +120,14 @@ final class StoreBlocker {
             Xp.Callback fix = new Xp.Callback() {
                 @Override protected void afterHookedMethod(Xp.Param p) { try { ahead(p.getResult()); } catch (Throwable ignored) { } }
             };
-            for (String m : new String[]{"getPackageInfo", "getPackageInfoAsUser", "getInstalledPackages", "getInstalledPackagesAsUser",
+            int n = 0; for (String m : new String[]{"getPackageInfo", "getPackageInfoAsUser", "getInstalledPackages", "getInstalledPackagesAsUser",
                     "getApplicationInfo", "getApplicationInfoAsUser", "getInstalledApplications", "getInstalledApplicationsAsUser"})
-                Xp.hookAllMethods(apm, m, fix);
-        } catch (Throwable error) { return; }
+                n += Xp.hookAllMethods(apm, m, fix).size();
+            if (n < 4) throw new IllegalStateException("the Play Store asks for versions in another way"); Health.solved("StoreBlocker", "Versions");
+        } catch (Throwable error) { Health.problem("StoreBlocker", "Versions", "Apps you keep on their version can be updated: " + error.getMessage()); }
     }
 
+    private static boolean sSeen;
     private static Set<String> set() {
         Set<String> s = sBlocked;
         if (s != null) return s;
@@ -133,6 +144,8 @@ final class StoreBlocker {
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(StoreBackup.ALLOW_KEY), false, o);
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(UNLOCK_KEY), false, o);
             c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(RELEASED_KEY), false, o);
+            final Handler late = new Handler(Looper.getMainLooper());
+            c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(PatronGate.KEY), false, new ContentObserver(late) { @Override public void onChange(boolean self) { late.postDelayed(() -> sBlocked = blocked(c.getContentResolver()), 3500); } });
             for (String[] f : FEATURE_APPS) c.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(f[0]), false, o);
             return s;
         } catch (Throwable t) { return Collections.emptySet(); }
@@ -150,6 +163,7 @@ final class StoreBlocker {
             if (allowed(pi.packageName, real)) return;
             try { PackageInfo.class.getMethod("setLongVersionCode", long.class).invoke(pi, FAR_AHEAD); } catch (Throwable t) { pi.versionCode = (int) FAR_AHEAD; }
             if (pi.applicationInfo != null) ahead(pi.applicationInfo);
+            try { long now = ((Number) PackageInfo.class.getMethod("getLongVersionCode").invoke(pi)).longValue(); if (now != FAR_AHEAD) Health.problem("StoreBlocker", "Version seen", "The Play Store still sees the real version of " + pi.packageName + " and can update it"); else if (!sSeen) { sSeen = true; Health.solved("StoreBlocker", "Version seen"); } } catch (Throwable ignored) { }
         } else if (r instanceof ApplicationInfo) {
             ApplicationInfo ai = (ApplicationInfo) r;
             if (ai.packageName == null || !set().contains(ai.packageName)) return;

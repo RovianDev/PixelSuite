@@ -101,6 +101,30 @@ final class SystemToasts {
         if (pill == null || pill.getBackground() instanceof PillFrost) return;
         pill.setPaddingRelative(dp(v, 16), dp(v, 10), dp(v, 16), dp(v, 10));
         PillFrost.apply(pill, v, false);
+        for (View at = pill; at != null; at = at != v && at.getParent() instanceof View ? (View) at.getParent() : null) clean(at);
+    }
+
+    static void clean(final View pill) {
+        final float[] was = {-1};
+        final android.view.ViewOutlineProvider base = pill.getOutlineProvider() == null ? android.view.ViewOutlineProvider.BACKGROUND : pill.getOutlineProvider();
+        final android.view.ViewOutlineProvider mine = new android.view.ViewOutlineProvider() {
+            @Override public void getOutline(View at, android.graphics.Outline o) { base.getOutline(at, o); o.setAlpha(o.getAlpha() * shade(at)); }
+        };
+        pill.setOutlineProvider(mine);
+        final android.view.ViewTreeObserver.OnPreDrawListener each = () -> {
+            float now = shade(pill); if (now == was[0]) return true; was[0] = now; pill.invalidateOutline();
+            if (pill.getOutlineProvider() == mine) Health.solved("SystemToasts", "One color"); else Health.problem("SystemToasts", "One color", "A toast looks gray for a moment while it comes in");
+            return true;
+        };
+        View.OnAttachStateChangeListener on = new View.OnAttachStateChangeListener() {
+            @Override public void onViewAttachedToWindow(View at) { pill.getViewTreeObserver().addOnPreDrawListener(each); }
+            @Override public void onViewDetachedFromWindow(View at) { pill.getViewTreeObserver().removeOnPreDrawListener(each); }
+        };
+        pill.addOnAttachStateChangeListener(on); if (pill.isAttachedToWindow()) on.onViewAttachedToWindow(pill);
+    }
+    private static float shade(View at) {
+        float a = 1; for (View v = at; v != null; v = v.getParent() instanceof View ? (View) v.getParent() : null) a *= v.getAlpha();
+        return Math.max(0, Math.min(1, (a - .8f) / .2f));
     }
 
     static View pill(View v) {

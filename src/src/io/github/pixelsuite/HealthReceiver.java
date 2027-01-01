@@ -13,6 +13,8 @@ public final class HealthReceiver extends BroadcastReceiver {
     static final String PREFS = "ps_health";
     private static final int MAX_CRASHES = 30;
 
+    private static Runnable sLearn;
+    private static void save(SharedPreferences.Editor e) { if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) e.apply(); else e.commit(); }
     static SharedPreferences prefs(Context c) { return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE); }
 
     @Override public void onReceive(Context c, Intent i) {
@@ -21,8 +23,17 @@ public final class HealthReceiver extends BroadcastReceiver {
             String from = null;
             try { from = (String) BroadcastReceiver.class.getMethod("getSentFromPackage").invoke(this); } catch (Throwable ignored) { }
             String process = i.getStringExtra("process"), pkg = i.getStringExtra("pkg");
-            if (from == null || process == null || pkg == null || process.length() > 120) return;
-            if (!from.equals(pkg) || !(process.equals(pkg) || process.startsWith(pkg + ":") || ("android".equals(pkg) && "android".equals(process)))) return;
+            if (from == null || process == null || pkg == null || process.length() > 120) { dropped(from, process, pkg, "missing sender"); return; }
+            if (!from.equals(pkg) || !(process.equals(pkg) || process.startsWith(pkg + ":") || ("android".equals(pkg) && "android".equals(process)))) { dropped(from, process, pkg, "sender doesn't match"); return; }
+
+            final boolean answer = isOrderedBroadcast(); final PendingResult rest = goAsync(); final Context app = c.getApplicationContext(); final Intent report = i;
+            Bg.handler().post(new Runnable() { @Override public void run() { try { store(app, report); if (answer) rest.setResultCode(1); } catch (Throwable t) { android.util.Log.w("PixelSuite-health", "Couldn't store a Health report", t); } finally { rest.finish(); } Bg.handler().removeCallbacks(sLearn); sLearn = new Runnable() { @Override public void run() { HealthPage.learn(app); AutoFast.compile(app); } }; Bg.handler().postDelayed(sLearn, 5000); } });
+        } catch (Throwable t) { android.util.Log.w("PixelSuite-health", "Couldn't store a Health report", t); }
+    }
+
+    static void store(Context c, Intent i) {
+            String process = i.getStringExtra("process"), pkg = i.getStringExtra("pkg");
+            if (process == null || pkg == null) return;
             String vname = clean(i.getStringExtra("vname"), 60), build = clean(i.getStringExtra("build"), 60);
             SharedPreferences.Editor e = prefs(c).edit();
             ArrayList<String> rows = i.getStringArrayListExtra("rows");
@@ -47,9 +58,12 @@ public final class HealthReceiver extends BroadcastReceiver {
             }
             ArrayList<String> crashes = i.getStringArrayListExtra("crashes");
             if (crashes != null) for (String cr : crashes) saveCrash(c, e, process, pkg, vname, cr);
-            e.apply();
+            save(e);
             if (crashes != null) trim(c);
-        } catch (Throwable ignored) { }
+    }
+
+    private static void dropped(String from, String process, String pkg, String why) {
+        try { android.util.Log.w("PixelSuite-health", "Health report dropped (" + why + "): from=" + from + " process=" + process + " pkg=" + pkg); } catch (Throwable ignored) { }
     }
 
     static void keepChecks(Context c, SharedPreferences.Editor e, String process, ArrayList<String> rows) {
@@ -60,6 +74,7 @@ public final class HealthReceiver extends BroadcastReceiver {
             boolean changed = false;
             for (String r : rows) {
                 String[] p = clean(r, 7000).split("\t", 5);
+                if (p.length == 3 && "S".equals(p[0])) { if (kept.remove(p[1] + "\t" + p[2]) != null) changed = true; continue; }
                 if (p.length < 5 || !"E".equals(p[0]) || !p[4].startsWith("check: ")) continue;
                 String rest = p[4].substring(7); int at = rest.indexOf(": ");
                 String key = at > 0 ? rest.substring(0, at) : rest;
@@ -107,7 +122,7 @@ public final class HealthReceiver extends BroadcastReceiver {
         java.util.List<String> keys = new ArrayList<String>(all.keySet());
         java.util.Collections.sort(keys, new java.util.Comparator<String>() { @Override public int compare(String a, String b) { return Long.compare(time(a), time(b)); } });
         for (int k = 0; k < keys.size() - MAX_CRASHES; k++) e.remove(keys.get(k));
-        e.apply();
+        save(e);
     }
 
     static long time(String key) { try { return Long.parseLong(key.split(":")[1]); } catch (Throwable t) { return 0; } }

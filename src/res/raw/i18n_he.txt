@@ -5,7 +5,7 @@ Blocks ads in Chrome, Google News and other apps. The lists update daily.	חוס
 Fewer ads.\nFaster pages.	פחות מודעות.\nדפים מהירים יותר.
 Preparing ad protection…	מכינים את ההגנה מפני מודעות…
 Restart the phone once to start blocking.	כדי להתחיל לחסום, צריך להפעיל את הטלפון מחדש פעם אחת.
-Unlock with Patreon	פתיחה עם פטריאון
+Unlock with a membership	פתיחה עם מינוי
 Update lists	עדכון הרשימות
 Updating…	מתעדכן…
 Works in every app and browser, also with Private DNS.	פועל בכל אפליקציה ודפדפן, גם עם DNS פרטי.
@@ -26,7 +26,7 @@ Couldn't save site settings. Try again.	לא ניתן לשמור את הגדרו
 Default for all websites	ברירת מחדל לכל האתרים
 Enter a domain or an http/https URL	צריך להזין דומיין או כתובת URL מסוג http/https
 Filtering level	רמת סינון
-Included with your Patreon unlock	כלול בפתיחה שלך דרך פטריאון
+Included with your membership	כלול במינוי שלך
 Loading site settings…	הגדרות האתרים נטענות…
 No allowed websites	אין אתרים מורשים
 No filtering	ללא סינון
@@ -41,7 +41,7 @@ Reset all site settings	איפוס כל הגדרות האתרים
 Reset all site settings?	לאפס את כל הגדרות האתרים?
 Saving…	שומרים…
 Tap a website to change its level or use the default.	מקישים על אתר כדי לשנות את הרמה שלו או להשתמש בברירת המחדל.
-Unlock ad blocking with Patreon	פתיחת חסימת המודעות עם פטריאון
+Unlock ad blocking with a membership	פתיחת חסימת המודעות עם מינוי
 \nDefault for all websites	\nברירת מחדל לכל האתרים
 Close	סגירה
 Clear search	ניקוי החיפוש
@@ -242,7 +242,7 @@ This purchase pass is not valid for this phone.	כרטיס הרכישה הזה �
 This purchase was revoked or moved to another phone.	הרכישה הזו בוטלה או הועברה לטלפון אחר.
 Unlock	פתיחה
 Unlocking…	פותחים…
-Yours to keep on this phone. Patreon is not required.	שלך לתמיד בטלפון הזה. לא צריך פטריאון.
+Yours to keep on this phone. No membership needed.	שלך לתמיד בטלפון הזה. לא צריך מינוי.
 • **Chrome** (com.android.chrome) — Dark pages\n\nRestart Chrome after adding its scope.	• **Chrome** (com.android.chrome) — דפים כהים\n\nאחרי הוספת ההיקף שלו מפעילים מחדש את Chrome.
 • **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.	• **Chrome** (com.android.chrome) — ניקוי תיבות פרסום בכתבות שנפתחות ב-Chrome\n\nGoogle חדשות (com.google.android.apps.magazines) לא צריך היקף. חסימת דומיינים של מודעות משתמשת בחוסם של כל המערכת.
 • **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.	• **Chrome** (com.android.chrome) — ניקוי תיבות פרסום ריקות\n\nאחרי הוספת ההיקף שלו מפעילים מחדש את Chrome. חסימת דומיינים של מודעות לא צריכה היקף.
@@ -450,8 +450,8 @@ Welcome back!	ברוך שובך!
 ✨ Quest Complete!	✨ המשימה הושלמה!
 📜 A Quest for the Kind-Hearted	📜 משימה לטובי הלב
 Google apps	אפליקציות Google
-Patreon feature	תכונת פטריאון
-Unlock this feature with Patreon	פתיחת התכונה הזו עם פטריאון
+Membership feature	תכונה למנויים
+Unlock this feature with a membership	פתיחת התכונה הזו עם מינוי
 Android didn't allow the VPN. Open the VPN page and tap Connect.	Android לא אישרה את ה-VPN. צריך לפתוח את דף ה-VPN ולהקיש על ״חיבור״.
 Another VPN took over	VPN אחר השתלט
 Checking that websites open…	בודקים שאתרים נפתחים…
@@ -467,7 +467,7 @@ Open-source volunteer server	שרת מתנדבים בקוד פתוח
 No server answered	אף שרת לא ענה
 Server stopped answering	השרת הפסיק לענות
 Trying the faster UDP connection (up to 30 s)…	מנסים את חיבור ה-UDP המהיר יותר (עד 30 שנ׳)…
-VPN is a Patreon feature	ה-VPN הוא תכונת פטריאון
+VPN is a membership feature	ה-VPN הוא תכונה למנויים
 connections refused	החיבורים נדחו
 no answer	אין תשובה
 Circle to Search isn't available	״מקיפים ומחפשים״ לא זמין
@@ -515,17 +515,14 @@ Call ended	השיחה הסתיימה
 Call log: Alex · Blocked	יומן שיחות: Alex · חסום
 Call recording	הקלטת שיחות
 Camera (stock)	מצלמה (מקורית)
-Centered labels. Clearer view.	תוויות במרכז. תצוגה ברורה יותר.
 Change icon → Icon pack	שינוי הסמל ← חבילת סמלים
 Change icons	שינוי סמלים
 Choose Icon pack	בחירת חבילת סמלים
 Choose a pack	בחירת חבילה
-Choose an image	בחירת תמונה
 Cleaner articles in Chrome	מאמרים נקיים יותר ב-Chrome
 Clear all	ניקוי הכול
 Collections	אוספים
 Connected	מחובר
-Controls within reach	הפקדים בהישג יד
 Create	יצירה
 Crop	חיתוך
 Crop freely	חיתוך חופשי
@@ -536,7 +533,6 @@ Discover	Discover
 Display & touch	תצוגה ומגע
 Do Not Disturb	נא לא להפריע
 Done	סיום
-Dot cleared	הנקודה נוקתה
 Downloads	הורדות
 Drag to make a folder	גוררים כדי ליצור תיקייה
 Edit photo	עריכת התמונה
@@ -547,12 +543,10 @@ Erase all data	מחיקת כל הנתונים
 Every tab in view	כל הכרטיסיות לנגד עיניך
 Example app	אפליקציה לדוגמה
 Example pack	חבילה לדוגמה
-Factory reset locked	איפוס להגדרות היצרן נעול
 Father	אבא
 Fill	מילוי
 Flashlight	פנס
 Folder	תיקייה
-For you	בשבילך
 Fri, Oct 16	יום ו׳, 16 באוק׳
 Friday, Oct 16	יום שישי, 16 באוק׳
 Friend	חבר
@@ -566,35 +560,25 @@ Hide several apps	הסתרת כמה אפליקציות
 Hold	המתנה
 Hold and drag pinned apps	לחיצה ארוכה וגרירה של אפליקציות מוצמדות
 Hold to unhide	לחיצה ארוכה לביטול ההסתרה
-How about this spot?	מה דעתך על המקום הזה?
 Incoming call declined	השיחה הנכנסת נדחתה
 Incoming call deflected	השיחה הנכנסת הועברה
-Incoming calls quiet	שיחות נכנסות בשקט
 Internet	אינטרנט
-Keep Notes	Keep
-Let's find a new place.	בואו נמצא מקום חדש.
 Lock	נעילה
 Manage suggested contacts	ניהול אנשי קשר מוצעים
 Message	הודעה
 Minus hides the contacts row	המינוס מסתיר את שורת אנשי הקשר
-Mobile bookmarks	סימניות בנייד
 Mobile network	רשת סלולרית
 More of your feed	עוד מהפיד שלך
 My folder	התיקייה שלי
 New tab	כרטיסייה חדשה
 Newest first	החדשים ביותר קודם
 News article	כתבה חדשותית
-No empty ad boxes	בלי תיבות פרסום ריקות
 No recent apps	אין אפליקציות אחרונות
-No sponsored gaps	בלי רווחים ממומנים
 Notifications	התראות
 OTA blocker	חוסם OTA
 Oct 12, 10:20	12 באוק׳, 10:20
 Oct 8, 08:10	8 באוק׳, 08:10
-One app. Your choice.	אפליקציה אחת. הבחירה שלך.
 Open. Swipe. Close.	פותחים. מחליקים. סוגרים.
-Order saved	הסדר נשמר
-Other bookmarks	סימניות אחרות
 Packages blocked	חבילות חסומות
 Perfect. See you there!	מעולה. נתראה שם!
 Phone	טלפון
@@ -615,18 +599,15 @@ Recorded	הוקלט
 Recording	מקליט
 Recording saved	ההקלטה נשמרה
 Recordings / Calls	Recordings / Calls
-Restricted packages	חבילות מוגבלות
 Scan QR code	סריקת קוד QR
 Scan your carrier's code	סריקת הקוד של הספק הסלולרי
 Screenshot	צילום מסך
 Screenshot saved	צילום המסך נשמר
-Scroll to continue	גוללים כדי להמשיך
 Search the web	חיפוש באינטרנט
 Select	בחירה
 Select apps	בחירת אפליקציות
 Sep 30, 21:00	30 בספט׳, 21:00
 Share or restore hidden apps	שיתוף או שחזור של אפליקציות מוסתרות
-Show touches	הצגת הקשות
 Sites	אתרים
 Software updates	עדכוני תוכנה
 Sort  ⌄	מיון  ⌄
@@ -658,7 +639,6 @@ Yes! A coffee sounds good.	כן! קפה נשמע טוב.
 Yesterday	אתמול
 Yesterday 18:30	אתמול 18:30
 Your Pixel. Your way.	ה-Pixel שלך. בדרך שלך.
-Your tabs	הכרטיסיות שלך
 ‹ Back	‹ חזרה
 ↓ Move to bottom	↓ העברה לתחתית
 Lock folder	נעילת התיקייה
@@ -767,12 +747,12 @@ Ad blocker	חוסם מודעות
 Ad blocking for news browsing	חסימת מודעות בזמן קריאת חדשות
 Add-ons for Chrome+.	תוספים ל-Chrome+.
 Adds Scan QR code to Mobile network when your carrier isn't listed	מוסיף ״סריקת קוד QR״ ל״רשת סלולרית״ כשהספק שלך לא ברשימה
-All of Gboard+ at once. Your choices are kept while it's off	כל Gboard+ בבת אחת. הבחירות נשמרות כשהוא כבוי
+Turns all of Gboard+ on or off. Your choices are kept	כל Gboard+ בבת אחת. הבחירות נשמרות כשהוא כבוי
 Allow screenshots of secure screens	לאפשר צילומי מסך של מסכים מאובטחים
 Allow update notifications	לאפשר התראות על עדכונים
 Always show Clear all	להציג תמיד את ״ניקוי הכול״
 Always-on display	תצוגה פעילה תמידית
-Always-on display while plugged in	תצוגה פעילה תמידית בזמן טעינה
+Keeps the always-on display on while your phone is plugged in	תצוגה פעילה תמידית בזמן טעינה
 Apps & folders lock	נעילת אפליקציות ותיקיות
 App drawer	מגירת האפליקציות
 App drawer folders	תיקיות במגירת האפליקציות
@@ -792,7 +772,7 @@ Backup & Restore keeps every saved version, also of uninstalled apps.	גיבוי
 Backup restored	הגיבוי שוחזר
 Backup saved	הגיבוי נשמר
 Battery saver can still turn it off.	מצב חיסכון בסוללה עדיין יכול לכבות את זה.
-Block ads, with filtering per site	חסימת מודעות, עם סינון לכל אתר
+Blocks ads, with its own level for each site	חסימת מודעות, עם סינון לכל אתר
 Blocks ads while you read the news.	חוסם מודעות בזמן קריאת חדשות.
 Blur Off	בלי טשטוש
 Blur Off\nNo blur, solid surfaces.\n\nStock\nThe system's own look.\n\nFrosted Glass (Default)\nBlurs what's behind folders, menus and messages.	בלי טשטוש\nבלי טשטוש, משטחים אטומים.\n\nמקורי\nהמראה של המערכת עצמה.\n\nזכוכית חלבית (ברירת מחדל)\nמטשטש את מה שמאחורי תיקיות, תפריטים והודעות.
@@ -866,7 +846,7 @@ Draw on screenshots and photos.	ציור על צילומי מסך ותמונות
 Draw shapes and arrows on screenshots.	ציור צורות וחצים על צילומי מסך.
 Draw shapes on photos: Edit → Doodles. They stay editable.	ציור צורות על תמונות: עריכה ← שרבוטים. אפשר לערוך אותן אחר כך.
 Ends	מסתיים
-Erase all data is greyed out in Settings while OTA blocker is on.	״מחיקת כל הנתונים״ מופיע באפור בהגדרות כשחוסם ה-OTA פועל.
+Greys out Erase all data in Settings while OTA blocker is on.	״מחיקת כל הנתונים״ מופיע באפור בהגדרות כשחוסם ה-OTA פועל.
 Every feature, fix and release	כל תכונה, תיקון וגרסה
 Feature preview	תצוגה מקדימה של התכונה
 Features preview	תצוגה מקדימה של התכונות
@@ -880,13 +860,13 @@ Folder grid	רשת התיקייה
 Folder sorting	מיון התיקייה
 Folders	תיקיות
 Folders first, then your newest files.	קודם תיקיות, ואחר כך הקבצים החדשים ביותר.
-Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu.	תיקיות גדלות לפי מספר האפליקציות שבהן. בוחרים רשת מתפריט שלוש הנקודות של כל תיקייה.
+Folders grow as you add apps. Pick a grid from each folder's three-dot menu.	תיקיות גדלות לפי מספר האפליקציות שבהן. בוחרים רשת מתפריט שלוש הנקודות של כל תיקייה.
 Folders, dragging and app shortcuts	תיקיות, גרירה וקיצורי דרך לאפליקציות
 Folders, dragging and app shortcuts.	תיקיות, גרירה וקיצורי דרך לאפליקציות.
 Folders, drawer, names, search bar and recents	תיקיות, מגירה, שמות, סרגל חיפוש ואפליקציות אחרונות
 Folders, names, search bar and recents.	תיקיות, שמות, סרגל חיפוש ואפליקציות אחרונות.
 Follows your dark theme schedule. In light theme, normal colors and blur come back.	פועל לפי התזמון של העיצוב הכהה. בעיצוב בהיר חוזרים הצבעים הרגילים והטשטוש.
-For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.	ל-Pixel Watch עם חבילה סלולרית משלו: גם הרשת שלו נכבית. נדרשת אפליקציית השעון של Pixel Suite.
+If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.	ל-Pixel Watch עם חבילה סלולרית משלו: גם הרשת שלו נכבית. נדרשת אפליקציית השעון של Pixel Suite.
 For fingerprint or PIN protection, use Privacy & Security.	להגנה בטביעת אצבע או בקוד אימות, משתמשים ב״פרטיות ואבטחה״.
 Free screenshot crop	חיתוך חופשי של צילומי מסך
 From Chrome to Chrome+	מ-Chrome ל-Chrome+
@@ -1006,10 +986,10 @@ Quick actions from your phone's buttons.	פעולות מהירות מהלחצנ�
 Recent	אחרונות
 Record and save calls	הקלטה ושמירה של שיחות
 Record calls in the Phone app, in any country, without the announcement	הקלטת שיחות באפליקציית הטלפון, בכל מדינה, בלי ההודעה
-Reduce screenshot delay	קיצור ההשהיה של צילום המסך
+Faster screenshots	קיצור ההשהיה של צילום המסך
 Refresh rate slider	פס הזזה לקצב הרענון
 Removes sponsored cards from your feed, with no gaps left	מסיר כרטיסים ממומנים מהפיד, בלי להשאיר רווחים
-Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space.	מסיר את סרגל החיפוש מתחתית מסך הבית. סרגל האפליקציות הקבוע יורד והאפליקציות מנצלות את המקום.
+Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space.	מסיר את סרגל החיפוש מתחתית מסך הבית. סרגל האפליקציות הקבוע יורד והאפליקציות מנצלות את המקום.
 Removing apps from the home screen doesn't uninstall them.	הסרת אפליקציות ממסך הבית לא מסירה את התקנתן.
 Rename apps	שינוי שמות אפליקציות
 Reopen Settings to see the change.	פותחים שוב את ההגדרות כדי לראות את השינוי.
@@ -1047,8 +1027,8 @@ Show toasts	הצגת הודעות קופצות
 Shows right away everywhere. Tap the reset arrow for the original icon.	מופיע מיד בכל מקום. מקישים על חץ האיפוס כדי לחזור לסמל המקורי.
 Shows right away everywhere. Work profile and Private Space apps keep their names.	מופיע מיד בכל מקום. אפליקציות בפרופיל העבודה ובמרחב הפרטי שומרות על השמות שלהן.
 Silence	השתקה
-Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.	השתקה, ״נא לא להפריע״ ו-אל תציק נדלקים בלחיצה ארוכה ונכבים בלחיצה הבאה. בלי הצקות עושה את שלושתם יחד.
-Silences calls and keeps you connected. Add its Quick Settings tile.	משתיק שיחות ומשאיר אותך מחובר/ת. מוסיפים את האריח שלו להגדרות המהירות.
+Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.	השתקה, ״נא לא להפריע״ ו-אל תציק נדלקים בלחיצה ארוכה ונכבים בלחיצה הבאה. בלי הצקות עושה את שלושתם וגם משתיק את כל השאר, כולל מדיה. רק השעונים המעוררים שלך ממשיכים לצלצל. לחיצה ארוכה נוספת: הצליל חוזר למה שהיה, ו״נא לא להפריע״ ו-אל תציק כבויים.
+Silences calls and keeps you connected. Add its Quick settings tile.	משתיק שיחות ומשאיר אותך מחובר/ת. מוסיפים את האריח שלו להגדרות המהירות.
 Single tap	הקשה אחת
 Small fixes, simple controls.	תיקונים קטנים, פקדים פשוטים.
 Smoother hand-crafted animations, built-in extensions, bottom controls and a custom speed dial.	אנימציות בעבודת יד חלקות יותר, תוספים מובנים, פקדים למטה וחיוג מהיר מותאם אישית.
@@ -1075,7 +1055,7 @@ Take a screenshot	צילום מסך
 Tap Extensions on Chrome's new tab page to use them. Tap one for its settings, or hold it to pin it to the toolbar.	כדי להשתמש בתוספים, מקישים על ״תוספים״ בדף הכרטיסייה החדשה של Chrome. הקשה על תוסף פותחת את ההגדרות שלו, ולחיצה ארוכה מצמידה אותו לסרגל הכלים.
 Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.	כדי להשתמש בתוספים, מקישים על ״תוספים״ בדף הכרטיסייה החדשה. לחיצה ארוכה על תוסף מצמידה אותו לסרגל הכלים.
 Tap an app to see its saved versions.	מקישים על אפליקציה כדי לראות את הגרסאות השמורות שלה.
-Tap or Double-tap to wake	הקשה או הקשה כפולה להפעלת המסך
+Tap or double tap to wake	הקשה או הקשה כפולה להפעלת המסך
 Text size	גודל הטקסט
 That isn't a Pixel Suite backup	זה לא גיבוי של Pixel Suite
 The 3 newest versions of each app are kept.	נשמרות 3 הגרסאות החדשות ביותר של כל אפליקציה.
@@ -1174,7 +1154,7 @@ Unexpected APK size	גודל APK לא צפוי
 Update could not be downloaded or verified. Check your connection and try again.	לא ניתן להוריד או לאמת את העדכון. צריך לבדוק את החיבור ולנסות שוב.
 Verified. Opening Android installer…	אומת. מנהל ההתקנה של Android נפתח…
 Verifying the official releases…	מאמתים את הגרסאות הרשמיות…
-Add the VPN tile to Quick Settings to connect with one tap.	מוסיפים את אריח ה-VPN להגדרות המהירות כדי להתחבר בהקשה אחת.
+Add the VPN tile to Quick settings to connect with one tap.	מוסיפים את אריח ה-VPN להגדרות המהירות כדי להתחבר בהקשה אחת.
 Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.	Chrome בלבד: מפעילים את ה-VPN מהתוספים של Chrome. רק Chrome משתמש בו, והאתרים רואים את המדינה הזו.
 Connect	חיבור
 Couldn't connect	לא ניתן להתחבר
@@ -1194,7 +1174,7 @@ Refresh servers	רענון השרתים
 Tap Refresh servers	מקישים על ״רענון השרתים״
 Turn off	כיבוי
 Use for all apps	שימוש לכל האפליקציות
-VPN is part of Patreon premium	ה-VPN הוא חלק מ-פטריאון פרימיום
+VPN is part of the membership	ה-VPN הוא חלק מהמינוי
 Couldn't ask for VPN permission	לא ניתן לבקש הרשאת VPN
 VPN permission is needed to connect	כדי להתחבר נדרשת הרשאת VPN
 Russia	רוסיה
@@ -1229,7 +1209,7 @@ just now	הרגע
 1 hour ago	לפני שעה
 1 day ago	לפני יום
 Ad lists: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite's own blocker.	רשימות פרסומות: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). החוסם של Pixel Suite עצמה.
-The Ad blocker is part of Pixel Suite's Patreon features	חוסם הפרסומות הוא חלק מתכונות ה-פטריאון של Pixel Suite
+The Ad blocker is part of the Pixel Suite membership	חוסם הפרסומות הוא חלק מהמינוי של Pixel Suite
 Root access is needed	נדרשת גישת root
 Off: ads are no longer blocked	כבוי: פרסומות כבר לא נחסמות
 Couldn't download the ad lists (no connection?). The current list stays.	לא ניתן להוריד את רשימות הפרסומות (אין חיבור?). הרשימה הנוכחית נשארת.
@@ -1388,7 +1368,7 @@ Reboot to finish updating. Long-press to hide.	מפעילים מחדש כדי ל
 Couldn't reboot: root access needed	לא ניתן להפעיל מחדש: נדרשת הרשאת root
 Search in Chrome	חיפוש ב-Chrome
 Couldn't refresh: root access needed	לא ניתן לרענן: נדרשת הרשאת root
-See-through keyboard background, with rims	רקע מקלדת שקוף, עם מסגרת
+A see-through keyboard with glowing edges	רקע מקלדת שקוף, עם מסגרת
 The keyboard's background turns to frosted glass: what's behind it shows through, blurred, with the rims. The keys stay as they are.	רקע המקלדת הופך לזכוכית חלבית: מה שמאחוריו נראה מבעדו, מטושטש, עם מסגרת. המקשים נשארים כמו שהם.
 Frosted Gboard	Gboard חלבי
 Follows the phone language	לפי שפת הטלפון
@@ -1607,7 +1587,6 @@ Extra life	חיים נוספים
 Bigger blast	פיצוץ גדול יותר
 Speed up	מהירות
 Portal open!	השער נפתח!
-Weapon upgrade!	שדרוג נשק!
 Rockets!	טילים!
 Double points	ניקוד כפול
 Poison bombs!	פצצות רעל!
@@ -1682,7 +1661,7 @@ Shown	מוצג
 Hidden	מוסתר
 Swipe gestures still work, also with the gesture bar hidden.	תנועות ההחלקה עדיין פועלות, גם כשסרגל התנועות מוסתר.
 Hide At a Glance	הסתרת ״בקצרה״
-Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets.	מסיר את ״בקצרה״ מראש מסך הבית. השורה פנויה לאפליקציות, לתיקיות ולווידג׳טים שלך.
+Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets.	מסיר את ״בקצרה״ מראש מסך הבית. השורה פנויה לאפליקציות, לתיקיות ולווידג׳טים שלך.
 Hold an app, folder or widget and drop it in the free row.	לוחצים לחיצה ארוכה על אפליקציה, תיקייה או ווידג׳ט ומשחררים בשורה הפנויה.
 For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.	ל-Android 16 ולגרסאות ישנות יותר. בגרסאות חדשות יותר אפשר להסיר את ״בקצרה״ ממסך הבית עצמו.
 Code autofill	מילוי קודים אוטומטי
@@ -1710,8 +1689,6 @@ Invisible	בלתי נראה
 Solid	מלא
 How much of the feed's background shows. The status bar and home bar follow it.	כמה מרקע הפיד נראה. שורת הסטטוס וסרגל הבית מתאימים את עצמם אליו.
 Hold a widget to move, resize or remove widgets, then tap the check mark.	לחצו לחיצה ארוכה על ווידג'ט כדי להזיז, לשנות גודל או להסיר ווידג'טים, ואז הקישו על סימן הווי.
-Ditch the Google feed. Build your own.	נפרדים מהפיד של Google. בונים פיד משלכם.
-Strip out the Google feed completely and replace it with a fully customizable page of your own widgets.	מסירים לגמרי את הפיד של Google ומחליפים אותו בדף של הווידג'טים שלכם, בהתאמה אישית מלאה.
 Home screen	מסך הבית
 Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.	הווידג'טים שלכם, במרחק החלקה אחת ממסך הנעילה. כל אפליקציה, כל גודל, בלי לבטל את נעילת הטלפון.
 How much of the feed's background shows.	כמה מרקע הפיד נראה.
@@ -1721,22 +1698,16 @@ Couldn't add that widget	לא ניתן להוסיף את הווידג'ט הזה
 Open apps without unlocking	פתיחת אפליקציות בלי לבטל נעילה
 Saved.	נשמר.
 Pixel Suite and Settings always ask to unlock.	Pixel Suite וההגדרות תמיד מבקשים לבטל נעילה.
-Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.	אפליקציות שתבחרו נפתחות ישירות במסך הנעילה, בלי טביעת אצבע, אז בחרו בזהירות. יציאה מהאפליקציה מחזירה למסך הנעילה.
+The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.	אפליקציות שתבחרו נפתחות ישירות במסך הנעילה, בלי טביעת אצבע, אז בחרו בזהירות. יציאה מהאפליקציה מחזירה למסך הנעילה.
 Apps that open without unlocking	אפליקציות שנפתחות בלי לבטל נעילה
 Choose which apps open from the lock screen	בחרו אילו אפליקציות נפתחות ממסך הנעילה
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking. Swipe right to go back.	במסך הנעילה, אפליקציה מבקשת קודם לבטל את הנעילה, אלא אם בחרתם בה תחת פתיחת אפליקציות בלי לבטל נעילה. החליקו ימינה כדי לחזור.
 Your widgets, the weather and the date, one swipe from your home screen.	הווידג'טים, מזג האוויר והתאריך, במרחק החלקה ממסך הבית.
 Side	צד
-The feed comes in from this side of your home screen.	הפיד נכנס מהצד הזה של מסך הבית.
-The feed comes in from this side of the lock screen.	הפיד נכנס מהצד הזה של מסך הנעילה.
 Keep the Google feed	השארת הפיד של Google
 Swipe the other way for the Google feed.	החליקו לכיוון השני כדי לראות את הפיד של Google.
-Choose the side for each feed. On the home screen, the Google feed can stay on the other side.	בחרו צד לכל פיד. במסך הבית, הפיד של Google יכול להישאר בצד השני.
 Tap the date for your calendar and the weather for the forecast.	הקישו על התאריך ליומן ועל מזג האוויר לתחזית.
-To close a feed, swipe it back the way it came.	כדי לסגור פיד, החליקו אותו בחזרה לכיוון שממנו הגיע.
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.	במסך הנעילה, אפליקציה מבקשת קודם לבטל את הנעילה, אלא אם בחרתם בה תחת פתיחת אפליקציות בלי לבטל נעילה.
-A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.	דף של הווידג'טים שלכם בהתאמה אישית מלאה, בצד שתבחרו. השאירו את הפיד של Google בצד השני, או ותרו עליו.
-Your own widgets, left or right.	הווידג'טים שלכם, משמאל או מימין.
 Left	שמאל
 Right	ימין
 Google feed	הפיד של Google
@@ -1748,7 +1719,7 @@ Quick USB modes	מצבי USB מהירים
 Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.	מעבר להעברת קבצים, שיתוף אינטרנט ב-USB ומצבי USB אחרים בלי טביעת אצבע או קוד אימות כשהטלפון לא נעול.
 More USB options	אפשרויות USB נוספות
 Block WhatsApp calls	חסימת שיחות WhatsApp
-While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.	כל עוד אל תציק פועל, שיחות WhatsApp לא מגיעות אליך והמתקשרים רואים שאי אפשר להתקשר. הודעות והשיחות שלך עובדות כרגיל.
+WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.	כל עוד אל תציק פועל, שיחות WhatsApp לא מגיעות אליך והמתקשרים רואים שאי אפשר להתקשר. הודעות והשיחות שלך עובדות כרגיל.
 WhatsApp call turned away by Do Not Annoy	אל תציק דחה שיחת WhatsApp
 Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.	דוחה שיחות WhatsApp כל עוד אל תציק פועל וחסימת שיחות WhatsApp מופעלת. יש להפעיל מחדש את WhatsApp אחרי הוספת ההיקף הזה.
 Opens folders with thousands of files quickly, in every app, without empty folders after going back. Reboot after adding this scope.	פותח במהירות תיקיות עם אלפי קבצים בכל אפליקציה, בלי תיקיות ריקות אחרי חזרה. יש להפעיל מחדש אחרי הוספת ההיקף הזה.
@@ -1802,7 +1773,6 @@ Demon Twins	תאומי השדים
 Glitch Emperor	קיסר הגליצ'ים
 What each extension does	מה כל תוסף עושה
 Kept from updates while {0} is on, so an update can't break it. Turn that off to let it update.	לא מתעדכנת כל עוד {0} פועל, כדי שעדכון לא ישבור אותו. כבה אותו כדי לאפשר עדכון.
-Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.	אפשרויות שפועלות בתוך אפליקציה, כמו "חסימת שיחות WhatsApp", מונעות את עדכון האפליקציה כל עוד הן פועלות. היא מופיעה כאן נעולה.
 Its data wasn't found	הנתונים שלה לא נמצאו
 Its saved data is incomplete	הנתונים השמורים שלה חלקיים
 The app isn't installed	האפליקציה לא מותקנת
@@ -1818,10 +1788,7 @@ A new search bar on your home screen. Find apps, contacts, files, settings and m
 Look	מראה
 Color	צבע
 Blurs what's behind the bar, with glowing edges.	מטשטש את מה שמאחורי הסרגל, עם קצוות זוהרים.
-How much of the outer bar shows.	כמה מהסרגל החיצוני נראה.
-How much of the search box and side buttons shows.	כמה מתיבת החיפוש ומהכפתורים בצדדים נראה.
 Voice search, Google Lens, Song search	חיפוש קולי, Google Lens, חיפוש שיר
-Choose and order what shows up	בחרו מה יופיע ובאיזה סדר
 Web search	חיפוש באינטרנט
 What to search	במה לחפש
 Search inside files	חיפוש בתוך קבצים
@@ -1851,9 +1818,7 @@ Shortcut	קיצור דרך
 Add a button	הוספת כפתור
 Choose an app	בחרו אפליקציה
 Couldn't open your contacts	לא ניתן לפתוח את אנשי הקשר
-Getting the app's shortcuts…	מביאים את קיצורי הדרך של האפליקציה…
 Go to your home screen once, then try again.	עברו פעם אחת למסך הבית ונסו שוב.
-In the search box	בתוך תיבת החיפוש
 Left side	צד שמאל
 Right side	צד ימין
 Looking through your files…	עוברים על הקבצים שלכם…
@@ -1864,8 +1829,6 @@ Move right	הזזה ימינה
 Move up	הזזה למעלה
 No buttons	אין כפתורים
 Preview	תצוגה מקדימה
-Results show in this order. Turn off what you don't need.	התוצאות מופיעות בסדר הזה. כבו את מה שלא צריך.
-That side is full	הצד הזה מלא
 This app has no shortcuts	לאפליקציה הזו אין קיצורי דרך
 This contact has no phone number	לאיש הקשר הזה אין מספר טלפון
 Turn Pixel search off and on again to allow searching your files.	כבו והפעילו מחדש את חיפוש Pixel כדי לאפשר חיפוש בקבצים.
@@ -1957,7 +1920,7 @@ Added to favorite contacts	נוסף לאנשי הקשר המועדפים
 Hold the search bar and add contacts first	קודם לחצו לחיצה ארוכה על סרגל החיפוש והוסיפו אנשי קשר
 No favorites in your dialer yet	אין עדיין מועדפים בחייגן
 Hide swipe-up hint	הסתרת רמז ההחלקה למעלה
-Stops the hint that plays after a few short swipes that don't open the drawer.	מפסיק את הרמז שמופיע אחרי כמה החלקות קצרות שלא פותחות את המגירה.
+Stops the hint that shows after a few short swipes that don't open the drawer.	מפסיק את הרמז שמופיע אחרי כמה החלקות קצרות שלא פותחות את המגירה.
 Closing animation	אנימציית סגירה
 Shutter	תריס
 Glide	גלישה
@@ -2014,13 +1977,9 @@ Calls, contacts, favorites and call recording.	שיחות, אנשי קשר, מו
 Calls, favorites, contacts and recordings	שיחות, מועדפים, אנשי קשר והקלטות
 Dialer settings	הגדרות החייגן
 Theme, sounds and call recording	ערכת נושא, צלילים והקלטת שיחות
-Install the Pixel Suite apps module in your root manager, then restart your phone.	יש להתקין את המודול Pixel Suite Apps במנהל הרוט ואז להפעיל מחדש את הטלפון.
 Look for new pages	מראה לדפים חדשים
 Open Image to PDF	פתיחת תמונה ל-PDF
 Open Pixel dialer	פתיחת חייגן Pixel
-Photograph pages or pick photos	צילום דפים או בחירת תמונות
-Photograph pages or pick photos, straighten and tidy them, then save or share them as one PDF.	מצלמים דפים או בוחרים תמונות, מיישרים ומסדרים אותם, ואז שומרים או משתפים כ-PDF אחד.
-Shows Image to PDF with your apps, with its own icon.	מציג את תמונה ל-PDF בין האפליקציות שלך, עם סמל משלו.
 The Scan to PDF button on the search bar is set in Pixel search.	הלחצן סריקה ל-PDF בסרגל החיפוש מוגדר בחיפוש Pixel.
 Turn Pixel dialer on first	יש להפעיל קודם את חייגן Pixel
 Turn each app on or off and change its settings.	אפשר להפעיל או לכבות כל אפליקציה ולשנות את ההגדרות שלה.
@@ -2116,7 +2075,7 @@ Delete these files?	למחוק את הקבצים האלה?
 Pinned	מוצמד
 Up to 5 apps that always come first in Featured apps. Tap an app to unpin it.	עד 5 אפליקציות שתמיד מופיעות ראשונות באפליקציות המומלצות. הקישו על אפליקציה כדי לבטל את ההצמדה.
 Seconds in the status bar	שניות בשורת הסטטוס
-The clock at the top shows seconds. Uses a little more battery.	השעון למעלה מציג שניות. צורך מעט יותר סוללה.
+Shows seconds on the clock. Uses a little more battery.	השעון למעלה מציג שניות. צורך מעט יותר סוללה.
 Pull down at the top of the feed to search. Works even with the search bar off.	משכו למטה בראש הפיד כדי לחפש. עובד גם כשסרגל החיפוש כבוי.
 Use Pixel search on the lock screen?	להשתמש בחיפוש Pixel במסך הנעילה?
 Touch the fingerprint sensor to turn it on. Opening apps and other results still asks you to unlock.	יש לגעת בחיישן טביעת האצבע כדי להפעיל. פתיחת אפליקציות ותוצאות אחרות עדיין דורשת ביטול נעילה.
@@ -2186,24 +2145,18 @@ Clear badge clears the notifications that can be dismissed, and the dot goes awa
 • **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **משגר Pixel** (com.google.android.apps.nexuslauncher) — תפריט הלחיצה הארוכה\n• **מסגרת המערכת** (system) — אילוץ עצירה
 Hold the home screen and choose Pixel Suite settings.	לוחצים לחיצה ארוכה על מסך הבית ובוחרים ״ההגדרות של Pixel Suite״.
 One panel	לוח אחד
-Show hold menus as one panel instead of Pixel launcher's separate cards.	הצגת תפריטי הלחיצה הארוכה בלוח אחד במקום הכרטיסים הנפרדים של משגר Pixel.
-With One panel off, an app's shortcuts get their own card when they aren't hidden.	כש״לוח אחד״ כבוי, קיצורי הדרך של אפליקציה מופיעים בכרטיס משלהם, אלא אם הם מוסתרים.
 Shortcut order	סדר קיצורי הדרך
 Pixel launcher's own shortcuts	קיצורי הדרך של Pixel launcher
 Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	סדר קיצורי הדרך קובע איפה יופיעו קיצורי הדרך של Pixel Suite כשלוחצים לחיצה ארוכה על אפליקציה: מעל או מתחת לקיצורי הדרך של Pixel launcher.
 Pixel Suite section	קטע Pixel Suite
-Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	קיצורי הדרך של Pixel Suite בקטע נפרד. מקישים עליו כדי לפתוח או לסגור אותו.
 Open both at once	פתיחת שניהם יחד
-Keep the Pixel Suite section open when you open Shortcuts or Actions.	קטע Pixel Suite נשאר פתוח כשפותחים את קיצורי הדרך או את הפעולות.
 Show Pixel Suite shortcuts	הצגת קיצורי הדרך של Pixel Suite
 Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	כבו כל אחד מקיצורי הדרך של Pixel launcher כדי להסתיר אותו. כשכולם כבויים, הקטע 'פעולות' נעלם.
 Feature health	תקינות התכונות
 What an update broke, the moment it does	מה שעדכון שובר, ברגע שזה קורה
 Something stopped working	משהו הפסיק לעבוד
 Everything works	הכול עובד
-Not marked as good yet	עדיין לא סומן כתקין
 No checks yet	אין עדיין בדיקות
-Mark everything as good	סימון הכול כתקין
 Chrome	Chrome
 Pixel Suite	Pixel Suite
 Crash	קריסה
@@ -2228,8 +2181,7 @@ Share report	שיתוף הדוח
 Working	עובד
 Errors	שגיאות
 Normal features	תכונות רגילות
-Patreon features	תכונות Patreon
-Collecting logs…	אוסף יומנים…
+Membership features	תכונות למנויים
 Analyzes every feature and finds what needs fixing	מנתח כל תכונה ומוצא מה צריך תיקון
 Health check	בדיקת תקינות
 Pixel Suite health check	בדיקת תקינות של Pixel Suite
@@ -2245,7 +2197,6 @@ Wallet (stock) opens Google Wallet.	Wallet (מקורי) פותח את Google Wal
 Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	הדליקו או כבו את הפנס, פתחו את המצלמה או את Google Wallet (מקורי), או אל תעשו דבר.
 Share the app APK	שיתוף ה-APK של האפליקציה
 No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	לא נשלפים נתונים או מידע אישי. משותף רק ה-APK הבסיסי של האפליקציה, ושום דבר נוסף. זה עוזר למצוא אי-תאימות ולתקן אותה.
-For Android system features, Android's own system file is shared instead.	עבור תכונות מערכת של Android, משותף במקום זאת קובץ המערכת של Android עצמה.
 Android (system)	Android (מערכת)
 Share the Android system file	שיתוף קובץ המערכת של Android
 No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	לא נשלפים נתונים או מידע אישי. משותף רק קובץ המערכת של Android עצמה (services.jar), ושום דבר נוסף. זה עוזר למצוא אי-תאימות ולתקן אותה.
@@ -2281,8 +2232,8 @@ Shutter speed, ISO, focus and your other manual settings stay as you set them wh
 Shutter speed shortcut	קיצור דרך למהירות התריס
 Your Pixel camera version ({0}) isn't supported yet.	גרסת מצלמת Pixel שלך ({0}) עדיין לא נתמכת.
 To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	כדי לשכוח הגדרה, מחזירים אותה ל"אוטומטי" במצלמה. איפוס של כולן במצלמה שוכח את כולן.
-The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	קיצור הדרך מופיע ליד פקד מהירות התריס: הקשה אחת מגדירה את המהירות הזאת. הלחצנים + ו-− שלו משנים בצעדים קטנים יותר.
 While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	כל עוד האפשרות פועלת, חוסם חנות Play מונע את העדכון של מצלמת Pixel, כדי שעדכון לא ישבור אותה.
+The Play Store blocker keeps Android Auto from updating, so an update can't break these features.	חוסם חנות Play מונע את העדכון של Android Auto, כדי שעדכון לא ישבור את התכונות האלה.
 Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	מזינים את המספר שאחרי 1/ (מ-1 עד 100000). 60 פירושו 1/60 שנייה.
 Enter a number from 1 to 100000	יש להזין מספר מ-1 עד 100000
 • **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **מצלמת Pixel** (com.google.android.GoogleCamera)\n\nאחרי הוספת ההיקף שלה פותחים שוב את המצלמה.
@@ -2309,3 +2260,862 @@ Shortcut speed	מהירות הקיצור
 Finer steps	צעדים עדינים יותר
 The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	הכפתורים + ו־− עוברים בין יותר מהירויות, כמו 1/50, 1/60 ו־1/100.
 Turning a setting off here forgets it, so the camera uses its own again.	כיבוי הגדרה כאן שוכח אותה, והמצלמה חוזרת להשתמש בשלה.
+Replace the installed app?	להחליף את האפליקציה המותקנת?
+This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good.	העותק השמור הזה חתום אחרת מהאפליקציה שבטלפון שלכם, ולכן אי אפשר להתקין אותו מעליה. "החלפה" מסירה קודם את האפליקציה המותקנת ואז מחזירה את העותק השמור. כל מה שיש עכשיו באפליקציה המותקנת נמחק לצמיתות.
+Share APK	שיתוף APK
+Getting the APK ready…	מכין את ה-APK…
+This app isn't installed	האפליקציה הזו לא מותקנת
+Couldn't share this APK	לא ניתן היה לשתף את ה-APK הזה
+Hold an app and choose Share APK to send it to someone.	לחצו לחיצה ארוכה על אפליקציה ובחרו שיתוף APK כדי לשלוח אותה למישהו.
+Share APK sends an app to someone. Apps made of several parts go out as one .apks file.	שיתוף APK שולח אפליקציה למישהו. אפליקציות שמורכבות מכמה חלקים נשלחות כקובץ ‎.apks אחד.
+Root	רוט
+Keep root	שמירת הרוט
+Updating anyway? Turn on {0} first.	מעדכנים בכל זאת? הפעילו קודם את {0}.
+Keep root through system updates.	שמירת הרוט בעדכוני מערכת.
+Keep root through system updates	שמירת הרוט בעדכוני מערכת
+{0} kept through system updates	{0} נשמר בעדכוני מערכת
+Keep root through updates	שמירת הרוט בעדכונים
+Keep {0} through updates	שמירת {0} בעדכונים
+After a system update, root is put back on the new system before you restart.	אחרי עדכון מערכת, הרוט מוחזר למערכת החדשה לפני ההפעלה מחדש.
+APatch isn't supported yet	APatch עדיין לא נתמך
+No supported root app found	לא נמצאה אפליקציית רוט נתמכת
+Couldn't set this up	ההגדרה נכשלה
+Off. An update will remove root	כבוי. עדכון יסיר את הרוט
+Testing…	בודק…
+Installing to the inactive slot…	מתקין בסלוט הלא פעיל…
+Patching the new system…	מתקן את המערכת החדשה…
+Finishing the update…	מסיים את העדכון…
+Getting ready for the update…	מתכונן לעדכון…
+Test passed	הבדיקה עברה
+Test failed. Nothing was changed on your system	הבדיקה נכשלה. שום דבר לא השתנה במערכת שלכם
+Done. Restart to finish	בוצע. הפעילו מחדש כדי לסיים
+Couldn't finish. Open {0} before restarting	לא הושלם. פתחו את {0} לפני הפעלה מחדש
+Update stopped. Root kept on this system	העדכון נעצר. הרוט נשמר במערכת הזו
+Installing the update…	מתקין את העדכון…
+{0} isn't installed the usual way, so it can't be kept	{0} לא מותקן בדרך הרגילה, ולכן אי אפשר לשמור עליו
+This system's original image wasn't found	תמונת המקור של המערכת הזו לא נמצאה
+Updated with root kept	עודכן והרוט נשמר
+Keep root after the update	שמירת הרוט אחרי העדכון
+Show or hide details	הצגה או הסתרה של הפרטים
+Prepare root for the update	הכנת הרוט לעדכון
+Install the update	התקנת העדכון
+Patch the new system with {0}	תיקון המערכת החדשה עם {0}
+Install to the inactive slot	התקנה בסלוט הלא פעיל
+Check it and arm the bootloop guard	בדיקה והפעלת ההגנה מפני לולאת אתחול
+your root app	אפליקציית הרוט שלכם
+Root app	אפליקציית רוט
+Found on this phone	נמצאה בטלפון הזה
+Not on this phone	לא בטלפון הזה
+Last update	העדכון האחרון
+Updated to {0} with root kept.	עודכן ל-{0} והרוט נשמר.
+The update didn't start, so the phone went back to the previous system. Root was kept.	העדכון לא עלה, ולכן הטלפון חזר למערכת הקודמת. הרוט נשמר.
+Updated to {0} with root. Some modules were paused to get past a stuck start. Turn them back on in your root app when they support this system.	עודכן ל-{0} עם רוט. כמה מודולים הושהו כדי לעבור הפעלה תקועה. הפעילו אותם שוב באפליקציית הרוט כשיתמכו במערכת הזו.
+The new system didn't finish starting, even with modules paused.	המערכת החדשה לא סיימה לעלות, גם עם מודולים מושהים.
+No system update since this was turned on	אין עדכון מערכת מאז שזה הופעל
+Pixel Suite finds your root app by itself. When a system update installs, it patches the new system the same way that app does, before you restart.	Pixel Suite מוצא את אפליקציית הרוט שלכם בעצמו. כשעדכון מערכת מותקן, הוא מתקן את המערכת החדשה באותה דרך שהאפליקציה עושה זאת, לפני ההפעלה מחדש.
+Your current system keeps its root, so the phone can always go back to it. The bootloader is never touched.	המערכת הנוכחית שומרת על הרוט שלה, כך שהטלפון תמיד יכול לחזור אליה. בבוטלואדר לא נוגעים לעולם.
+Hold the card to run a test. It patches the other slot, checks it and puts the original back.	לחצו לחיצה ארוכה על הכרטיס כדי להריץ בדיקה. היא מתקנת את הסלוט השני, בודקת אותו ומחזירה את המקור.
+• **System Framework** (system), so a restart waits until root is on the new system	• **System Framework** (system), כדי שהפעלה מחדש תמתין עד שהרוט יהיה במערכת החדשה
+System report	דוח מערכת
+On all your phones	בכל הטלפונים שלכם
+Your speed dial is the same on every phone with Chrome+, with sharp, full icons.	החיוג המהיר שלכם זהה בכל טלפון עם Chrome+, עם סמלים חדים ומלאים.
+The other slot can't be tested right now. Nothing was changed	אי אפשר לבדוק את הסלוט השני כרגע. שום דבר לא השתנה
+Icon reset	הסמל אופס
+Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.	נתתם לאתר תמונה משלכם? לחצו עליו לחיצה ארוכה, הקישו על עריכה ואז על איפוס הסמל כדי להחזיר את הסמל של האתר.
+Date next to the clock	תאריך ליד השעון
+Shows the day or the date next to the time.	שורת הסטטוס מציגה את היום או את התאריך ליד השעה.
+Battery power next to the clock	הספק הסוללה ליד השעון
+Shows how many watts your phone is using or charging with, the battery temperature, or both.	בכמה ואט הטלפון משתמש או נטען, טמפרטורת הסוללה, או שניהם.
+Clock size	גודל השעון
+Make the clock smaller or larger.	מקטין או מגדיל את השעון בשורת הסטטוס.
+Bold clock	שעון מודגש
+Makes the clock's numbers thicker.	ספרות עבות יותר לשעון בשורת הסטטוס.
+Battery line	קו סוללה
+A thin line along the top of the screen shows your battery level: green while charging, orange and then red when it's low.	קו בקצה העליון מראה כמה הסוללה מלאה. ירוק בטעינה, כתום ואדום כשהיא חלשה.
+Network speed	מהירות הרשת
+Shows your download and upload speed in the status bar.	כמה מהר הטלפון מוריד ומעלה כרגע, בשורת הסטטוס.
+Hide low speeds	הסתרת מהירות רשת נמוכה
+Shows the speed only when it's faster than this.	מהירות הרשת מוצגת רק כשהיא גבוהה מהערך הזה.
+Touches	נגיעות
+Double tap to turn off the screen	הקשה כפולה לכיבוי המסך
+Double tap the status bar to turn off the screen.	מקישים פעמיים על שורת הסטטוס כדי לכבות את המסך.
+Swipe for brightness	החלקה לבהירות
+Swipe along the status bar to change the brightness.	מחליקים אצבע לאורך שורת הסטטוס כדי לשנות את הבהירות.
+Notification icons	סמלי התראות
+How many notification icons show before the dot.	כמה סמלי התראות שורת הסטטוס מציגה לפני הנקודה.
+Icons to hide	סמלים להסתרה
+Hides the Bluetooth icon.	מסתיר את סמל ה-Bluetooth.
+Hides the Wi-Fi icon.	מסתיר את סמל ה-Wi-Fi.
+Mobile signal	אות סלולרי
+Hides the signal bars.	מסתיר את פסי הקליטה.
+5G and 4G label	תווית 5G ו-4G
+Hides the network type next to the signal bars.	מסתיר את סוג הרשת ליד פסי הקליטה.
+Roaming	נדידה
+Hides the R shown while you're roaming.	מסתיר את האות R שמוצגת בנדידה.
+Hides the airplane icon.	מסתיר את סמל המטוס.
+Hides the VPN icon.	מסתיר את סמל ה-VPN.
+Hotspot	נקודת אינטרנט
+Hides the hotspot icon.	מסתיר את סמל נקודת האינטרנט.
+Modes and Do Not Disturb	מצבים ו'נא לא להפריע'
+Hides the icon of the mode that's on.	מסתיר את הסמל של המצב הפעיל.
+Silent and vibrate	שקט ורטט
+Hides the silent and vibrate icon.	מסתיר את סמל השקט והרטט.
+Data Saver	חוסך הנתונים
+Hides the Data Saver icon.	מסתיר את סמל חוסך הנתונים.
+Headphones	אוזניות
+Hides the icon for wired headphones.	מסתיר את הסמל של אוזניות חוטיות.
+Connected display	מסך מחובר
+Hides the icon for a connected screen.	מסתיר את הסמל של מסך מחובר.
+Work profile	פרופיל עבודה
+Hides the briefcase shown in work apps.	מסתיר את התיק שמוצג באפליקציות עבודה.
+Alarm icon until it's close	שעון מעורר, עד שהוא קרוב
+Shows the alarm icon only when your next alarm is this close.	סמל השעון המעורר מוצג רק כשהשעון המעורר הבא קרוב במידה הזו.
+Quick settings	הגדרות מהירות
+Picture at the top	תמונה למעלה
+A picture behind the clock and buttons that fades into the panel.	תמונה מאחורי השעון והכפתורים שנמוגה לתוך החלונית.
+Picture strength	עוצמת התמונה
+How clear the picture is.	כמה ברורה התמונה.
+Mobile data usage	נתונים סלולריים בשימוש
+Shows how much mobile data you've used, under the buttons.	שורה אחת מתחת לכפתורים עם הנתונים הסלולריים שהשתמשת בהם.
+Buttons per row	כפתורים בשורה
+How many small buttons fit side by side.	כמה כפתורים קטנים נכנסים זה לצד זה.
+Rows per page	שורות של כפתורים
+How many rows of buttons one page shows.	כמה שורות מוצגות בעמוד אחד של ההגדרות המהירות.
+Button shape	צורת הכפתורים
+Choose one shape for every button in Quick settings.	כל כפתור בהגדרות המהירות מקבל את הצורה הזו.
+Show percentages	אחוזים על המחוונים
+Shows the percentage on the brightness and volume sliders.	מחווני הבהירות והעוצמה מציגים את האחוז שלהם.
+Close after tapping a button	סגירה אחרי הקשה על כפתור
+Quick settings closes by itself after you tap a button.	ההגדרות המהירות נסגרות מעצמן אחרי הקשה על כפתור.
+Media player	נגן מדיה
+Straight progress bar	סרגל התקדמות ישר
+Replaces the wavy progress bar with a straight one while music plays.	בלי גל על סרגל ההתקדמות בזמן השמעת מוזיקה.
+Hide the speaker's name	רק סמל הרמקול
+Shows only the icon of your speaker or headphones, so long song names fit better.	מסתיר את שם הרמקול או האוזניות, כדי ששמות שירים ארוכים ייכנסו טוב יותר.
+How long pop-ups stay	כמה זמן נשארות התראות קופצות
+How long a new notification stays at the top of the screen.	הזמן עד שהתראה חדשה למעלה נעלמת מעצמה.
+Expanded notifications	התראות נפתחות במלואן
+Shows the whole text of every notification, so you don't have to pull them down one by one.	התראות מציגות את כל הטקסט בלי למשוך אותן למטה אחת אחת.
+Quiet while you use your phone	שקט בזמן השימוש בטלפון
+Notifications stay silent while you're using your phone. Calls and alarms still ring.	התראות לא מצלצלות ולא רוטטות כשהמסך דלוק ופתוח. שיחות ושעונים מעוררים כן.
+Charging power and temperature	הספק טעינה וטמפרטורה
+Shows the watts and battery temperature next to the charging text.	ואט וטמפרטורת הסוללה ליד טקסט הטעינה במסך הנעילה.
+Double tap an empty spot on the lock screen.	מקישים פעמיים על מקום ריק במסך הנעילה.
+Hide the status bar	הסתרת שורת הסטטוס
+Removes the carrier, icons and battery from the top of the lock screen.	בלי מפעיל, סמלים או סוללה בחלק העליון של מסך הנעילה.
+Hide the unlock hint	הסתרת רמז הפתיחה
+Hides "Swipe up to open" at the bottom of the lock screen.	מסתיר את "החלקה למעלה לפתיחה" בתחתית מסך הנעילה.
+No PIN every 72 hours	טביעת אצבע בלי קוד אימות כל 72 שעות
+Your fingerprint keeps working, without the PIN Android asks for every 3 days. It still asks after a restart.	טביעת האצבע ממשיכה לעבוד. Android לא יבקש קוד אימות כל 3 ימים; אחרי הפעלה מחדש הוא עדיין יבקש.
+Volume keys	לחצני עוצמה
+Volume keys control media	לחצני העוצמה שולטים במדיה
+The volume keys always change the media volume, even when nothing's playing. Calls keep their own volume.	לחצני העוצמה תמיד משנים את עוצמת המדיה, גם כששום דבר לא מתנגן. לשיחות יש עוצמה משלהן.
+First press changes the volume	הלחיצה הראשונה משנה את העוצמה
+The first press changes the volume right away, instead of only showing the slider.	כבר הלחיצה הראשונה משנה את העוצמה, במקום רק להציג את המחוון.
+Media volume steps	רמות עוצמת המדיה
+More steps change the volume less with each press. Restart your phone after you change it.	יותר רמות משנות פחות את העוצמה בכל לחיצה. צריך להפעיל מחדש את הטלפון אחרי השינוי.
+Hold to change songs	לחיצה ארוכה להחלפת שיר
+While music plays with the screen off, hold volume up for the next song and volume down for the previous one.	כשהמסך כבוי ומוזיקה מתנגנת, לחיצה ארוכה על הגברת העוצמה מעבירה לשיר הבא, ועל הנמכה לשיר הקודם.
+Screenshots	צילומי מסך
+Silent screenshots	צילומי מסך בלי צליל
+No camera sound when you take a screenshot.	בלי צליל מצלמה בצילום מסך.
+No wave when you plug in	בלי גל בחיבור למטען
+Hides the light that spreads over the screen when your phone starts charging.	מסתיר את האור שמתפשט על המסך כשהטלפון מתחיל להיטען.
+No loud volume warning	בלי אזהרת עוצמה גבוהה
+Turn your headphones up without the warning. Loud sound over a long time can damage your hearing.	מגבירים את האוזניות בלי אזהרת השמיעה. צליל חזק לאורך זמן עלול לפגוע בשמיעה.
+Screen	מסך
+Rotate upside down	סיבוב הפוך
+With auto-rotate on, the screen also turns when your phone is upside down.	כשהסיבוב האוטומטי פועל, המסך מסתובב גם כשמחזיקים את הטלפון הפוך.
+Hide the rotate button	הסתרת כפתור הסיבוב
+Hides the round button that shows up when you turn your phone while rotation is locked.	לא מופיע כפתור עגול כשמסובבים את הטלפון והסיבוב נעול.
+Size of the gesture bar	גודל סרגל התנועות
+Changes the line at the bottom of the screen. Gestures still work.	הקו בתחתית המסך. התנועות ממשיכות לעבוד.
+Color of the gesture bar	צבע סרגל התנועות
+Colors the line at the bottom of the screen, in every app.	הקו בתחתית המסך מקבל את הצבע הזה בכל אפליקציה.
+Animation speed	מהירות כל האנימציות
+How fast windows and pages move, in every app.	כמה מהר חלונות ועמודים זזים בכל האפליקציות.
+Battery Saver keeps your theme	חיסכון בסוללה שומר על העיצוב
+Battery Saver won't switch your phone to the dark theme.	חיסכון בסוללה כבר לא מפעיל את העיצוב הכהה.
+Touch through overlays	נגיעה דרך שכבות
+Buttons still work under see-through overlays like screen filters. Android normally blocks those touches.	כפתורים ממשיכים לעבוד מתחת לשכבות שקופות כמו מסנני מסך. Android חוסם נגיעות כאלה כברירת מחדל.
+Screenshots without the status bar	צילומי מסך בלי שורת הסטטוס
+Leaves the time and icons at the top out of your screenshots.	השעה והסמלים למעלה לא נכנסים לצילומי המסך.
+Pop-ups	חלונות קופצים
+No low battery message	בלי הודעת סוללה חלשה
+Hides the pop-up when your battery is low. The battery icon still turns red.	מסתיר את ההודעה כשהסוללה נחלשת. סמל הסוללה עדיין נעשה אדום.
+Skip the device log question	בלי שאלת יומן המכשיר
+Apps you've given log access can read logs without asking every time.	אפליקציות שקיבלו גישה ליומן קוראות אותו בלי החלון ששואל בכל פעם.
+No clipboard message	בלי הודעת לוח
+Hides the message that says an app pasted from your clipboard.	מסתיר את ההודעה שאפליקציה הדביקה מהלוח.
+Links and menus	קישורים ותפריטים
+Open links in any app	קישורים נפתחים באפליקציות שלך
+Links offer every app that can open them, not just the ones the website approved.	קישורים מציעים כל אפליקציה שיכולה לפתוח אותם, לא רק את אלה שהאתר אישר.
+Hide apps from every share menu	הסתרת אפליקציות מכל תפריטי השיתוף
+Leave out the apps you never share to.	בוחרים אפליקציות שאף פעם לא משתפים אליהן.
+Hide apps from Open with	הסתרת אפליקציות מ'פתיחה באמצעות'
+Leave out the apps you never open files or links with. They still show if nothing else can open a file.	בוחרים אפליקציות שאף פעם לא פותחים איתן קבצים או קישורים. אם אין אפליקציה אחרת שיכולה לפתוח קובץ, הן עדיין יוצגו.
+Hide apps from the text menu	הסתרת אפליקציות מתפריט הטקסט
+Leave out the apps that add buttons you don't use when you select text.	בוחרים אפליקציות שמוסיפות כפתורים מיותרים כשמסמנים טקסט.
+Workspace	סביבת עבודה
+Swipe diagonally from a bottom corner and your last apps open together: a large one and up to four small ones, all live. Tap a small one to swap it, pull it down to close it, swipe up from the bottom to leave. The assistant then uses the other corner.	מחליקים באלכסון מפינה תחתונה והאפליקציות האחרונות נפתחות יחד: אחת גדולה ועד ארבע קטנות, כולן פעילות. מקישים על קטנה כדי להחליף, ומושכים אותה למטה כדי לסגור. מחליקים מלמטה למעלה כדי לצאת. העוזר הדיגיטלי משתמש אז בפינה השנייה.
+Bubbles	בועות
+Always open in a bubble	תמיד לפתוח בבועה
+The apps you choose open in a bubble over whatever you're doing.	האפליקציות שבוחרים נפתחות בבועה מעל האפליקציה שבשימוש.
+Links open in a bubble	קישורים נפתחים בבועה
+Links you tap open in a bubble, so you never leave the app you're in.	מקישים על קישור באפליקציה והוא נפתח בבועה, כך שנשארים באותו מקום.
+Share in a bubble	שיתוף בבועה
+The app you share to opens in a bubble, so you never leave the app you're in.	האפליקציה שמשתפים אליה נפתחת בבועה, כך שנשארים באותו מקום.
+Private apps	אפליקציות פרטיות
+Hide apps from recents	הסתרת אפליקציות מהאחרונות
+The apps you choose disappear from recents when you leave them.	האפליקציות שבוחרים לא מוצגות באחרונות אחרי שיוצאים מהן.
+Settings app	אפליקציית ההגדרות
+Never turn off the screen	לעולם לא לכבות את המסך
+Adds Never to the screen timeout list in Settings.	מוסיף 'אף פעם' לרשימת הזמן הקצוב למסך בהגדרות.
+More details in App info	פרטים נוספים במידע על האפליקציה
+Adds the exact version, the Android it was made for, when it was installed and which app installed it.	בתחתית המידע על האפליקציה: הגרסה המדויקת, לאיזה Android היא נבנתה, מתי הותקנה ועל ידי איזו אפליקציה.
+Straight to the app's permission	ישר להרשאה של האפליקציה
+When an app asks to show over other apps, Settings opens its switch instead of the whole list.	כשאפליקציה מבקשת להופיע מעל אפליקציות אחרות, ההגדרות פותחות את המתג שלה במקום את כל הרשימה.
+Straight to the accessibility switch	ישר למתג הנגישות
+When an app asks for accessibility access, Settings opens its page instead of the whole list.	כשאפליקציה מבקשת גישת נגישות, ההגדרות פותחות את הדף שלה במקום את כל הרשימה.
+Turn off by itself	כיבוי אוטומטי
+Private DNS with a VPN	DNS פרטי עם VPN
+Turns off while a VPN is connected and comes back afterwards.	נכבה כל עוד VPN מחובר וחוזר אחר כך.
+Turns off after this long with nothing connected.	נכבה אחרי שלא היה שום חיבור למשך הזמן הזה.
+Turns off after this long without a connection.	נכבה אחרי שלא היה מחובר למשך הזמן הזה.
+Turns off after nobody was connected for this long.	נכבה אחרי שאף אחד לא היה מחובר למשך הזמן הזה.
+Movements	תנועות
+Shake twice for the flashlight	שני ניעורים לפנס
+Two quick chops with your phone in hand turn the flashlight on or off. With the screen off, pick up your phone first.	שתי תנועות חיתוך מהירות עם הטלפון ביד מדליקות או מכבות את הפנס. כשהמסך כבוי, מרימים קודם את הטלפון.
+Twist twice for the camera	שני סיבובים למצלמה
+Turn your wrist quickly, twice, and the camera opens, also when your phone is locked.	מסובבים את שורש היד מהר, פעמיים, והמצלמה נפתחת, גם כשהטלפון נעול.
+Movement strength	כמה חזקה צריכה להיות התנועה
+Lighter reacts sooner. Stronger avoids accidents.	עדינה יותר מגיבה מהר יותר. חזקה יותר מונעת תגובות בטעות.
+Touch lock	נעילת מגע
+Add its Quick settings tile. One tap and the screen ignores touches, for children, videos and wet hands. Press the power button to unlock it.	מוסיפים את האריח שלה בהגדרות המהירות. הקשה אחת והמסך מתעלם מנגיעות, לילדים, לסרטונים ולידיים רטובות. לוחצים על לחצן ההפעלה כדי לפתוח.
+Day	יום
+Date	תאריך
+Day and date	יום ותאריך
+Watts	ואט
+Temperature	טמפרטורה
+Watts and temperature	ואט וטמפרטורה
+Together	ביחד
+Upload and download	העלאה והורדה
+Always shown	תמיד מוצג
+Only a dot	רק נקודה
+1 hour	שעה אחת
+3 hours	3 שעות
+6 hours	6 שעות
+12 hours	12 שעות
+24 hours	24 שעות
+Your wallpaper	הטפט שלך
+Your own picture	תמונה משלך
+Soft	עדינה
+This week	השבוע
+This month	החודש
+Rounded	מעוגלת
+Squares	ריבועים
+Round	עגולה
+2 seconds	2 שניות
+8 seconds	8 שניות
+1 minute	דקה אחת
+15 steps	15 רמות
+30 steps	30 רמות
+50 steps	50 רמות
+75 steps	75 רמות
+Short	קצר
+Long	ארוך
+Faster	מהר יותר
+Much faster	הרבה יותר מהר
+Fastest	הכי מהר
+Slower	לאט יותר
+Right corner	פינה ימנית
+Left corner	פינה שמאלית
+Both corners	שתי הפינות
+Only from its Quick settings button	רק מהכפתור בהגדרות המהירות
+Lighter	עדינה יותר
+Stronger	חזקה יותר
+Teal	טורקיז
+5 minutes	5 דקות
+10 minutes	10 דקות
+30 minutes	30 דקות
+2 hours	שעתיים
+Saved. The share menu is shorter now.	נשמר. תפריט השיתוף קצר יותר עכשיו.
+Saved. Open with is shorter now.	נשמר. 'פתיחה באמצעות' קצר יותר עכשיו.
+Saved. The menu changes the next time an app opens.	נשמר. התפריט ישתנה בפעם הבאה שאפליקציה תיפתח.
+Saved. These apps open in a bubble now.	נשמר. האפליקציות האלה נפתחות עכשיו בבועה.
+Saved. These apps no longer show up in recents.	נשמר. האפליקציות האלה כבר לא מוצגות באחרונות.
+Privacy & Security stayed empty without a screen lock	'פרטיות ואבטחה' נשאר ריק בלי נעילת מסך
+Status bar	שורת הסטטוס
+Hide icons	הסתרת סמלים
+Quick settings and notifications	הגדרות מהירות והתראות
+Sound	צליל
+System	מערכת
+Movements and Touch lock	תנועות ונעילת מגע
+The clock, network speed, icons and touches at the top.	השעון, מהירות הרשת, הסמלים והנגיעות למעלה.
+Choose what the status bar doesn't show.	בוחרים מה שורת הסטטוס לא מציגה.
+Your picture at the top, data used, extra buttons and pop-ups.	התמונה שלך למעלה, נתונים בשימוש, כפתורים נוספים והתראות קופצות.
+Charging info, double tap and your fingerprint.	פרטי טעינה, הקשה כפולה וטביעת האצבע שלך.
+Volume keys and headphones.	לחצני עוצמה ואוזניות.
+Rotation, gesture bar, animations, pop-ups and menus.	סיבוב, סרגל התנועות, אנימציות, חלונות קופצים ותפריטים.
+Shake, twist, and a screen that ignores touches.	ניעור, סיבוב, ומסך שמתעלם מנגיעות.
+Icons	סמלים
+Choose what the status bar doesn't show	בוחרים מה שורת הסטטוס לא מציגה
+Seconds	שניות
+Your picture	התמונה שלך
+Choose a picture	בחירת תמונה
+For the top of Quick settings	לחלק העליון של ההגדרות המהירות
+More buttons	כפתורים נוספים
+Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.	מושכים את ההגדרות המהירות למטה, מקישים על העיפרון ומוסיפים אותם: נעילת מגע, תצוגה פעילה תמידית, השארת המסך דלוק, כיבוי המסך, מחוון העוצמה, צילום מסך, DNS פרטי, נתונים סלולריים, Wi-Fi, התראות קופצות, סנכרון אוטומטי, עוצמת אפליקציות, 5G, פתיחה בבועה וסביבת עבודה.
+Press the power button. It also ends by itself when a call or an alarm rings.	לוחצים על לחצן ההפעלה. היא מסתיימת גם מעצמה כששיחה או שעון מעורר מצלצלים.
+Switch (,.) with (<>) on ?123	החלפת (,.) ב-(<>) ב-?123
+After tapping ?123, the keys beside space type < and >	אחרי הקשה על ?123, המקשים ליד הרווח מקלידים < ו- >
+Shake for the flashlight, twist for the camera	ניעור לפנס, סיבוב למצלמה
+Clock, network speed, icons and touches	שעון, מהירות רשת, סמלים ונגיעות
+A picture at the top, data used and pop-ups	תמונה למעלה, נתונים בשימוש והתראות קופצות
+Charging info, double tap and fingerprint	פרטי טעינה, הקשה כפולה וטביעת אצבע
+Volume keys and headphones	לחצני עוצמה ואוזניות
+Rotation, animations, pop-ups and menus	סיבוב, אנימציות, חלונות קופצים ותפריטים
+Saved. Pull down Quick settings to see it.	נשמר. מושכים את ההגדרות המהירות למטה כדי לראות.
+This picture couldn't be opened	לא ניתן לפתוח את התמונה הזו
+Not available on this Android version.	לא זמין בגרסת Android הזו.
+Turn it on in Pixel Suite	מפעילים ב-Pixel Suite
+Keep screen on	השארת המסך דלוק
+Until you lock your phone	עד שנועלים את הטלפון
+Volume panel	חלונית העוצמה
+Private DNS	DNS פרטי
+Your provider	הספק שלך
+Mobile data	נתונים סלולריים
+Notifications stay quiet	ההתראות נשארות שקטות
+Turn off the screen	כיבוי המסך
+Open in a bubble	פתיחה בבועה
+Touch is locked. Press the power button to unlock it	המגע נעול. לוחצים על לחצן ההפעלה כדי לפתוח
+Touch works again	המגע חזר לעבוד
+Never	אף פעם
+Version code {0}	קוד גרסה {0}
+Made for Android {0}, needs {1} or newer	נבנתה ל-Android {0}, דורשת {1} ומעלה
+Installed {0}	הותקנה {0}
+Updated {0}	עודכנה {0}
+Installed by {0}	הותקנה על ידי {0}
+Pixel Suite options	האפשרויות של Pixel Suite
+Share, open and text menus	תפריטי שיתוף, פתיחה וטקסט
+WhatsApp calls from dialer	שיחות WhatsApp מאפליקציית הטלפון
+Gboard+ after a restart	Gboard+ אחרי הפעלה מחדש
+Night filter	מסנן לילה
+Nothing happens: the filter blocks the tap	לא קורה כלום: המסנן חוסם את ההקשה
+PIN required after 72 hours	נדרש קוד אימות אחרי 72 שעות
+Use this app	שימוש באפליקציה הזו
+Display over other apps	הצגה מעל אפליקציות אחרות
+Select some text here	מסמנים כאן קצת טקסט
+Your music	המוזיקה שלך
+Swipe up to open	החלקה למעלה לפתיחה
+Listening loudly may damage your hearing	האזנה בעוצמה גבוהה עלולה לפגוע בשמיעה
+Evening drive	נסיעת ערב
+Day {0}	יום {0}
+Opened	נפתחה
+{0} used this week	{0} בשימוש השבוע
+Media	מדיה
+First press	לחיצה ראשונה
+Battery saver	חיסכון בסוללה
+Meeting moved to 4 pm	הפגישה הוזזה ל-16:00
+Open with	פתיחה באמצעות
+{0} used this month	{0} בשימוש החודש
+Ringtone	רינגטון
+Second press	לחיצה שנייה
+Don't allow	אין אישור
+Allow once	אישור חד-פעמי
+Allow access to all device logs?	לאשר גישה לכל יומני המכשיר?
+pasted from your clipboard	הדביקה מהלוח שלך
+Battery low: 20% left	סוללה חלשה: נשארו 20%
+Morning light	אור בוקר
+Add an app	הוספת אפליקציה
+Full screen	מסך מלא
+Close this app	סגירת האפליקציה
+Hide icon: Bluetooth	הסתרת סמל: Bluetooth
+Hide icon: Wi-Fi	הסתרת סמל: Wi-Fi
+Hide icon: Mobile signal	הסתרת סמל: אות סלולרי
+Hide icon: Airplane mode	הסתרת סמל: מצב טיסה
+Hide icon: VPN	הסתרת סמל: VPN
+Hide icon: Hotspot	הסתרת סמל: נקודת אינטרנט
+Hide icon: Modes and Do Not Disturb	הסתרת סמל: מצבים ו'נא לא להפריע'
+Hide icon: Silent and vibrate	הסתרת סמל: שקט ורטט
+Hide icon: Data Saver	הסתרת סמל: חוסך הנתונים
+Hide icon: Headphones	הסתרת סמל: אוזניות
+Hide icon: Connected display	הסתרת סמל: מסך מחובר
+Hide icon: Work profile	הסתרת סמל: פרופיל עבודה
+Side spacing	רווח בצדדים
+Move the clock and icons closer to the edges of the screen, or further in.	מקרב את השעון והסמלים לקצות המסך, או מכניס אותם פנימה.
+Closer to the edges	קרוב יותר לקצוות
+Further in	יותר פנימה
+Even further in	עוד יותר פנימה
+Around the camera	סביב המצלמה
+Camera island	אי המצלמה
+Calls, timers, music, the flashlight and charging show around the camera. Tap it for the controls.	שיחות, טיימרים, מוזיקה, הפנס והטעינה מופיעים סביב המצלמה. מקישים עליו כדי לראות את הפקדים.
+Hides the battery icon. Quick settings still shows it.	מסתיר את סמל הסוללה. בהגדרות המהירות הוא עדיין מופיע.
+Active button color	צבע הלחצנים הפעילים
+Buttons you turned on in Quick settings get this color.	לחצנים שהפעלת בהגדרות המהירות מקבלים את הצבע הזה.
+Edge light	אור בקצה
+Lights up the edge of your screen when a notification arrives.	קצה המסך נדלק כשקופצת התראה.
+The app's color	הצבע של האפליקציה
+Start recordings instantly	הקלטות מסך מתחילות מיד
+Skips the countdown before a screen recording.	בלי ספירה לאחור לפני הקלטה.
+Each app	כל אפליקציה
+Volume for each app	עוצמת הקול של כל אפליקציה
+Set how loud every app plays. Add the App volume button to Quick settings, then tap it while something is playing.	קובעים באיזו עוצמה כל אפליקציה מנגנת. מוסיפים את הלחצן עוצמת אפליקציות להגדרות המהירות ומקישים עליו בזמן שמשהו מתנגן.
+Back swipe	החלקה לחזרה
+Back swipe area	איפה מחליקים כדי לחזור
+Swipes on the rest of the edge go to the app, for example to open its menu.	החלקות בשאר הצד מגיעות לאפליקציה, למשל כדי לפתוח את התפריט שלה.
+The whole side	כל הצד
+Lower two thirds	שני השלישים התחתונים
+Lower half	החצי התחתון
+Upper two thirds	שני השלישים העליונים
+Upper half	החצי העליון
+Back without vibration	חזרה בלי רטט
+Turns off the vibration when you swipe back.	חזרה בהחלקה כבר לא רוטטת.
+App volume	עוצמת אפליקציות
+Play something first. Every app with sound shows up here.	קודם מנגנים משהו. כל אפליקציה עם צליל מופיעה כאן.
+4G is used	בשימוש: 4G
+Hang up	ניתוק
+Hide icon: Battery	הסתרת סמל: סוללה
+Hotspot with USB and files	נקודת אינטרנט עם USB וקבצים
+While your hotspot is on, a USB cable can share your internet and your files at the same time.	כשנקודת האינטרנט פועלת, כבל USB משתף גם את האינטרנט וגם את הקבצים בו-זמנית.
+Battery style	סגנון הסוללה
+Choose how the battery looks in the status bar.	איך הסוללה נראית בשורת המצב.
+Circle and percentage	עיגול ואחוזים
+Percentage	אחוזים
+{0} (Default)	{0} (ברירת מחדל)
+Pick your own color	בחירת צבע משלך
+Color code	קוד הצבע
+Use this color	שימוש בצבע הזה
+Color wheel	גלגל צבעים
+Brightness	בהירות
+Wallet	Wallet
+Hold three fingers to crop	החזקת שלוש אצבעות לחיתוך
+Draw the area with your finger	מסמנים את האזור באצבע
+Share without saving	שיתוף בלי לשמור
+The picture couldn't be saved	לא ניתן היה לשמור את התמונה
+Open picture	פתיחת התמונה
+Colors the buttons that are on, and the brightness slider.	הלחצנים המופעלים ומחוון הבהירות מקבלים את הצבע הזה.
+Volume slider color	צבע מחווני העוצמה
+Colors the volume slider and every slider in the volume panel.	מחוון העוצמה וכל המחוונים בחלונית העוצמה מקבלים את הצבע הזה.
+Hides the wave of light on the lock screen and home screen when you start charging.	מסתיר את האור שמתפשט על המסך כשהטלפון מתחיל להיטען (מסך הנעילה/מסך הבית).
+Every app that's playing gets its own slider. Press a volume key and tap the button above the slider, or tap App volume in Quick settings.	לוחצים על לחצן עוצמה ומקישים על הלחצן שמעל המחוון, או מקישים על עוצמת אפליקציות בהגדרות המהירות. כל אפליקציה שמשמיעה צליל מקבלת מחוון משלה.
+Bluetooth button turns it off completely	לחצן ה-Bluetooth באמת מכבה אותו
+Tapping Bluetooth in Quick settings turns it off in Settings too, not just until tomorrow.	הקשה על Bluetooth בהגדרות המהירות מכבה גם את המתג בהגדרות, ולא רק עד מחר.
+Wi-Fi button turns it off completely	לחצן ה-Wi-Fi באמת מכבה אותו
+Tapping Wi-Fi in Quick settings turns it off in Settings too, instead of just leaving the network.	הקשה על Wi-Fi בהגדרות המהירות מכבה גם את המתג בהגדרות, במקום רק להתנתק מהרשת.
+Bluetooth button	לחצן Bluetooth
+Wi-Fi button	לחצן Wi-Fi
+Open camera	פתיחת המצלמה
+Open Wallet	פתיחת Wallet
+Shake twice	ניעור כפול
+Make two quick chops with your phone in hand. Shake again to turn it off or close it.	שני ניעורים מהירים כשהטלפון ביד. מנערים שוב כדי לכבות או לסגור.
+Twist twice	סיבוב כפול
+Turn your wrist twice, quickly. Twist again to turn it off or close it.	מסובבים את פרק היד מהר פעמיים. מסובבים שוב כדי לכבות או לסגור.
+The screen ignores every touch, for kids, videos or wet hands. Add its Quick settings tile to turn it on, and choose below how to end it.	מוסיפים את הלחצן שלה להגדרות המהירות. בהקשה אחת המסך מתעלם ממגע, לילדים, לסרטונים ולידיים רטובות. בוחרים למטה איך היא מסתיימת.
+Power button	לחצן ההפעלה
+One press ends Touch lock.	לוחצים פעם אחת כדי לסיים את נעילת המגע.
+Power button twice	לחצן ההפעלה פעמיים
+The screen stays on. A single press turns it off as usual, and touch stays locked.	המסך נשאר דולק. לחיצה אחת מכבה אותו כרגיל, והמגע נשאר נעול.
+Volume up twice	הגברת העוצמה פעמיים
+Press volume up twice quickly.	לוחצים מהר פעמיים על הגברת העוצמה.
+Volume down twice	הנמכת העוצמה פעמיים
+Press volume down twice quickly.	לוחצים מהר פעמיים על הנמכת העוצמה.
+Hold three fingers on the screen, pick an area, then save or share just that part.	מחזיקים שלוש אצבעות על המסך, בוחרים אזור ושומרים או משתפים רק אותו.
+Save without tapping	צילום בלי להקיש
+Draw the area with your finger. A second and a half after you let go, it's saved by itself.	מסמנים את האזור באצבע. שנייה וחצי אחרי שמרימים אותה הוא נשמר לבד.
+Google feed on the lock screen	הפיד של Google במסך הנעילה
+Open stories without unlocking	פתיחת כתבות בלי לבטל נעילה
+Volume slider	מחוון העוצמה
+Run a test	הפעלת בדיקה
+Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.	מנערים או מסובבים פעמיים, מהר או לאט כמו שרוצים. ממשיכים וזה נדלק ונכבה שוב ושוב.
+Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.	מנערים או מסובבים שוב כדי לסגור את המצלמה או את Wallet. חוזרים למקום שבו היית, גם במסך הנעילה.
+With the screen off, pick up your phone first.	כשהמסך כבוי, קודם מרימים את הטלפון.
+Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.	נעילת המגע מסתיימת לבד גם כששיחה או שעון מעורר מצלצלים. גם אם כל הדרכים כבויות, לחצן ההפעלה עדיין מסיים אותה.
+Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.	פנס: לוחצים פעמיים על לחצן ההפעלה כדי להדליק או לכבות, גם כשהטלפון נעול. מצלמה פותחת את המצלמה.
+Wallet opens Google Wallet.	Wallet פותח את Google Wallet.
+Hide apps	הסתרת אפליקציות
+Always loaded, one swipe from your home screen.	תמיד טעון, במרחק החלקה ממסך הבית.
+The same feed, one swipe from your lock screen.	אותו פיד, במרחק החלקה ממסך הנעילה.
+Stories on the lock screen	כתבות במסך הנעילה
+Stories and apps from the feed open right on the lock screen, in your default browser. Your Google account picture needs unlocking first.	כתבות ואפליקציות מהפיד נפתחות ישר על מסך הנעילה, בדפדפן ברירת המחדל שלך. לתמונת חשבון Google צריך קודם לבטל את הנעילה.
+Leaving a story you opened on the lock screen brings you back to the feed.	כשיוצאים מכתבה שנפתחה במסך הנעילה, חוזרים לפיד.
+Choose the side for each feed. The Google feed takes the other side.	בוחרים את הצד של כל פיד. הפיד של Google תופס את הצד השני.
+Shake or twist for the flashlight, camera or Wallet	ניעור או סיבוב לפנס, למצלמה או ל-Wallet
+Always ready, on the home and lock screen	תמיד מוכן, במסך הבית ובמסך הנעילה
+More options	אפשרויות נוספות
+The same picture as your home screen.	אותה תמונה כמו במסך הבית שלך.
+Remove your picture	הסרת התמונה שלך
+Touch is locked. Press the power button twice to unlock it	המגע נעול. לוחצים פעמיים על לחצן ההפעלה כדי לפתוח
+Touch is locked. Press volume up twice to unlock it	המגע נעול. לוחצים פעמיים על הגברת העוצמה כדי לפתוח
+Touch is locked. Press volume down twice to unlock it	המגע נעול. לוחצים פעמיים על הנמכת העוצמה כדי לפתוח
+Drag handles	ידיות גרירה
+Side of the handle	הצד של הידית
+Both sides	שני הצדדים
+Height of the handle	גובה הידית
+Bottom	למטה
+Barely visible	בקושי נראית
+Sensitivity	רגישות
+Longer swipe	החלקה ארוכה יותר
+Shorter swipe	החלקה קצרה יותר
+Size of the corner	גודל הפינה
+Along the bottom	לאורך התחתית
+Corner only	רק הפינה
+To the middle	עד האמצע
+Up the side	במעלה הצד
+Past the middle	מעבר לאמצע
+Pull a dragger from the edge and your apps open side by side, all running. Tap the plus to add one, and it keeps the place you give it. Tap a small app to make it large, pull it down to remove it, or hold it to pin it. Swipe the same way, press Back or swipe up to close.	מושכים אחת מהידיות שלו והאפליקציות נפתחות זו לצד זו, כולן פעילות. מוסיפים אותן עם הפלוס: כל אחת שומרת על המקום שנתתם לה. מקישים על קטנה או מחליקים עליהן והיא קופצת החוצה, מושכים אותה למטה כדי להוציא אותה ומחזיקים אותה כדי להצמיד. אותה החלקה סוגרת אותה שוב, וגם ״חזרה״ והחלקה למעלה. חוזרים בדיוק למקום שבו הייתם.
+No app found	לא נמצאה אפליקציה
+Calls	שיחות
+Who you're talking to and for how long.	עם מי מדברים וכמה זמן.
+Timers and stopwatches	טיימרים ושעוני עצר
+Music and videos	מוזיקה וסרטונים
+What's playing, with its picture.	מה שמתנגן, עם התמונה שלו.
+While your flashlight is on.	כל עוד הפנס דולק.
+Charging	טעינה
+Your battery level for a moment when you plug in.	מצב הסוללה לרגע כשמחברים למטען.
+Shows calls, timers, music, the flashlight and charging around the camera. Tap it for controls, and choose below what it shows.	שיחות, טיימרים, מוזיקה, הפנס והטעינה מופיעים סביב המצלמה. מקישים עליו כדי לראות את הפקדים ובוחרים למטה מה יוצג.
+Hold three fingers still until the screen dims, drag them over the area and lift them. Then save or share just that part.	מחזיקים שלוש אצבעות בלי לזוז עד שהמסך מתעמעם, גוררים אותן על האזור ומרימים. אז שומרים או משתפים רק אותו.
+Drag your fingers over the area	גוררים את האצבעות על האזור
+More steps mean smaller changes with each press. Works right away.	יותר רמות משנות פחות את העוצמה בכל לחיצה. עובד מיד.
+Never turn off	אף פעם לא לכבות
+Turns off after this long with nobody connected. Choose Never turn off to keep it on until you turn it off.	נכבה אחרי שאף אחד לא היה מחובר למשך הזמן הזה. עם "אף פעם לא לכבות" היא נשארת פעילה עד שמכבים אותה.
+Feeds	פידים
+Your widgets and the Google feed, left and right	הווידג'טים שלך והפיד של Google, משמאל ומימין
+A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.	דף של הווידג'טים שלך והפיד של Google, במרחק החלקה ממסך הבית וממסך הנעילה. אפשר להשתמש בשניהם, באחד או באף אחד.
+Enable Widgets feed	הפעלת פיד הווידג'טים
+Enable Google feed	הפעלת הפיד של Google
+Without unlocking	בלי לבטל את הנעילה
+With both feeds on, they sit on opposite sides. Move one and the other changes sides too.	כששני הפידים פעילים הם בצדדים מנוגדים. מזיזים אחד וגם השני מחליף צד.
+The Google feed takes the other side.	הפיד של Google מקבל את הצד השני.
+The Google feed comes in from this side.	הפיד של Google מגיע מהצד הזה.
+The Widgets feed comes in from this side.	פיד הווידג'טים מגיע מהצד הזה.
+The Widgets feed comes in from this side, the Google feed from the other.	פיד הווידג'טים מגיע מהצד הזה, והפיד של Google מהשני.
+To close a feed, swipe it back the way it came, go back or swipe up.	כדי לסגור פיד מחליקים אותו חזרה לכיוון שממנו הגיע, חוזרים אחורה או מחליקים למעלה.
+The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.	הפיד של Google נשאר מוכן ברקע, כך שהוא מופיע מיד בלי שום דבר מעל הטפט.
+Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.	כתבות ואפליקציות מהפיד של Google נפתחות ישר במסך הנעילה, בדפדפן ברירת המחדל. לתמונת חשבון Google צריך קודם לבטל את הנעילה.
+Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.	מושכים למטה בראש הפיד כדי לחפש. חישובים, המרת יחידות ושיחות עובדים מיד. פתיחת אפליקציה עדיין מבקשת טביעת אצבע.
+Tap an app to open it	מקישים על אפליקציה כדי לפתוח אותה
+Keep widgets up to date	שמירה על ווידג'טים מעודכנים
+Widgets follow light and dark mode, stay visible while their app updates, and refresh when they're empty.	כל ווידג'ט עוקב אחרי המצב הבהיר והכהה, שומר על מה שהוא מציג בזמן שהאפליקציה שלו מתעדכנת, ומתבקש שוב כשהוא ריק.
+Widgets	ווידג'טים
+Light mode	מצב בהיר
+Dark mode, widget too	מצב כהה, גם הווידג'ט
+Dark mode, widget stuck	מצב כהה, הווידג'ט תקוע
+Lights	אורות
+Door	דלת
+Heating	חימום
+All new	חדש לגמרי
+The NEW Android Auto	Android Auto החדש
+Google's new look for your car: edge-to-edge maps, widgets, light and dark themes, quick settings and a new Gemini.	המראה החדש לגמרי של Google: מפות מקצה לקצה, ווידג'טים, בהיר וכהה, הגדרות מהירות ו-Gemini חדש.
+Every app	כל האפליקציות
+Any app in your car	כל אפליקציה ברכב שלך
+Every app on your phone opens on your car's screen while you're parked, with its phone layout. Your phone stays free for something else. If you drive off, what you had open comes back when you park again.	כל אפליקציה בטלפון נפתחת במסך הרכב בזמן חניה, בפריסה של הטלפון. הטלפון נשאר פנוי לדבר אחר. אם יוצאים לנסיעה, מה שהיה פתוח חוזר כשחונים שוב.
+My apps	האפליקציות שלי
+The apps you choose get their own tab in your car. Needs Any app in your car.	האפליקציות שבחרת מקבלות כרטיסייה משלהן ברכב. דורש את "כל אפליקציה ברכב שלך".
+Saved. Your car shows them right away.	נשמר. הרכב מציג אותן מיד.
+My phone in your car	הטלפון שלי ברכב
+Your whole phone on your car's screen, and you use it there by touch. It's called My phone, next to your apps. Needs Any app in your car.	כל הטלפון במסך הרכב, ומשתמשים בו שם במגע. הוא נקרא "הטלפון שלי", ליד האפליקציות שלך. דורש את "כל אפליקציה ברכב שלך".
+Hide car apps	הסתרת אפליקציות ברכב
+Choose which apps to leave out of your car's app list, even Google's own.	בחר מה רשימת האפליקציות ברכב לא תציג, גם פריטים של Google.
+Saved. Your car shows it right away.	נשמר. הרכב מציג את זה מיד.
+Landscape apps	אפליקציות לרוחב
+The apps you choose start sideways in your car and fill its screen, even if they're made for a phone held upright. Needs Any app in your car.	האפליקציות שבחרת נפתחות ברכב לרוחב וממלאות את המסך, גם אם הן נועדו לטלפון זקוף. דורש את "כל אפליקציה ברכב שלך".
+Saved. It counts the next time you open the app in your car.	נשמר. ייכנס לתוקף בפעם הבאה שתפתח את האפליקציה ברכב.
+Pin apps	הצמדת אפליקציות
+Choose the small apps on your car's bar and put them in any order.	האפליקציות הקטנות בסרגל הרכב: בחר אותן וסדר אותן כרצונך.
+Split view	תצוגה מפוצלת
+Two apps side by side on your car's screen, with one tap. In your car you also make a pair by dropping one app on another. Needs Any app in your car.	שתי אפליקציות זו לצד זו במסך הרכב, בהקשה אחת. ברכב יוצרים זוג גם בשחרור אפליקציה על אחרת. דורש את "כל אפליקציה ברכב שלך".
+Map card	כרטיס המפה
+Video while driving	וידאו בנהיגה
+In the car	ברכב
+Hotspot in your car	נקודת גישה ברכב
+Turns on your phone's hotspot when Android Auto connects, and turns it off again when it disconnects.	נקודת הגישה של הטלפון נדלקת כש-Android Auto מתחבר, ונכבית שוב כשהוא מתנתק.
+Calls with Gemini	שיחות עם Gemini
+Say "Call" and a name, and your own phone app calls.	אומרים "תתקשר" ושם, ואפליקציית הטלפון שלך מתקשרת.
+YouTube	YouTube
+No corner, only its button or draggers	בלי פינה, רק הלחצן או הידיות
+Side draggers	ידיות בצדדים
+They light up when you touch them. Pull one out, or just tap it, to open the Workspace.	הן נדלקות כשנוגעים בהן. משוך אחת וסביבת העבודה יוצאת עם האצבע, או פשוט הקש עליה.
+Side dragger position	גובה הידיות בצדדים
+Curved draggers	ידיות מעוקלות
+They follow the round bottom corners of your screen. Pull one out, or just tap it, to open the Workspace.	הן עוקבות אחרי הפינות העגולות בתחתית המסך. משוך אחת וסביבת העבודה גדלה מהפינה שלה, או פשוט הקש עליה.
+Dragger length	אורך הידיות
+Dragger transparency	ידיות שקופות
+Time left, or how long it's been running. Works with your Clock app.	הזמן שנותר, או כמה זמן זה פועל. רק מאפליקציית השעון.
+Drag with the same fingers	גרירה עם אותן אצבעות
+After holding, keep your fingers down and drag up or down to mark the full width, as short or as tall as you like. Lift them when it fits.	אל תרים אותן אחרי הלחיצה: גרור למעלה או למטה וכל הרוחב מסומן, נמוך או גבוה כרצונך. הרם כשזה מתאים.
+Saves the picture as soon as you let go. Share, edit or delete it from the corner.	התמונה נשמרת מעצמה כשמשחררים. אפשר לשתף, לערוך או למחוק אותה מהפינה.
+Drag your fingers up or down	גרור את האצבעות למעלה או למטה
+Turn on The NEW Android Auto first.	הפעל קודם את "Android Auto החדש".
+Set up Android Auto on your phone first.	הגדר קודם את Android Auto בטלפון.
+Approve it in LSPosed	אשר ב-LSPosed
+It asks in a notification. Tap here if you don't see it.	הבקשה מגיעה בהתראה. הקש כאן אם אינך רואה אותה.
+Approve it in LSPosed's notification	אשר בהתראה של LSPosed
+Android Auto isn't on this phone	Android Auto לא נמצא בטלפון הזה
+Tap to get it from the Play Store.	הקש כדי להוריד אותו מחנות Play.
+The Play Store isn't on this phone.	חנות Play לא נמצאת בטלפון הזה.
+Waiting for you	ממתין לך
+Not needed now	לא נחוץ כרגע
+Contacts and calls for the Google app	אנשי קשר ושיחות לאפליקציית Google
+That's all. No developer mode, no unknown sources, and nothing on your car changes.	זה הכול. בלי מצב מפתחים, בלי מקורות לא ידועים, ושום דבר ברכב לא משתנה.
+Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.	שתי האפליקציות פעילות ומגיבות למגע. הן נפתחות בזמן חניה ונסגרות כשמתחילים לנסוע. שתי אפליקציות ניווט נשארות פתוחות.
+An app only runs there while you're parked. When you drive off, the card shows what it plays instead.	אפליקציה פועלת שם רק בזמן חניה. כשמתחילים לנסוע, הכרטיס מציג במקומה את מה שהיא מנגנת.
+The NEW look is there the next time your phone connects to your car.	המראה החדש יופיע בפעם הבאה שהטלפון יתחבר לרכב.
+Car widgets	ווידג'טים לרכב
+Pick up to 6 widgets for your car's screen	בחר עד 6 ווידג'טים למסך הרכב
+Android Auto settings	הגדרות Android Auto
+Your cars, wireless and what shows on the screen	הרכבים שלך, חיבור אלחוטי ומה מוצג במסך
+The first time, connect your phone to your car and follow the steps on both screens.	בפעם הראשונה, חבר את הטלפון לרכב ופעל לפי השלבים בשני המסכים.
+Android Auto	Android Auto
+Your phone on your car's screen	הטלפון שלך במסך הרכב
+The small apps on your car's bar, in your order.	האפליקציות הקטנות בסרגל הרכב, בסדר שלך.
+Two apps side by side. Drag the divider, or tap the arrows to swap them.	שתי אפליקציות זו לצד זו. גרור את המפריד, או הקש על החיצים כדי להחליף ביניהן.
+The card next to the map, with what you want in it.	הכרטיס ליד המפה, עם מה שתרצה בו.
+Get the NEW Android Auto! Google's all-new look for your car, on your phone today.	קבל את Android Auto החדש! המראה החדש לגמרי של Google לרכב שלך, כבר היום בטלפון.
+Drop it on another app to open them side by side	שחרר על אפליקציה אחרת כדי לפתוח אותן זו לצד זו
+Twelve of them fit. Remove one in Pixel Suite first.	יש מקום לשתים עשרה. הסר קודם אחת ב-Pixel Suite.
+That didn't work. Try again.	זה לא הצליח. נסה שוב.
+It's in My apps	היא ב"אפליקציות שלי"
+New pair	זוג חדש
+Your pinned apps. Hold one to move it, tap an app below to pin it.	האפליקציות המוצמדות שלך. לחץ לחיצה ארוכה כדי להזיז, הקש על אפליקציה למטה כדי להצמיד.
+Tap an app below to pin it	הקש על אפליקציה למטה כדי להצמיד אותה
+Car apps	אפליקציות הרכב
+Your phone's apps	האפליקציות בטלפון שלך
+Turn on Any app in your car first	הפעל קודם את "כל אפליקציה ברכב שלך"
+Two apps	שתי אפליקציות
+Phone app	אפליקציית טלפון
+Car app	אפליקציית רכב
+Six apps fit on the bar. Take one off first.	יש מקום לשש אפליקציות בסרגל. הסר קודם אחת.
+Your car's screen. Every option below shows on it.	מסך הרכב שלך. כל אפשרות למטה מוצגת בו.
+Your car's screen	מסך הרכב שלך
+Android Auto is off	Android Auto כבוי
+Pick an app	בחר אפליקציה
+No favorite contacts yet	עדיין אין אנשי קשר מועדפים
+Parked	בחניה
+Driving	בנסיעה
+My phone	הטלפון שלי
+The hotspot turns on with your car	נקודת הגישה נדלקת עם הרכב
+The hotspot stays as it is	נקודת הגישה נשארת כמו שהיא
+You have these two already	כבר יש לך את השתיים האלה
+Twelve pairs fit. Remove one first.	יש מקום לשנים עשר זוגות. הסר קודם אחד.
+Recents	אחרונות
+Turn on Android Auto to start.	הפעל את Android Auto כדי להתחיל.
+The first tab is what the dots open.	הנקודות פותחות את הכרטיסייה הראשונה.
+The keyboard keeps this size in your car.	המקלדת נשארת בגודל הזה ברכב.
+Drop it where you want it.	שחרר איפה שתרצה.
+Let go to open them side by side.	שחרר כדי לפתוח אותן זו לצד זו.
+Drop it on the screen to bring it back.	שחרר על המסך כדי להחזיר.
+Drop it on the screen to add it.	שחרר על המסך כדי להוסיף.
+Drop it down here to add it to My apps.	שחרר כאן למטה כדי להוסיף ל"אפליקציות שלי".
+Drop it anywhere, or down here to hide it.	שחרר בכל מקום, או כאן למטה כדי להסתיר.
+Drop it anywhere, or down here to remove it.	שחרר בכל מקום, או כאן למטה כדי להסיר.
+Let go to hide it from your car.	שחרר כדי להסתיר מהרכב.
+Let go to remove it.	שחרר כדי להסיר.
+Let go to bring it back.	שחרר כדי להחזיר.
+Let go to add it.	שחרר כדי להוסיף.
+Drag the divider, or tap the arrows to swap the two.	גרור את המפריד, או הקש על החיצים כדי להחליף בין השתיים.
+Your favorite contacts. Hold one to move it.	אנשי הקשר המועדפים. לחץ לחיצה ארוכה על אחד כדי להזיז.
+Drag the keyboard's upper corners to resize it.	גרור את הפינות העליונות של המקלדת כדי לשנות את גודלה.
+Tap the app to see the keyboard.	הקש על האפליקציה כדי לראות את המקלדת.
+Apps close when you drive off. Navigation stays open.	אפליקציות נסגרות כשמתחילים לנסוע. הניווט נשאר פתוח.
+Hold an app or a tab to move it. Drop an app down here to hide it.	לחץ לחיצה ארוכה על אפליקציה או כרטיסייה כדי להזיז. שחרר אפליקציה כאן למטה כדי להסתיר.
+Hidden from your car. Tap an app to bring it back.	מוסתרות מהרכב. הקש על אפליקציה כדי להחזיר.
+Tap an app to add it, or hold it and drag it where you want it.	הקש על אפליקציה כדי להוסיף, או לחץ וגרור לאן שתרצה.
+Hold an app on the screen and drop it here to add it to My apps.	לחץ לחיצה ארוכה על אפליקציה במסך ושחרר כאן כדי להוסיף ל"אפליקציות שלי".
+Your apps. Hold one on the screen and drop it here to add it.	האפליקציות שלך. לחץ לחיצה ארוכה על אחת במסך ושחרר כאן כדי להוסיף.
+Car apps opens first	"אפליקציות הרכב" נפתחת ראשונה
+My apps opens first	"האפליקציות שלי" נפתחת ראשונה
+All apps opens first	"כל האפליקציות" נפתחת ראשונה
+Opens when you're parked	נפתח בזמן חניה
+Closed while you drive	סגור בזמן נסיעה
+Nothing is playing	שום דבר לא מתנגן
+New	חדש
+Text	טקסט
+On your car's bar	בסרגל הרכב שלך
+One tap away, on the left side	במרחק הקשה, בצד שמאל
+Remove this pair	הסרת הזוג הזה
+Tap again to remove it	הקש שוב כדי להסיר
+Two apps side by side in your car. Pick a pair, or make a new one.	שתי אפליקציות זו לצד זו ברכב. בחר זוג או צור חדש.
+Your pairs	הזוגות שלך
+Pick two apps	בחר שתי אפליקציות
+Change an app	החלפת אפליקציה
+This pair	הזוג הזה
+Open My phone on your car's screen.	פתח את "הטלפון שלי" במסך הרכב.
+Turn on My phone in Pixel Suite.	הפעל את "הטלפון שלי" ב-Pixel Suite.
+These two apps aren't together anymore.	שתי האפליקציות האלה כבר לא ביחד.
+Open it on your car's screen.	פתח את זה במסך הרכב.
+Open again	פתיחה מחדש
+Android Auto's own	של Android Auto
+Your music app, as always	אפליקציית המוזיקה שלך, כמו תמיד
+What's playing on your phone	מה שמתנגן בטלפון שלך
+Its picture, title and buttons, from any app	התמונה, השם והלחצנים, מכל אפליקציה
+An app	אפליקציה
+Runs in the card while you're parked	פועלת בכרטיס בזמן חניה
+What the card next to the map shows.	מה הכרטיס ליד המפה מציג.
+From which app	מאיזו אפליקציה
+Which app	איזו אפליקציה
+Any app	כל אפליקציה
+Gemini no longer opens with a swipe from the corner you use here. Everywhere else it works as usual.	Gemini לא נפתח יותר בהחלקה מהפינה שבה אתה משתמש כאן. בכל מקום אחר הוא פועל כרגיל.
+Sets	ערכות
+Set 2	ערכה 2
+Set 3	ערכה 3
+Set 4	ערכה 4
+Set 5	ערכה 5
+Set 6	ערכה 6
+Your sets	הערכות שלך
+Opens from	נפתחת מ
+Draggers	ידיות
+Swipe from a corner	החלקה מפינה
+Work	עבודה
+Different apps for work, home or anything else	אפליקציות שונות לעבודה, לבית או לכל דבר אחר
+Your apps side by side, in sets with their own name	האפליקציות שלך זו לצד זו, בערכות עם שם משלהן
+Your apps side by side, one swipe away.	האפליקציות שלך זו לצד זו, במרחק החלקה אחת.
+A name and apps for each one, and what opens it.	שם ואפליקציות לכל אחת, ומה פותח אותה.
+Tap an app to open it large. Hold it to move it.	הקש על אפליקציה כדי לפתוח אותה בגדול. החזק כדי להזיז.
+Add an app below	הוסף אפליקציה מלמטה
+The app you tap opens here	האפליקציה שתקיש עליה נפתחת כאן
+Remove this set	הסרת הערכה הזאת
+Four apps fit. Take one out first.	יש מקום לארבע אפליקציות. הוצא קודם אחת.
+Six sets fit. Remove one first.	יש מקום לשש ערכות. הסר קודם אחת.
+Left dragger	ידית שמאלית
+Right dragger	ידית ימנית
+Left curve	עיקול שמאלי
+Right curve	עיקול ימני
+Quick settings button	כפתור בהגדרות המהירות
+The sets of your Workspace. Pick one, or make a new one.	הערכות של סביבת העבודה. בחר אחת או צור חדשה.
+Name of this set. Tap to change it.	שם הערכה הזאת. הקש כדי לשנות.
+New set	ערכה חדשה
+Pick your favorites and they get their own tab in your car.	האפליקציות שבחרת מקבלות כרטיסייה משלהן ברכב.
+Use your whole phone on your car's screen, by touch. You'll find it next to your apps as My phone.	כל הטלפון במסך הרכב, ומשתמשים בו שם במגע. הוא נקרא "הטלפון שלי", ליד האפליקציות שלך.
+The apps you pick open sideways and fill your car's screen, even ones made for upright phones.	האפליקציות שבחרת נפתחות ברכב לרוחב וממלאות את המסך, גם אם הן נועדו לטלפון זקוף.
+Open two apps side by side with one tap. You can also make a pair in your car: just drop one app on another.	שתי אפליקציות זו לצד זו במסך הרכב, בהקשה אחת. ברכב יוצרים זוג גם בשחרור אפליקציה על אחרת.
+Show more than your music app next to the map: whatever's playing on your phone, or any app you like.	הכרטיס ליד המפה מציג מה שתרצה במקום אפליקציית המוזיקה: מה שמתנגן בטלפון או כל אפליקציה.
+Open any app from your phone on your car's screen while you're parked. It closes when you drive off and comes back when you park again. Swipe left or right to switch tabs.	כל אפליקציה בטלפון נפתחת במסך הרכב בזמן חניה, בפריסה של הטלפון. אם יוצאים לנסיעה, מה שהיה פתוח חוזר כשחונים שוב. החליקו שמאלה או ימינה כדי לעבור בין הכרטיסיות.
+Apps in your car	אפליקציות ברכב
+Turned on for you	נדלק בשבילך
+Nothing to set here. These turn on by themselves when an option above needs them.	אין כאן מה להגדיר. הם נדלקים לבד כשאפשרות למעלה צריכה אותם.
+LSPosed asks you once. Tap Approve.	LSPosed שואל פעם אחת. הקישו על Approve.
+So you can say "Call" and a name to Gemini.	כדי שתוכלו להגיד ל-Gemini "התקשר" ושם.
+Only with Hotspot in your car.	רק עם "נקודת גישה ברכב".
+Use it at your own risk	השימוש באחריותכם בלבד
+RovianDev isn't responsible for any damage, accident or fine it may cause. If you turn it on, you're responsible.	RovianDev לא אחראי לשום נזק, תאונה או קנס שעלולים להיגרם מזה. אם תדליקו את זה, האחריות עליכם.
+Turn on Video while driving?	להדליק את "וידאו בנהיגה"?
+Apps on your car's screen stay on while you drive, videos too. Please drive safely.	האפליקציות במסך של הרכב נשארות דלוקות בזמן הנהיגה, גם סרטונים. סעו בזהירות.
+Back button above the dots	כפתור חזרה מעל הנקודות
+Adds a Back button to your car's bar, right above the dots. It works like Back on your phone.	כפתור חזרה ממש מעל הנקודות בסרגל של הרכב, לאפליקציות מהטלפון. הוא פועל כמו חזרה בטלפון.
+Maps next to another app	מפות לצד אפליקציה אחרת
+While you navigate, Maps keeps its map on your car's screen.	בזמן ניווט, המפה של מפות נשארת על מסך הרכב.
+So it keeps its map next to another app.	כדי שהמפה תישאר גם לצד אפליקציה אחרת.
+Fast app list in your car	רשימת אפליקציות מהירה ברכב
+Steady picture in your car	תמונה יציבה ברכב שלך
+Always show the buttons	כפתורים תמיד על המסך
+Back and the dots stay on your car's screen, even over full-screen videos.	כפתור החזרה והנקודות לא נעלמים אף פעם ממסך הרכב, גם כשסרטון במסך מלא.
+They stay, in full screen too	הם נשארים, גם במסך מלא
+In full screen they go away	במסך מלא הם נעלמים
+Drop on another app to pair, or on the bin to remove	שחרר על אפליקציה אחרת לצימוד, או על הפח להסרה
+Could not remove this shortcut	לא ניתן היה להסיר קיצור דרך זה
+Drag either corner for width or the middle handle for height.	גרור כל פינה לרוחב או את הידית האמצעית לגובה.
+Car keyboard	מקלדת לרכב
+A keyboard made for your car, with your Gboard languages and colors	מקלדת ייעודית לרכב עם שפות Gboard, ערכת נושא וידיות גרירה חופשיות
+A keyboard made for your car's screen, with your Gboard languages, and the size and look you like.	מקלדת ייעודית למסך הרכב עם שפות Gboard, ערכת הנושא וידיות גרירה חופשיות.
+Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.	מופיעה רק במסך הרכב. מקלדת הטלפון נשארת ללא שינוי, ושפות Gboard הפעילות מסתנכרנות אוטומטית.
+Choose how your car keyboard looks and works.	התאם אישית את המקלדת הייעודית ל-Android Auto.
+Appearance	מראה
+System accent color	צבע הדגשת מערכת
+Uses your phone's colors	עוקב אחר ערכת הנושא הדינמית של הטלפון
+Background	רקע
+Glass	זכוכית
+Key shape	צורת מקשים
+Sharp	חד
+Pill	גלולה
+Key borders	מסגרת מקשים
+Size and draggers	גודל וידיות גרירה
+Letters and icons	אותיות וסמלים
+Corners	פינות
+Free position	מיקום חופשי
+Drag the keyboard anywhere on your car screen	גרור את המקלדת לכל מקום במסך הרכב
+Reset size and position	איפוס גודל ומיקום
+Keyboard size and position reset	גודל ומיקום המקלדת אופסו
+Typing and layout	הקלדה ופריסה
+Number row	שורת מספרים
+Always show 1–0 above the letters	הצג תמיד 1–0 מעל האותיות
+Key pop-ups	חלוניות קופצות למקשים
+Haptic feedback	משוב רטט
+Languages from Gboard	שפות מ-Gboard
+Manage languages in Gboard	ניהול שפות ב-Gboard
+Your car keyboard uses every language you turn on in Gboard	מקלדת הרכב עוקבת אחר כל שפה שתפעיל ב-Gboard
+Open Gboard settings to manage languages.	פתח את הגדרות Gboard כדי לנהל שפות.
+Tap keys to test	הקש על מקשים לבדיקה
+Tap to open keyboard	הקש לפתיחת המקלדת
+Type on the keys to test	הקלד על המקשים לבדיקה
+Drag any corner or handle to resize, or type to test.	גרור כל פינה או ידית לשינוי גודל, או הקלד לבדיקה.
+Patreon sign-in	כניסה ל-Patreon
+No favorites in your dialer yet. Hold the search bar to add contacts	עדיין אין מועדפים בחייגן. לחצו לחיצה ארוכה על סרגל החיפוש כדי להוסיף אנשי קשר
+No junk on YouTube	YouTube בלי זבל
+Hides Shorts and community posts with their photos, polls and comments, so only videos and playlists are left. YouTube restarts when you change this. Supports both YouTube & Morphe YouTube.	מסתיר Shorts ופוסטים של הקהילה עם התמונות, הסקרים והתגובות שלהם, כך שנשארים רק סרטונים ופלייליסטים. YouTube מופעל מחדש כשמשנים את זה. תומך גם ב-YouTube וגם ב-Morphe YouTube.
+Only with No junk on YouTube. Supports both YouTube & Morphe YouTube.	רק עם YouTube בלי זבל. תומך גם ב-YouTube וגם ב-Morphe YouTube.
+Lock the slider	נעילת המחוון
+Unlock Pixel Suite	פתיחת Pixel Suite
+Where did you join?	איפה הצטרפת?
+Sign in the same way, and everything unlocks.	נכנסים באותה דרך והכול נפתח.
+Both unlock everything. Choose where you'd like to join.	שניהם פותחים הכול. בחרו איפה להצטרף.
+Already a member? Unlock	כבר חברים? פתיחה
+Choose your plan	בחירת תוכנית
+On the page, tap Join and choose Pay annually or Pay monthly.	בעמוד, הקישו על Join ובחרו תשלום שנתי או חודשי.
+Unlock your membership	פתיחת המינוי שלך
+Enter your code	הזנת הקוד
+Check your inbox and Junk/Spam folder. No code? Make sure it's the address you joined with.	בדקו את הדואר הנכנס ואת הספאם. אין קוד? ודאו שזו הכתובת שאיתה הצטרפתם.
+Send code	שליחת קוד
+Send a new code	שליחת קוד חדש
+1 month free	חודש חינם
+{0} months free	{0} חודשים חינם
+Save {0}%	חיסכון של {0}%
+Yearly	שנתי
+Monthly	חודשי
+a year	לשנה
+a month	לחודש
+Only {0} a month	רק {0} לחודש
+Cancel anytime	אפשר לבטל בכל עת
+Join or sign in	הצטרפות או כניסה
+See the plans	הצגת התוכניות
+Sign in with Buy Me a Coffee	כניסה עם Buy Me a Coffee
+Member ✓	חבר ✓
+Member verified	המינוי אומת
+Account	חשבון
+Thank you for supporting Pixel Suite. Everything is unlocked.	תודה על התמיכה ב-Pixel Suite. הכול פתוח.
+Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙	הצטרפו ב-Patreon או ב-Buy Me a Coffee כדי לפתוח הכול, ותודה ששומרים על הפרויקט בחיים. 💙
+Sign-in expired. Please sign in again.	תוקף הכניסה פג. יש להיכנס שוב.
+The code is incorrect or expired. Request a new code.	הקוד שגוי או שפג תוקפו. בקשו קוד חדש.
+This membership is no longer active.	המינוי הזה כבר לא פעיל.
+Couldn’t send the email. Please try again in a minute.	לא הצלחנו לשלוח את האימייל. נסו שוב בעוד דקה.
+Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.	חברים פותחים את Android Auto החדש עם כל אפליקציה ברכב, Widgets feed, Pixel search, Chrome+ ו-Gboard+, חוסם הפרסומות ו-VPN, Pixel dialer עם הקלטת שיחות ופיד Google ללא פרסומות. כל תמיכה חוזרת ישר לאפליקציה: לעמוד בקצב העדכונים של Android ושל Google, לתקן מה שהם שוברים ולבנות תכונות חדשות.
+Unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+, Gboard+, the Ad Blocker, VPN, call recording and an ad-free Google feed.	פתחו את Android Auto החדש עם כל אפליקציה ברכב, Widgets feed, Pixel search, Chrome+, Gboard+, חוסם הפרסומות, VPN, הקלטת שיחות ופיד Google ללא פרסומות.
+Upgrade to yearly	שדרוג למנוי שנתי
+Only for members: pay for {0} months, get {1}.	רק לחברים: משלמים על {0} חודשים ומקבלים {1}.
+On Patreon, choose Annual and confirm. We add the extra month for you.	ב-Patreon בחרו תשלום שנתי ואשרו. את החודש הנוסף אנחנו מוסיפים.
+for {0} months	ל-{0} חודשים
+Yearly member ✓	מנוי שנתי ✓
+Unsafe versions	גרסאות לא בטוחות
+Some features may not work with these versions. Tap the green one to get the version that was tested.	ייתכן שחלק מהתכונות לא יעבדו עם הגרסאות האלה. הקישו על הגרסה הירוקה כדי לקבל את הגרסה שנבדקה.
+Join the members' Telegram	הצטרפות לטלגרם של החברים
+Opening Telegram…	פותח את טלגרם…
+Install Telegram first.	יש להתקין קודם את טלגרם.
+The members' Telegram opens soon.	הטלגרם של החברים ייפתח בקרוב.
+This group is for members.	הקבוצה הזו מיועדת לחברים.
+Sign in again, then try once more.	יש להתחבר מחדש ולנסות שוב.
+Your membership couldn't be checked. Try again shortly.	לא ניתן היה לבדוק את החברות שלך. כדאי לנסות שוב בקרוב.
+Try again in an hour.	כדאי לנסות שוב בעוד שעה.
+Member since {0}	חבר מאז {0}
+Renews on {0}	מתחדש ב־{0}
+Paid until {0}	שולם עד {0}
+If you stop, you get 1 more month for free.	אם מפסיקים, מקבלים עוד חודש אחד בחינם.
+Monthly or yearly	חודשי או שנתי
+One plan, everything unlocked	תוכנית אחת, הכול פתוח
+Prefer to pay yearly? {0} a year on Buy Me a Coffee	מעדיפים לשלם לשנה? {0} לשנה ב־Buy Me a Coffee
+Don't share your code with anyone. It also works on a new phone, and using it signs you out on your other phones.	אל תשתפו את הקוד עם אף אחד. הוא עובד גם בטלפון חדש, והשימוש בו מנתק אתכם מהטלפונים האחרים.
+Use an email address instead	להשתמש בכתובת אימייל במקום
+Enter the email address you joined with on Buy Me a Coffee, or your exclusive code.	הזינו את כתובת האימייל שבה הצטרפתם ב-Buy Me a Coffee, או את הקוד האישי שלכם.
+Check your exclusive code and try again.	בדקו את הקוד האישי ונסו שוב.
+Code found	נמצא קוד
+Do you want to sign in?	להתחבר?
+Sign in	התחברות

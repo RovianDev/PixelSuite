@@ -113,7 +113,8 @@ final class SuiteApps {
                 for (String pkg : removed) if (installedVersion(c, pkg) < 0) return;
                 if (role && (off.contains(DIALER) || removed.contains(DIALER)))
                     Root.run("cmd role add-role-holder --user 0 android.app.role.DIALER " + DIALER + " >/dev/null 2>&1; true");
-                p.edit().remove("lapse_off").remove("lapse_removed").remove("lapse_dialer_role").apply();
+                HomePlaces.back(p.getString("lapse_places", null));
+                p.edit().remove("lapse_off").remove("lapse_removed").remove("lapse_dialer_role").remove("lapse_places").apply();
                 return;
             }
             StringBuilder cmd = new StringBuilder();
@@ -131,6 +132,7 @@ final class SuiteApps {
                 cmd.append("am force-stop ").append(pkg).append(" >/dev/null 2>&1; pm uninstall -k --user 0 ").append(pkg).append(" >/dev/null 2>&1;");
             }
             if (cmd.length() == 0) return;
+            String places = HomePlaces.now(c, DIALER, PdfHost.APP); if (!places.isEmpty()) p.edit().putString("lapse_places", places).commit();
             if (Root.run(cmd.toString() + " true") == null) return;
             p.edit().putStringSet("lapse_removed", removed).putStringSet("lapse_off", off).putBoolean("lapse_dialer_role", role).apply();
         } catch (Throwable ignored) { }

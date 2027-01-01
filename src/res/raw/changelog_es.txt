@@ -1,3 +1,169 @@
+## v4.0.0
+🎆 **¡Feliz Año Nuevo!** Gracias por un año increíble. Esta es mi mayor actualización hasta ahora, y es mi regalo de Año Nuevo para vosotros.
+
+**💎 Patreon**
+
+🚗 Nuevo Android Auto
+• **Nuevo diseño**: Consigue hoy el nuevo diseño de Android Auto de Google, con mapas que ocupan toda la pantalla y widgets.
+• **Cualquier app en tu coche**: Abre cualquier app del teléfono en la pantalla del coche mientras estás aparcado, como YouTube, un navegador o un juego.
+• **Vista dividida**: Usa dos apps una junto a la otra. Arrastra la línea que las separa para cambiar su tamaño. Se pueden reproducir dos vídeos a la vez.
+• **Vídeo mientras conduces**: Las apps siguen en la pantalla del coche mientras conduces. Está desactivado de forma predeterminada y es bajo tu responsabilidad. Conduce con cuidado.
+• **Tu teléfono en tu coche**: Muestra todo tu teléfono en la pantalla del coche, y lo controlas tocando esa pantalla.
+• **Teclado del coche**: Un teclado hecho para la pantalla del coche, con tus idiomas de Gboard. Puedes cambiar su tamaño y moverlo.
+• **Tarjeta del mapa**: La tarjeta junto al mapa puede mostrar lo que suena en tu teléfono o una app entera.
+• **Mis apps**: Una pestaña solo con las apps que elijas, para que no tengas que recorrerlas todas.
+• **Fijar apps**: Elige qué apps se quedan en la barra del coche y en qué orden.
+• **Reordenar**: Mueve las pestañas, las apps y los contactos favoritos a donde quieras.
+• **Ocultar apps**: Quita las apps que no quieras ver en el coche.
+• **Apps en horizontal**: Elige apps que se abran en horizontal para que llenen la pantalla del coche.
+• **Deslizar entre pestañas**: Desliza a la izquierda o a la derecha para cambiar de pestaña en la lista de apps y en la página del teléfono.
+• **Teclado de marcación en tu coche**: La página del teléfono tiene una pestaña Marcar que abre el teclado al instante, con teclas redondas más fáciles de pulsar.
+• **Botón Atrás**: Añade a la barra del coche un botón Atrás que funciona como el de tu teléfono.
+• **Hotspot automático**: El hotspot se enciende cuando el teléfono se conecta al coche y se apaga cuando te vas.
+• **YouTube sin relleno**: Quita los Shorts y las publicaciones de la comunidad, así solo ves vídeos y listas. Funciona en el coche y en el teléfono.
+• **Tres vídeos por fila**: YouTube muestra tres vídeos uno junto a otro en la vista dividida en lugar de dos.
+• **Sin vibración**: El teléfono no vibra cada vez que tocas la pantalla del coche.
+• **Vista previa en directo**: La página de ajustes muestra la pantalla de tu coche, así ves cada cambio antes de conducir.
+• **Sin actualizaciones sorpresa**: Play Store no puede actualizar Android Auto ni YouTube por su cuenta, porque una versión nueva puede estropear estas funciones.
+
+🧩 Nuevos feeds, Chrome+, Gboard+ y más
+• **Feed de Google en ambos lados**: Abre el feed de Google desde la izquierda o la derecha, en la pantalla de inicio y en la de bloqueo.
+• **Nueva forma de abrir el feed de Google**: He creado una técnica nueva para abrir el feed de Google. Es mucho más fluida y constante que la del propio Google.
+• **Página de feeds**: Los ajustes de tus widgets y del feed de Google están ahora en una sola página.
+• **Feeds más fluidos**: La pantalla sube de forma dinámica hasta 120 Hz solo mientras deslizas hacia el feed de Google, y luego baja para ahorrar batería. Ahora tus widgets también se abren con fluidez desde el primer deslizamiento.
+• **Sincronización de la marcación rápida de Chrome+**: Añade un sitio web a la marcación rápida en un teléfono y aparecerá en tus otros teléfonos.
+• **Iconos de Chrome+**: Los sitios web tienen iconos más nítidos, y un nuevo botón Restablecer icono recupera el original. La foto de tu cuenta también aparece en Chrome.
+• **Gboard+**: El cristal esmerilado es más claro, las teclas pueden ser transparentes y puedes poner < y > junto a la barra espaciadora en la página ?123.
+• **Búsqueda Pixel**: Ahora puedes hacer transparente su fondo también sin Cristal esmerilado.
+• **Pixel PDF**: Amplía y mueve la página en cualquier dirección con dos dedos.
+
+📞 Nuevo Pixel dialer 1.4
+• **Dos líneas**: Si tienes dos SIM, mantén pulsado el botón de llamar para elegir con cuál llamas.
+• **Grabaciones copiadas**: Copia grabaciones antiguas a tu teléfono y aparecerán en la app con su nombre, fecha y duración.
+• **Llamadas de WhatsApp**: Los vídeos de tus llamadas de WhatsApp tienen su propio álbum en la galería.
+• **Grabaciones más rápidas**: La lista se carga en segundos, incluso con miles de grabaciones.
+
+💛 Nueva membresía
+• **Buy Me a Coffee**: Ahora también puedes hacerte miembro allí, por 5 $ al mes o 50 $ al año. Desbloquea las mismas funciones que Patreon.
+• **Desbloqueo automático**: Paga en Buy Me a Coffee con una cuenta de Google que esté en tu teléfono, y Pixel Suite se abre y se desbloquea sola. Funciona en un teléfono a la vez.
+• **Código exclusivo**: Cada miembro de Buy Me a Coffee recibe un código que nunca cambia. Úsalo para volver a iniciar sesión con un toque o para pasarte a un teléfono nuevo.
+• **Fechas de tu membresía**: Mira cuándo te uniste y cuándo se renueva tu membresía.
+• **Telegram para miembros**: Un grupo privado para miembros al que puedes unirte desde la app.
+
+✨ Nuevas funciones
+• **Espacio de trabajo**: Usa cinco apps en una sola pantalla. Una es grande y las otras cuatro funcionan debajo. Toca una app pequeña para cambiarla por la grande. Puedes guardar hasta seis grupos de apps, por ejemplo uno para el trabajo y otro para juegos.
+• **Isla de la cámara**: Tus llamadas, temporizadores, música, linterna y carga aparecen en una pequeña burbuja alrededor de la cámara frontal. Tócala para controlarlos.
+• **Recorte con tres dedos**: Mantén tres dedos en la pantalla, dibuja alrededor de la parte que quieras y guarda o comparte solo esa parte.
+• **Bloqueo táctil**: Bloquea la pantalla táctil mientras un vídeo sigue reproduciéndose, para que tus hijos o unas manos mojadas no pulsen nada. Pulsa el botón de encendido o el de volumen para desbloquearla.
+• **Agitar o girar**: Agita o gira el teléfono dos veces para encender la linterna, o para abrir la cámara o Wallet. Hazlo otra vez para cerrarlo.
+• **Volumen de apps**: Cada app que reproduce sonido tiene su propio control de volumen, así puedes bajar un juego y mantener alta la música.
+• **Hotspot con USB**: Conecta el teléfono a un ordenador para compartir internet y seguir copiando archivos por el mismo cable.
+• **Luz en el borde**: Los bordes de la pantalla brillan cuando llega una notificación. Tú eliges el color.
+• **Mantener root**: Instala una actualización del sistema sin perder el root. Pixel Suite lo repone antes de que reinicies.
+• **Compartir APK**: Mantén pulsada cualquier app de la pantalla de inicio y envía su APK a un amigo.
+
+📶 Nueva barra de estado
+• **Reloj**: Muestra el día o la fecha junto a la hora, cambia su tamaño o ponla en negrita.
+• **Potencia de carga**: Mira con cuántos vatios se carga tu teléfono o cuántos usa, y lo caliente que está.
+• **Estilo de la batería**: Cambia el icono de la batería por un círculo, un círculo con el porcentaje o solo el porcentaje.
+• **Línea de batería**: Una línea fina en la parte superior de la pantalla se acorta a medida que se gasta la batería.
+• **Velocidad de red**: Mira tu velocidad de descarga y subida en directo.
+• **Deslizar para el brillo**: Desliza el dedo por la barra de estado para cambiar el brillo.
+• **Doble toque para apagar la pantalla**: Toca dos veces la barra de estado y el teléfono se bloquea.
+• **Espacio lateral**: Acerca el reloj y los iconos a los bordes o aléjalos de ellos.
+• **Iconos de notificación**: Elige cuántos iconos se muestran antes de convertirse en un punto.
+• **Ocultar iconos**: Quita los iconos que no quieras ver, como Bluetooth, VPN o roaming. El icono de la alarma puede quedarse oculto hasta que falte poco para que suene.
+
+🎛️ Nuevos ajustes rápidos y notificaciones
+• **Imagen arriba**: Pon tu fondo de pantalla o cualquier foto detrás del reloj y los botones.
+• **15 botones nuevos**: Activa y desactiva cosas desde el panel, como Bloqueo táctil, Espacio de trabajo, Volumen de apps, Captura, 5G, Datos móviles y DNS privado.
+• **Distribución de los botones**: Elige cuántos botones y filas ves, su forma y su color.
+• **Color de los controles de volumen**: Dales a los controles de volumen el color que quieras.
+• **Porcentajes**: Mira el brillo y el volumen exactos como un número en los controles.
+• **Datos móviles**: Mira cuántos datos has usado, justo debajo de los botones.
+• **Reproductor multimedia**: Cambia la barra de progreso ondulada por una recta y hace más pequeño el botón del altavoz.
+• **Duración de los avisos**: Elige cuánto tiempo se queda una notificación en la pantalla, de 2 segundos a 1 minuto.
+• **Notificaciones desplegadas**: Las notificaciones se abren del todo por sí solas, así puedes leerlas sin tirar de ellas.
+• **Silencio mientras usas el teléfono**: Las notificaciones no suenan ni vibran mientras usas el teléfono. Las llamadas y las alarmas sí.
+
+🔒 Nueva pantalla de bloqueo
+• **Información de carga**: Muestra los vatios y la temperatura junto al texto de carga.
+• **Pantalla de bloqueo más limpia**: Oculta la barra de estado y la indicación de deslizar para desbloquear.
+• **Sin PIN cada 72 horas**: Android te pide el PIN cada 3 días aunque uses la huella. Esto lo evita.
+• **Sin animación de carga**: Quita la onda que recorre la pantalla cuando enchufas el teléfono.
+
+🔊 Nuevas opciones de sonido
+• **Las teclas de volumen siempre controlan el contenido multimedia**: Cambian el volumen multimedia aunque no se esté reproduciendo nada.
+• **La primera pulsación cambia el volumen**: Normalmente la primera pulsación solo muestra el control. Ahora cambia el volumen al momento.
+• **Pasos de volumen**: Elige cuántas pulsaciones hacen falta para ir de silencio al máximo, para un control más fino.
+• **Mantener para cambiar de canción**: Con la pantalla apagada, mantén pulsado subir volumen para la siguiente canción o bajar volumen para la anterior.
+• **Sin aviso de volumen alto**: Quita el mensaje que te frena cuando subes el volumen de los auriculares.
+
+⚙️ Nuevas opciones del sistema
+• **Deslizar para volver**: Elige qué parte del borde sirve para volver atrás y quita su vibración.
+• **Barra de gestos**: Cambia el tamaño y el color de la línea de la parte inferior de la pantalla.
+• **Velocidad de las animaciones**: Haz las animaciones más rápidas o más lentas.
+• **Rotación**: Deja que la pantalla gire boca abajo y oculta el pequeño botón de girar.
+• **Grabación de pantalla**: Empieza al momento, sin la cuenta atrás de 3 segundos.
+• **Capturas de pantalla**: Hazlas sin sonido y sin la barra de estado en la imagen.
+• **Burbujas**: Elige apps que se abran siempre en una burbuja flotante. Los enlaces también pueden abrirse en una.
+• **Abrir enlaces en cualquier app**: Toca un enlace y elige entre todas las apps que pueden abrirlo.
+• **Menús más limpios**: Quita las apps que nunca usas del menú de compartir, del menú Abrir con y del menú de texto.
+• **Ocultar apps de recientes**: Las apps que elijas no aparecen en tus apps recientes.
+• **Apagado automático**: Bluetooth, Wi-Fi y el hotspot se apagan solos cuando no ha habido nada conectado durante un rato.
+• **Botones de Wi-Fi y Bluetooth**: Android los vuelve a encender al día siguiente. Ahora, si los apagas, se quedan apagados.
+• **Mantener los widgets al día**: Los widgets ya no se quedan vacíos tras actualizar una app, y siguen el modo claro y oscuro.
+• **Menos ventanas emergentes**: Oculta los mensajes de batería baja, del registro del dispositivo y del portapapeles.
+• **El ahorro de batería mantiene tu tema**: El teléfono sigue en modo claro cuando se activa el ahorro de batería.
+• **Tocar a través de superposiciones**: Los botones siguen funcionando cuando una app, como un filtro de luz azul, cubre la pantalla.
+• **App Ajustes**: Añade «Nunca» al tiempo de espera de la pantalla y muestra más detalles de cada app.
+
+🔄 Cambios
+• **Sin molestias**: Ahora silencia todo el teléfono, incluido el contenido multimedia. Solo suenan las alarmas.
+• **Versiones seguras**: Si una app tiene una versión que no he probado, aparece como No seguro en rojo, con un enlace en verde a la versión segura.
+• **Bloqueo de controles**: Toca el candado de cualquier control deslizante para no moverlo sin querer al desplazarte.
+• **Ajustes más sencillos**: He reescrito más de cien nombres y descripciones, y ya no hace falta tocar una flecha para ver las opciones de una función.
+
+🎨 Más rápido y fluido
+• **Pixel Suite**: Las páginas se abren casi al instante y la app usa menos memoria.
+• **Páginas con rebote**: Cada página y lista cede arriba y abajo y vuelve con un rebote.
+• **Carpetas**: Sus menús se abren y se cierran con la misma fluidez que los de las apps.
+• **Revisión de estado**: Comprueba cada función nueva y te avisa si la actualización de una app estropea alguna.
+
+🛠️ Correcciones de Patreon
+• **Inicio de sesión**: Corrige un problema por el que tenías que volver tú mismo a Pixel Suite después de iniciar sesión.
+• **Inicio de sesión**: Corrige un problema por el que, en raras ocasiones, tus funciones seguían bloqueadas después de iniciar sesión.
+• **Pantalla de inicio**: Corrige un problema por el que Pixel dialer y Pixel PDF perdían su sitio cuando volvías a unirte.
+• **Gboard+**: Corrige un problema por el que el teclado esmerilado cambiaba de color al abrirse o cerrarse.
+• **Gboard+**: Corrige un problema por el que algunas de sus funciones desaparecían después de reiniciar.
+• **Chrome+**: Corrige un problema por el que el Chrome más reciente mostraba dos barras en la parte inferior.
+• **Chrome+**: Corrige un problema por el que volver atrás desde un sitio web cerraba Chrome.
+• **Chrome+**: Corrige un problema por el que un sitio web seguía en la marcación rápida después de moverlo a una carpeta.
+• **Búsqueda Pixel**: Corrige un problema por el que los cálculos largos como 2500-120-35 no daban respuesta.
+• **Búsqueda Pixel**: Corrige un problema por el que los contactos favoritos mostraban letras en lugar de sus fotos.
+• **Pixel dialer**: Corrige un problema por el que las llamadas de WhatsApp abrían WhatsApp pero nunca empezaban.
+• **Pixel dialer**: Corrige un problema por el que las grabaciones antiguas no se reproducían o no se podían compartir.
+• **Pixel dialer**: Corrige un problema por el que no aparecían las grabaciones guardadas en otras carpetas.
+• **Pixel dialer**: Corrige un problema por el que el botón de sonido mostraba Teléfono con un reloj o unos auriculares conectados.
+• **Pixel dialer**: Corrige un problema por el que la burbuja de llamada se quedaba encima de la pantalla de llamada.
+• **Pixel dialer**: Corrige un problema por el que el nombre de un contacto nuevo tardaba en aparecer en tus llamadas.
+
+🛠️ Corregido
+• **No me molestes**: Corrige un problema por el que las llamadas de WhatsApp seguían sonando con versiones más nuevas de WhatsApp.
+• **No me molestes**: Corrige un problema por el que, al devolver la llamada a un número bloqueado, se preguntaba qué app usar.
+• **Copia y restauración**: Corrige un problema por el que no se podía restaurar una app si su copia tenía otra firma.
+• **Pulsar dos veces el botón de encendido**: Corrige un problema por el que la primera pulsación apagaba la pantalla.
+• **Bloqueador de Play Store**: Corrige un problema por el que mostraba un número incorrecto de apps bloqueadas.
+• **Carpetas**: Corrige un problema por el que una carpeta y su menú tenían colores distintos tras la actualización de diciembre.
+• **Grabador de pantalla**: Corrige un problema por el que «Vídeo guardado» aparecía un momento con el color equivocado.
+• **Mensajes emergentes**: Corrige un problema por el que los mensajes pequeños se veían grises al aparecer.
+• **Ajustes**: Corrige un problema por el que el interruptor «Usar esta SIM» parpadeaba al desplazarse.
+• **Privacidad y seguridad**: Corrige un problema por el que la página se cerraba sola en teléfonos sin bloqueo de pantalla.
+• **Revisión de estado**: Corrige un problema por el que, en raras ocasiones, no detectaba problemas después de reiniciar.
+• **Árabe, persa y hebreo**: Corrige un problema por el que las palabras de algunos textos estaban en el orden equivocado.
+
+Las opciones nuevas están desactivadas hasta que las actives. Reinicia el teléfono después de instalar.
+
 ## v3.2.8
 ✨ Novedades
 • **La Cámara Pixel conserva tus ajustes manuales**: la velocidad de obturación, el ISO, el enfoque, el balance de blancos, la exposición y las sombras se quedan como los dejaste al volver a abrir la cámara. Se acabó volver a poner 1/60 cada vez bajo luces que parpadean. Vuelve un ajuste a Automático en la cámara para olvidarlo. (Varios › Cámara Pixel)
@@ -33,248 +199,5 @@ Instala sobre tu versión actual y reinicia.
 
 🧪 Intento de corrección
 • **Doble toque para bloquear** apagaba la pantalla mientras escribías el PIN en la pantalla «Se necesita el PIN para mayor seguridad» (incidencia n.º 5 de GitHub). (Gestos › Tocar o doble toque para activar)
-
-Instala sobre tu versión actual y reinicia.
-
-## v3.2.6
-🔄 Cambios en el menú al mantener pulsado
-• **Abrir ambas a la vez** y **Un solo panel** ya no están: quería quitarlas en la 3.2.5, pero olvidé sacarlas de esa versión. Ahora todos los menús al mantener pulsado usan las tarjetas separadas del Lanzador Pixel, con tu estilo. (Estaban en Lanzador Pixel › Menú al mantener pulsado)
-• **Sección de Pixel Suite**: su interruptor está ahora junto a **Accesos directos de Pixel Suite**, arriba de la página, y está activado para todos. Desactívalo y los accesos directos de Pixel Suite aparecen sin más en la lista del menú. (Lanzador Pixel › Menú al mantener pulsado)
-
-🐞 Correcciones de Pixel Suite
-• **Bloqueador de Play Store**: con **Desbloquear apps OEM** activado, puedes desmarcar WhatsApp y dejar que se actualice. Se quedaba bloqueado y no se podía desmarcar mientras **Bloquear llamadas de WhatsApp** estaba activado. (Bloqueador OTA y de Store › Bloqueador de Play Store › Seleccionar apps)
-• **Persa, árabe, hebreo**: en las páginas de Pixel Suite, el texto de cada opción vuelve a estar junto a su icono en lugar de quedar debajo.
-
-Instala sobre tu versión actual y reinicia.
-
-## v3.2.5
-Revisión de estado, un menú al mantener pulsado que ordenas tú, la sincronización con Keep a tu manera y una tarjeta de llamada que se queda arriba en Marcador Pixel, Google Wallet en el botón de encendido y muchas correcciones.
-
-✨ Novedades
-• **Revisión de estado** (al final de la página principal de Pixel Suite): cada función se revisa sola, así ves de un vistazo qué funciona en tu teléfono (verde), qué no (rojo), qué no admite tu versión de la app (amarillo) y tus funciones de Patreon (azul). Toca una función para ver dónde se ejecuta. ¿La probaste tú y va bien? Toca el **!** junto a ella y elige **Marcar como normal**. Los problemas que arregla una actualización desaparecen solos en cuanto la instalas. También te avisa cuando LSPosed está en modo seguro.
-• **Compartir informe**: ¿algo no funciona? Solo toca **Compartir informe** y envíalo. Es un único archivo con todo lo necesario para arreglarlo, incluidos los registros de LSPosed y el registro completo del sistema, así que no hay nada que compartir desde LSPosed, y ves lo que está haciendo mientras prepara el archivo (Recopilando el registro del sistema…, Extrayendo el APK…).
-• **¿Encontraste un fallo? Cuéntamelo en Telegram**: comparte siempre los problemas y fallos, con tu informe, en **[Bug reports](https://t.me/RovianDev/5)**, y pregunta lo que quieras en **[Help](https://t.me/RovianDev/7)**.
-• **Solo lo necesario**: el informe solo contiene registros relacionados con las correcciones, y no se recopilan datos ni información personal. Cuando una función deja de ir con tu versión de una app, el APK de esa app va incluido para poder arreglarlo; lo decide el interruptor **Compartir el APK de la app cuando haga falta**, que queda activado para tu primer informe.
-• **Ordena tu menú al mantener pulsado**: dos listas, Accesos directos de Pixel Suite y Accesos directos de Pixel launcher (Información de la app, Pausar app, Widgets, Quitar, Burbuja). Cada acceso directo tiene un interruptor para ocultarlo y un asa para arrastrarlo a su sitio. (Lanzador Pixel › Menú al mantener pulsado)
-• **Sección de Pixel Suite**: mantén los accesos directos de Pixel Suite en su propia sección del menú; tócala para abrirla o cerrarla, y elige si puede quedarse abierta junto con Atajos. (Lanzador Pixel › Menú al mantener pulsado)
-• **Abre Google Wallet pulsando dos veces el botón de encendido**: solo elige **Wallet (original)**. (Botones › Pulsar dos veces el botón de encendido)
-
-💎 Patreon
-• **Marcador Pixel: sincronización con Keep a tu manera**: un solo interruptor: activado, la nota va a Keep sola; desactivado, solo cuando tocas el icono de sincronizar de la nota. Cada nota tiene un icono de sincronizar y una papelera, y la papelera pregunta "Delete from Keep note?", así decides si Keep conserva su copia. Tus notas se quedan siempre en Marcador Pixel, y una sincronización tarda menos de 2 segundos. (Marcador Pixel › Settings › Sync to Keep automatically / manually)
-• **Keep muestra cuándo se está sincronizando**: el icono de Keep lleva una marca de pausa y "Sincronizando notas del marcador" mientras Marcador Pixel escribe una nota, y vuelve a abrirse en cuanto termina.
-• **Marcador Pixel: tu llamada se queda arriba**: una llamada entrante o en curso aparece en el panel de notificaciones como la misma tarjeta con sus botones (contestar con altavoz, rechazar, contestar, sonido, colgar), por encima de cualquier otra notificación.
-• **Marcador Pixel: elige dónde oyes la llamada**: mantén pulsado el botón de sonido y Teléfono, Altavoz y tu reloj o auriculares salen de él; toca uno o desliza hasta él. O dale a tu reloj su propio botón en lugar de En espera. (Marcador Pixel › Settings › Sound during calls)
-• **Marcador Pixel: contesta con altavoz**: la tarjeta de llamada tiene un botón de altavoz junto a Contestar. Tócalo para contestar con el altavoz, o mantenlo pulsado para elegir tu reloj.
-• **Marcador Pixel: ordena los botones de llamada**: mueve Silenciar, Teclado, Notas, En espera, Sonido y Grabar donde quieras. (Marcador Pixel › Settings › In-call buttons)
-• **Feed de widgets**: tirar hacia abajo para abrir Búsqueda Pixel se siente más limpio: el botón de menú sigue tu dedo, y la búsqueda se abre desde él en un solo movimiento suave al soltar. Funciona desde cualquier punto del feed, incluso desde la fecha o el tiempo.
-• **Marcador Pixel**: deslizar los botones de búsqueda y del teclado para ocultarlos (y traerlos de vuelta) es más fluido: siguen tu dedo sin aplastarse y se recogen en un movimiento limpio al soltar.
-• **Marcador Pixel**: fluido en pantallas de 120 Hz, sin pequeños tirones al abrir y cerrar cosas.
-• **Marcador Pixel**: el botón de sonido cambia en el instante en que lo tocas, por rápido que toques.
-
-🪄 Pulido
-• **Estilo de superficie original**: los menús de carpetas, Un solo panel y el menú de la pantalla de inicio usan el mismo color de tarjeta que los menús propios del Lanzador Pixel.
-• **Menú de la pantalla de inicio**: borde de Cristal esmerilado, como los demás menús.
-• **Ajustes de Pixel Suite en el menú de la pantalla de inicio**: actívalo o desactívalo con el nuevo interruptor en la parte superior de la página Lanzador Pixel, junto al título. (Lanzador Pixel)
-• **Página Menú al mantener pulsado** ordenada: sus opciones se agrupan según lo que mantienes pulsado (apps, accesos directos de apps, carpetas, pantalla de inicio). (Lanzador Pixel › Menú al mantener pulsado)
-• **Avisos**: un mensaje que ocupa dos líneas queda centrado.
-
-🛠️ Correcciones de Patreon
-• **Feed de Google** (fallos del propio Google, corregidos como parte del apoyo en Patreon): deslizar de vuelta a la pantalla de inicio justo después de abrir el feed funciona siempre, de forma fluida y sin que el feed se recargue, y en los idiomas de derecha a izquierda el gesto para volver va en la dirección correcta. Deslizar hacia el feed ya no oscurece la pantalla de inicio ni muestra un panel blanco antes de que aparezcan las tarjetas, y el feed se mueve como el Feed de widgets: sigue tu dedo, con la misma animación al soltar. Todos los cambios de Pixel Suite en el feed de Google ahora son parte de Patreon; sin él, el feed funciona exactamente como lo hizo Google.
-• **Feed de Google en los aspectos oscuros**: al abrirlo justo después de que se inicie la app de Google, ya no aparece por un instante una página negra vacía; las tarjetas aparecen con un fundido suave.
-• **Chrome+**: haz una captura de pantalla en Chrome y la opción de **captura con desplazamiento** está siempre, incluso después de que Chrome haya estado en segundo plano (un fallo del propio Chrome, corregido como parte del apoyo en Patreon).
-• **Gboard+**: los accesos directos bajo la barra de herramientas ya no desaparecen después de copiar algo o cambiar de idioma con el globo, y el icono del portapapeles abre el portapapeles aunque haya texto copiado, una contraseña u otra sugerencia sobre el teclado.
-• **Feed de widgets en la pantalla de bloqueo**: desbloquear con un patrón vuelve a funcionar mientras el feed está activado.
-• **Búsqueda Pixel**: la calculadora resta (1318-896), mover las pestañas en Qué buscar ya no cierra Pixel Suite, los iconos de la barra de estado toman el color de la pantalla de inicio en cuanto se cierra la búsqueda, y el panel Editar barra de búsqueda ya no se abre con una fila cortada por la mitad.
-• **Marcador Pixel**: cambiar entre Teléfono, Altavoz y tu reloj o auriculares siempre llega a donde tocaste, el botón del teclado se cierra sin que asome su borde, después de pasar una llamada al reloj puedes volver al teléfono, la barra de búsqueda y ambos botones son negros en el tema Negro y en Súper Oscuro, y buscar un nombre en árabe ya no separa sus letras.
-• **Pixel PDF**: Smart Scan nunca guarda ni comparte un PDF en blanco, y la lista de PDF ya no se desplaza hasta un gran espacio vacío.
-• **Bloqueador de anuncios**: "Bloquear anuncios en todas las apps" se queda activado cuando lo activas.
-• **Patreon**: después de cerrar sesión y volver a entrar, Grabación de llamadas y Ocultar anuncios en el feed de Google vuelven a estar como los tenías.
-
-🐞 Correcciones de Pixel Suite
-• **Cristal esmerilado sigue los colores de tu tema**: cada superficie esmerilada (avisos, barras de búsqueda, píldoras, carpetas, menús, paneles, la franja de arriba del cajón de apps y el suave degradado arriba y abajo de las páginas) toma el color de tu tema en lugar de un tono azul fijo. Súper Oscuro sigue siendo negro puro.
-• **Barra de estado**: el reloj y los iconos ya no parpadean en blanco un momento al pasar de una página a otra, en cualquier app.
-• **Bloqueador de Play Store**: las apps con una actualización pendiente vuelven a mostrarla (la versión instalada como Segura en verde, la nueva como No segura en rojo).
-• **Pulsar dos veces bajar volumen**: la cámara ya no se queda oculta detrás de la pantalla de bloqueo de vez en cuando. (Botones › Pulsar dos veces bajar volumen)
-• **Carpetas del cajón de apps**: una carpeta arrastrada a la pantalla de inicio conserva sus apps después de reiniciar, y un gesto para volver cancelado ya no cierra la carpeta abierta.
-• **Menú al mantener pulsado**: con Un solo panel, el menú de una app situada arriba en la pantalla de inicio se abre debajo de la app y no debajo de la barra de estado; un menú abierto sobre un resultado de búsqueda ya no queda detrás del teclado; todos los menús tienen el mismo color en cada aspecto, negro puro en Súper Oscuro. Con Un solo panel desactivado, ya no aparece una sombra oscura sobre los iconos detrás de los huecos entre las tarjetas, y los bordes de las tarjetas ya no parpadean cuando una se abre o se cierra.
-• **Grabación de pantalla**: el mensaje "Vídeo guardado" vuelve a leerse en modo claro y combina con tu aspecto.
-• **Google Fotos**: en el tema claro, el mensaje "Guardando vídeo…" del editor es claro y se lee bien (era oscuro con texto negro).
-• **Cambio de idioma**: los nombres de las apps en la pantalla de inicio y en el cajón de apps siguen el nuevo idioma al momento.
-• **Árabe, persa, hebreo**: en el menú al mantener pulsado, Forzar detención, Cambiar icono, Cambiar nombre, Bloquear app y Crear carpeta ya no se escriben encima de sus iconos, los menús de carpetas tienen sus iconos a la derecha y las listas de opciones van de derecha a izquierda.
-• **App Pixel Suite**: en el tema claro, el reloj y los iconos de la barra de estado ya no se vuelven blancos e ilegibles mientras hay un panel de opciones abierto.
-
-Instala sobre tu versión actual y reinicia.
-
-## v3.2.2
-Elige lo que muestra tu menú al mantener pulsado, Un solo panel, accesos directos para Marcador Pixel y Pixel PDF, menús más fluidos en el cajón de apps y muchas correcciones.
-
-✨ Novedades
-• **Tu menú, a tu manera**: elige lo que aparece al mantener pulsada una app, una carpeta o la pantalla de inicio. Solo activa Borrar insignia, Forzar detención, Cambiar nombre de carpetas, Ordenar carpetas o Ajustes de Pixel Suite. (Lanzador Pixel › Menú al mantener pulsado)
-• **Un solo panel**: ¿prefieres el menú original del Lanzador Pixel? Solo desactiva Un solo panel: Información de la app, Pausar app y Burbuja vuelven como filas propias, y los accesos directos de una app tienen su propia tarjeta como en Google, todo con tu estilo. (Lanzador Pixel › Menú al mantener pulsado)
-• **Todo en un mismo lugar**: ocultar los accesos directos de las apps (en la pantalla de inicio o en el cajón de apps) y Ocultar Lista de apps pasan a la página Menú al mantener pulsado, junto a las opciones del menú y Un solo panel. (Lanzador Pixel › Menú al mantener pulsado)
-
-💎 Patreon
-• **Accesos directos de Marcador Pixel**: mantén pulsado el icono de Marcador Pixel para llamar al instante a un favorito, o abrir el teclado, Grabaciones, Llamadas o Contactos. Tus favoritos también aparecen en la búsqueda del lanzador.
-• **Accesos directos de Pixel PDF**: mantén pulsado el icono de Pixel PDF para ir directo a Escaneo inteligente, Imagen a PDF, Unir PDF o tus archivos.
-
-🪄 Pulido
-• **Menús más fluidos en el cajón de apps**: con Cristal esmerilado activado, mantener pulsada una app en el cajón de apps es mucho más fluido.
-• **Aviso de huella**: al bloquear o desbloquear una app o carpeta, el aviso sigue tu estilo: cristal esmerilado con bordes, negro en Modo Súper Oscuro. (Privacidad y seguridad › Bloqueo de apps y carpetas)
-• **Menú de carpetas**: cada icono combina con los colores del menú.
-
-🐞 Correcciones de Pixel Suite
-• **Pulsar dos veces bajar volumen (seguridad)**: con el teléfono bloqueado, siempre abre la cámara bloqueada, y Atrás vuelve a la pantalla de bloqueo. Antes, justo después de apagar la pantalla, podía abrir la cámara normal, y Atrás iba a la pantalla de inicio sin tu PIN. (Botones › Pulsar dos veces bajar volumen)
-• **Atrás cierra primero el menú**: con el menú de una app abierto en la pantalla de inicio, en una carpeta o en el cajón de apps, Atrás cierra solo el menú, y otro Atrás cierra la carpeta o el cajón.
-• **Los menús ya no tapan la app que mantienes pulsada**, ni siquiera en la segunda fila de una carpeta.
-• **Ocultar barra de búsqueda** solo oculta la barra de Google, y Búsqueda Pixel se queda, incluso después de reiniciar el lanzador. (Lanzador Pixel › Ocultar barra de búsqueda)
-• **Búsqueda Pixel** mantiene el tema que eliges: Oscuro sigue oscuro incluso con Modo Súper Oscuro. (Apps de Pixel Suite › Búsqueda Pixel)
-• **Pantalla de bloqueo**: tocar el reloj, la alarma, el tiempo o la fecha no hace nada con el teléfono bloqueado, y un doble toque apaga la pantalla. (Gestos › Tocar o doble toque para activar › Comportamiento de la pantalla de bloqueo › Pixel Suite)
-• **Doble toque para activar**: tocar el reloj, la alarma o el tiempo en la pantalla siempre activa ya no los abre, y tocar para activar funciona justo después de apagar la pantalla con un doble toque.
-• **Doble toque para apagar** ya no apaga la pantalla si tocas dos veces el icono de huella.
-• **Grabación de pantalla**: los botones X e Iniciar ya no saltan al abrirse el panel, y todo el texto está centrado.
-• **Bloquear app** y **Bloquear carpeta** solo aparecen en los menús con Bloqueo de apps y carpetas activado. (Privacidad y seguridad › Bloqueo de apps y carpetas)
-
-Instala sobre tu versión actual y reinicia.
-
-
-## v3.2.1
-Compatibilidad total con la actualización de noviembre, Búsqueda Pixel, Marcador Pixel, Pixel PDF, un menú de carpetas en la pantalla de inicio, Forzar detención, Comprobación del teléfono y muchas correcciones.
-
-📱 Actualización de noviembre
-• **Android 17 QPR2 (actualización de noviembre)**: Pixel Suite funciona en la nueva versión, y las versiones anteriores siguen funcionando como antes. La actualización rompió todo esto, y ya vuelve a funcionar:
-• **Modo Súper Oscuro**: negro de verdad otra vez en el panel de notificaciones, el cajón de apps, las carpetas y en todo lo demás donde se aplica, también tras reiniciar, y sin pantalla gris al desbloquear. (Temas › Modo Súper Oscuro)
-• **Menús de apps**: al mantener pulsada una app en la pantalla de inicio o en el cajón de apps, su menú se abre siempre, como un solo panel esmerilado con su borde, sus accesos directos y las opciones de Pixel Suite.
-• **Carpetas**: las carpetas de la pantalla de inicio se abren con el mismo aspecto esmerilado, desenfoque y borde que las del cajón de apps, y vuelve el efecto al quitar una carpeta.
-• **Varios iconos a la vez**: al soltar varios iconos elegidos sobre Quitar se quitan todos (Deshacer los recupera todos), y moverlos a otra página ya no deja los originales atrás.
-• **Capturas de pantalla**: vuelve el sonido del obturador, siguiendo el volumen del tono de llamada.
-• **Bloqueo de apps y carpetas**: una app bloqueada pide tu huella antes de abrirse y no después, y quitar una app o carpeta bloqueada de la pantalla de inicio vuelve a pedir tu huella.
-• **Doble toque para bloquear**: tocar dos veces la alarma, el tiempo o la fecha en la pantalla de bloqueo apaga la pantalla en vez de abrirlos, y tocar tu PIN ya no apaga la pantalla. (Gestos › Tocar o doble toque para activar › Comportamiento de la pantalla de bloqueo › Pixel Suite)
-• **Panel de grabación de pantalla**: se abre limpio, sin que se vean los Ajustes rápidos detrás, sin destellos ni tarjeta pálida, y con sus botones en su sitio.
-• **Menú de compartir**: las apps para compartir ocultas vuelven a quedarse ocultas, y vuelve el botón Editar al compartir desde Google Fotos.
-• **Avisos**: "Video guardado", "Video eliminado" y otros avisos del sistema vuelven a ser una sola píldora que sigue tu tema, Super Dark incluido.
-• **También de vuelta**: la fila de Pixel Suite y su icono en el menú al mantener pulsada la pantalla de inicio, el estilo de la solicitud de huella, las formas de los iconos, Borrar todo para pares de apps y ocultar accesos directos en los menús del cajón de apps.
-
-✨ Novedades
-• **Nueva animación para Pixel Suite**: las páginas, los diálogos y los menús se abren y cierran con una animación totalmente nueva, mucho más fluida y creada con nuevas técnicas.
-• **Comprobación del teléfono**: toca el **!** arriba a la izquierda de la página principal para ver tu teléfono, la versión de Android y la actualización de seguridad, y si Pixel Suite es **Seguro**, está **Sin probar** o es **No seguro** en él, con enlaces rápidos al Bloqueador OTA y a Telegram.
-• **Menú de carpetas en la pantalla de inicio**: mantén pulsada una carpeta para cambiarle el nombre, ordenarla (A–Z o tu propio orden), bloquearla o quitarla, con el mismo menú que las carpetas del cajón de apps.
-• **Forzar detención**: mantén pulsada cualquier app y elige Forzar detención para cerrarla por completo.
-• **Ocultar los accesos directos de apps en la pantalla de inicio, en el cajón de apps o en ambos**. (Lanzador Pixel › Accesos directos de apps)
-• **Apps en pausa**: al mantener pulsada una app que pausaste se abre su menú con sus accesos directos.
-• **Versiones seguras y no seguras**: cuando una app tiene una actualización esperando, tu versión instalada aparece como Seguro en verde y la que espera como No seguro en rojo. Toca la versión segura para descargar exactamente esa versión. (Bloqueador OTA y de Store › Bloqueador de Play Store)
-• **Ocultar Lista de apps** del menú que aparece al mantener pulsado un espacio vacío de la pantalla de inicio. (Lanzador Pixel › Ocultar Lista de apps)
-• **Ocultar la pista de deslizar hacia arriba**: se acabó la pista tras varios intentos fallidos de abrir el cajón de apps. (Cajón de apps › Ocultar la pista de deslizar hacia arriba)
-• **Segundos en el reloj de la barra de estado**. (Varios › Segundos en la barra de estado)
-• **Empieza de cero**: en una instalación nueva todas las funciones empiezan desactivadas, así activas solo lo que quieras. Al actualizar se mantienen tus ajustes.
-
-💎 Patreon
-• **Apps de Pixel Suite**: Búsqueda Pixel, Marcador Pixel y Pixel PDF, en los que llevo mucho tiempo trabajando, por fin están aquí, todos en un solo lugar. (Apps de Pixel Suite)
-• **Búsqueda Pixel**: sustituye por completo la inútil barra de búsqueda de Google por una que de verdad busca en tu teléfono. Apps, contactos, ajustes y archivos, todo encontrado en el teléfono (solo las búsquedas web salen a internet). Incluso encuentra palabras y números dentro de tus PDF y de tus archivos de Word, Excel y PowerPoint. Mantén pulsada la barra para cambiar su tamaño, colores, tema y botones. (Apps de Pixel Suite › Búsqueda Pixel)
-• **Búsqueda Pixel, todo incluido**: Favoritos y contactos favoritos tras el corazón, conversión de divisas con banderas, una calculadora que también convierte unidades (como 5 km a millas), apps destacadas y búsquedas recientes, pines y un botón de buscador en la barra, las sugerencias de palabras de tu teclado, animaciones de cierre que eliges con una vista previa en vivo y un widget para la pantalla de inicio. Los archivos muestran cuándo cambiaron por última vez y aparecen en cuanto se añaden; mantén pulsado uno para compartirlo, verlo en su carpeta o eliminarlo.
-• **Búsqueda Pixel en el Feed de widgets**: los dos funcionan juntos. Desliza hacia abajo en el Feed de widgets y Búsqueda Pixel se abre sobre el feed difuminado. (Feed de widgets › Búsqueda Pixel) También funciona en la pantalla de bloqueo, donde los cálculos y las divisas funcionan sin desbloquear. (Feed de widgets › flecha junto a Búsqueda Pixel › Buscar en la pantalla de bloqueo)
-• **Marcador Pixel**: una app de teléfono completa hecha para Pixel Suite. Graba todas las llamadas automáticamente, ambos lados, con la calidad que elijas, y también **graba las llamadas de voz y video de WhatsApp**, guardadas como un video de la llamada con el sonido de ambos lados. Las notas que escribes durante una llamada se guardan en Google Keep, una nota por persona. Pestañas de Favoritos, Llamadas, Contactos y Grabaciones, contesta con un toque o deslizando, y el estilo de Pixel Suite, Super Dark incluido. (Apps de Pixel Suite › Marcador Pixel) ***(Grabar a alguien sin que lo sepa puede ser ilegal donde vives. Tú eres responsable de tus grabaciones y de cómo las usas, no RovianDev.)***
-• **Pixel PDF**: una app de PDF completa. Escanea documentos y carnés de identidad, convierte imágenes y archivos de Word y PowerPoint en PDF, y los PDF en Word, PowerPoint o JPG. Une, comprime, bloquea y desbloquea PDF, añade texto, firma y dibuja en ellos, imprímelos y abre PDF desde otras apps. (Apps de Pixel Suite › Pixel PDF)
-• **Feed de widgets en la pantalla de bloqueo** con la actualización de noviembre: la pantalla de bloqueo se mueve como una página y puedes abrir el feed deslizando desde casi cualquier sitio, incluso debajo de una notificación, sin bajar el panel ni activar el teclado del PIN, la flecha de atrás o el sensor de huellas. Rebota como en la pantalla de inicio al asentarse y al deslizar más allá de los widgets. (Feed de widgets)
-• **Pantalla de bloqueo y huella**: al salir del Feed de widgets, el icono de huella aparece al instante (nunca un candado) y tu huella desbloquea enseguida. Tocar el punto de la huella justo después de usar el feed no desbloquea por error.
-
-🛠️ Correcciones de Patreon
-• **Feed de widgets en la pantalla de bloqueo**: con el teclado del PIN abierto, deslizar de lado ya no mete el feed detrás, y el feed ya no vuelve a bloquear el teléfono justo después de desbloquearlo con la huella.
-• **Gboard+**: tocar el icono del portapapeles vuelve a funcionar justo después de copiar algo, las teclas vuelven al cerrar el panel de herramientas, el dictado funciona en árabe y otros idiomas y ya no deja la barra vacía y azul, los deslizamientos ya no pulsan botones de la barra ni bloquean el gesto de atrás, y el teclado flotante mantiene su diseño, también arriba de la pantalla, con esquinas redondeadas y una barra que lo llena.
-• **Chrome+**: las pestañas se abren sin espera tras el toque, la imagen de una pestaña ya no se funde sobre una página en blanco, y una pestaña dormida conserva su imagen hasta que la página se dibuja.
-
-🐞 Correcciones de Pixel Suite
-• **Autocompletar OTP**: el código aparece al principio de la fila de sugerencias del teclado, nunca arriba de la pantalla ni sobre la sugerencia de código de Google. Funciona con el teclado flotante, desaparece cuando escribes el código y también encuentra códigos hechos solo de letras.
-• **Compartir en Telegram** vuelve a Pixel Stack, Pixel Blast y Pixel Siege: después de una partida, comparte tu puntuación en el grupo de Telegram.
-• **Pantalla de bloqueo**: deslizar de lado o en diagonal ya no baja un momento el panel de notificaciones.
-• **Teclado del PIN**: deslizar sobre un número ya no lo deja resaltado.
-• **Carpetas del cajón de apps**: el menú al mantener pulsado queda justo al lado de la carpeta, incluso cerca del final del cajón.
-• **No me molestes**: "No se pudo contactar con tu reloj" ya no aparece sin un Pixel Watch con LTE ni con esa opción desactivada.
-
-Instala sobre tu versión actual y reinicia.
-
-
-## v3.2.0
-Feed de widgets, Autocompletar OTP, Bloquear llamadas de WhatsApp, un Pixel Arcade mucho más grande, vídeos de las funciones y muchas correcciones.
-
-✨ Novedades
-• **Autocompletar OTP**: los códigos de un solo uso de SMS, apps de chat y correo (Outlook incluido) aparecen sobre el teclado y se rellenan con un toque, o solos si lo activas. También funcionan los códigos con letras y números. (Autocompletar OTP)
-• **Bloquear llamadas de WhatsApp**: con No me molestes activado, las llamadas de WhatsApp nunca suenan y quien llama ve No se puede llamar. Una notificación te dice quién llamó, con un botón Llamar para devolverle la llamada. Las llamadas bloqueadas siguen apareciendo en la pestaña Llamadas de WhatsApp, y los mensajes y tus propias llamadas funcionan como siempre. (No me molestes)
-• **USB arriba**: la notificación de USB se queda fija arriba y elige Transferencia de archivos cuando el teléfono está desbloqueado, con la depuración USB justo debajo. (Varios › USB arriba)
-• **Modos USB rápidos**: cambia a Transferencia de archivos sin huella ni PIN, siempre que el teléfono esté desbloqueado. (Varios › USB arriba)
-• **A salvo de actualizaciones**: una opción que funciona dentro de una app (como Bloquear llamadas de WhatsApp) impide que esa app se actualice mientras está activada, para que una actualización no la rompa. (Bloqueador OTA y de Store › Bloqueador de Play Store)
-• **Listas de apps**: las listas donde eliges apps ahora tienen una barra de búsqueda de verdad y una casilla Seleccionar todo.
-• **Ámbito de LSPosed**: External Storage y WhatsApp ahora aparecen como recomendados, porque Archivos y Bloquear llamadas de WhatsApp los necesitan.
-• **En horizontal**: las páginas de Pixel Suite ahora se adaptan al teléfono girado de lado.
-• **Vídeos de las funciones**: cada página de función empieza ahora con un vídeo corto que muestra lo que hace.
-
-💎 Patreon
-• **Feed de widgets**: tu propia página de widgets junto a la pantalla de inicio y la pantalla de bloqueo. Añade widgets desde el selector de siempre, muévelos y cambia su tamaño, y elige su lado y su transparencia. Deja el feed de Google en el otro lado, o quítalo. En la pantalla de bloqueo, los widgets pueden abrir las apps que elijas sin desbloquear, así que elige con cuidado. (Feed de widgets)
-• **Pestañas de Chrome+**: abrir una pestaña ahora siempre hace un zoom suave en vez de un fundido, y al volver a la cuadrícula de pestañas, la pestaña conserva su marco entero mientras se encoge hasta su sitio, a la máxima tasa de fotogramas. Los colores siguen a la pestaña, y la tarjeta de tu pestaña actual nunca queda cortada por la barra inferior. (Chrome+)
-• **Atrás y adelante en Chrome+**: las flechas de la barra inferior siguen el historial de la página, así que una flecha atenuada significa que no hay adónde ir. (Chrome+)
-• **Selector de pestañas de Chrome+**: más espacio entre los botones de más y el grupo de pestañas en la barra inferior. (Chrome+)
-• **Teclas árabes de Gboard+**: las letras ر y ى ahora intercambian su lugar en la tercera fila para escribir más fácil, como pidió un miembro de Patreon. (Gboard+)
-
-🛠️ Correcciones de Patreon
-• **Chrome+**: el botón del complemento fijado ya no desaparece mientras se desplaza una página, el círculo de carga ya no se queda en el feed de la página de nueva pestaña, y la barra inferior se queda abajo en la página de pestañas inactivas, y un sitio que abres desde una carpeta de la marcación rápida vuelve a abrirse en la misma pestaña, así que al volver atrás llegas a la página de nueva pestaña en lugar de salir de Chrome.
-• **Gboard+**: los códigos, el autocompletado y el texto copiado vuelven a aparecer sobre el teclado con Ocultar chips de sugerencias activado. Los atajos de la barra de herramientas ya no dejan de responder, «¿Borrar el portapapeles?» ya no cierra el teclado en Chrome, el chip del texto copiado ya no se sale del borde, y la flecha atrás del portapapeles es más fácil de tocar.
-
-🕹️ Pixel Arcade
-• **Modo horizontal**: los tres juegos funcionan en horizontal, y los deslizamientos laterales ya no cierran un juego sin querer.
-• **Pantallas pequeñas**: las tarjetas de los juegos ahora caben en pantallas más pequeñas y con texto grande.
-• **Angelical o Demoníaco** (Pixel Blast): elige un bando en los altares y súbelo hasta el nivel 10. Los ojos láser angelicales y el aliento de fuego demoníaco eliminan de un golpe a más fantasmas con cada nivel y a todos en el nivel 10, golpean fuerte a los jefes y atraviesan los pilares (el láser los rompe y el fuego los derrite), y se vuelven más fuertes y espectaculares a medida que avanzas.
-• **Trueno o Infierno** (Pixel Siege): monta un núcleo tras una fase y súbelo hasta el nivel 10. Los rayos de Trueno y los cohetes de Infierno eliminan de un golpe a más tanques con cada nivel y a todos en el nivel 10 (salvo jefes y señores de la guerra), y tu dron ayudante y tu sobreescudo cambian según tu camino.
-• **100 fases**: un jefe nuevo con nombre cada 5 fases y enemigos más únicos cuanto más avanzas. Pixel Siege además trae puertas entre fases, tanques enemigos redibujados y 14 mapas con barriles de combustible.
-• **Base de Pixel Siege**: se vuelve más resistente al subir de nivel, con barra de vida, esquinas de acero y una luz de policía cuando la golpean.
-• **Pantalla completa**: la barra de estado y la barra de inicio se ocultan mientras juegas, y salir requiere un segundo deslizamiento para que no salgas sin querer. El menú de juegos mantiene ambas barras.
-• **Botones de pausa y salir**, números de daño sobre cada golpe y títulos al subir de nivel. Tocar el campo ahora solo recoge potenciadores.
-• **Menú nuevo**: el menú de juegos rebota como si tuviera muelles, y cada juego toca su propia nota cuando tu dedo pasa por encima. La burbuja que mantienes pulsada es más redonda y grande, tiembla y tiene sonidos nuevos.
-• **Correcciones**: puedes volver tras perder una vida, las partidas en pausa ya no se abren en blanco, cada fase tiene sus fantasmas y cada fase de jefe su jefe, los fantasmas ya no se ven ni se mueven igual en las fases avanzadas, los dos dedos siempre cuentan en los controles, un jefe ya no recibe un golpe de cada explosión superpuesta a la vez, y una fase nueva ya no empieza contigo moviéndote o disparando solo.
-
-🪄 Pulido
-• **Iconos únicos**: las filas que compartían icono ahora tienen cada una el suyo.
-
-🐞 Correcciones de Pixel Suite
-• **Botones de navegación**: el teclado ya no tapa lo que escribes en algunas apps, como los comentarios de Instagram.
-• **Reducir el retraso de las capturas**: ya no hace que se cierre el proceso de capturas de System UI cuando System UI no está marcado en el ámbito de Pixel Suite.
-• **Pulsar dos veces bajar volumen**: ahora solo lo detiene una llamada real, no una app que deja el teléfono en modo llamada ni un audio en pausa.
-• **Archivos › Más recientes primero**: al volver a una carpeta ya no aparece vacía.
-• **Búsqueda**: los resultados largos ahora terminan en una palabra completa en vez de cortarse a mitad de palabra.
-
-🔧 Correcciones de Google
-• **Archivos**: las carpetas con miles de archivos (como una carpeta Download o Camera grande) ahora se abren en un segundo más o menos en vez de quedarse vacías. Para esto, marca External Storage en el ámbito de Pixel Suite en LSPosed.
-• **Feed de Google**: deslizar hacia él justo después de cerrarlo ya no se queda sin hacer nada. Se abre y sigue tu dedo.
-• **Feed de Google**: un deslizamiento desde el borde ya no lo cierra como gesto de atrás, y justo después de cerrarlo, la flecha de atrás ya no aparece sin hacer nada.
-
-Instala sobre tu versión actual y reinicia.
-
-## v3.1.2
-¡Dos juegos nuevos llegan a Pixel Arcade! Además, un Pixel Stack renovado, Ocultar De un vistazo, nuevas opciones para los botones de navegación y correcciones.
-
-🕹️ Pixel Arcade: ¡dos juegos más!
-• **Mantén pulsado el logo** en la parte superior de la página de inicio de Pixel Suite y elige tu juego. ¡Cada tarjeta muestra su juego en directo!
-• **Pixel Blast (¡nuevo!)**: ¡ábrete paso con bombas entre cajas y fantasmas! Patea bombas, recoge gemas, derrota a un jefe cada 5 niveles y vuélvete Evil o Angelic, cada uno con poderes salvajes propios.
-• **Pixel Siege (¡nuevo!)**: ¡defiende el logo con tu tanque! Crece a lo largo de cinco niveles, un jefe llega cada 5 niveles, y premios legendarios como Airstrike, Shockwave y la Nuke esperan en botones sobre tus controles.
-• **¡Pixel Stack, renovado!** Tres corazones, bloques dorados, una marcha más rápida cada 100 puntos, y cada bloque toca la siguiente nota de una melodía de piano.
-• **Pausa y continúa**: sal cuando quieras y sigue justo donde lo dejaste, incluso tras reiniciar. Las copias de seguridad guardan tus mejores puntuaciones y partidas en pausa.
-• **¡Presume de puntuación!** Cada juego tiene su propia tarjeta de puntuación para nuestra comunidad de Telegram.
-
-✨ Novedades
-• 🧹 **Ocultar De un vistazo** (Android 16 y anteriores): quita De un vistazo de la pantalla de inicio y deja su fila libre para tus apps, carpetas y widgets. (Lanzador Pixel)
-• 🧭 **Botones de navegación**: elige a qué distancia quedan los botones de la barra de gestos, y oculta la barra de gestos mientras sus gestos siguen funcionando. (Gestos › Botones de navegación)
-
-💎 Patreon
-• 🌙 **Páginas oscuras**: los números de tarjeta se leen en las páginas de pago que forzaban texto oscuro.
-
-🪄 Pulido
-• 🔠 **Persa**: Pixel Suite usa ahora la fuente Vazirmatn, con una redacción más natural en todas partes.
-• ✂️ **Recorte libre de capturas y garabatos de Pixel Studio**: atenuados, con una nota, en teléfonos sin el editor de capturas (lo tienen los Pixel 9 y posteriores).
-• 🏷️ **Filas del ámbito de LSPosed**: los nombres de las apps se quedan como los muestra LSPosed, en todos los idiomas.
-
-🐞 Correcciones
-• 🧭 **Botones de navegación**: Pixel Launcher podía cerrarse en versiones más nuevas con los botones activados, y los botones seguían en pantalla en un vídeo horizontal a pantalla completa.
-• 🗂️ **Cajón de apps**: una app arrastrada fuera de una carpeta abierta podía seguir apareciendo en la carpeta anterior.
-• 📦 **Pixel Launcher de Android 16**: al mover varias apps decía "No hay espacio en esta página", y las carpetas del cajón de apps no funcionaban.
-• 🔢 **Confirmar automáticamente un PIN de 4 dígitos**: ahora funciona en la pantalla de bloqueo más reciente.
-• 🔍 **Ocultar barra de búsqueda**: funciona en más versiones de Pixel Launcher que decían que no era compatible.
 
 Instala sobre tu versión actual y reinicia.

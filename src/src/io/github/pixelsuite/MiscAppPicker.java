@@ -78,7 +78,7 @@ final class MiscAppPicker {
             @Override public View getView(int pos,View view,ViewGroup parent){View v=super.getView(pos,view,parent);if(v instanceof TextView)((TextView)v).setTextColor(text);return v;}
             @Override public View getDropDownView(int pos,View view,ViewGroup parent){View v=super.getDropDownView(pos,view,parent);if(v instanceof TextView)((TextView)v).setTextColor(text);v.setBackground(AppSurfaces.menu(activity,4));return v;}
         };
-        filter.setAdapter(choices);filter.setContentDescription(I18n.cs("Filter installed apps"));box.addView(filter,new LinearLayout.LayoutParams(-1,dp(48)));
+        filter.setAdapter(choices);if(AutoAny.owns(key))filter.setVisibility(View.GONE);filter.setContentDescription(I18n.cs("Filter installed apps"));box.addView(filter,new LinearLayout.LayoutParams(-1,dp(48)));
         status=new TextView(activity);status.setTextColor(secondary);status.setText(I18n.cs("Loading apps…"));status.setPadding(0,dp(6),0,dp(6));
 
         LinearLayout line=new LinearLayout(activity);line.setOrientation(0);line.setGravity(android.view.Gravity.CENTER_VERTICAL);
@@ -94,7 +94,7 @@ final class MiscAppPicker {
         }};
         selectAll.setOnClickListener(flip);allLabel.setOnClickListener(flip);
         box.addView(line,new LinearLayout.LayoutParams(-1,-2));
-        list=new ListView(activity);ToastMotion.watchScroll(list);list.setDivider(null);adapter=new AppsAdapter();list.setAdapter(adapter);
+        list=new SpringList(activity);ToastMotion.watchScroll(list);list.setDivider(null);adapter=new AppsAdapter();list.setAdapter(adapter);
         int listHeight=Math.min(dp(330),Math.max(dp(140),activity.getResources().getDisplayMetrics().heightPixels-dp(420)));
         box.addView(list,new LinearLayout.LayoutParams(-1,listHeight));
         dialog=new AlertDialog.Builder(activity).setTitle(I18n.cs(title)).setView(box).setPositiveButton(I18n.cs("Save"),null).setNegativeButton(I18n.cs("Cancel"),null).create();
@@ -109,9 +109,9 @@ final class MiscAppPicker {
                 final Set<String> saved=MiscOptions.parse(value.get(0));
                 final ArrayList<Entry> entries=new ArrayList<Entry>();PackageManager pm=activity.getPackageManager();
                 Set<String> seen=new java.util.HashSet<String>();
-                for(ApplicationInfo app:pm.getInstalledApplications(0)){seen.add(app.packageName);String label;try{label=app.loadLabel(pm).toString();}catch(Throwable ignored){label=app.packageName;}entries.add(new Entry(app,label));}
+                for(ApplicationInfo app:AutoAny.choices(activity,key,pm)){seen.add(app.packageName);String label;try{label=app.loadLabel(pm).toString();}catch(Throwable ignored){label=app.packageName;}entries.add(new Entry(app,label));}
 
-                for(RootApps.App x:RootApps.missing(pm,RootApps.scan(),seen,false,null,"App picker"))entries.add(new Entry(x.info,x.label));
+                if(!AutoAny.owns(key))for(RootApps.App x:RootApps.missing(pm,RootApps.scan(),seen,false,null,"App picker"))entries.add(new Entry(x.info,x.label));
                 final Collator collator=Collator.getInstance();Collections.sort(entries,new Comparator<Entry>(){public int compare(Entry a,Entry b){int n=collator.compare(a.label,b.label);return n!=0?n:a.info.packageName.compareTo(b.info.packageName);}});
                 main.post(new Runnable(){public void run(){if(!live())return;all.addAll(entries);original=new TreeSet<String>(saved);selected.addAll(saved);loaded=true;dialog.getButton(AlertDialog.BUTTON_POSITIVE).setEnabled(true);refresh();}});
             }catch(Throwable error){main.post(new Runnable(){public void run(){if(live())status.setText(I18n.cs("Couldn't load apps. Check root access and reopen."));}});}
@@ -146,7 +146,7 @@ final class MiscAppPicker {
             if(reuse==null){row=new LinearLayout(activity);row.setGravity(Gravity.CENTER_VERTICAL);row.setPadding(0,dp(10),0,dp(10));h=new Holder();h.icon=new ImageView(activity);LinearLayout.LayoutParams ip=new LinearLayout.LayoutParams(dp(36),dp(36));ip.rightMargin=dp(12);row.addView(h.icon,ip);
                 LinearLayout names=new LinearLayout(activity);names.setOrientation(1);h.name=new TextView(activity);h.name.setTextColor(text);h.name.setTextSize(15);names.addView(h.name);h.pkg=new TextView(activity);h.pkg.setTextColor(secondary);h.pkg.setTextSize(11);names.addView(h.pkg);row.addView(names,new LinearLayout.LayoutParams(0,-2,1));h.check=new CheckBox(activity);h.check.setButtonTintList(ColorStateList.valueOf(accent));h.check.setClickable(false);h.check.setFocusable(false);row.addView(h.check);row.setTag(h);
             }else{row=(LinearLayout)reuse;h=(Holder)row.getTag();}
-            final Entry entry=visible.get(position);h.name.setText(I18n.cs(entry.label));h.pkg.setText(I18n.cs(entry.info.packageName));h.check.setChecked(selected.contains(entry.info.packageName));
+            final Entry entry=visible.get(position);h.name.setText(I18n.cs(entry.label));h.pkg.setText(AutoAny.own(entry.info.packageName)?"Android Auto":I18n.cs(entry.info.packageName));h.check.setChecked(selected.contains(entry.info.packageName));
             Drawable icon=icons.get(entry.info.packageName);if(icon==null)try{icon=entry.info.loadIcon(activity.getPackageManager());icons.put(entry.info.packageName,icon);}catch(Throwable ignored){}h.icon.setImageDrawable(icon);
             row.setEnabled(!saving);row.setAlpha(saving?.5f:1f);row.setContentDescription(I18n.cs(entry.label+(h.check.isChecked()?", selected":", not selected")));row.setOnClickListener(new View.OnClickListener(){public void onClick(View v){if(saving)return;boolean checked=selected.add(entry.info.packageName);if(!checked)selected.remove(entry.info.packageName);newestSelected=checked?entry.info.packageName:null;refresh();if(checked)list.setSelection(0);}});return row;
         }

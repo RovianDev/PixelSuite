@@ -52,7 +52,6 @@ final class FrostedSurface {
         if(!dark(c)&&!SurfaceStyle.restyled(c))return 0xebffffff;
         return (blend(tone(c),dark(c)?44:8)&0xffffff)|0xeb000000;}
     static void popupWindow(View content,float radius){frost(content,radius,"Dropdown");}
-    static void holdMenuWindow(View content,float radius){frost(content,radius,"Hold menu");}
     static final int SUPER_DARK_MENU=SUPER_DARK_PANEL;
     static int menuColor(Context c){return SuperDark.inEffect(c)?SUPER_DARK_MENU:tone(c)|0xff000000;}
     static GradientDrawable solidMenu(Context c,float radius){GradientDrawable d=new GradientDrawable();d.setColor(menuColor(c));d.setCornerRadius(dp(c,radius));return d;}
@@ -190,13 +189,13 @@ final class FrostedSurface {
     static BackdropSurface split(ViewGroup popup){
         Drawable now=popup.getBackground();
         if(now instanceof BackdropSurface&&((BackdropSurface)now).host.get()==popup)return (BackdropSurface)now;
-        BackdropSurface background=new BackdropSurface(popup.getContext(),24);background.bind(popup);background.cards(java.util.Collections.<android.graphics.RectF>emptyList(),dp(popup.getContext(),24));popup.setBackground(background);
+        BackdropSurface background=new BackdropSurface(popup.getContext(),24);background.alone(popup);background.bind(popup);background.cards(java.util.Collections.<android.graphics.RectF>emptyList(),dp(popup.getContext(),24));popup.setBackground(background);
         try{View arrow=(View)LauncherFeatures.get(popup,"mArrow");if(arrow.getBackground()!=null)arrow.getBackground().setColorFilter(colors(popup.getContext())[0],PorterDuff.Mode.SRC_IN);}catch(Throwable ignored){}
         return background;
     }
     static void popup(ViewGroup popup){
         if(!blurEnabled(popup.getContext()))popup.setBackground(GlassRim.over(popup.getContext(),solidHoldMenu(popup.getContext(),24),dp(popup.getContext(),24)));
-        else{BackdropSurface background=new BackdropSurface(popup.getContext(),24);background.bind(popup);popup.setBackground(background);}
+        else{BackdropSurface background=new BackdropSurface(popup.getContext(),24);background.alone(popup);background.bind(popup);popup.setBackground(background);}
         clearRows(popup,LauncherFeatures.get(popup,"mIterateChildrenTag"));Xp.setAdditionalInstanceField(popup,"pixelsuite_panel",Boolean.TRUE);
         try{View arrow=(View)LauncherFeatures.get(popup,"mArrow");if(arrow.getBackground()!=null)arrow.getBackground().setColorFilter(colors(popup.getContext())[0],PorterDuff.Mode.SRC_IN);}catch(Throwable ignored){}
     }

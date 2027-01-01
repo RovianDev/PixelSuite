@@ -5,7 +5,7 @@ Blocks ads in Chrome, Google News and other apps. The lists update daily.	يحظ
 Fewer ads.\nFaster pages.	إعلانات أقل.\nصفحات أسرع.
 Preparing ad protection…	جارٍ تجهيز الحماية من الإعلانات…
 Restart the phone once to start blocking.	أعد تشغيل الهاتف مرة واحدة لبدء الحظر.
-Unlock with Patreon	الفتح باستخدام باتريون
+Unlock with a membership	الفتح بالاشتراك
 Update lists	تحديث القوائم
 Updating…	جارٍ التحديث…
 Works in every app and browser, also with Private DNS.	يعمل في كل التطبيقات والمتصفحات، حتى مع نظام أسماء النطاقات الخاص.
@@ -26,7 +26,7 @@ Couldn't save site settings. Try again.	تعذّر حفظ إعدادات الم�
 Default for all websites	الإعداد التلقائي لكل المواقع
 Enter a domain or an http/https URL	أدخل نطاقًا أو عنوان URL يبدأ بـ http/https
 Filtering level	مستوى التصفية
-Included with your Patreon unlock	مضمّن في فتحك عبر باتريون
+Included with your membership	مضمّن في اشتراكك
 Loading site settings…	جارٍ تحميل إعدادات المواقع…
 No allowed websites	لا توجد مواقع مسموح بها
 No filtering	بلا تصفية
@@ -41,7 +41,7 @@ Reset all site settings	إعادة ضبط كل إعدادات المواقع
 Reset all site settings?	هل تريد إعادة ضبط كل إعدادات المواقع؟
 Saving…	جارٍ الحفظ…
 Tap a website to change its level or use the default.	انقر على موقع لتغيير مستواه أو استخدام الإعداد التلقائي.
-Unlock ad blocking with Patreon	افتح حظر الإعلانات باستخدام باتريون
+Unlock ad blocking with a membership	افتح حظر الإعلانات بالاشتراك
 \nDefault for all websites	\nالإعداد التلقائي لكل المواقع
 Close	إغلاق
 Clear search	محو البحث
@@ -242,7 +242,7 @@ This purchase pass is not valid for this phone.	بطاقة الشراء هذه �
 This purchase was revoked or moved to another phone.	تم إلغاء هذا الشراء أو نقله إلى هاتف آخر.
 Unlock	فتح
 Unlocking…	جارٍ الفتح…
-Yours to keep on this phone. Patreon is not required.	ملكك على هذا الهاتف. لا يلزم باتريون.
+Yours to keep on this phone. No membership needed.	ملكك على هذا الهاتف. لا يلزم اشتراك.
 • **Chrome** (com.android.chrome) — Dark pages\n\nRestart Chrome after adding its scope.	• **Chrome** (com.android.chrome) — الصفحات الداكنة\n\nأعد تشغيل Chrome بعد إضافة نطاقه.
 • **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.	• **Chrome** (com.android.chrome) — تنظيف مربعات الإعلانات في المقالات المفتوحة بـ Chrome\n\nلا يحتاج أخبار Google (com.google.android.apps.magazines) إلى نطاق. يستخدم حظر نطاقات الإعلانات أداة الحظر على مستوى النظام.
 • **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.	• **Chrome** (com.android.chrome) — تنظيف مربعات الإعلانات الفارغة\n\nأعد تشغيل Chrome بعد إضافة نطاقه. لا يحتاج حظر نطاقات الإعلانات إلى نطاق.
@@ -450,8 +450,8 @@ Welcome back!	مرحبًا بعودتك!
 ✨ Quest Complete!	✨ اكتملت المهمة!
 📜 A Quest for the Kind-Hearted	📜 مهمة لأصحاب القلوب الطيبة
 Google apps	تطبيقات Google
-Patreon feature	ميزة باتريون
-Unlock this feature with Patreon	افتح هذه الميزة باستخدام باتريون
+Membership feature	ميزة للمشتركين
+Unlock this feature with a membership	افتح هذه الميزة بالاشتراك
 Android didn't allow the VPN. Open the VPN page and tap Connect.	لم يسمح Android بالشبكة الافتراضية الخاصة. افتح صفحة VPN وانقر على اتصال.
 Another VPN took over	تولّت شبكة VPN أخرى الاتصال
 Checking that websites open…	جارٍ التحقق من فتح المواقع…
@@ -467,7 +467,7 @@ Open-source volunteer server	خادم تطوعي مفتوح المصدر
 No server answered	لم يستجب أي خادم
 Server stopped answering	توقف الخادم عن الاستجابة
 Trying the faster UDP connection (up to 30 s)…	جارٍ تجربة اتصال UDP الأسرع (حتى 30 ث)…
-VPN is a Patreon feature	VPN ميزة من باتريون
+VPN is a membership feature	VPN ميزة للمشتركين
 connections refused	رُفضت الاتصالات
 no answer	لا استجابة
 Circle to Search isn't available	ميزة Circle to Search غير متاحة
@@ -515,17 +515,14 @@ Call ended	انتهت المكالمة
 Call log: Alex · Blocked	سجل المكالمات: أليكس · محظور
 Call recording	تسجيل المكالمات
 Camera (stock)	الكاميرا (الأصلية)
-Centered labels. Clearer view.	تسميات في المنتصف. عرض أوضح.
 Change icon → Icon pack	تغيير الرمز ← حزمة الرموز
 Change icons	تغيير الرموز
 Choose Icon pack	اختيار حزمة رموز
 Choose a pack	اختيار حزمة
-Choose an image	اختيار صورة
 Cleaner articles in Chrome	مقالات أنظف في Chrome
 Clear all	محو الكل
 Collections	المجموعات
 Connected	متصل
-Controls within reach	عناصر التحكم في المتناول
 Create	إنشاء
 Crop	اقتصاص
 Crop freely	اقتصاص حر
@@ -536,7 +533,6 @@ Discover	Discover
 Display & touch	الشاشة واللمس
 Do Not Disturb	عدم الإزعاج
 Done	تم
-Dot cleared	تمت إزالة النقطة
 Downloads	التنزيلات
 Drag to make a folder	اسحب لإنشاء مجلد
 Edit photo	تعديل الصورة
@@ -547,12 +543,10 @@ Erase all data	محو كل البيانات
 Every tab in view	كل علامة تبويب أمامك
 Example app	تطبيق كمثال
 Example pack	حزمة كمثال
-Factory reset locked	إعادة الضبط على الإعدادات الأصلية مقفلة
 Father	الأب
 Fill	ملء
 Flashlight	المصباح
 Folder	مجلد
-For you	لك
 Fri, Oct 16	الجمعة، 16 أكتوبر
 Friday, Oct 16	الجمعة، 16 أكتوبر
 Friend	صديق
@@ -566,35 +560,25 @@ Hide several apps	إخفاء عدة تطبيقات
 Hold	تعليق
 Hold and drag pinned apps	اضغط مع الاستمرار واسحب التطبيقات المثبّتة
 Hold to unhide	اضغط مع الاستمرار للإظهار
-How about this spot?	ما رأيك في هذا المكان؟
 Incoming call declined	تم رفض المكالمة الواردة
 Incoming call deflected	تم تحويل المكالمة الواردة
-Incoming calls quiet	المكالمات الواردة صامتة
 Internet	الإنترنت
-Keep Notes	Keep
-Let's find a new place.	لنجد مكانًا جديدًا.
 Lock	قفل
 Manage suggested contacts	إدارة جهات الاتصال المقترحة
 Message	رسالة
 Minus hides the contacts row	علامة الطرح تخفي صف جهات الاتصال
-Mobile bookmarks	إشارات الجوّال المرجعية
 Mobile network	شبكة الجوّال
 More of your feed	المزيد من خلاصتك
 My folder	مجلدي
 New tab	علامة تبويب جديدة
 Newest first	الأحدث أولاً
 News article	مقال إخباري
-No empty ad boxes	بلا مربعات إعلانية فارغة
 No recent apps	لا توجد تطبيقات حديثة
-No sponsored gaps	بلا فجوات مموّلة
 Notifications	الإشعارات
 OTA blocker	حظر تحديثات OTA
 Oct 12, 10:20	12 أكتوبر، 10:20
 Oct 8, 08:10	8 أكتوبر، 08:10
-One app. Your choice.	تطبيق واحد. باختيارك.
 Open. Swipe. Close.	افتح. مرّر. أغلق.
-Order saved	تم حفظ الترتيب
-Other bookmarks	إشارات مرجعية أخرى
 Packages blocked	الحزم المحظورة
 Perfect. See you there!	ممتاز. أراك هناك!
 Phone	الهاتف
@@ -615,18 +599,15 @@ Recorded	تم التسجيل
 Recording	جارٍ التسجيل
 Recording saved	تم حفظ التسجيل
 Recordings / Calls	Recordings / Calls
-Restricted packages	الحزم المقيّدة
 Scan QR code	مسح رمز QR
 Scan your carrier's code	امسح رمز مشغّل شبكة الجوّال
 Screenshot	لقطة شاشة
 Screenshot saved	تم حفظ لقطة الشاشة
-Scroll to continue	مرّر للمتابعة
 Search the web	البحث في الويب
 Select	تحديد
 Select apps	تحديد التطبيقات
 Sep 30, 21:00	30 سبتمبر، 21:00
 Share or restore hidden apps	مشاركة التطبيقات المخفية أو استعادتها
-Show touches	إظهار النقرات
 Sites	المواقع
 Software updates	تحديثات البرامج
 Sort  ⌄	ترتيب  ⌄
@@ -658,7 +639,6 @@ Yes! A coffee sounds good.	نعم! فكرة القهوة جيدة.
 Yesterday	أمس
 Yesterday 18:30	أمس 18:30
 Your Pixel. Your way.	هاتف Pixel الخاص بك. على طريقتك.
-Your tabs	علامات التبويب
 ‹ Back	‹ رجوع
 ↓ Move to bottom	↓ نقل إلى الأسفل
 Lock folder	قفل المجلد
@@ -767,12 +747,12 @@ Ad blocker	حظر الإعلانات
 Ad blocking for news browsing	حظر الإعلانات أثناء تصفّح الأخبار
 Add-ons for Chrome+.	إضافات لـ Chrome+.
 Adds Scan QR code to Mobile network when your carrier isn't listed	يضيف مسح رمز QR إلى شبكة الجوّال إذا لم يكن مشغّل شبكتك مدرجًا
-All of Gboard+ at once. Your choices are kept while it's off	كل Gboard+ دفعة واحدة. تبقى اختياراتك محفوظة أثناء إيقافه
+Turns all of Gboard+ on or off. Your choices are kept	كل Gboard+ دفعة واحدة. تبقى اختياراتك محفوظة أثناء إيقافه
 Allow screenshots of secure screens	السماح بلقطات شاشة للشاشات الآمنة
 Allow update notifications	السماح بإشعارات التحديث
 Always show Clear all	إظهار محو الكل دائمًا
 Always-on display	ميزة "الشاشة النشطة دائمًا"
-Always-on display while plugged in	ميزة "الشاشة النشطة دائمًا" أثناء الشحن
+Keeps the always-on display on while your phone is plugged in	ميزة "الشاشة النشطة دائمًا" أثناء الشحن
 Apps & folders lock	قفل التطبيقات والمجلدات
 App drawer	درج التطبيقات
 App drawer folders	مجلدات درج التطبيقات
@@ -792,7 +772,7 @@ Backup & Restore keeps every saved version, also of uninstalled apps.	يحتفظ
 Backup restored	تمت استعادة النسخة الاحتياطية
 Backup saved	تم حفظ النسخة الاحتياطية
 Battery saver can still turn it off.	قد يوقفه توفير شحن البطارية مع ذلك.
-Block ads, with filtering per site	حظر الإعلانات مع التصفية لكل موقع
+Blocks ads, with its own level for each site	حظر الإعلانات مع التصفية لكل موقع
 Blocks ads while you read the news.	يحظر الإعلانات أثناء قراءة الأخبار.
 Blur Off	بدون تمويه
 Blur Off\nNo blur, solid surfaces.\n\nStock\nThe system's own look.\n\nFrosted Glass (Default)\nBlurs what's behind folders, menus and messages.	بدون تمويه\nبلا تمويه، أسطح صلبة.\n\nالأصلي\nمظهر النظام نفسه.\n\nالزجاج المصنفر (الإعداد التلقائي)\nيموّه ما خلف المجلدات والقوائم والرسائل.
@@ -866,7 +846,7 @@ Draw on screenshots and photos.	ارسم على لقطات الشاشة والص
 Draw shapes and arrows on screenshots.	ارسم أشكالاً وأسهمًا على لقطات الشاشة.
 Draw shapes on photos: Edit → Doodles. They stay editable.	ارسم أشكالاً على الصور: تعديل ← الرسومات. تبقى قابلة للتعديل.
 Ends	ينتهي
-Erase all data is greyed out in Settings while OTA blocker is on.	يظهر محو كل البيانات باللون الرمادي في الإعدادات أثناء تفعيل حظر تحديثات OTA.
+Greys out Erase all data in Settings while OTA blocker is on.	يظهر محو كل البيانات باللون الرمادي في الإعدادات أثناء تفعيل حظر تحديثات OTA.
 Every feature, fix and release	كل ميزة وإصلاح وإصدار
 Feature preview	معاينة الميزة
 Features preview	معاينة الميزات
@@ -880,13 +860,13 @@ Folder grid	شبكة المجلد
 Folder sorting	ترتيب المجلد
 Folders	المجلدات
 Folders first, then your newest files.	المجلدات أولاً، ثم أحدث ملفاتك.
-Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu.	تكبر المجلدات بحسب عدد التطبيقات فيها. اختر شبكة من قائمة النقاط الثلاث لكل مجلد.
+Folders grow as you add apps. Pick a grid from each folder's three-dot menu.	تكبر المجلدات بحسب عدد التطبيقات فيها. اختر شبكة من قائمة النقاط الثلاث لكل مجلد.
 Folders, dragging and app shortcuts	المجلدات والسحب واختصارات التطبيقات
 Folders, dragging and app shortcuts.	المجلدات والسحب واختصارات التطبيقات.
 Folders, drawer, names, search bar and recents	المجلدات والدرج والأسماء وشريط البحث والتطبيقات الحديثة
 Folders, names, search bar and recents.	المجلدات والأسماء وشريط البحث والتطبيقات الحديثة.
 Follows your dark theme schedule. In light theme, normal colors and blur come back.	يتبع جدول المظهر الداكن. في المظهر الفاتح، تعود الألوان العادية والتمويه.
-For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.	لساعة Pixel Watch لها باقة جوّال خاصة: تتوقف شبكتها أيضًا. يتطلب تطبيق Pixel Suite للساعة.
+If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.	لساعة Pixel Watch لها باقة جوّال خاصة: تتوقف شبكتها أيضًا. يتطلب تطبيق Pixel Suite للساعة.
 For fingerprint or PIN protection, use Privacy & Security.	للحماية ببصمة الإصبع أو رقم PIN، استخدم الخصوصية والأمان.
 Free screenshot crop	اقتصاص حر للقطات الشاشة
 From Chrome to Chrome+	من Chrome إلى Chrome+
@@ -1006,10 +986,10 @@ Quick actions from your phone's buttons.	إجراءات سريعة من أزرا
 Recent	التطبيقات الحديثة
 Record and save calls	تسجيل المكالمات وحفظها
 Record calls in the Phone app, in any country, without the announcement	سجّل المكالمات في تطبيق الهاتف، في أي بلد، بلا إعلان التسجيل
-Reduce screenshot delay	تقليل تأخير لقطة الشاشة
+Faster screenshots	تقليل تأخير لقطة الشاشة
 Refresh rate slider	شريط تمرير معدل التحديث
 Removes sponsored cards from your feed, with no gaps left	يزيل البطاقات المموّلة من خلاصتك، دون ترك فجوات
-Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space.	يزيل شريط البحث من أسفل الشاشة الرئيسية. ينزل شريط الإرساء وتستخدم التطبيقات المساحة.
+Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space.	يزيل شريط البحث من أسفل الشاشة الرئيسية. ينزل شريط الإرساء وتستخدم التطبيقات المساحة.
 Removing apps from the home screen doesn't uninstall them.	إزالة التطبيقات من الشاشة الرئيسية لا تُلغي تثبيتها.
 Rename apps	إعادة تسمية التطبيقات
 Reopen Settings to see the change.	أعد فتح الإعدادات لرؤية التغيير.
@@ -1047,8 +1027,8 @@ Show toasts	إظهار الرسائل المنبثقة
 Shows right away everywhere. Tap the reset arrow for the original icon.	يظهر فورًا في كل مكان. انقر على سهم إعادة الضبط للرمز الأصلي.
 Shows right away everywhere. Work profile and Private Space apps keep their names.	يظهر فورًا في كل مكان. تحتفظ تطبيقات ملف العمل والمساحة الخاصة بأسمائها.
 Silence	الصمت
-Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.	الصمت وعدم الإزعاج ولا تزعجني تُفعَّل بضغطة مطوّلة وتتوقف بالتالية. يفعل بلا إزعاج الثلاثة معًا.
-Silences calls and keeps you connected. Add its Quick Settings tile.	يُسكت المكالمات ويُبقيك متصلاً. أضف مربعه في الإعدادات السريعة.
+Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.	الصمت وعدم الإزعاج ولا تزعجني تُفعَّل بضغطة مطوّلة وتتوقف بالتالية. يفعل بلا إزعاج الثلاثة معًا ويكتم كل شيء آخر أيضًا، بما في ذلك الوسائط. منبّهاتك وحدها تبقى ترن. اضغط مطوّلًا مرة أخرى: يعود الصوت كما كان، ويتوقف عدم الإزعاج ولا تزعجني.
+Silences calls and keeps you connected. Add its Quick settings tile.	يُسكت المكالمات ويُبقيك متصلاً. أضف مربعه في الإعدادات السريعة.
 Single tap	نقرة واحدة
 Small fixes, simple controls.	إصلاحات صغيرة، عناصر تحكم بسيطة.
 Smoother hand-crafted animations, built-in extensions, bottom controls and a custom speed dial.	حركات يدوية الصنع أكثر سلاسة، وإضافات مدمجة، وعناصر تحكم في الأسفل، واتصال سريع مخصّص.
@@ -1075,7 +1055,7 @@ Take a screenshot	التقاط لقطة شاشة
 Tap Extensions on Chrome's new tab page to use them. Tap one for its settings, or hold it to pin it to the toolbar.	انقر على الإضافات في صفحة علامة التبويب الجديدة في Chrome لاستخدامها. انقر على إحداها لإعداداتها، أو اضغط مع الاستمرار لتثبيتها في شريط الأدوات.
 Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.	انقر على الإضافات في صفحة علامة التبويب الجديدة لاستخدامها. اضغط مع الاستمرار على إحداها لتثبيتها في شريط الأدوات.
 Tap an app to see its saved versions.	انقر على تطبيق لرؤية إصداراته المحفوظة.
-Tap or Double-tap to wake	النقر أو النقر المزدوج للتنبيه
+Tap or double tap to wake	النقر أو النقر المزدوج للتنبيه
 Text size	حجم النص
 That isn't a Pixel Suite backup	هذه ليست نسخة احتياطية من Pixel Suite
 The 3 newest versions of each app are kept.	يُحتفظ بأحدث 3 إصدارات من كل تطبيق.
@@ -1174,7 +1154,7 @@ Unexpected APK size	حجم APK غير متوقع
 Update could not be downloaded or verified. Check your connection and try again.	تعذّر تنزيل التحديث أو التحقق منه. تحقق من اتصالك وحاول مجددًا.
 Verified. Opening Android installer…	تم التحقق. جارٍ فتح أداة التثبيت في Android…
 Verifying the official releases…	جارٍ التحقق من الإصدارات الرسمية…
-Add the VPN tile to Quick Settings to connect with one tap.	أضف مربع VPN إلى الإعدادات السريعة للاتصال بنقرة واحدة.
+Add the VPN tile to Quick settings to connect with one tap.	أضف مربع VPN إلى الإعدادات السريعة للاتصال بنقرة واحدة.
 Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.	Chrome فقط: فعّل VPN من إضافات Chrome. يستخدمه Chrome وحده، وترى المواقع ذلك البلد.
 Connect	اتصال
 Couldn't connect	تعذّر الاتصال
@@ -1194,7 +1174,7 @@ Refresh servers	تحديث الخوادم
 Tap Refresh servers	انقر على تحديث الخوادم
 Turn off	إيقاف
 Use for all apps	الاستخدام لكل التطبيقات
-VPN is part of Patreon premium	VPN جزء من باتريون المميز
+VPN is part of the membership	VPN جزء من الاشتراك
 Couldn't ask for VPN permission	تعذّر طلب إذن VPN
 VPN permission is needed to connect	يلزم إذن VPN للاتصال
 Russia	روسيا
@@ -1229,7 +1209,7 @@ just now	الآن
 1 hour ago	قبل ساعة
 1 day ago	قبل يوم
 Ad lists: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite's own blocker.	قوائم الإعلانات: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). حاجب Pixel Suite الخاص.
-The Ad blocker is part of Pixel Suite's Patreon features	حاجب الإعلانات من ميزات باتريون في Pixel Suite
+The Ad blocker is part of the Pixel Suite membership	حاجب الإعلانات جزء من اشتراك Pixel Suite
 Root access is needed	يلزم صلاحية الروت
 Off: ads are no longer blocked	متوقف: لم تعد الإعلانات محظورة
 Couldn't download the ad lists (no connection?). The current list stays.	تعذّر تنزيل قوائم الإعلانات (لا اتصال؟). تبقى القائمة الحالية.
@@ -1388,7 +1368,7 @@ Reboot to finish updating. Long-press to hide.	أعد التشغيل لإكما�
 Couldn't reboot: root access needed	تعذّرت إعادة التشغيل: يلزم وصول الروت
 Search in Chrome	البحث في Chrome
 Couldn't refresh: root access needed	تعذّر الإنعاش: يلزم وصول الروت
-See-through keyboard background, with rims	خلفية لوحة مفاتيح شفافة، مع حواف
+A see-through keyboard with glowing edges	خلفية لوحة مفاتيح شفافة، مع حواف
 The keyboard's background turns to frosted glass: what's behind it shows through, blurred, with the rims. The keys stay as they are.	تتحول خلفية لوحة المفاتيح إلى زجاج مصنفر: يظهر ما خلفها بشكل ضبابي، مع حواف. تبقى المفاتيح كما هي.
 Frosted Gboard	Gboard المصنفر
 Follows the phone language	مثل لغة الهاتف
@@ -1607,7 +1587,6 @@ Extra life	حياة إضافية
 Bigger blast	انفجار أكبر
 Speed up	سرعة أكبر
 Portal open!	فُتحت البوابة!
-Weapon upgrade!	ترقية السلاح!
 Rockets!	صواريخ!
 Double points	نقاط مضاعفة
 Poison bombs!	قنابل سامّة!
@@ -1682,7 +1661,7 @@ Shown	ظاهر
 Hidden	مخفي
 Swipe gestures still work, also with the gesture bar hidden.	تظل إيماءات التمرير تعمل، حتى مع إخفاء شريط الإيماءات.
 Hide At a Glance	إخفاء «نظرة سريعة»
-Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets.	يزيل «نظرة سريعة» من أعلى الشاشة الرئيسية. يصبح الصف متاحًا لتطبيقاتك ومجلداتك وأدواتك.
+Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets.	يزيل «نظرة سريعة» من أعلى الشاشة الرئيسية. يصبح الصف متاحًا لتطبيقاتك ومجلداتك وأدواتك.
 Hold an app, folder or widget and drop it in the free row.	اضغط مع الاستمرار على تطبيق أو مجلد أو أداة وأفلته في الصف الفارغ.
 For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.	لنظام Android 16 والإصدارات الأقدم. الإصدارات الأحدث تتيح إزالة «نظرة سريعة» من الشاشة الرئيسية نفسها.
 Code autofill	تعبئة الرموز تلقائيًا
@@ -1710,8 +1689,6 @@ Invisible	غير مرئية
 Solid	كاملة
 How much of the feed's background shows. The status bar and home bar follow it.	مقدار ظهور خلفية الموجز. شريط الحالة وشريط الرئيسية يتبعانها.
 Hold a widget to move, resize or remove widgets, then tap the check mark.	اضغط مطولاً على أداة لنقل الأدوات أو تغيير حجمها أو إزالتها، ثم اضغط علامة الصح.
-Ditch the Google feed. Build your own.	تخلَّص من موجز Google. اصنع موجزك الخاص.
-Strip out the Google feed completely and replace it with a fully customizable page of your own widgets.	أزِل موجز Google تمامًا واستبدله بصفحة من أدواتك قابلة للتخصيص بالكامل.
 Home screen	الشاشة الرئيسية
 Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.	أدواتك على بُعد سحبة واحدة من شاشة القفل. أي تطبيق وأي حجم، دون فتح قفل هاتفك.
 How much of the feed's background shows.	مقدار ظهور خلفية الموجز.
@@ -1721,22 +1698,16 @@ Couldn't add that widget	تعذّرت إضافة هذه الأداة
 Open apps without unlocking	فتح التطبيقات دون فتح القفل
 Saved.	تم الحفظ.
 Pixel Suite and Settings always ask to unlock.	يطلب Pixel Suite والإعدادات فتح القفل دائمًا.
-Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.	التطبيقات التي تختارها تُفتح مباشرة على شاشة القفل، دون بصمة، لذا اختر بعناية. الخروج من التطبيق يعيدك إلى شاشة القفل.
+The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.	التطبيقات التي تختارها تُفتح مباشرة على شاشة القفل، دون بصمة، لذا اختر بعناية. الخروج من التطبيق يعيدك إلى شاشة القفل.
 Apps that open without unlocking	تطبيقات تُفتح دون فتح القفل
 Choose which apps open from the lock screen	اختر التطبيقات التي تُفتح من شاشة القفل
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking. Swipe right to go back.	على شاشة القفل، يطلب التطبيق فتح القفل أولًا ما لم تكن قد اخترته ضمن فتح التطبيقات دون فتح القفل. اسحب لليمين للرجوع.
 Your widgets, the weather and the date, one swipe from your home screen.	أدواتك والطقس والتاريخ، على بُعد سحبة من شاشتك الرئيسية.
 Side	الجانب
-The feed comes in from this side of your home screen.	يظهر الموجز من هذا الجانب من شاشتك الرئيسية.
-The feed comes in from this side of the lock screen.	يظهر الموجز من هذا الجانب من شاشة القفل.
 Keep the Google feed	الإبقاء على موجز Google
 Swipe the other way for the Google feed.	اسحب في الاتجاه الآخر لموجز Google.
-Choose the side for each feed. On the home screen, the Google feed can stay on the other side.	اختر الجانب لكل موجز. على الشاشة الرئيسية، يمكن أن يبقى موجز Google في الجانب الآخر.
 Tap the date for your calendar and the weather for the forecast.	اضغط على التاريخ لفتح التقويم وعلى الطقس لرؤية التوقعات.
-To close a feed, swipe it back the way it came.	لإغلاق الموجز، اسحبه عائدًا من حيث أتى.
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.	على شاشة القفل، يطلب التطبيق فتح القفل أولًا ما لم تكن قد اخترته ضمن فتح التطبيقات دون فتح القفل.
-A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.	صفحة من أدواتك قابلة للتخصيص بالكامل، في الجانب الذي تختاره. أبقِ موجز Google في الجانب الآخر أو استغنِ عنه.
-Your own widgets, left or right.	أدواتك الخاصة، يسارًا أو يمينًا.
 Left	يسار
 Right	يمين
 Google feed	موجز Google
@@ -1748,7 +1719,7 @@ Quick USB modes	تبديل أوضاع USB بسرعة
 Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.	بدّل إلى نقل الملفات وتوصيل الإنترنت عبر USB وأوضاع USB الأخرى دون بصمة الإصبع أو رقم PIN ما دام هاتفك غير مقفل.
 More USB options	خيارات USB أخرى
 Block WhatsApp calls	حظر مكالمات WhatsApp
-While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.	ما دام «لا تزعجني» مفعّلًا، لا تصلك مكالمات WhatsApp ويرى المتصل «تعذّر الاتصال». تعمل الرسائل ومكالماتك أنت كالمعتاد.
+WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.	ما دام «لا تزعجني» مفعّلًا، لا تصلك مكالمات WhatsApp ويرى المتصل «تعذّر الاتصال». تعمل الرسائل ومكالماتك أنت كالمعتاد.
 WhatsApp call turned away by Do Not Annoy	رفض «لا تزعجني» مكالمة WhatsApp
 Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.	يرفض مكالمات WhatsApp ما دام «لا تزعجني» مفعّلًا مع تشغيل «حظر مكالمات WhatsApp». أعد تشغيل WhatsApp بعد إضافة هذا النطاق.
 Opens folders with thousands of files quickly, in every app, without empty folders after going back. Reboot after adding this scope.	يفتح المجلدات التي تضم آلاف الملفات بسرعة في كل التطبيقات، دون مجلدات فارغة بعد الرجوع. أعد التشغيل بعد إضافة هذا النطاق.
@@ -1802,7 +1773,6 @@ Demon Twins	توأما الشياطين
 Glitch Emperor	إمبراطور الأشباح
 What each extension does	ما تفعله كل إضافة
 Kept from updates while {0} is on, so an update can't break it. Turn that off to let it update.	تبقى بلا تحديثات ما دام {0} مفعّلًا، حتى لا يعطّله تحديث. أوقفه للسماح بالتحديث.
-Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.	الخيارات التي تعمل داخل تطبيق، مثل «حظر مكالمات WhatsApp»، تمنع تحديث ذلك التطبيق ما دامت مفعّلة، ويظهر هنا مقفلًا.
 Its data wasn't found	لم يتم العثور على بياناته
 Its saved data is incomplete	بياناته المحفوظة غير مكتملة
 The app isn't installed	التطبيق غير مثبّت
@@ -1818,10 +1788,7 @@ A new search bar on your home screen. Find apps, contacts, files, settings and m
 Look	المظهر
 Color	اللون
 Blurs what's behind the bar, with glowing edges.	يطمس ما خلف الشريط، مع حواف متوهجة.
-How much of the outer bar shows.	مقدار ظهور الشريط الخارجي.
-How much of the search box and side buttons shows.	مقدار ظهور مربع البحث والأزرار الجانبية.
 Voice search, Google Lens, Song search	البحث الصوتي، عدسة Google، البحث عن أغنية
-Choose and order what shows up	اختر ما يظهر وترتيبه
 Web search	البحث على الويب
 What to search	ما يتم البحث فيه
 Search inside files	البحث داخل الملفات
@@ -1851,9 +1818,7 @@ Shortcut	اختصار
 Add a button	إضافة زر
 Choose an app	اختر تطبيقًا
 Couldn't open your contacts	تعذّر فتح جهات الاتصال
-Getting the app's shortcuts…	جارٍ جلب اختصارات التطبيق…
 Go to your home screen once, then try again.	انتقل إلى شاشتك الرئيسية مرة، ثم حاول مجددًا.
-In the search box	داخل مربع البحث
 Left side	الجانب الأيسر
 Right side	الجانب الأيمن
 Looking through your files…	جارٍ فحص ملفاتك…
@@ -1864,8 +1829,6 @@ Move right	نقل لليمين
 Move up	نقل لأعلى
 No buttons	بلا أزرار
 Preview	معاينة
-Results show in this order. Turn off what you don't need.	تظهر النتائج بهذا الترتيب. أوقف ما لا تحتاجه.
-That side is full	هذا الجانب ممتلئ
 This app has no shortcuts	لا يحتوي هذا التطبيق على اختصارات
 This contact has no phone number	لا يحتوي جهة الاتصال هذه على رقم هاتف
 Turn Pixel search off and on again to allow searching your files.	أوقف بحث Pixel وشغّله مجددًا للسماح بالبحث في ملفاتك.
@@ -1957,7 +1920,7 @@ Added to favorite contacts	تمت الإضافة إلى جهات الاتصال 
 Hold the search bar and add contacts first	اضغط مطولًا على شريط البحث وأضف جهات اتصال أولًا
 No favorites in your dialer yet	لا توجد مفضلات في تطبيق الهاتف بعد
 Hide swipe-up hint	إخفاء تلميح السحب للأعلى
-Stops the hint that plays after a few short swipes that don't open the drawer.	يوقف التلميح الذي يظهر بعد عدة سحبات قصيرة لا تفتح درج التطبيقات.
+Stops the hint that shows after a few short swipes that don't open the drawer.	يوقف التلميح الذي يظهر بعد عدة سحبات قصيرة لا تفتح درج التطبيقات.
 Closing animation	حركة الإغلاق
 Shutter	ستارة
 Glide	انزلاق
@@ -2014,13 +1977,9 @@ Calls, contacts, favorites and call recording.	المكالمات وجهات ا�
 Calls, favorites, contacts and recordings	المكالمات والمفضلة وجهات الاتصال والتسجيلات
 Dialer settings	إعدادات المتصل
 Theme, sounds and call recording	السمة والأصوات وتسجيل المكالمات
-Install the Pixel Suite apps module in your root manager, then restart your phone.	ثبّت وحدة Pixel Suite Apps في مدير الروت لديك، ثم أعد تشغيل هاتفك.
 Look for new pages	مظهر الصفحات الجديدة
 Open Image to PDF	فتح صورة إلى PDF
 Open Pixel dialer	فتح متصل Pixel
-Photograph pages or pick photos	صوّر الصفحات أو اختر صورًا
-Photograph pages or pick photos, straighten and tidy them, then save or share them as one PDF.	صوّر الصفحات أو اختر صورًا، ثم عدّلها ورتّبها، واحفظها أو شاركها كملف PDF واحد.
-Shows Image to PDF with your apps, with its own icon.	يعرض صورة إلى PDF بين تطبيقاتك، بأيقونته الخاصة.
 The Scan to PDF button on the search bar is set in Pixel search.	زر مسح ضوئي إلى PDF في شريط البحث يُضبط من بحث Pixel.
 Turn Pixel dialer on first	شغّل متصل Pixel أولًا
 Turn each app on or off and change its settings.	شغّل كل تطبيق أو أوقفه وغيّر إعداداته.
@@ -2116,7 +2075,7 @@ Delete these files?	هل تريد حذف هذه الملفات؟
 Pinned	مثبّت
 Up to 5 apps that always come first in Featured apps. Tap an app to unpin it.	حتى 5 تطبيقات تظهر دائمًا أولًا في التطبيقات المميزة. انقر على تطبيق لإلغاء تثبيته.
 Seconds in the status bar	الثواني في شريط الحالة
-The clock at the top shows seconds. Uses a little more battery.	تعرض الساعة في الأعلى الثواني. تستهلك البطارية قليلًا أكثر.
+Shows seconds on the clock. Uses a little more battery.	تعرض الساعة في الأعلى الثواني. تستهلك البطارية قليلًا أكثر.
 Pull down at the top of the feed to search. Works even with the search bar off.	اسحب لأسفل في أعلى الموجز للبحث. يعمل حتى مع إيقاف شريط البحث.
 Use Pixel search on the lock screen?	هل تريد استخدام بحث Pixel على شاشة القفل؟
 Touch the fingerprint sensor to turn it on. Opening apps and other results still asks you to unlock.	المس مستشعر بصمة الإصبع لتفعيله. فتح التطبيقات والنتائج الأخرى سيطلب منك فتح القفل.
@@ -2186,24 +2145,18 @@ Clear badge clears the notifications that can be dismissed, and the dot goes awa
 • **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **مشغّل Pixel** (com.google.android.apps.nexuslauncher) — قائمة الضغط المطوّل\n• **إطار عمل النظام** (system) — فرض الإيقاف
 Hold the home screen and choose Pixel Suite settings.	اضغط مع الاستمرار على الشاشة الرئيسية واختر إعدادات Pixel Suite.
 One panel	لوحة واحدة
-Show hold menus as one panel instead of Pixel launcher's separate cards.	اعرض قوائم الضغط المطوّل في لوحة واحدة بدلاً من بطاقات مشغّل Pixel المنفصلة.
-With One panel off, an app's shortcuts get their own card when they aren't hidden.	عند إيقاف «لوحة واحدة»، تظهر اختصارات التطبيق في بطاقة خاصة بها ما لم تكن مخفية.
 Shortcut order	ترتيب الاختصارات
 Pixel launcher's own shortcuts	اختصارات Pixel launcher الأصلية
 Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	يحدد ترتيب الاختصارات مكان اختصارات Pixel Suite عند الضغط مطولاً على تطبيق: فوق اختصارات Pixel launcher الأصلية أو تحتها.
 Pixel Suite section	قسم Pixel Suite
-Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	ضع اختصارات Pixel Suite في قسم خاص بها. انقر عليه لفتحه أو إغلاقه.
 Open both at once	فتح الاثنين معًا
-Keep the Pixel Suite section open when you open Shortcuts or Actions.	يبقى قسم Pixel Suite مفتوحًا عند فتح الاختصارات أو الإجراءات.
 Show Pixel Suite shortcuts	عرض اختصارات Pixel Suite
 Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	أوقف أيًا من اختصارات Pixel launcher الأصلية لإخفائه. عند إيقافها كلها، يختفي قسم الإجراءات.
 Feature health	سلامة الميزات
 What an update broke, the moment it does	ما يعطّله أي تحديث، فور حدوثه
 Something stopped working	توقّف شيء عن العمل
 Everything works	كل شيء يعمل
-Not marked as good yet	لم يُعلَّم كسليم بعد
 No checks yet	لا توجد فحوصات بعد
-Mark everything as good	تعليم الكل كسليم
 Chrome	Chrome
 Pixel Suite	Pixel Suite
 Crash	تعطّل
@@ -2228,8 +2181,7 @@ Share report	مشاركة التقرير
 Working	يعمل
 Errors	الأخطاء
 Normal features	الميزات العادية
-Patreon features	ميزات Patreon
-Collecting logs…	جارٍ جمع السجلات…
+Membership features	ميزات الاشتراك
 Analyzes every feature and finds what needs fixing	يحلّل كل ميزة ويكتشف ما يحتاج إلى إصلاح
 Health check	فحص السلامة
 Pixel Suite health check	فحص سلامة Pixel Suite
@@ -2245,7 +2197,6 @@ Wallet (stock) opens Google Wallet.	المحفظة (الأصلي) تفتح مح�
 Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	شغّل المصباح أو أطفئه، أو افتح الكاميرا أو محفظة Google (الأصلي)، أو لا تفعل شيئًا.
 Share the app APK	مشاركة ملف APK للتطبيق
 No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	لا يتم استخراج أي بيانات أو معلومات شخصية. تتم مشاركة ملف APK الأساسي للتطبيق فقط، ولا شيء غيره. يساعد ذلك في العثور على أي عدم توافق وإصلاحه.
-For Android system features, Android's own system file is shared instead.	لميزات نظام Android، تتم مشاركة ملف النظام الخاص بـ Android بدلًا من ذلك.
 Android (system)	Android (النظام)
 Share the Android system file	مشاركة ملف نظام Android
 No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	لا يتم استخراج أي بيانات أو معلومات شخصية. تتم مشاركة ملف النظام الخاص بـ Android فقط (services.jar)، ولا شيء غيره. يساعد ذلك في العثور على أي عدم توافق وإصلاحه.
@@ -2281,8 +2232,8 @@ Shutter speed, ISO, focus and your other manual settings stay as you set them wh
 Shutter speed shortcut	اختصار سرعة الغالق
 Your Pixel camera version ({0}) isn't supported yet.	إصدار كاميرا Pixel لديك ({0}) غير مدعوم بعد.
 To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	لنسيان إعداد، أعده إلى «تلقائي» في الكاميرا. وإعادة ضبطها كلها في الكاميرا تنسيها كلها.
-The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	يظهر الاختصار بجانب عنصر التحكم في سرعة الغالق: نقرة واحدة تضبط تلك السرعة. وزرّا + و− يغيّرانها بخطوات أصغر.
 While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	ما دام هذا الخيار مفعّلًا، يمنع حظر متجر Play تحديث كاميرا Pixel حتى لا يعطّله أي تحديث.
+The Play Store blocker keeps Android Auto from updating, so an update can't break these features.	يمنع حظر متجر Play تحديث Android Auto، حتى لا يعطّل أي تحديث هذه الميزات.
 Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	أدخل الرقم بعد 1/ (من 1 إلى 100000). الرقم 60 يعني 1/60 من الثانية.
 Enter a number from 1 to 100000	أدخل رقمًا من 1 إلى 100000
 • **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **كاميرا Pixel** (com.google.android.GoogleCamera)\n\nأعد فتح الكاميرا بعد إضافة نطاقها.
@@ -2309,3 +2260,862 @@ Shortcut speed	سرعة الاختصار
 Finer steps	خطوات أدق
 The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	يتنقل الزران + و − بين سرعات أكثر، مثل 1/50 و1/60 و1/100.
 Turning a setting off here forgets it, so the camera uses its own again.	إيقاف أي إعداد هنا ينساه، فتعود الكاميرا إلى إعدادها.
+Replace the installed app?	استبدال التطبيق المثبّت؟
+This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good.	هذه النسخة المحفوظة موقّعة بشكل مختلف عن التطبيق الموجود على هاتفك، لذا لا يمكن تثبيتها فوقه. يزيل «استبدال» التطبيق المثبّت أولًا، ثم يعيد النسخة المحفوظة. كل ما يحتويه التطبيق المثبّت الآن يُحذف نهائيًا.
+Share APK	مشاركة APK
+Getting the APK ready…	جارٍ تجهيز ملف APK…
+This app isn't installed	هذا التطبيق غير مثبّت
+Couldn't share this APK	تعذّرت مشاركة هذا الملف
+Hold an app and choose Share APK to send it to someone.	اضغط مطولاً على تطبيق واختر «مشاركة APK» لإرساله إلى شخص ما.
+Share APK sends an app to someone. Apps made of several parts go out as one .apks file.	«مشاركة APK» ترسل تطبيقاً إلى شخص ما. التطبيقات المكوّنة من عدة أجزاء تُرسل كملف ‎.apks واحد.
+Root	الروت
+Keep root	الحفاظ على الروت
+Updating anyway? Turn on {0} first.	ستحدّث على أي حال؟ فعّل {0} أولاً.
+Keep root through system updates.	الحفاظ على الروت عند تحديثات النظام.
+Keep root through system updates	الحفاظ على الروت عند تحديثات النظام
+{0} kept through system updates	يُحافَظ على {0} عند تحديثات النظام
+Keep root through updates	الحفاظ على الروت عند التحديثات
+Keep {0} through updates	الحفاظ على {0} عند التحديثات
+After a system update, root is put back on the new system before you restart.	بعد تحديث النظام، يُعاد الروت إلى النظام الجديد قبل إعادة التشغيل.
+APatch isn't supported yet	APatch غير مدعوم بعد
+No supported root app found	لم يُعثر على تطبيق روت مدعوم
+Couldn't set this up	تعذّر الإعداد
+Off. An update will remove root	متوقف. التحديث سيزيل الروت
+Testing…	جارٍ الاختبار…
+Installing to the inactive slot…	جارٍ التثبيت في القسم غير النشط…
+Patching the new system…	جارٍ ترقيع النظام الجديد…
+Finishing the update…	جارٍ إنهاء التحديث…
+Getting ready for the update…	جارٍ التجهيز للتحديث…
+Test passed	نجح الاختبار
+Test failed. Nothing was changed on your system	فشل الاختبار. لم يتغيّر شيء في نظامك
+Done. Restart to finish	تم. أعد التشغيل للإنهاء
+Couldn't finish. Open {0} before restarting	تعذّر الإنهاء. افتح {0} قبل إعادة التشغيل
+Update stopped. Root kept on this system	توقف التحديث. بقي الروت على هذا النظام
+Installing the update…	جارٍ تثبيت التحديث…
+{0} isn't installed the usual way, so it can't be kept	{0} غير مثبّت بالطريقة المعتادة، لذا لا يمكن الحفاظ عليه
+This system's original image wasn't found	لم يُعثر على الصورة الأصلية لهذا النظام
+Updated with root kept	تم التحديث مع الحفاظ على الروت
+Keep root after the update	الحفاظ على الروت بعد التحديث
+Show or hide details	إظهار التفاصيل أو إخفاؤها
+Prepare root for the update	تجهيز الروت للتحديث
+Install the update	تثبيت التحديث
+Patch the new system with {0}	ترقيع النظام الجديد بـ {0}
+Install to the inactive slot	التثبيت في القسم غير النشط
+Check it and arm the bootloop guard	التحقق منه وتفعيل الحماية من حلقة الإقلاع
+your root app	تطبيق الروت لديك
+Root app	تطبيق الروت
+Found on this phone	موجود على هذا الهاتف
+Not on this phone	غير موجود على هذا الهاتف
+Last update	آخر تحديث
+Updated to {0} with root kept.	تم التحديث إلى {0} مع الحفاظ على الروت.
+The update didn't start, so the phone went back to the previous system. Root was kept.	لم يبدأ التحديث، فعاد الهاتف إلى النظام السابق. بقي الروت.
+Updated to {0} with root. Some modules were paused to get past a stuck start. Turn them back on in your root app when they support this system.	تم التحديث إلى {0} مع الروت. أُوقفت بعض الإضافات مؤقتاً لتجاوز تعليق الإقلاع. أعد تشغيلها من تطبيق الروت عندما تدعم هذا النظام.
+The new system didn't finish starting, even with modules paused.	لم يكتمل إقلاع النظام الجديد حتى مع إيقاف الإضافات.
+No system update since this was turned on	لا تحديث للنظام منذ تفعيل هذا الخيار
+Pixel Suite finds your root app by itself. When a system update installs, it patches the new system the same way that app does, before you restart.	يعثر Pixel Suite على تطبيق الروت لديك تلقائياً. عند تثبيت تحديث للنظام، يرقّع النظام الجديد بالطريقة نفسها التي يتبعها ذلك التطبيق، قبل إعادة التشغيل.
+Your current system keeps its root, so the phone can always go back to it. The bootloader is never touched.	يبقى الروت على نظامك الحالي، فيستطيع الهاتف العودة إليه دائماً. لا يُمسّ محمّل الإقلاع أبداً.
+Hold the card to run a test. It patches the other slot, checks it and puts the original back.	اضغط مطولاً على البطاقة لإجراء اختبار. يرقّع القسم الآخر ويتحقق منه ثم يعيد الأصل.
+• **System Framework** (system), so a restart waits until root is on the new system	• **إطار عمل النظام** (system)، كي تنتظر إعادة التشغيل حتى يصبح الروت على النظام الجديد
+System report	تقرير النظام
+On all your phones	على جميع هواتفك
+Your speed dial is the same on every phone with Chrome+, with sharp, full icons.	الاتصال السريع لديك هو نفسه على كل هاتف فيه Chrome+، بأيقونات واضحة وكاملة.
+The other slot can't be tested right now. Nothing was changed	لا يمكن اختبار القسم الآخر الآن. لم يتغيّر شيء
+Icon reset	تمت إعادة تعيين الأيقونة
+Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.	وضعت صورتك الخاصة لموقع؟ اضغط عليه مطولاً، ثم «تعديل»، ثم «إعادة تعيين الأيقونة» لاستعادة أيقونة الموقع.
+Date next to the clock	التاريخ بجانب الساعة
+Shows the day or the date next to the time.	يعرض شريط الحالة اليوم أو التاريخ بجانب الوقت.
+Battery power next to the clock	طاقة البطارية بجانب الساعة
+Shows how many watts your phone is using or charging with, the battery temperature, or both.	كم واط يستهلك هاتفك أو يشحن به، أو حرارة بطاريته، أو كلاهما.
+Clock size	حجم الساعة
+Make the clock smaller or larger.	يصغّر ساعة شريط الحالة أو يكبّرها.
+Bold clock	ساعة بخط عريض
+Makes the clock's numbers thicker.	أرقام أعرض لساعة شريط الحالة.
+Battery line	خط البطارية
+A thin line along the top of the screen shows your battery level: green while charging, orange and then red when it's low.	خط على الحافة العلوية يبيّن مقدار شحن بطاريتك. أخضر أثناء الشحن، وبرتقالي وأحمر عند انخفاضها.
+Network speed	سرعة الشبكة
+Shows your download and upload speed in the status bar.	سرعة التنزيل والرفع في هاتفك الآن، في شريط الحالة.
+Hide low speeds	إخفاء سرعة الشبكة البطيئة
+Shows the speed only when it's faster than this.	لا تظهر سرعة الشبكة إلا إذا كانت أسرع من هذا.
+Touches	اللمسات
+Double tap to turn off the screen	نقر مزدوج لإطفاء الشاشة
+Double tap the status bar to turn off the screen.	انقر مرتين على شريط الحالة لإطفاء الشاشة.
+Swipe for brightness	مرّر لتغيير السطوع
+Swipe along the status bar to change the brightness.	مرّر إصبعك على شريط الحالة لتغيير السطوع.
+Notification icons	رموز الإشعارات
+How many notification icons show before the dot.	عدد رموز الإشعارات التي يعرضها شريط الحالة قبل النقطة.
+Icons to hide	الرموز المراد إخفاؤها
+Hides the Bluetooth icon.	يخفي رمز البلوتوث.
+Hides the Wi-Fi icon.	يخفي رمز Wi-Fi.
+Mobile signal	إشارة الجوال
+Hides the signal bars.	يخفي أعمدة الإشارة.
+5G and 4G label	علامة 5G و4G
+Hides the network type next to the signal bars.	يخفي نوع الشبكة بجانب أعمدة الإشارة.
+Roaming	التجوال
+Hides the R shown while you're roaming.	يخفي حرف R الذي يظهر أثناء التجوال.
+Hides the airplane icon.	يخفي رمز الطائرة.
+Hides the VPN icon.	يخفي رمز VPN.
+Hotspot	نقطة الاتصال
+Hides the hotspot icon.	يخفي رمز نقطة الاتصال.
+Modes and Do Not Disturb	الأوضاع و"عدم الإزعاج"
+Hides the icon of the mode that's on.	يخفي رمز الوضع المفعّل.
+Silent and vibrate	الصامت والاهتزاز
+Hides the silent and vibrate icon.	يخفي رمز الصامت والاهتزاز.
+Data Saver	توفير البيانات
+Hides the Data Saver icon.	يخفي رمز توفير البيانات.
+Headphones	سماعات الرأس
+Hides the icon for wired headphones.	يخفي رمز السماعات السلكية.
+Connected display	شاشة متصلة
+Hides the icon for a connected screen.	يخفي رمز الشاشة المتصلة.
+Work profile	ملف العمل
+Hides the briefcase shown in work apps.	يخفي رمز الحقيبة الظاهر في تطبيقات العمل.
+Alarm icon until it's close	المنبّه، حتى يقترب موعده
+Shows the alarm icon only when your next alarm is this close.	لا يظهر رمز المنبّه إلا إذا كان المنبّه التالي قريبًا بهذا القدر.
+Quick settings	الإعدادات السريعة
+Picture at the top	صورة في الأعلى
+A picture behind the clock and buttons that fades into the panel.	صورة خلف الساعة والأزرار تتلاشى داخل اللوحة.
+Picture strength	قوة الصورة
+How clear the picture is.	مدى وضوح الصورة.
+Mobile data usage	بيانات الجوال المستخدمة
+Shows how much mobile data you've used, under the buttons.	سطر واحد تحت الأزرار ببيانات الجوال التي استخدمتها.
+Buttons per row	الأزرار في الصف
+How many small buttons fit side by side.	عدد الأزرار الصغيرة بجانب بعضها.
+Rows per page	صفوف الأزرار
+How many rows of buttons one page shows.	عدد الصفوف في الصفحة الواحدة من الإعدادات السريعة.
+Button shape	شكل الأزرار
+Choose one shape for every button in Quick settings.	كل زر في الإعدادات السريعة يأخذ هذا الشكل.
+Show percentages	النسب المئوية على أشرطة التمرير
+Shows the percentage on the brightness and volume sliders.	يعرض شريطا السطوع والصوت نسبتهما المئوية.
+Close after tapping a button	الإغلاق بعد النقر على زر
+Quick settings closes by itself after you tap a button.	تُغلق الإعدادات السريعة من تلقاء نفسها بعد النقر على زر.
+Media player	مشغّل الوسائط
+Straight progress bar	شريط تقدّم مستقيم
+Replaces the wavy progress bar with a straight one while music plays.	بلا موجة على شريط التقدّم أثناء تشغيل الموسيقى.
+Hide the speaker's name	رمز مكبّر الصوت فقط
+Shows only the icon of your speaker or headphones, so long song names fit better.	يخفي اسم مكبّر الصوت أو السماعات، فتتّسع المساحة لأسماء الأغاني الطويلة.
+How long pop-ups stay	مدة بقاء الإشعارات المنبثقة
+How long a new notification stays at the top of the screen.	الوقت قبل أن يختفي الإشعار الجديد في الأعلى من تلقاء نفسه.
+Expanded notifications	فتح الإشعارات كاملة
+Shows the whole text of every notification, so you don't have to pull them down one by one.	تعرض الإشعارات نصها كاملًا دون سحبها واحدًا تلو الآخر.
+Quiet while you use your phone	هدوء أثناء استخدام هاتفك
+Notifications stay silent while you're using your phone. Calls and alarms still ring.	لا ترنّ الإشعارات ولا تهتزّ والشاشة مضاءة ومفتوحة. تبقى المكالمات والمنبّهات كما هي.
+Charging power and temperature	طاقة الشحن والحرارة
+Shows the watts and battery temperature next to the charging text.	الواط وحرارة البطارية بجانب نص الشحن على شاشة القفل.
+Double tap an empty spot on the lock screen.	انقر مرتين على مكان فارغ في شاشة القفل.
+Hide the status bar	إخفاء شريط الحالة
+Removes the carrier, icons and battery from the top of the lock screen.	بلا اسم الشبكة أو الرموز أو البطارية أعلى شاشة القفل.
+Hide the unlock hint	إخفاء تلميح فتح القفل
+Hides "Swipe up to open" at the bottom of the lock screen.	يخفي "مرّر سريعًا للأعلى للفتح" أسفل شاشة القفل.
+No PIN every 72 hours	البصمة دون طلب PIN كل 72 ساعة
+Your fingerprint keeps working, without the PIN Android asks for every 3 days. It still asks after a restart.	تبقى بصمتك تعمل. لن يطلب Android رقم PIN كل 3 أيام، لكنه يطلبه بعد إعادة التشغيل.
+Volume keys	أزرار الصوت
+Volume keys control media	أزرار الصوت تتحكّم بالوسائط
+The volume keys always change the media volume, even when nothing's playing. Calls keep their own volume.	تغيّر أزرار الصوت صوت الوسائط دائمًا، حتى لو لم يكن شيء قيد التشغيل. تحتفظ المكالمات بصوتها الخاص.
+First press changes the volume	الضغطة الأولى تغيّر الصوت
+The first press changes the volume right away, instead of only showing the slider.	الضغطة الأولى تغيّر الصوت مباشرة بدل إظهار الشريط فقط.
+Media volume steps	درجات صوت الوسائط
+More steps change the volume less with each press. Restart your phone after you change it.	كلما زادت الدرجات قلّ تغيّر الصوت مع كل ضغطة. أعد تشغيل هاتفك بعد تغييرها.
+Hold to change songs	الضغط المطوّل لتغيير الأغنية
+While music plays with the screen off, hold volume up for the next song and volume down for the previous one.	والشاشة مطفأة والموسيقى تعمل، اضغط مطوّلًا على رفع الصوت للأغنية التالية وعلى خفضه للسابقة.
+Screenshots	لقطات الشاشة
+Silent screenshots	لقطات شاشة بلا صوت
+No camera sound when you take a screenshot.	بلا صوت كاميرا عند أخذ لقطة شاشة.
+No wave when you plug in	بلا موجة عند توصيل الشاحن
+Hides the light that spreads over the screen when your phone starts charging.	يخفي الضوء الذي ينتشر على الشاشة عند بدء الشحن.
+No loud volume warning	بلا تحذير من الصوت العالي
+Turn your headphones up without the warning. Loud sound over a long time can damage your hearing.	ارفع صوت سماعاتك دون تحذير السمع. قد يضرّ الصوت العالي لفترة طويلة بسمعك.
+Screen	الشاشة
+Rotate upside down	التدوير رأسًا على عقب
+With auto-rotate on, the screen also turns when your phone is upside down.	مع تفعيل التدوير التلقائي، تدور الشاشة أيضًا عندما تقلب هاتفك رأسًا على عقب.
+Hide the rotate button	إخفاء زر التدوير
+Hides the round button that shows up when you turn your phone while rotation is locked.	لا يظهر الزر الدائري عند تدوير هاتفك والتدوير مقفل.
+Size of the gesture bar	حجم شريط الإيماءات
+Changes the line at the bottom of the screen. Gestures still work.	الخط أسفل الشاشة. تبقى الإيماءات تعمل.
+Color of the gesture bar	لون شريط الإيماءات
+Colors the line at the bottom of the screen, in every app.	يأخذ الخط أسفل الشاشة هذا اللون في كل التطبيقات.
+Animation speed	سرعة كل الحركات
+How fast windows and pages move, in every app.	سرعة حركة النوافذ والصفحات في كل التطبيقات.
+Battery Saver keeps your theme	توفير شحن البطارية يُبقي مظهرك
+Battery Saver won't switch your phone to the dark theme.	لا يعود توفير شحن البطارية يشغّل المظهر الداكن.
+Touch through overlays	اللمس عبر الطبقات
+Buttons still work under see-through overlays like screen filters. Android normally blocks those touches.	تبقى الأزرار تعمل تحت الطبقات الشفافة مثل مرشّحات الشاشة. يحظر Android هذه اللمسات افتراضيًا.
+Screenshots without the status bar	لقطات شاشة بلا شريط الحالة
+Leaves the time and icons at the top out of your screenshots.	لا يظهر الوقت والرموز في الأعلى ضمن لقطات شاشتك.
+Pop-ups	النوافذ المنبثقة
+No low battery message	بلا رسالة انخفاض البطارية
+Hides the pop-up when your battery is low. The battery icon still turns red.	يخفي الرسالة عند انخفاض بطاريتك. يبقى رمز البطارية يتحوّل إلى الأحمر.
+Skip the device log question	بلا سؤال سجلّ الجهاز
+Apps you've given log access can read logs without asking every time.	التطبيقات التي منحتها الوصول إلى السجلّ تقرؤه دون السؤال في كل مرة.
+No clipboard message	بلا رسالة الحافظة
+Hides the message that says an app pasted from your clipboard.	يخفي رسالة أن تطبيقًا لصق من حافظتك.
+Links and menus	الروابط والقوائم
+Open links in any app	الروابط تفتح في تطبيقاتك
+Links offer every app that can open them, not just the ones the website approved.	تعرض الروابط كل تطبيق يمكنه فتحها، لا فقط ما وافق عليه الموقع.
+Hide apps from every share menu	إخفاء تطبيقات من كل قوائم المشاركة
+Leave out the apps you never share to.	اختر التطبيقات التي لا تشارك إليها أبدًا.
+Hide apps from Open with	إخفاء تطبيقات من "فتح باستخدام"
+Leave out the apps you never open files or links with. They still show if nothing else can open a file.	اختر التطبيقات التي لا تفتح بها الملفات أو الروابط أبدًا. إن لم يستطع غيرها فتح ملف، فستظهر.
+Hide apps from the text menu	إخفاء تطبيقات من قائمة النص
+Leave out the apps that add buttons you don't use when you select text.	اختر التطبيقات التي تضيف أزرارًا لا تستخدمها عند تحديد نص.
+Workspace	مساحة العمل
+Swipe diagonally from a bottom corner and your last apps open together: a large one and up to four small ones, all live. Tap a small one to swap it, pull it down to close it, swipe up from the bottom to leave. The assistant then uses the other corner.	مرّر قُطريًا من زاوية سفلية فتُفتح آخر تطبيقاتك معًا: واحد كبير وحتى أربعة صغيرة، وكلها تعمل. انقر على صغير لتبديله، واسحبه للأسفل لإغلاقه. مرّر للأعلى من الأسفل للخروج. عندها يستخدم المساعد الزاوية الأخرى.
+Bubbles	الفقاعات
+Always open in a bubble	الفتح دائمًا في فقاعة
+The apps you choose open in a bubble over whatever you're doing.	تفتح التطبيقات التي تختارها في فقاعة فوق التطبيق الذي تستخدمه.
+Links open in a bubble	فتح الروابط في فقاعة
+Links you tap open in a bubble, so you never leave the app you're in.	انقر على رابط في تطبيق فيُفتح في فقاعة، وتبقى حيث كنت.
+Share in a bubble	المشاركة في فقاعة
+The app you share to opens in a bubble, so you never leave the app you're in.	يُفتح التطبيق الذي تشارك إليه في فقاعة، وتبقى حيث كنت.
+Private apps	تطبيقات خاصة
+Hide apps from recents	إخفاء تطبيقات من التطبيقات الأخيرة
+The apps you choose disappear from recents when you leave them.	لا تظهر التطبيقات التي تختارها في التطبيقات الأخيرة بعد مغادرتها.
+Settings app	تطبيق الإعدادات
+Never turn off the screen	عدم إطفاء الشاشة أبدًا
+Adds Never to the screen timeout list in Settings.	يضيف "أبدًا" إلى قائمة مهلة الشاشة في الإعدادات.
+More details in App info	تفاصيل أكثر في معلومات التطبيق
+Adds the exact version, the Android it was made for, when it was installed and which app installed it.	أسفل معلومات التطبيق: الإصدار الدقيق، وإصدار Android الذي صُمّم له، ومتى ثُبّت وبأي تطبيق.
+Straight to the app's permission	مباشرة إلى إذن التطبيق
+When an app asks to show over other apps, Settings opens its switch instead of the whole list.	عندما يطلب تطبيق الظهور فوق التطبيقات الأخرى، تفتح الإعدادات مفتاحه بدل القائمة كاملة.
+Straight to the accessibility switch	مباشرة إلى مفتاح تسهيل الاستخدام
+When an app asks for accessibility access, Settings opens its page instead of the whole list.	عندما يطلب تطبيق إذن تسهيل الاستخدام، تفتح الإعدادات صفحته بدل القائمة كاملة.
+Turn off by itself	الإيقاف التلقائي
+Private DNS with a VPN	نظام أسماء النطاقات الخاص مع VPN
+Turns off while a VPN is connected and comes back afterwards.	يتوقف أثناء اتصال VPN ويعود بعده.
+Turns off after this long with nothing connected.	يتوقف بعد عدم اتصال أي جهاز لهذه المدة.
+Turns off after this long without a connection.	يتوقف بعد عدم اتصاله لهذه المدة.
+Turns off after nobody was connected for this long.	تتوقف بعد عدم اتصال أحد لهذه المدة.
+Movements	الحركات
+Shake twice for the flashlight	هزّتان للمصباح
+Two quick chops with your phone in hand turn the flashlight on or off. With the screen off, pick up your phone first.	حركتان سريعتان بالهاتف في يدك تشغّلان المصباح أو تطفئانه. إذا كانت الشاشة مطفأة، فارفع هاتفك أولًا.
+Twist twice for the camera	لفّتان للكاميرا
+Turn your wrist quickly, twice, and the camera opens, also when your phone is locked.	لفّ معصمك بسرعة مرتين فتُفتح الكاميرا، حتى والهاتف مقفل.
+Movement strength	مقدار قوة الحركة
+Lighter reacts sooner. Stronger avoids accidents.	الأخفّ يستجيب أسرع. والأقوى يمنع الاستجابة بالخطأ.
+Touch lock	قفل اللمس
+Add its Quick settings tile. One tap and the screen ignores touches, for children, videos and wet hands. Press the power button to unlock it.	أضف مربّعه في الإعدادات السريعة. نقرة واحدة فتتجاهل الشاشة اللمسات، للأطفال والفيديو والأيدي المبلّلة. اضغط زر التشغيل لفتحه.
+Day	اليوم
+Date	التاريخ
+Day and date	اليوم والتاريخ
+Watts	الواط
+Temperature	الحرارة
+Watts and temperature	الواط والحرارة
+Together	معًا
+Upload and download	الرفع والتنزيل
+Always shown	ظاهرة دائمًا
+Only a dot	نقطة فقط
+1 hour	ساعة واحدة
+3 hours	3 ساعات
+6 hours	6 ساعات
+12 hours	12 ساعة
+24 hours	24 ساعة
+Your wallpaper	خلفيتك
+Your own picture	صورتك الخاصة
+Soft	خفيفة
+This week	هذا الأسبوع
+This month	هذا الشهر
+Rounded	مستديرة الزوايا
+Squares	مربّعات
+Round	دائرية
+2 seconds	ثانيتان
+8 seconds	8 ثوانٍ
+1 minute	دقيقة واحدة
+15 steps	15 درجة
+30 steps	30 درجة
+50 steps	50 درجة
+75 steps	75 درجة
+Short	قصير
+Long	طويل
+Faster	أسرع
+Much faster	أسرع بكثير
+Fastest	الأسرع
+Slower	أبطأ
+Right corner	الزاوية اليمنى
+Left corner	الزاوية اليسرى
+Both corners	كلتا الزاويتين
+Only from its Quick settings button	من زر الإعدادات السريعة فقط
+Lighter	أخفّ
+Stronger	أقوى
+Teal	أزرق مخضرّ
+5 minutes	5 دقائق
+10 minutes	10 دقائق
+30 minutes	30 دقيقة
+2 hours	ساعتان
+Saved. The share menu is shorter now.	تم الحفظ. قائمة المشاركة أقصر الآن.
+Saved. Open with is shorter now.	تم الحفظ. قائمة "فتح باستخدام" أقصر الآن.
+Saved. The menu changes the next time an app opens.	تم الحفظ. تتغيّر القائمة في المرة التالية التي يُفتح فيها تطبيق.
+Saved. These apps open in a bubble now.	تم الحفظ. تُفتح هذه التطبيقات في فقاعة الآن.
+Saved. These apps no longer show up in recents.	تم الحفظ. لم تعد هذه التطبيقات تظهر في التطبيقات الأخيرة.
+Privacy & Security stayed empty without a screen lock	كانت صفحة الخصوصية والأمان تبقى فارغة بلا قفل شاشة
+Status bar	شريط الحالة
+Hide icons	إخفاء الرموز
+Quick settings and notifications	الإعدادات السريعة والإشعارات
+Sound	الصوت
+System	النظام
+Movements and Touch lock	الحركات وقفل اللمس
+The clock, network speed, icons and touches at the top.	الساعة وسرعة الشبكة والرموز واللمسات في الأعلى.
+Choose what the status bar doesn't show.	اختر ما لا يعرضه شريط الحالة.
+Your picture at the top, data used, extra buttons and pop-ups.	صورتك في الأعلى والبيانات المستخدمة وأزرار إضافية والإشعارات المنبثقة.
+Charging info, double tap and your fingerprint.	معلومات الشحن والنقر المزدوج وبصمتك.
+Volume keys and headphones.	أزرار الصوت وسماعات الرأس.
+Rotation, gesture bar, animations, pop-ups and menus.	التدوير وشريط الإيماءات والحركات والنوافذ المنبثقة والقوائم.
+Shake, twist, and a screen that ignores touches.	الهزّ واللفّ وشاشة تتجاهل اللمسات.
+Icons	الرموز
+Choose what the status bar doesn't show	اختر ما لا يعرضه شريط الحالة
+Seconds	الثواني
+Your picture	صورتك
+Choose a picture	اختر صورة
+For the top of Quick settings	لأعلى الإعدادات السريعة
+More buttons	أزرار إضافية
+Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.	اسحب الإعدادات السريعة للأسفل وانقر على القلم وأضِفها: قفل اللمس، والشاشة النشطة دائمًا، وإبقاء الشاشة مضاءة، وإطفاء الشاشة، وشريط الصوت، ولقطة شاشة، ونظام أسماء النطاقات الخاص، وبيانات الجوال، وWi-Fi، والإشعارات المنبثقة، والمزامنة التلقائية، وصوت التطبيقات، و5G، والفتح في فقاعة، ومساحة العمل.
+Press the power button. It also ends by itself when a call or an alarm rings.	اضغط زر التشغيل. وينتهي أيضًا من تلقاء نفسه عند رنين مكالمة أو منبّه.
+Switch (,.) with (<>) on ?123	تبديل (,.) إلى (<>) في ?123
+After tapping ?123, the keys beside space type < and >	بعد النقر على ?123، يكتب الزران بجانب المسافة < و >
+Shake for the flashlight, twist for the camera	هزّ للمصباح، ولفّ للكاميرا
+Clock, network speed, icons and touches	الساعة وسرعة الشبكة والرموز واللمسات
+A picture at the top, data used and pop-ups	صورة في الأعلى والبيانات المستخدمة والإشعارات المنبثقة
+Charging info, double tap and fingerprint	معلومات الشحن والنقر المزدوج والبصمة
+Volume keys and headphones	أزرار الصوت وسماعات الرأس
+Rotation, animations, pop-ups and menus	التدوير والحركات والنوافذ المنبثقة والقوائم
+Saved. Pull down Quick settings to see it.	تم الحفظ. اسحب الإعدادات السريعة للأسفل لرؤيتها.
+This picture couldn't be opened	تعذّر فتح هذه الصورة
+Not available on this Android version.	غير متاح في إصدار Android هذا.
+Turn it on in Pixel Suite	فعّله في Pixel Suite
+Keep screen on	إبقاء الشاشة مضاءة
+Until you lock your phone	حتى تقفل هاتفك
+Volume panel	لوحة الصوت
+Private DNS	نظام أسماء النطاقات الخاص
+Your provider	مزوّدك
+Mobile data	بيانات الجوال
+Notifications stay quiet	تبقى الإشعارات صامتة
+Turn off the screen	إطفاء الشاشة
+Open in a bubble	الفتح في فقاعة
+Touch is locked. Press the power button to unlock it	اللمس مقفل. اضغط زر التشغيل لفتحه
+Touch works again	عاد اللمس يعمل
+Never	أبدًا
+Version code {0}	رمز الإصدار {0}
+Made for Android {0}, needs {1} or newer	مصمّم لإصدار Android {0}، ويحتاج {1} أو أحدث
+Installed {0}	ثُبّت في {0}
+Updated {0}	حُدّث في {0}
+Installed by {0}	ثبّته {0}
+Pixel Suite options	خيارات Pixel Suite
+Share, open and text menus	قوائم المشاركة والفتح والنص
+WhatsApp calls from dialer	مكالمات WhatsApp من تطبيق الهاتف
+Gboard+ after a restart	Gboard+ بعد إعادة التشغيل
+Night filter	مرشّح ليلي
+Nothing happens: the filter blocks the tap	لا يحدث شيء: المرشّح يحظر النقرة
+PIN required after 72 hours	رقم PIN مطلوب بعد 72 ساعة
+Use this app	استخدام هذا التطبيق
+Display over other apps	العرض فوق التطبيقات الأخرى
+Select some text here	حدّد بعض النص هنا
+Your music	موسيقاك
+Swipe up to open	مرّر سريعًا للأعلى للفتح
+Listening loudly may damage your hearing	قد يضرّ الاستماع بصوت عالٍ بسمعك
+Evening drive	جولة مسائية
+Day {0}	اليوم {0}
+Opened	فُتح
+{0} used this week	{0} مستخدمة هذا الأسبوع
+Media	الوسائط
+First press	الضغطة الأولى
+Battery saver	توفير شحن البطارية
+Meeting moved to 4 pm	نُقل الاجتماع إلى الساعة 4 مساءً
+Open with	فتح باستخدام
+{0} used this month	{0} مستخدمة هذا الشهر
+Ringtone	نغمة الرنين
+Second press	الضغطة الثانية
+Don't allow	عدم السماح
+Allow once	السماح مرة واحدة
+Allow access to all device logs?	هل تسمح بالوصول إلى كل سجلات الجهاز؟
+pasted from your clipboard	لصق من حافظتك
+Battery low: 20% left	البطارية منخفضة: بقي 20%
+Morning light	نور الصباح
+Add an app	إضافة تطبيق
+Full screen	ملء الشاشة
+Close this app	إغلاق هذا التطبيق
+Hide icon: Bluetooth	إخفاء الرمز: بلوتوث
+Hide icon: Wi-Fi	إخفاء الرمز: Wi-Fi
+Hide icon: Mobile signal	إخفاء الرمز: إشارة الجوال
+Hide icon: Airplane mode	إخفاء الرمز: وضع الطيران
+Hide icon: VPN	إخفاء الرمز: VPN
+Hide icon: Hotspot	إخفاء الرمز: نقطة الاتصال
+Hide icon: Modes and Do Not Disturb	إخفاء الرمز: الأوضاع و"عدم الإزعاج"
+Hide icon: Silent and vibrate	إخفاء الرمز: الصامت والاهتزاز
+Hide icon: Data Saver	إخفاء الرمز: توفير البيانات
+Hide icon: Headphones	إخفاء الرمز: سماعات الرأس
+Hide icon: Connected display	إخفاء الرمز: شاشة متصلة
+Hide icon: Work profile	إخفاء الرمز: ملف العمل
+Side spacing	المسافة على الجانبين
+Move the clock and icons closer to the edges of the screen, or further in.	تقرّب الساعة والرموز من حافتي الشاشة أو تُدخلها إلى الوسط.
+Closer to the edges	أقرب إلى الحافتين
+Further in	إلى الداخل
+Even further in	أبعد إلى الداخل
+Around the camera	حول الكاميرا
+Camera island	جزيرة الكاميرا
+Calls, timers, music, the flashlight and charging show around the camera. Tap it for the controls.	تظهر المكالمات والمؤقتات والموسيقى والمصباح والشحن حول الكاميرا. انقر عليها لإظهار أزرار التحكم.
+Hides the battery icon. Quick settings still shows it.	تخفي رمز البطارية. وتبقى ظاهرة في الإعدادات السريعة.
+Active button color	لون الأزرار المفعّلة
+Buttons you turned on in Quick settings get this color.	تأخذ الأزرار التي فعّلتها في الإعدادات السريعة هذا اللون.
+Edge light	ضوء الحافة
+Lights up the edge of your screen when a notification arrives.	تضيء حافة الشاشة عند ظهور إشعار منبثق.
+The app's color	لون التطبيق
+Start recordings instantly	تسجيل الشاشة يبدأ فورًا
+Skips the countdown before a screen recording.	بدون عدّ تنازلي قبل التسجيل.
+Each app	كل تطبيق
+Volume for each app	صوت كل تطبيق
+Set how loud every app plays. Add the App volume button to Quick settings, then tap it while something is playing.	حدّد مستوى صوت كل تطبيق. أضِف زر «صوت التطبيقات» إلى الإعدادات السريعة، ثم انقر عليه أثناء تشغيل شيء ما.
+Back swipe	سحب الرجوع
+Back swipe area	مكان السحب للرجوع
+Swipes on the rest of the edge go to the app, for example to open its menu.	يصل السحب على بقية الجانب إلى التطبيق، مثلًا لفتح قائمته.
+The whole side	الجانب كله
+Lower two thirds	الثلثان السفليان
+Lower half	النصف السفلي
+Upper two thirds	الثلثان العلويان
+Upper half	النصف العلوي
+Back without vibration	الرجوع بدون اهتزاز
+Turns off the vibration when you swipe back.	لا يهتز الهاتف عند الرجوع بالسحب.
+App volume	صوت التطبيقات
+Play something first. Every app with sound shows up here.	شغّل شيئًا أولًا. يظهر هنا كل تطبيق له صوت.
+4G is used	يُستخدم 4G
+Hang up	إنهاء المكالمة
+Hide icon: Battery	إخفاء الرمز: البطارية
+Hotspot with USB and files	نقطة الاتصال مع USB والملفات
+While your hotspot is on, a USB cable can share your internet and your files at the same time.	عند تشغيل نقطة الاتصال، يشارك كابل USB الإنترنت وملفاتك في الوقت نفسه.
+Battery style	شكل البطارية
+Choose how the battery looks in the status bar.	كيف تبدو البطارية في شريط الحالة.
+Circle and percentage	دائرة ونسبة مئوية
+Percentage	نسبة مئوية
+{0} (Default)	{0} (افتراضي)
+Pick your own color	اختر لونك الخاص
+Color code	رمز اللون
+Use this color	استخدام هذا اللون
+Color wheel	عجلة الألوان
+Brightness	السطوع
+Wallet	المحفظة
+Hold three fingers to crop	ضغط مطوّل بثلاثة أصابع للاقتصاص
+Draw the area with your finger	ارسم المنطقة بإصبعك
+Share without saving	مشاركة بدون حفظ
+The picture couldn't be saved	تعذّر حفظ الصورة
+Open picture	فتح الصورة
+Colors the buttons that are on, and the brightness slider.	تأخذ الأزرار المفعّلة وشريط السطوع هذا اللون.
+Volume slider color	لون أشرطة الصوت
+Colors the volume slider and every slider in the volume panel.	يأخذ شريط الصوت وكل الأشرطة في لوحة الصوت هذا اللون.
+Hides the wave of light on the lock screen and home screen when you start charging.	يخفي الضوء الذي ينتشر على الشاشة عند بدء شحن هاتفك (شاشة القفل/الشاشة الرئيسية).
+Every app that's playing gets its own slider. Press a volume key and tap the button above the slider, or tap App volume in Quick settings.	اضغط زر الصوت ثم انقر الزر فوق الشريط، أو انقر «صوت التطبيقات» في الإعدادات السريعة. كل تطبيق يشغّل صوتًا يحصل على شريط خاص به.
+Bluetooth button turns it off completely	زر البلوتوث يوقفه فعلًا
+Tapping Bluetooth in Quick settings turns it off in Settings too, not just until tomorrow.	النقر على البلوتوث في الإعدادات السريعة يوقف المفتاح في الإعدادات أيضًا، وليس حتى الغد فقط.
+Wi-Fi button turns it off completely	زر Wi-Fi يوقفه فعلًا
+Tapping Wi-Fi in Quick settings turns it off in Settings too, instead of just leaving the network.	النقر على Wi-Fi في الإعدادات السريعة يوقف المفتاح في الإعدادات أيضًا، بدل مغادرة الشبكة فقط.
+Bluetooth button	زر البلوتوث
+Wi-Fi button	زر Wi-Fi
+Open camera	فتح الكاميرا
+Open Wallet	فتح المحفظة
+Shake twice	هزّتان
+Make two quick chops with your phone in hand. Shake again to turn it off or close it.	هزّتان سريعتان والهاتف في يدك. هزّه مجددًا للإيقاف أو للإغلاق.
+Twist twice	لفّتان
+Turn your wrist twice, quickly. Twist again to turn it off or close it.	أدر معصمك بسرعة مرتين. أدره مجددًا للإيقاف أو للإغلاق.
+The screen ignores every touch, for kids, videos or wet hands. Add its Quick settings tile to turn it on, and choose below how to end it.	أضف زرّه في الإعدادات السريعة. بنقرة واحدة تتجاهل الشاشة اللمس، للأطفال ومقاطع الفيديو والأيدي المبللة. اختر أدناه كيف ينتهي.
+Power button	زر التشغيل
+One press ends Touch lock.	اضغطه مرة لإنهاء قفل اللمس.
+Power button twice	زر التشغيل مرتين
+The screen stays on. A single press turns it off as usual, and touch stays locked.	تبقى الشاشة مضاءة. ضغطة واحدة تطفئها كالمعتاد ويبقى اللمس مقفلًا.
+Volume up twice	رفع الصوت مرتين
+Press volume up twice quickly.	اضغط زر رفع الصوت مرتين بسرعة.
+Volume down twice	خفض الصوت مرتين
+Press volume down twice quickly.	اضغط زر خفض الصوت مرتين بسرعة.
+Hold three fingers on the screen, pick an area, then save or share just that part.	اضغط مطولًا بثلاثة أصابع على الشاشة، واختر منطقة، ثم احفظ ذلك الجزء فقط أو شاركه.
+Save without tapping	الالتقاط بدون نقر
+Draw the area with your finger. A second and a half after you let go, it's saved by itself.	ارسم المنطقة بإصبعك. بعد ثانية ونصف من رفع إصبعك تُحفظ تلقائيًا.
+Google feed on the lock screen	موجز Google على شاشة القفل
+Open stories without unlocking	فتح الأخبار بدون فتح القفل
+Volume slider	شريط الصوت
+Run a test	إجراء اختبار
+Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.	هزّ أو لفّ مرتين، بأي سرعة تريد. واصل وسيستمر في التشغيل والإيقاف.
+Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.	هزّ أو لفّ مجددًا لإغلاق الكاميرا أو المحفظة. تعود إلى حيث كنت، وعلى شاشة القفل أيضًا.
+With the screen off, pick up your phone first.	إذا كانت الشاشة مطفأة، ارفع هاتفك أولًا.
+Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.	ينتهي قفل اللمس أيضًا تلقائيًا عند رنين مكالمة أو منبّه. وإذا أوقفت كل الطرق، يبقى زر التشغيل ينهيه.
+Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.	المصباح: اضغط زر التشغيل مرتين لتشغيله أو إيقافه، حتى والهاتف مقفل. «الكاميرا» يفتح الكاميرا.
+Wallet opens Google Wallet.	«المحفظة» يفتح محفظة Google.
+Hide apps	إخفاء التطبيقات
+Always loaded, one swipe from your home screen.	جاهز دائمًا، على بُعد سحبة من شاشتك الرئيسية.
+The same feed, one swipe from your lock screen.	الموجز نفسه، على بُعد سحبة من شاشة القفل.
+Stories on the lock screen	الأخبار على شاشة القفل
+Stories and apps from the feed open right on the lock screen, in your default browser. Your Google account picture needs unlocking first.	تُفتح الأخبار والتطبيقات من الموجز مباشرة على شاشة القفل، في متصفحك الافتراضي. أما صورة حساب Google فتحتاج إلى فتح القفل أولًا.
+Leaving a story you opened on the lock screen brings you back to the feed.	عند مغادرة خبر فتحته على شاشة القفل تعود إلى الموجز.
+Choose the side for each feed. The Google feed takes the other side.	اختر جهة كل موجز. يأخذ موجز Google الجهة الأخرى.
+Shake or twist for the flashlight, camera or Wallet	هزّ أو لفّ للمصباح أو الكاميرا أو المحفظة
+Always ready, on the home and lock screen	جاهز دائمًا، على الشاشة الرئيسية وشاشة القفل
+More options	خيارات أخرى
+The same picture as your home screen.	الصورة نفسها في شاشتك الرئيسية.
+Remove your picture	إزالة صورتك
+Touch is locked. Press the power button twice to unlock it	اللمس مقفل. اضغط زر التشغيل مرتين لفتحه
+Touch is locked. Press volume up twice to unlock it	اللمس مقفل. اضغط زر رفع الصوت مرتين لفتحه
+Touch is locked. Press volume down twice to unlock it	اللمس مقفل. اضغط زر خفض الصوت مرتين لفتحه
+Drag handles	مقابض السحب
+Side of the handle	جانب المقبض
+Both sides	الجانبان
+Height of the handle	ارتفاع المقبض
+Bottom	أسفل
+Barely visible	بالكاد يظهر
+Sensitivity	الحساسية
+Longer swipe	سحب أطول
+Shorter swipe	سحب أقصر
+Size of the corner	حجم الزاوية
+Along the bottom	على طول الأسفل
+Corner only	الزاوية فقط
+To the middle	حتى المنتصف
+Up the side	إلى أعلى الجانب
+Past the middle	بعد المنتصف
+Pull a dragger from the edge and your apps open side by side, all running. Tap the plus to add one, and it keeps the place you give it. Tap a small app to make it large, pull it down to remove it, or hold it to pin it. Swipe the same way, press Back or swipe up to close.	اسحب أحد مقابضها فتُفتح تطبيقاتك جنبًا إلى جنب، وكلها تعمل. أضفها بعلامة الزائد: كل تطبيق يحتفظ بالمكان الذي تختاره له. انقر على تطبيق صغير أو مرّر إصبعك فوقها فيقفز إلى الأمام، واسحبه للأسفل لإزالته، واضغط عليه مطولًا لتثبيته. السحبة نفسها تغلقه مرة أخرى، وكذلك الرجوع والسحب للأعلى. وتعود إلى حيث كنت.
+No app found	لم يُعثر على تطبيق
+Calls	المكالمات
+Who you're talking to and for how long.	مع من تتحدث ومنذ متى.
+Timers and stopwatches	المؤقتات وساعات الإيقاف
+Music and videos	الموسيقى والفيديوهات
+What's playing, with its picture.	ما يُشغَّل الآن مع صورته.
+While your flashlight is on.	أثناء تشغيل المصباح.
+Charging	الشحن
+Your battery level for a moment when you plug in.	مستوى البطارية للحظات عند توصيل الشاحن.
+Shows calls, timers, music, the flashlight and charging around the camera. Tap it for controls, and choose below what it shows.	تظهر المكالمات والمؤقتات والموسيقى والمصباح والشحن حول الكاميرا. انقر عليها لأزرار التحكم، واختر أدناه ما تعرضه.
+Hold three fingers still until the screen dims, drag them over the area and lift them. Then save or share just that part.	ثبّت ثلاثة أصابع حتى تعتم الشاشة، ثم اسحبها فوق المنطقة وارفعها. بعدها احفظ ذلك الجزء فقط أو شاركه.
+Drag your fingers over the area	اسحب أصابعك فوق المنطقة
+More steps mean smaller changes with each press. Works right away.	كلما زادت الدرجات قلّ تغيّر الصوت مع كل ضغطة. يعمل فورًا.
+Never turn off	عدم الإيقاف أبدًا
+Turns off after this long with nobody connected. Choose Never turn off to keep it on until you turn it off.	تتوقف بعد عدم اتصال أحد لهذه المدة. مع "عدم الإيقاف أبدًا" تبقى تعمل حتى توقفها بنفسك.
+Feeds	الموجزات
+Your widgets and the Google feed, left and right	أدواتك وموجز Google يمينًا ويسارًا
+A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.	صفحة لأدواتك الخاصة وموجز Google على بُعد سحبة من شاشتك الرئيسية وشاشة القفل. استخدم كليهما أو أحدهما أو لا شيء.
+Enable Widgets feed	تفعيل موجز الأدوات
+Enable Google feed	تفعيل موجز Google
+Without unlocking	بدون فتح القفل
+With both feeds on, they sit on opposite sides. Move one and the other changes sides too.	عند تفعيل الموجزين يكونان على جانبين متقابلين. انقل أحدهما فينتقل الآخر أيضًا.
+The Google feed takes the other side.	يأخذ موجز Google الجانب الآخر.
+The Google feed comes in from this side.	يأتي موجز Google من هذا الجانب.
+The Widgets feed comes in from this side.	يأتي موجز الأدوات من هذا الجانب.
+The Widgets feed comes in from this side, the Google feed from the other.	يأتي موجز الأدوات من هذا الجانب وموجز Google من الآخر.
+To close a feed, swipe it back the way it came, go back or swipe up.	لإغلاق الموجز اسحبه من حيث أتى، أو ارجع، أو مرّر للأعلى.
+The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.	يبقى موجز Google جاهزًا في الخلفية فيظهر فورًا دون أي شيء فوق خلفيتك.
+Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.	تُفتح المقالات والتطبيقات من موجز Google مباشرة على شاشة القفل في متصفحك الافتراضي. أما صورة حسابك على Google فتحتاج إلى فتح القفل أولًا.
+Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.	اسحب للأسفل من أعلى الموجز للبحث. تعمل الحسابات وتحويل الوحدات والمكالمات فورًا. أما فتح التطبيقات فيطلب بصمتك.
+Tap an app to open it	انقر على تطبيق لفتحه
+Keep widgets up to date	إبقاء الأدوات محدَّثة
+Widgets follow light and dark mode, stay visible while their app updates, and refresh when they're empty.	تتبع كل أداة الوضع الفاتح والداكن، وتحتفظ بما تعرضه أثناء تحديث تطبيقها، ويُطلب محتواها من جديد إذا كانت فارغة.
+Widgets	الأدوات
+Light mode	الوضع الفاتح
+Dark mode, widget too	الوضع الداكن، والأداة أيضًا
+Dark mode, widget stuck	الوضع الداكن، والأداة عالقة
+Lights	الأضواء
+Door	الباب
+Heating	التدفئة
+All new	جديد كليًا
+The NEW Android Auto	Android Auto الجديد
+Google's new look for your car: edge-to-edge maps, widgets, light and dark themes, quick settings and a new Gemini.	مظهر Google الجديد كليًا: خرائط من الحافة إلى الحافة، وأدوات، وفاتح وداكن، وإعدادات سريعة، وGemini جديد.
+Every app	كل التطبيقات
+Any app in your car	أي تطبيق في سيارتك
+Every app on your phone opens on your car's screen while you're parked, with its phone layout. Your phone stays free for something else. If you drive off, what you had open comes back when you park again.	يفتح كل تطبيق في هاتفك على شاشة سيارتك وأنت متوقف، بتصميمه على الهاتف. ويبقى هاتفك حرًا لشيء آخر. وإذا انطلقت، يعود ما كان مفتوحًا عندما تتوقف من جديد.
+My apps	تطبيقاتي
+The apps you choose get their own tab in your car. Needs Any app in your car.	تحصل التطبيقات التي تختارها على علامة تبويب خاصة بها في سيارتك. يحتاج إلى «أي تطبيق في سيارتك».
+Saved. Your car shows them right away.	تم الحفظ. تعرضها سيارتك فورًا.
+My phone in your car	هاتفي في سيارتك
+Your whole phone on your car's screen, and you use it there by touch. It's called My phone, next to your apps. Needs Any app in your car.	هاتفك كله على شاشة سيارتك، وتستخدمه هناك باللمس. اسمه «هاتفي» بجانب تطبيقاتك. يحتاج إلى «أي تطبيق في سيارتك».
+Hide car apps	إخفاء تطبيقات السيارة
+Choose which apps to leave out of your car's app list, even Google's own.	اختر ما تستبعده قائمة التطبيقات في سيارتك، حتى عناصر Google نفسها.
+Saved. Your car shows it right away.	تم الحفظ. تعرضه سيارتك فورًا.
+Landscape apps	تطبيقات بالعرض
+The apps you choose start sideways in your car and fill its screen, even if they're made for a phone held upright. Needs Any app in your car.	تبدأ التطبيقات التي تختارها أفقيًا في سيارتك وتملأ شاشتها، حتى لو صُممت لهاتف ممسوك عموديًا. يحتاج إلى «أي تطبيق في سيارتك».
+Saved. It counts the next time you open the app in your car.	تم الحفظ. يسري في المرة القادمة التي تفتح فيها التطبيق في سيارتك.
+Pin apps	تثبيت التطبيقات
+Choose the small apps on your car's bar and put them in any order.	التطبيقات الصغيرة على شريط سيارتك: اخترها ورتّبها كما تريد.
+Split view	عرض مقسّم
+Two apps side by side on your car's screen, with one tap. In your car you also make a pair by dropping one app on another. Needs Any app in your car.	تطبيقان جنبًا إلى جنب على شاشة سيارتك بنقرة واحدة. وفي سيارتك تصنع زوجًا أيضًا بإفلات تطبيق فوق آخر. يحتاج إلى «أي تطبيق في سيارتك».
+Map card	بطاقة الخريطة
+Video while driving	فيديو أثناء القيادة
+In the car	في السيارة
+Hotspot in your car	نقطة اتصال في سيارتك
+Turns on your phone's hotspot when Android Auto connects, and turns it off again when it disconnects.	تعمل نقطة اتصال هاتفك عند اتصال Android Auto، وتتوقف عند انقطاعه.
+Calls with Gemini	مكالمات مع Gemini
+Say "Call" and a name, and your own phone app calls.	قل «اتصل» واسمًا، فيتصل تطبيق الهاتف الخاص بك.
+YouTube	YouTube
+No corner, only its button or draggers	بلا زاوية، زره أو مقابضه فقط
+Side draggers	مقابض على الجانبين
+They light up when you touch them. Pull one out, or just tap it, to open the Workspace.	تضيء عندما تلمسها. اسحب أحدها فتخرج مساحة العمل مع إصبعك، أو انقر عليه فقط.
+Side dragger position	ارتفاع المقابض على الجانبين
+Curved draggers	مقابض منحنية
+They follow the round bottom corners of your screen. Pull one out, or just tap it, to open the Workspace.	تتبع الزوايا المستديرة أسفل شاشتك. اسحب أحدها فتنمو مساحة العمل من زاويتها، أو انقر عليه فقط.
+Dragger length	طول المقابض
+Dragger transparency	مقابض شفافة
+Time left, or how long it's been running. Works with your Clock app.	الوقت المتبقي أو مدة التشغيل. من تطبيق الساعة فقط.
+Drag with the same fingers	السحب بالأصابع نفسها
+After holding, keep your fingers down and drag up or down to mark the full width, as short or as tall as you like. Lift them when it fits.	لا ترفعها بعد الضغط المطوّل: اسحب للأعلى أو للأسفل فيُحدَّد العرض كله، بالارتفاع الذي تريده مهما كان صغيرًا أو كبيرًا. ارفعها عندما يناسبك.
+Saves the picture as soon as you let go. Share, edit or delete it from the corner.	تُحفظ الصورة من تلقاء نفسها عندما ترفع أصابعك. شاركها أو عدّلها أو احذفها من الزاوية.
+Drag your fingers up or down	اسحب أصابعك للأعلى أو للأسفل
+Turn on The NEW Android Auto first.	فعّل «Android Auto الجديد» أولًا.
+Set up Android Auto on your phone first.	أعِد Android Auto على هاتفك أولًا.
+Approve it in LSPosed	وافِق في LSPosed
+It asks in a notification. Tap here if you don't see it.	يسألك في إشعار. انقر هنا إن لم تره.
+Approve it in LSPosed's notification	وافِق في إشعار LSPosed
+Android Auto isn't on this phone	Android Auto غير موجود على هذا الهاتف
+Tap to get it from the Play Store.	انقر للحصول عليه من متجر Play.
+The Play Store isn't on this phone.	متجر Play غير موجود على هذا الهاتف.
+Waiting for you	في انتظارك
+Not needed now	غير مطلوب الآن
+Contacts and calls for the Google app	جهات الاتصال والمكالمات لتطبيق Google
+That's all. No developer mode, no unknown sources, and nothing on your car changes.	هذا كل شيء. لا وضع مطوّر ولا مصادر غير معروفة، ولا يتغير شيء في سيارتك.
+Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.	كلا التطبيقين يعمل مباشرة ويستجيب للمس. يفتحان وأنت متوقف ويُغلقان عند الانطلاق. ويبقى تطبيقا ملاحة مفتوحين.
+An app only runs there while you're parked. When you drive off, the card shows what it plays instead.	يعمل التطبيق هناك فقط وأنت متوقف. وعند الانطلاق تعرض البطاقة ما يشغّله بدلًا منه.
+The NEW look is there the next time your phone connects to your car.	سيظهر المظهر الجديد في المرة القادمة التي يتصل فيها هاتفك بسيارتك.
+Car widgets	أدوات السيارة
+Pick up to 6 widgets for your car's screen	اختر حتى 6 أدوات لشاشة سيارتك
+Android Auto settings	إعدادات Android Auto
+Your cars, wireless and what shows on the screen	سياراتك والاتصال اللاسلكي وما يظهر على الشاشة
+The first time, connect your phone to your car and follow the steps on both screens.	في المرة الأولى، وصّل هاتفك بسيارتك واتبع الخطوات على الشاشتين.
+Android Auto	Android Auto
+Your phone on your car's screen	هاتفك على شاشة سيارتك
+The small apps on your car's bar, in your order.	التطبيقات الصغيرة على شريط سيارتك، بترتيبك.
+Two apps side by side. Drag the divider, or tap the arrows to swap them.	تطبيقان جنبًا إلى جنب. اسحب الفاصل، أو انقر على السهمين لتبديلهما.
+The card next to the map, with what you want in it.	البطاقة بجانب الخريطة، وفيها ما تريد.
+Get the NEW Android Auto! Google's all-new look for your car, on your phone today.	احصل على Android Auto الجديد! مظهر Google الجديد كليًا لسيارتك، على هاتفك اليوم.
+Drop it on another app to open them side by side	أفلته فوق تطبيق آخر لفتحهما جنبًا إلى جنب
+Twelve of them fit. Remove one in Pixel Suite first.	تتسع لاثني عشر. أزل واحدًا في Pixel Suite أولًا.
+That didn't work. Try again.	لم ينجح ذلك. حاول مرة أخرى.
+It's in My apps	موجود في «تطبيقاتي»
+New pair	زوج جديد
+Your pinned apps. Hold one to move it, tap an app below to pin it.	تطبيقاتك المثبّتة. اضغط مطوّلًا على أحدها لنقله، وانقر على تطبيق بالأسفل لتثبيته.
+Tap an app below to pin it	انقر على تطبيق بالأسفل لتثبيته
+Car apps	تطبيقات السيارة
+Your phone's apps	تطبيقات هاتفك
+Turn on Any app in your car first	فعّل «أي تطبيق في سيارتك» أولًا
+Two apps	تطبيقان
+Phone app	تطبيق هاتف
+Car app	تطبيق سيارة
+Six apps fit on the bar. Take one off first.	يتسع الشريط لستة تطبيقات. أزل واحدًا أولًا.
+Your car's screen. Every option below shows on it.	شاشة سيارتك. كل خيار أدناه يظهر عليها.
+Your car's screen	شاشة سيارتك
+Android Auto is off	Android Auto متوقف
+Pick an app	اختر تطبيقًا
+No favorite contacts yet	لا توجد جهات اتصال مفضلة بعد
+Parked	متوقف
+Driving	أثناء القيادة
+My phone	هاتفي
+The hotspot turns on with your car	تعمل نقطة الاتصال مع سيارتك
+The hotspot stays as it is	تبقى نقطة الاتصال كما هي
+You have these two already	لديك هذان التطبيقان بالفعل
+Twelve pairs fit. Remove one first.	تتسع لاثني عشر زوجًا. أزل واحدًا أولًا.
+Recents	الأحدث
+Turn on Android Auto to start.	فعّل Android Auto للبدء.
+The first tab is what the dots open.	تفتح النقاط علامة التبويب الأولى.
+The keyboard keeps this size in your car.	تحتفظ لوحة المفاتيح بهذا الحجم في سيارتك.
+Drop it where you want it.	أفلته حيث تريد.
+Let go to open them side by side.	ارفع إصبعك لفتحهما جنبًا إلى جنب.
+Drop it on the screen to bring it back.	أفلته على الشاشة لإعادته.
+Drop it on the screen to add it.	أفلته على الشاشة لإضافته.
+Drop it down here to add it to My apps.	أفلته هنا بالأسفل لإضافته إلى «تطبيقاتي».
+Drop it anywhere, or down here to hide it.	أفلته في أي مكان، أو هنا بالأسفل لإخفائه.
+Drop it anywhere, or down here to remove it.	أفلته في أي مكان، أو هنا بالأسفل لإزالته.
+Let go to hide it from your car.	ارفع إصبعك لإخفائه من سيارتك.
+Let go to remove it.	ارفع إصبعك لإزالته.
+Let go to bring it back.	ارفع إصبعك لإعادته.
+Let go to add it.	ارفع إصبعك لإضافته.
+Drag the divider, or tap the arrows to swap the two.	اسحب الفاصل، أو انقر على السهمين لتبديل الاثنين.
+Your favorite contacts. Hold one to move it.	جهات اتصالك المفضلة. اضغط مطوّلًا على إحداها لنقلها.
+Drag the keyboard's upper corners to resize it.	اسحب الزاويتين العلويتين للوحة المفاتيح لتغيير حجمها.
+Tap the app to see the keyboard.	انقر على التطبيق لرؤية لوحة المفاتيح.
+Apps close when you drive off. Navigation stays open.	تُغلق التطبيقات عند الانطلاق. وتبقى الملاحة مفتوحة.
+Hold an app or a tab to move it. Drop an app down here to hide it.	اضغط مطوّلًا على تطبيق أو علامة تبويب لنقلها. أفلت تطبيقًا هنا بالأسفل لإخفائه.
+Hidden from your car. Tap an app to bring it back.	مخفية من سيارتك. انقر على تطبيق لإعادته.
+Tap an app to add it, or hold it and drag it where you want it.	انقر على تطبيق لإضافته، أو اضغط عليه مطوّلًا واسحبه حيث تريد.
+Hold an app on the screen and drop it here to add it to My apps.	اضغط مطوّلًا على تطبيق في الشاشة وأفلته هنا لإضافته إلى «تطبيقاتي».
+Your apps. Hold one on the screen and drop it here to add it.	تطبيقاتك. اضغط مطوّلًا على أحدها في الشاشة وأفلته هنا لإضافته.
+Car apps opens first	تفتح «تطبيقات السيارة» أولًا
+My apps opens first	تفتح «تطبيقاتي» أولًا
+All apps opens first	تفتح «كل التطبيقات» أولًا
+Opens when you're parked	يفتح وأنت متوقف
+Closed while you drive	مغلق أثناء القيادة
+Nothing is playing	لا شيء قيد التشغيل
+New	جديد
+Text	النص
+On your car's bar	على شريط سيارتك
+One tap away, on the left side	على بُعد نقرة، في الجهة اليسرى
+Remove this pair	إزالة هذا الزوج
+Tap again to remove it	انقر مرة أخرى لإزالته
+Two apps side by side in your car. Pick a pair, or make a new one.	تطبيقان جنبًا إلى جنب في سيارتك. اختر زوجًا أو اصنع زوجًا جديدًا.
+Your pairs	أزواجك
+Pick two apps	اختر تطبيقين
+Change an app	تغيير تطبيق
+This pair	هذا الزوج
+Open My phone on your car's screen.	افتح «هاتفي» على شاشة سيارتك.
+Turn on My phone in Pixel Suite.	فعّل «هاتفي» في Pixel Suite.
+These two apps aren't together anymore.	لم يعد هذان التطبيقان معًا.
+Open it on your car's screen.	افتحه على شاشة سيارتك.
+Open again	فتح مرة أخرى
+Android Auto's own	الخاصة بـ Android Auto
+Your music app, as always	تطبيق الموسيقى كالمعتاد
+What's playing on your phone	ما يُشغَّل على هاتفك
+Its picture, title and buttons, from any app	صورته وعنوانه وأزراره، من أي تطبيق
+An app	تطبيق
+Runs in the card while you're parked	يعمل في البطاقة وأنت متوقف
+What the card next to the map shows.	ما تعرضه البطاقة بجانب الخريطة.
+From which app	من أي تطبيق
+Which app	أي التطبيقات
+Any app	أي تطبيق
+Gemini no longer opens with a swipe from the corner you use here. Everywhere else it works as usual.	لن يُفتح Gemini بعد الآن بالسحب من الزاوية التي تستخدمها هنا. وفي أي مكان آخر يعمل كالمعتاد.
+Sets	المجموعات
+Set 2	المجموعة 2
+Set 3	المجموعة 3
+Set 4	المجموعة 4
+Set 5	المجموعة 5
+Set 6	المجموعة 6
+Your sets	مجموعاتك
+Opens from	تُفتح من
+Draggers	المقابض
+Swipe from a corner	السحب من زاوية
+Work	العمل
+Different apps for work, home or anything else	تطبيقات مختلفة للعمل أو المنزل أو أي شيء آخر
+Your apps side by side, in sets with their own name	تطبيقاتك جنبًا إلى جنب، في مجموعات لكل منها اسم
+Your apps side by side, one swipe away.	تطبيقاتك جنبًا إلى جنب، بسحبة واحدة.
+A name and apps for each one, and what opens it.	اسم وتطبيقات لكل مجموعة، وما الذي يفتحها.
+Tap an app to open it large. Hold it to move it.	انقر على تطبيق لفتحه كبيرًا. اضغط عليه مطولًا لنقله.
+Add an app below	أضف تطبيقًا من الأسفل
+The app you tap opens here	التطبيق الذي تنقر عليه يُفتح هنا
+Remove this set	إزالة هذه المجموعة
+Four apps fit. Take one out first.	يتسع المكان لأربعة تطبيقات. أزل واحدًا أولًا.
+Six sets fit. Remove one first.	يمكنك إنشاء ست مجموعات. أزل واحدة أولًا.
+Left dragger	المقبض الأيسر
+Right dragger	المقبض الأيمن
+Left curve	المنحنى الأيسر
+Right curve	المنحنى الأيمن
+Quick settings button	زر الإعدادات السريعة
+The sets of your Workspace. Pick one, or make a new one.	مجموعات مساحة العمل. اختر واحدة أو أنشئ واحدة جديدة.
+Name of this set. Tap to change it.	اسم هذه المجموعة. انقر لتغييره.
+New set	مجموعة جديدة
+Pick your favorites and they get their own tab in your car.	تحصل التطبيقات التي تختارها على علامة تبويب خاصة بها في سيارتك.
+Use your whole phone on your car's screen, by touch. You'll find it next to your apps as My phone.	هاتفك كله على شاشة سيارتك، وتستخدمه هناك باللمس. اسمه «هاتفي» بجانب تطبيقاتك.
+The apps you pick open sideways and fill your car's screen, even ones made for upright phones.	تبدأ التطبيقات التي تختارها أفقيًا في سيارتك وتملأ شاشتها، حتى لو صُممت لهاتف ممسوك عموديًا.
+Open two apps side by side with one tap. You can also make a pair in your car: just drop one app on another.	تطبيقان جنبًا إلى جنب على شاشة سيارتك بنقرة واحدة. وفي سيارتك تصنع زوجًا أيضًا بإفلات تطبيق فوق آخر.
+Show more than your music app next to the map: whatever's playing on your phone, or any app you like.	تعرض البطاقة بجانب الخريطة ما تحبه بدلًا من تطبيق الموسيقى: ما يُشغَّل على هاتفك أو أي تطبيق تريده.
+Open any app from your phone on your car's screen while you're parked. It closes when you drive off and comes back when you park again. Swipe left or right to switch tabs.	يفتح كل تطبيق في هاتفك على شاشة سيارتك وأنت متوقف، بتصميمه على الهاتف. وإذا انطلقت، يعود ما كان مفتوحًا عندما تتوقف من جديد. اسحب يسارًا أو يمينًا للتنقل بين علامات التبويب.
+Apps in your car	التطبيقات في سيارتك
+Turned on for you	يُفعَّل تلقائيًا لك
+Nothing to set here. These turn on by themselves when an option above needs them.	لا شيء تضبطه هنا. تُفعَّل هذه تلقائيًا عندما يحتاج إليها خيار أعلاه.
+LSPosed asks you once. Tap Approve.	يسألك LSPosed مرة واحدة. انقر على Approve.
+So you can say "Call" and a name to Gemini.	لتقول لـ Gemini «اتصل» واسمًا.
+Only with Hotspot in your car.	مع «نقطة اتصال في سيارتك» فقط.
+Use it at your own risk	استخدمه على مسؤوليتك الخاصة
+RovianDev isn't responsible for any damage, accident or fine it may cause. If you turn it on, you're responsible.	لا يتحمّل RovianDev مسؤولية أي ضرر أو حادث أو غرامة قد يسببها. إذا فعّلته فأنت المسؤول.
+Turn on Video while driving?	هل تريد تفعيل «فيديو أثناء القيادة»؟
+Apps on your car's screen stay on while you drive, videos too. Please drive safely.	تبقى التطبيقات على شاشة سيارتك أثناء القيادة، والفيديو أيضًا. يُرجى القيادة بأمان.
+Back button above the dots	زر الرجوع فوق النقاط
+Adds a Back button to your car's bar, right above the dots. It works like Back on your phone.	زر رجوع فوق النقاط مباشرة في شريط سيارتك، لتطبيقات هاتفك. يعمل مثل الرجوع في هاتفك.
+Maps next to another app	الخرائط بجانب تطبيق آخر
+While you navigate, Maps keeps its map on your car's screen.	أثناء التنقل تُبقي الخرائط الخريطة ظاهرة على شاشة سيارتك.
+So it keeps its map next to another app.	لتبقى الخريطة ظاهرة بجانب تطبيق آخر.
+Fast app list in your car	قائمة تطبيقات سريعة في سيارتك
+Steady picture in your car	صورة ثابتة في سيارتك
+Always show the buttons	أزرار ظاهرة دائمًا
+Back and the dots stay on your car's screen, even over full-screen videos.	زر الرجوع والنقاط لا يختفيان من شاشة سيارتك أبدًا، حتى عند تشغيل فيديو بملء الشاشة.
+They stay, in full screen too	يبقيان، حتى بملء الشاشة
+In full screen they go away	بملء الشاشة يختفيان
+Drop on another app to pair, or on the bin to remove	أفلته فوق تطبيق آخر لإقرانهما، أو فوق السلة لإزالته
+Could not remove this shortcut	تعذّرت إزالة هذا الاختصار
+Drag either corner for width or the middle handle for height.	اسحب أي زاوية للعرض أو المقبض الأوسط للارتفاع.
+Car keyboard	لوحة مفاتيح السيارة
+A keyboard made for your car, with your Gboard languages and colors	لوحة مفاتيح مخصصة للسيارة بلغات Gboard والسمة ومقابض التغيير الحر
+A keyboard made for your car's screen, with your Gboard languages, and the size and look you like.	لوحة مفاتيح مخصصة لشاشة سيارتك بلغات Gboard والسمة ومقابض التحكم الحر.
+Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.	تظهر على شاشة سيارتك فقط. تبقى لوحة مفاتيح هاتفك كما هي، وتتم مزامنة لغات Gboard المفعّلة تلقائياً.
+Choose how your car keyboard looks and works.	خصّص لوحة مفاتيح Android Auto المخصصة لسيارتك.
+Appearance	المظهر
+System accent color	لون تمييز النظام
+Uses your phone's colors	يتبع السمة الديناميكية لهاتفك
+Background	الخلفية
+Glass	زجاجي
+Key shape	شكل المفاتيح
+Sharp	حاد
+Pill	كبسولي
+Key borders	حدود المفاتيح
+Size and draggers	الحجم والمقابض
+Letters and icons	الأحرف والأيقونات
+Corners	الزوايا
+Free position	موضع حر
+Drag the keyboard anywhere on your car screen	اسحب لوحة المفاتيح إلى أي مكان على شاشة سيارتك
+Reset size and position	إعادة ضبط الحجم والموضع
+Keyboard size and position reset	تمت إعادة ضبط حجم لوحة المفاتيح وموضعها
+Typing and layout	الكتابة والتخطيط
+Number row	صف الأرقام
+Always show 1–0 above the letters	إظهار الأرقام 1–0 دائماً أعلى الأحرف
+Key pop-ups	النوافذ المنبثقة للمفاتيح
+Haptic feedback	الاهتزاز اللمسي
+Languages from Gboard	اللغات من Gboard
+Manage languages in Gboard	إدارة اللغات في Gboard
+Your car keyboard uses every language you turn on in Gboard	تتبع لوحة مفاتيح سيارتك كل لغة تفعّلها في Gboard
+Open Gboard settings to manage languages.	افتح إعدادات Gboard لإدارة اللغات.
+Tap keys to test	اضغط على المفاتيح للتجربة
+Tap to open keyboard	اضغط لفتح لوحة المفاتيح
+Type on the keys to test	اكتب على المفاتيح للتجربة
+Drag any corner or handle to resize, or type to test.	اسحب أي زاوية أو مقبض لتغيير الحجم، أو اكتب للتجربة.
+Patreon sign-in	تسجيل الدخول إلى Patreon
+No favorites in your dialer yet. Hold the search bar to add contacts	لا توجد جهات مفضلة في تطبيق الهاتف بعد. اضغط مطولًا على شريط البحث لإضافة جهات اتصال
+No junk on YouTube	بلا إزعاج في YouTube
+Hides Shorts and community posts with their photos, polls and comments, so only videos and playlists are left. YouTube restarts when you change this. Supports both YouTube & Morphe YouTube.	يخفي Shorts ومنشورات المجتمع بصورها واستطلاعاتها وتعليقاتها، فلا يبقى سوى الفيديوهات وقوائم التشغيل. يُعاد تشغيل YouTube عند تغيير هذا الخيار. يدعم YouTube و Morphe YouTube معًا.
+Only with No junk on YouTube. Supports both YouTube & Morphe YouTube.	فقط مع «بلا إزعاج في YouTube». يدعم YouTube و Morphe YouTube معًا.
+Lock the slider	قفل شريط التمرير
+Unlock Pixel Suite	افتح Pixel Suite
+Where did you join?	أين اشتركت؟
+Sign in the same way, and everything unlocks.	سجّل الدخول بالطريقة نفسها ليُفتح كل شيء.
+Both unlock everything. Choose where you'd like to join.	كلاهما يفتح كل شيء. اختر أين تريد الاشتراك.
+Already a member? Unlock	مشترك بالفعل؟ افتح
+Choose your plan	اختر خطتك
+On the page, tap Join and choose Pay annually or Pay monthly.	في الصفحة، اضغط Join واختر الدفع سنويًا أو شهريًا.
+Unlock your membership	افتح اشتراكك
+Enter your code	أدخل الرمز
+Check your inbox and Junk/Spam folder. No code? Make sure it's the address you joined with.	تحقق من البريد الوارد ومجلد الرسائل غير المرغوب فيها. لم يصل الرمز؟ تأكد أنه العنوان الذي اشتركت به.
+Send code	إرسال الرمز
+Send a new code	إرسال رمز جديد
+1 month free	شهر مجاني
+{0} months free	{0} أشهر مجانًا
+Save {0}%	وفّر {0}%
+Yearly	سنوي
+Monthly	شهري
+a year	في السنة
+a month	في الشهر
+Only {0} a month	فقط {0} في الشهر
+Cancel anytime	ألغِ في أي وقت
+Join or sign in	اشترك أو سجّل الدخول
+See the plans	عرض الخطط
+Sign in with Buy Me a Coffee	تسجيل الدخول عبر Buy Me a Coffee
+Member ✓	عضو ✓
+Member verified	تم التحقق من العضوية
+Account	الحساب
+Thank you for supporting Pixel Suite. Everything is unlocked.	شكرًا لدعمك Pixel Suite. كل شيء مفتوح.
+Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙	اشترك عبر Patreon أو Buy Me a Coffee لفتح كل شيء، وشكرًا لإبقائك المشروع حيًا. 💙
+Sign-in expired. Please sign in again.	انتهت صلاحية تسجيل الدخول. سجّل الدخول مرة أخرى.
+The code is incorrect or expired. Request a new code.	الرمز غير صحيح أو منتهي الصلاحية. اطلب رمزًا جديدًا.
+This membership is no longer active.	لم يعد هذا الاشتراك فعالًا.
+Couldn’t send the email. Please try again in a minute.	تعذّر إرسال البريد. حاول مرة أخرى بعد دقيقة.
+Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.	يفتح الأعضاء Android Auto الجديد مع أي تطبيق في سيارتك، وWidgets feed، وPixel search، وChrome+ وGboard+، ومانع الإعلانات وVPN، وPixel dialer مع تسجيل المكالمات، وموجز Google بلا إعلانات. وكل دعم يعود مباشرة إلى التطبيق: مواكبة تحديثات Android وتطبيقات Google، وإصلاح ما تعطّله، وبناء ميزات جديدة.
+Unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+, Gboard+, the Ad Blocker, VPN, call recording and an ad-free Google feed.	افتح Android Auto الجديد مع أي تطبيق في سيارتك، وWidgets feed، وPixel search، وChrome+، وGboard+، ومانع الإعلانات، وVPN، وتسجيل المكالمات، وموجز Google بلا إعلانات.
+Upgrade to yearly	الترقية إلى الخطة السنوية
+Only for members: pay for {0} months, get {1}.	للأعضاء فقط: ادفع ثمن {0} أشهر واحصل على {1}.
+On Patreon, choose Annual and confirm. We add the extra month for you.	في Patreon، اختر الدفع السنوي ثم أكّد. نحن نضيف لك الشهر الإضافي.
+for {0} months	لمدة {0} شهرًا
+Yearly member ✓	عضو سنوي ✓
+Unsafe versions	إصدارات غير آمنة
+Some features may not work with these versions. Tap the green one to get the version that was tested.	قد لا تعمل بعض الميزات مع هذه الإصدارات. اضغط على الإصدار الأخضر للحصول على الإصدار الذي تم اختباره.
+Join the members' Telegram	انضم إلى تيليجرام الأعضاء
+Opening Telegram…	جارٍ فتح تيليجرام…
+Install Telegram first.	ثبّت تيليجرام أولاً.
+The members' Telegram opens soon.	سيُفتح تيليجرام الأعضاء قريبًا.
+This group is for members.	هذه المجموعة للأعضاء فقط.
+Sign in again, then try once more.	سجّل الدخول مرة أخرى ثم أعد المحاولة.
+Your membership couldn't be checked. Try again shortly.	تعذّر التحقق من عضويتك. أعد المحاولة بعد قليل.
+Try again in an hour.	أعد المحاولة بعد ساعة.
+Member since {0}	عضو منذ {0}
+Renews on {0}	يتجدد في {0}
+Paid until {0}	مدفوع حتى {0}
+If you stop, you get 1 more month for free.	إذا توقفت، تحصل على شهر إضافي مجانًا.
+Monthly or yearly	شهري أو سنوي
+One plan, everything unlocked	خطة واحدة تفتح كل شيء
+Prefer to pay yearly? {0} a year on Buy Me a Coffee	تفضّل الدفع سنويًا؟ {0} في السنة على Buy Me a Coffee
+Don't share your code with anyone. It also works on a new phone, and using it signs you out on your other phones.	لا تشارك رمزك مع أي شخص. يعمل أيضًا على هاتف جديد، واستخدامه يسجّل خروجك من هواتفك الأخرى.
+Use an email address instead	استخدام البريد الإلكتروني بدلًا من ذلك
+Enter the email address you joined with on Buy Me a Coffee, or your exclusive code.	أدخل البريد الإلكتروني الذي اشتركت به في Buy Me a Coffee، أو رمزك الخاص.
+Check your exclusive code and try again.	تحقّق من رمزك الخاص وحاول مرة أخرى.
+Code found	تم العثور على رمزك
+Do you want to sign in?	هل تريد تسجيل الدخول؟
+Sign in	تسجيل الدخول

@@ -63,7 +63,17 @@ final class GlassRim extends Drawable {
     }
 
     void draw(Canvas canvas, float l, float t, float r, float bt, float rad, int a) { draw(canvas, l, t, r, bt, rad, a, 0); }
+    private final android.graphics.Path clip = new android.graphics.Path();
+    private final android.graphics.RectF clipRect = new android.graphics.RectF();
     void draw(Canvas canvas, float l, float t, float r, float bt, float rad, int a, int slot) {
+        clipRect.set(l, t, r, bt);
+        clip.rewind();
+        clip.addRoundRect(clipRect, rad, rad, android.graphics.Path.Direction.CW);
+        int saved = canvas.save();
+        try { canvas.clipPath(clip); drawInside(canvas, l, t, r, bt, rad, a, slot); }
+        finally { canvas.restoreToCount(saved); }
+    }
+    private void drawInside(Canvas canvas, float l, float t, float r, float bt, float rad, int a, int slot) {
         if(context!=null&&SuperDark.inEffect(context)){
             SuperDarkPalette.Rim rim=exactRim;
             if(slot>0){slot=Math.min(slot,exactRims.length-1);rim=exactRims[slot];if(rim==null)rim=exactRims[slot]=new SuperDarkPalette.Rim();}

@@ -54,6 +54,35 @@ final class DexPeek {
         return -1;
     }
 
+    static int[] constsInClassesDeclaring(Context c, String[][] wants) throws Exception {
+        int[] out = new int[wants.length];
+        java.util.Arrays.fill(out, -1);
+        for (String apk : apks(c)) {
+            ZipFile z = new ZipFile(apk);
+            try {
+                for (Enumeration<? extends ZipEntry> e = z.entries(); e.hasMoreElements(); ) {
+                    ZipEntry entry = e.nextElement();
+                    String n = entry.getName();
+                    if (!n.startsWith("classes") || !n.endsWith(".dex") || n.contains("/")) continue;
+                    Dex x = new Dex(read(z, entry));
+                    boolean left = false;
+                    for (int w = 0; w < wants.length; w++) {
+                        if (out[w] >= 0) continue;
+                        int proto = x.protoIndex(wants[w][0]);
+                        if (proto < 0) { left = true; continue; }
+                        for (int cls : x.classesDeclaring(proto)) {
+                            int found = x.constBeforeCall(cls, wants[w][1], wants[w][2], wants[w][3]);
+                            if (found >= 0) { out[w] = found; break; }
+                        }
+                        if (out[w] < 0) left = true;
+                    }
+                    if (!left) return out;
+                }
+            } finally { z.close(); }
+        }
+        return out;
+    }
+
     static List<String> callsIn(Context c, String className, String method) throws Exception {
         String desc = "L" + className.replace('.', '/') + ";";
         for (String apk : apks(c)) {
@@ -380,6 +409,30 @@ final class DexPeek {
                 }
             }
             return null;
+        }
+
+        int protoIndex(String wanted) {
+            int n = u32(0x48);
+            for (int p = 0; p < n; p++) if (proto(p).equals(wanted)) return p;
+            return -1;
+        }
+
+        List<Integer> classesDeclaring(int proto) {
+            List<Integer> out = new ArrayList<Integer>();
+            for (int cls = 0; cls < classesSize; cls++) {
+                int data = u32(classesOff + cls * 32 + 24);
+                if (data == 0) continue;
+                pos = data;
+                int sf = uleb(), inf = uleb(), dm = uleb(), vm = uleb();
+                for (int k = 0; k < sf + inf; k++) { uleb(); uleb(); }
+                int idx = 0;
+                for (int k = 0; k < dm + vm; k++) {
+                    if (k == dm) idx = 0;
+                    idx += uleb(); uleb(); uleb();
+                    if (u16(methodsOff + idx * 8 + 2) == proto) { out.add(cls); break; }
+                }
+            }
+            return out;
         }
 
         int classWithString(String value) {

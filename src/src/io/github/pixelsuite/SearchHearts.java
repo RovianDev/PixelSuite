@@ -93,9 +93,11 @@ final class SearchHearts {
         return true;
     }
 
+    static boolean open() { return shown != null && shown.isAttachedToWindow(); }
     static void close() {
         final FrameLayout veil = shown;
         if (veil == null) return;
+        FeedHome.soon();
         try { save(veil.getContext()); } catch (Throwable ignored) { }
         line = null; held = null; check = null;
         shown = null;
@@ -109,12 +111,41 @@ final class SearchHearts {
 
     private static void remove(View veil) { if (veil.getParent() instanceof ViewGroup) ((ViewGroup) veil.getParent()).removeView(veil); }
 
+    static List<String[]> dialerFavorites(Context c) {
+        java.util.ArrayList<String[]> out = new java.util.ArrayList<String[]>();
+        try (android.database.Cursor cur = c.getContentResolver().query(android.net.Uri.parse("content://" + PixelSearch.AUTHORITY + "/q"), null, null, new String[]{PixelSearch.STARRED, "contacts"}, null)) {
+            while (cur != null && cur.moveToNext() && out.size() < 40) {
+                String number = cur.getString(4);
+                if (number != null && !number.isEmpty()) out.add(new String[]{cur.getString(3), cur.getString(1), number});
+            }
+        } catch (Throwable t) { Health.problem("SearchHearts", "FavoriteContacts", "Couldn't read the dialer's favorites: " + t); }
+        if (!out.isEmpty()) try { android.provider.Settings.Secure.putString(c.getContentResolver(), PixelSearch.HEARTS_KEY, PixelSearch.encodeHearts(out)); } catch (Throwable t) { Health.caught(t); }
+        return out;
+    }
+
+    private static void follow(final Context c, final List<String[]> list) {
+        new Thread(new Runnable() { @Override public void run() {
+            final String[] now = new String[list.size()]; boolean changed = false;
+            for (int i = 0; i < now.length; i++) { String[] f = list.get(i); now[i] = SearchProvider.current(c, f[0], f[1], f[2]); changed |= !now[i].equals(f[0]); }
+            if (!changed) return;
+            new android.os.Handler(android.os.Looper.getMainLooper()).post(new Runnable() { @Override public void run() {
+                try {
+                    if (!PixelSearch.encodeHearts(PixelSearch.hearts(c)).equals(PixelSearch.encodeHearts(list))) return;
+                    for (int i = 0; i < now.length; i++) list.get(i)[0] = now[i];
+                    android.provider.Settings.Secure.putString(c.getContentResolver(), PixelSearch.HEARTS_KEY, PixelSearch.encodeHearts(list));
+                } catch (Throwable t) { Health.problem("SearchHearts", "Pictures", "The favorite contacts' new ids couldn't be saved: " + t); }
+            } });
+        } }, "PixelSearchFollow").start();
+    }
+
     static void show(final SearchDock dock) {
         final Context c = dock.getContext();
         if (shown != null && (!shown.isAttachedToWindow() || shown.getRootView() != dock.anchor().getRootView())) { remove(shown); shown = null; line = null; held = null; check = null; wiggling = false; }
         if (shown != null) { close(); return; }
-        final List<String[]> list = PixelSearch.hearts(c);
-        if (list.isEmpty()) { Toast.makeText(c, I18n.cs("Hold the search bar and add contacts first"), Toast.LENGTH_SHORT).show(); return; }
+        List<String[]> found = PixelSearch.hearts(c);
+        if (found.isEmpty()) found = dialerFavorites(c);
+        final List<String[]> list = found;
+        if (list.isEmpty()) { Toast.makeText(c, I18n.cs("No favorites in your dialer yet. Hold the search bar to add contacts"), Toast.LENGTH_SHORT).show(); return; }
         View anchor = dock.anchor();
         if (!(anchor.getRootView() instanceof ViewGroup)) return;
         final ViewGroup decor = (ViewGroup) anchor.getRootView();
@@ -334,7 +365,25 @@ final class SearchHearts {
         panel.post(() -> { dp2.bottomMargin = lp.bottomMargin + panel.getHeight() + Math.round(16 * d); done.setLayoutParams(dp2); });
         veil.requestFocus();
         decor.addView(veil, new ViewGroup.LayoutParams(-1, -1));
-        shown = veil;
+        shown = veil; FeedHome.over(veil);
+        follow(c, list);
+
+        veil.postDelayed(new Runnable() { private int round; private volatile int bad; @Override public void run() {
+            if (shown != veil) return;
+            final java.util.ArrayList<String[]> letters = new java.util.ArrayList<String[]>();
+            for (int i = 0; i < row.getChildCount(); i++) {
+                android.graphics.drawable.Drawable a = ((ImageView) ((LinearLayout) row.getChildAt(i)).getChildAt(0)).getDrawable();
+                if (a instanceof SearchDock.Avatar && ((SearchDock.Avatar) a).bitmap == null) { letters.add((String[]) row.getChildAt(i).getTag()); ((SearchDock.Avatar) a).load(); }
+            }
+            if (letters.isEmpty()) return;
+            final int before = bad;
+            new Thread(new Runnable() { @Override public void run() {
+                int n = 0; for (String[] f : letters) if (SearchProvider.pictured(c, f[0], f[1], f[2])) n++;
+                bad = n;
+                if (n > 0 && before > 0) Health.problem("SearchHearts", "PicturesBack", n + " favorite contacts have a picture but show a letter");
+            } }, "PixelSearchLetters").start();
+            if (++round < 15) veil.postDelayed(this, 4000);
+        } }, 3000);
         final float top0 = on.top, slack = 6 * d;
         decor.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
             @Override public boolean onPreDraw() {

@@ -49,6 +49,7 @@ final class LauncherGlyph extends Drawable {
         else if(kind==16){c.drawLine(9,4.8f,12,3.5f,paint);c.drawLine(12,3.5f,15,4.8f,paint);c.drawLine(15,4.8f,17,8,paint);c.drawLine(17,8,17,13,paint);c.drawLine(17,13,19,17,paint);c.drawLine(19,17,5,17,paint);c.drawLine(5,17,7,13,paint);c.drawLine(7,13,7,8,paint);c.drawLine(7,8,9,4.8f,paint);c.drawLine(10,20,14,20,paint);c.drawLine(4,3,20,21,paint);}
         else if(kind==17){android.graphics.Path eye=new android.graphics.Path();eye.moveTo(2.5f,12);eye.quadTo(12,3.5f,21.5f,12);eye.quadTo(12,20.5f,2.5f,12);eye.close();c.drawPath(eye,paint);c.drawCircle(12,12,3f,paint);c.drawLine(4,4,20,20,paint);}
         else if(kind==18){android.graphics.Path stop=new android.graphics.Path();stop.moveTo(8.3f,3);stop.lineTo(15.7f,3);stop.lineTo(21,8.3f);stop.lineTo(21,15.7f);stop.lineTo(15.7f,21);stop.lineTo(8.3f,21);stop.lineTo(3,15.7f);stop.lineTo(3,8.3f);stop.close();c.drawPath(stop,paint);c.drawLine(8,12,16,12,paint);}
+        else if(kind==19){c.drawCircle(17.5f,5.5f,2.5f,paint);c.drawCircle(6.5f,12f,2.5f,paint);c.drawCircle(17.5f,18.5f,2.5f,paint);c.drawLine(8.7f,10.7f,15.3f,6.8f,paint);c.drawLine(8.7f,13.3f,15.3f,17.2f,paint);}
         else if(kind==14){
             c.drawRoundRect(3.5f,3.5f,10f,10f,1.8f,1.8f,paint);c.drawRoundRect(14f,3.5f,20.5f,10f,1.8f,1.8f,paint);
             c.drawRoundRect(3.5f,14f,10f,20.5f,1.8f,1.8f,paint);c.drawRoundRect(14f,14f,20.5f,20.5f,1.8f,1.8f,paint);}

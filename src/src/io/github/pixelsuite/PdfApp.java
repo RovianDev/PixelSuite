@@ -262,7 +262,7 @@ public class PdfApp extends Activity {
 
     Drawable art(Tool tool) { return new Badge(this, tool.icon, tool.label); }
 
-    private static Tool[] all() { return new Tool[]{IMG2PDF, SCAN, IMPORT_PDF, COMPRESS, PDF2JPG, MERGE, DOCX2PDF, PPT2PDF, PDF2WORD, PDF2PPT, IDCARD, PRINT, DOODLE, ADDTEXT, SIGN, LOCK, UNLOCK}; }
+    private static Tool[] all() { return new Tool[]{IMG2PDF, SCAN, IMPORT_PDF, COMPRESS, PDF2JPG, MERGE, DOCX2PDF, PPT2PDF, PDF2WORD, PDF2PPT, IDCARD, PRINT, DOODLE, SIGN, ADDTEXT, LOCK, UNLOCK}; }
 
     private void build() {
         root = new FrameLayout(this);
@@ -1348,7 +1348,7 @@ public class PdfApp extends Activity {
         top.addView(tt);
 
         String[] heads = {"Convert", "Popular", "Edit"};
-        Tool[][] groups = {{IMG2PDF, DOCX2PDF, PPT2PDF, PDF2JPG, PDF2WORD, PDF2PPT}, {SCAN, IDCARD, IMPORT_PDF, PRINT}, {MERGE, COMPRESS, DOODLE, ADDTEXT, SIGN, LOCK, UNLOCK}};
+        Tool[][] groups = {{IMG2PDF, DOCX2PDF, PPT2PDF, PDF2JPG, PDF2WORD, PDF2PPT}, {SCAN, IDCARD, IMPORT_PDF, PRINT}, {MERGE, COMPRESS, DOODLE, SIGN, ADDTEXT, LOCK, UNLOCK}};
         int n = 0;
         for (int g = 0; g < 3; g++) {
             TextView h = text(heads[g], 21, ink, true); h.setTypeface(Typeface.create("sans-serif", Typeface.BOLD));

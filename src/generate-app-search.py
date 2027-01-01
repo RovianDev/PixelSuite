@@ -54,7 +54,15 @@ titles={'':'Pixel Suite'}; subtitles={}
 for method,target in [('pageTitle',titles),('pageSubtitle',subtitles)]:
     pos=s.find('String '+method+'('); brace=s.find('{',pos); body=s[brace:end_at(s,brace,'{','}')]
     for m in re.finditer(r'if\(('+lit+r')\.equals\(id\)\)return\s*('+lit+r')',body):target[string(m[1])]=string(m[2])
-entries=[]; seen=set();parents={}
+# Android Auto's pages name themselves in AutoApp.
+named={}
+if 'AutoApp' in files:
+    for method,target in [('title',titles),('about',subtitles)]:
+        line=files['AutoApp'];pos=line.index('String '+method+'(');body=line[pos:line.index(';',pos)]
+        for m in re.finditer(r'(\w+\.\w+)\.equals\(page\)\s*\?\s*('+lit+r')',body):
+            if value(m[1]):target[value(m[1])]=string(m[2]);named[value(m[1])]=constants['AutoApp.PAGE']
+        target[constants['AutoApp.PAGE']]=string(re.findall(lit,body)[-1])
+entries=[]; seen=set();parents=dict(named)
 def clean(text):
     for _ in range(2):
         if not any(x in text for x in ('Ã','Â','â','ð')):break
@@ -105,6 +113,8 @@ def pages_at(pos):
 # The switch on the Pixel launcher page's title line isn't a row() call (r1030).
 # Clear badge and Force stop are rows of the Pixel Suite shortcuts list on the Hold menu page, not row() calls (r1038).
 add('hold_menu','Force stop','Hold an app and choose Force stop to close it completely.','TOGGLE',constants.get('LauncherFeatures.FORCE_STOP_MENU'),'ic_ps_force_stop',constants.get('LauncherFeatures.FORCE_STOP_MENU'))
+add('hold_menu','Share APK','Hold an app and choose Share APK to send it to someone.','TOGGLE',constants.get('ShareApk.KEY'),'ic_ps_share_apk',constants.get('ShareApk.KEY'))
+add('root_keep','Keep root through updates','After a system update, root is put back on the new system before you restart.','TOGGLE',constants.get('RootKeep.KEY'),'ic_ps_root',constants.get('RootKeep.KEY'))
 add('hold_menu','Clear badge','Hold an app or folder with a notification dot and choose Clear badge.','TOGGLE',constants.get('LauncherFeatures.CLEAR_BADGE_MENU'),'ic_ps_clear_badge',constants.get('LauncherFeatures.CLEAR_BADGE_MENU'))
 # The switch on the Hold menu page's Pixel Suite shortcuts title isn't a row() call (r1078).
 add('hold_menu','Pixel Suite shortcuts','Grouped in a section you open and close with its arrows. Off: listed in the menu.','TOGGLE',constants.get('MenuSection.KEY'),'ic_ps_menu_section',constants.get('MenuSection.KEY'))
@@ -120,9 +130,10 @@ for pos,name,a,raw in calls(body,'row|navigation|appNavigation|explanation|secti
         if key and title:
             for page in pages:add(page,title,desc,'TOGGLE',key,icon,key)
     elif name=='navigation' and len(a)>=5:
-        title,desc,icon=value(a[1]),value(a[2]),value(a[3]); target=re.search(r'openPage\(('+lit+r')\)',raw)
-        if target and len(pages)==1 and pages[0]!=string(target[1]):parents[string(target[1])]=pages[0]
-        for page in ([string(target[1])] if target else pages):add(page,title,desc,'ACTION',icon=icon)
+        title,desc,icon=value(a[1]),value(a[2]),value(a[3]); target=re.search(r'openPage\(('+lit+r'|\w+\.\w+)\)',raw)
+        if target and not value(target[1]):target=None
+        if target and len(pages)==1 and pages[0]!=value(target[1]):parents[value(target[1])]=pages[0]
+        for page in ([value(target[1])] if target else pages):add(page,title,desc,'ACTION',icon=icon)
     elif name=='appNavigation' and len(a)>=7:
         page=value(a[6]);parents[page]=pages[0];add(page,value(a[1]),value(a[2]),'PAGE',icon=value(a[5]))
     elif name=='chromeGuidePart' and len(a)>2 and value(a[1]) and value(a[2]):
@@ -165,6 +176,15 @@ for m in re.finditer(r'\b(buildUpdates|communityActions)\(page\)',body):
 for p in sorted((root/'res/raw').glob('*changelog*'),key=lambda q:(q.name=='changelog.txt',q.name)):
     try:add('changelog','Changelog',p.read_text(encoding='utf-8-sig'))
     except UnicodeError:pass
+# Options of the PixelKitList engine: add("name","page","section","icon","title","summary","words",…).
+for pos,name,a,raw in calls(files['PixelKitList'],'add'):
+    if len(a)<9:continue
+    key,page,sec,icon,title,desc,words=[value(x) for x in a[:7]]
+    if not (key and page and title):continue
+    if '.always()' in files['PixelKitList'][end_at(files['PixelKitList'],files['PixelKitList'].index('(',pos)):][:12]:continue
+    add(page,title,desc,'ACTION' if '.apps(' in files['PixelKitList'][end_at(files['PixelKitList'],files['PixelKitList'].index('(',pos)):][:12] else 'CHOICE' if re.match(r'\s*\)*\s*;?\s*\n?\s*\.choose',files['PixelKitList'][end_at(files['PixelKitList'],files['PixelKitList'].index('(',pos))+1:][:40]) else 'TOGGLE','pixelsuite_x_'+key,icon,title if True else key)
+    entries[-1]['keywords']=words or ''
+    if key=='desk':entries[-1].update({'page':'workspace_sets','kind':'ACTION','key':'pixelsuite_desk_sets','icon':'ic_ps_x_desk_sets','anchor':'','keywords':(words or '')+' set sets name rename work home dragger curve quick settings button turn on off enable disable'}) # its own row is gone, each way to open it is switched in the sets
 # LSPosed setup stays on its settings pages; it is not a search result or a source of keywords.
 out=root/'res/raw/app_search.json';out.parent.mkdir(parents=True,exist_ok=True)
 for entry in entries:

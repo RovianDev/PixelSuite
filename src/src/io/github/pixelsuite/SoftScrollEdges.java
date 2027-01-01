@@ -15,11 +15,13 @@ final class SoftScrollEdges extends FrameLayout {
  private void prepare(){int style=SurfaceStyle.get(getContext());boolean black=AppSurfaces.active(getContext()),dark=FrostedSurface.dark(getContext());int page=scroll.getBackground() instanceof android.graphics.drawable.ColorDrawable?((android.graphics.drawable.ColorDrawable)scroll.getBackground()).getColor():background;int key=page^(style+(black?8:0)+(dark?16:0));if(key==palette)return;palette=key;frosted=style==SurfaceStyle.FROSTED;
 
   int color=page;if(black)color=Color.BLACK;
-  top.set(0,0,getWidth(),Math.min(getHeight()/2f,status+dp(24)));bottom.set(0,Math.max(top.bottom,getHeight()-nav-dp(88)),getWidth(),getHeight());
-  int clear=color&0xffffff;topTint.setShader(new LinearGradient(0,0,0,Math.max(1,top.bottom),new int[]{color,color&0xffffff|0xc0000000,clear},new float[]{0,.35f,1},Shader.TileMode.CLAMP));bottomTint.setShader(new LinearGradient(0,bottom.top,0,Math.max(bottom.top+1,bottom.bottom),new int[]{clear,color&0xffffff|0xc0000000,color},new float[]{0,.65f,1},Shader.TileMode.CLAMP));
-  topMask.setShader(new LinearGradient(0,0,0,Math.max(1,top.bottom),Color.WHITE,0x00ffffff,Shader.TileMode.CLAMP));bottomMask.setShader(new LinearGradient(0,bottom.top,0,Math.max(bottom.top+1,bottom.bottom),0x00ffffff,Color.WHITE,Shader.TileMode.CLAMP));topMask.setXfermode(mask.getXfermode());bottomMask.setXfermode(mask.getXfermode());
+  top.set(0,0,getWidth(),Math.min(getHeight()/2f,status+dp(10)));bottom.set(0,Math.max(top.bottom,getHeight()-nav-dp(44)),getWidth(),getHeight());
+  topTint.setShader(fade(0,top.bottom,color,.2f));bottomTint.setShader(fade(bottom.bottom,bottom.top,color,.06f));topMask.setShader(fade(0,top.bottom,Color.WHITE,.45f));bottomMask.setShader(fade(bottom.bottom,bottom.top,Color.WHITE,.4f));
+  topMask.setXfermode(mask.getXfermode());bottomMask.setXfermode(mask.getXfermode());
   if(frosted&&android.os.Build.VERSION.SDK_INT>=31&&blur==null)try{blur=new NativeBlur(FrostedSurface.depthBlurRadius(getContext()));}catch(Throwable ignored){}
  }
+
+ private static Shader fade(float edge,float end,int color,float hold){int n=25;int[] colors=new int[n];float[] at=new float[n];for(int i=0;i<n;i++){float t=at[i]=i/(n-1f),x=Math.max(0,(t-hold)/(1-hold)),k=x*x*x*(x*(x*6-15)+10);colors[i]=color&0xffffff|Math.round(255*(1-k))<<24;}if(Math.abs(end-edge)<1)end=edge+1;return new LinearGradient(0,edge,0,end,colors,at,Shader.TileMode.CLAMP);}
  @Override protected void dispatchDraw(Canvas c){prepare();float above=Math.max(0,scroll.getScrollY());float below=scroll.getChildCount()==0?0:Math.max(0,scroll.getChildAt(0).getHeight()+scroll.getPaddingTop()+scroll.getPaddingBottom()-scroll.getHeight()-scroll.getScrollY());float ta=Math.min(1,above/dp(16)),ba=Math.min(1,below/dp(16));
   boolean recorded=false;if(frosted&&blur!=null&&c.isHardwareAccelerated()&&(ta>0||ba>0))try{Canvas rec=blur.begin(getWidth(),getHeight());super.dispatchDraw(rec);blur.end();recorded=true;}catch(Throwable ignored){blur.finish();}
   super.dispatchDraw(c);edge(c,top,topTint,topMask,ta,recorded);edge(c,bottom,bottomTint,bottomMask,ba,recorded);

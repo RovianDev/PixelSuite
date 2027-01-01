@@ -61,7 +61,7 @@ final class GboardMain {
     private static final String[] OPTIONS = {
         GboardFrost.KEY, GboardToolbar.KEY, GboardPlus.KEY_SHORTCUTS, GboardPlus.KEY_KEYS, GboardPlus.KEY_CLIP, GboardPlus.KEY_HIDE_CHIPS,
         GboardPlus.KEY_HIDE_MENU, GboardPlus.KEY_HIDE_RIGHT, GboardPlus.KEY_ROWS, GboardPlus.KEY_ROWS_TOP, GboardPlus.KEY_FREE,
-        GboardPlus.KEY_DEL_LETTERS, GboardPlus.KEY_DICTATION, GboardPlus.KEY_AR_NO_AUTOCORRECT, GboardPlus.KEY_LOWER,
+        GboardPlus.KEY_DEL_LETTERS, GboardPlus.KEY_ANGLES, GboardPlus.KEY_DICTATION, GboardPlus.KEY_AR_NO_AUTOCORRECT, GboardPlus.KEY_LOWER,
     };
     private static final String[] CHOICES = { GboardPlus.KEY_BAR, GboardPlus.KEY_GEO, GboardAutoCorrect.KEY_OFF, GboardAutoCorrect.KEY_SET };
 

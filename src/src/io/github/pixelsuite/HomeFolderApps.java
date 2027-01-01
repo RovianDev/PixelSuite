@@ -68,7 +68,7 @@ final class HomeFolderApps {
         Class<?> array=java.lang.reflect.Array.newInstance(item,0).getClass();
         folder.getMethod("addFolderContent",item,int.class,boolean.class);folder.getMethod("removeFolderContent",boolean.class,array);
         folder.getMethod("updateItemLocationsInDatabaseBatch",boolean.class);
-        Class<?> callback=callbackType();callback.getMethod("invoke",Object.class);
+        if(direct()!=null)return;Class<?> callback=callbackType();callback.getMethod("invoke",Object.class);
         try { LauncherFeatures.type("model.TransactionContext").getMethod("deleteItemsFromDatabase",String.class,List.class); }
         catch (Throwable olderLauncher) { }
     }
@@ -82,7 +82,27 @@ final class HomeFolderApps {
         try{Object u=Xp.findClass("oa.i",LauncherFeatures.loader).getField("a").get(null);if(u!=null&&"kotlin.Unit".equals(u.toString()))return u;}catch(Throwable otherBuild){}
         return null;
     }
+
+    private static java.lang.reflect.Method direct()throws Exception{
+        for(java.lang.reflect.Method m:LauncherFeatures.type("model.ModelWriter").getMethods())if(m.getName().equals("execute")&&m.getParameterTypes().length==1&&m.getParameterTypes()[0].isInterface())return null;
+        for(java.lang.reflect.Method m:LauncherFeatures.type("model.ModelWriter").getMethods()){
+            Class<?>[]t=m.getParameterTypes();
+            if(m.getName().equals("deleteItemsFromDatabase")&&t.length==2&&(t[0].isAssignableFrom(ArrayList.class)&&t[1]==String.class||t[1].isAssignableFrom(ArrayList.class)&&t[0]==String.class))return m;
+        }
+        return null;
+    }
     static void remove(Activity a,Object folder,final List<Object> items)throws Exception {
+        final java.lang.reflect.Method older=direct();
+        if(older!=null){
+            Object array=java.lang.reflect.Array.newInstance(LauncherFeatures.type("model.data.ItemInfo"),items.size());
+            for(int i=0;i<items.size();i++)java.lang.reflect.Array.set(array,i,items.get(i));
+            LauncherFeatures.call(folder,"removeFolderContent",false,array);
+            ArrayList<Object> gone=new ArrayList<Object>(items);String why="Pixel Suite: removed in Add apps";
+            Object writer=LauncherFeatures.call(a,"getModelWriter");
+            if(older.getParameterTypes()[0]==String.class)older.invoke(writer,why,gone);else older.invoke(writer,gone,why);
+            LauncherFeatures.call(folder,"updateItemLocationsInDatabaseBatch",false);
+            return;
+        }
         final Object unit=unit();
         Class<?> callback=callbackType();
         Object block=java.lang.reflect.Proxy.newProxyInstance(LauncherFeatures.loader,new Class<?>[]{callback},new java.lang.reflect.InvocationHandler(){

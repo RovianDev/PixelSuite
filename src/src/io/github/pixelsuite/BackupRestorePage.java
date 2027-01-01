@@ -153,8 +153,8 @@ final class BackupRestorePage {
         try {
             List<String> v = Root.run("settings get secure " + StoreBlocker.KEY + "; settings get secure " + StoreBlocker.UNLOCK_KEY);
             if (v == null || v.size() < 2) return out;
-            Set<String> list = "null".equals(v.get(0)) ? new HashSet<String>(java.util.Arrays.asList(StoreBlocker.CORE)) : MiscOptions.parse(v.get(0));
-            if (!"1".equals(v.get(1))) list.addAll(java.util.Arrays.asList(StoreBlocker.CORE));
+            Set<String> list = "null".equals(v.get(0)) ? StoreBlocker.core() : MiscOptions.parse(v.get(0));
+            if (!"1".equals(v.get(1))) list.addAll(StoreBlocker.core());
             Set<String> hidden = new HashSet<String>();
             for (String pkg : list) {
                 PackageInfo pi;
@@ -371,12 +371,14 @@ final class BackupRestorePage {
         else restore(app, x, false);
     }
 
-    private void restore(final App app, final StoreBackup.Saved x, final boolean withData) {
+    private void restore(final App app, final StoreBackup.Saved x, final boolean withData) { restore(app, x, withData, false); }
+
+    private void restore(final App app, final StoreBackup.Saved x, final boolean withData, final boolean replace) {
         if (progress.containsKey(app.pkg) || backingUp) return;
         final String what = name(x);
         progress.put(app.pkg, 0f); failed.remove(app.pkg); applyProgress(app.pkg);
         io.execute(() -> {
-            final String error = AppDataBackup.restore(app.pkg, x.code, withData, f -> main.post(() -> {
+            final String error = AppDataBackup.restore(app.pkg, x.code, withData, replace, f -> main.post(() -> {
                 Float now = progress.get(app.pkg);
                 if (now != null && f > now && live()) { progress.put(app.pkg, f); applyProgress(app.pkg); }
             }));
@@ -388,6 +390,7 @@ final class BackupRestorePage {
                 fill.addUpdateListener(v -> { progress.put(app.pkg, (Float) v.getAnimatedValue()); applyProgress(app.pkg); });
                 fill.addListener(new AnimatorListenerAdapter() { public void onAnimationEnd(Animator an) {
                     main.postDelayed(() -> { progress.remove(app.pkg); failed.remove(app.pkg); if (!live()) return; applyProgress(app.pkg);
+                        if (error != null && !replace && error.contains(StoreBackup.SIGNED_DIFFERENTLY)) { reload(); BackupChooser.replace(a, ink, muted, accent, () -> restore(app, x, withData, true)); return; }
                         toast(error == null ? app.label + " is back to " + what + (withData ? ", with everything as it was" : "") : "Couldn't restore " + app.label + ": " + error); reload(); }, error == null ? 500 : 900);
                 }});
                 fill.start();

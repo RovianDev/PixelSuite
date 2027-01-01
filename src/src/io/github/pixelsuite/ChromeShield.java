@@ -104,6 +104,7 @@ final class ChromeShield {
             @Override protected void afterHookedMethod(Xp.Param p) {
                 try { attach((ViewGroup) p.thisObject); } catch (Throwable ignored) { }
                 try { ChromeLayout.attach((ViewGroup) p.thisObject); } catch (Throwable ignored) { }
+                ChromeOwnBar.look((ViewGroup) p.thisObject);
             }
         });
         try { ChromeSpeedDial.install(l); } catch (Throwable ignored) { }

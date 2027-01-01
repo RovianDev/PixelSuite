@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="ic_car_pair1">@mipmap/ic_car_phone</item>
+    <item type="drawable" name="ic_car_pair2">@mipmap/ic_car_phone</item>
+    <item type="drawable" name="ic_car_pair3">@mipmap/ic_car_phone</item>
+    <item type="drawable" name="ic_car_pair4">@mipmap/ic_car_phone</item>
+    <item type="drawable" name="ic_car_pair5">@mipmap/ic_car_phone</item>
+    <item type="drawable" name="ic_car_pair6">@mipmap/ic_car_phone</item>
+    <item type="drawable" name="ic_car_pair7">@mipmap/ic_car_phone</item>
+    <item type="drawable" name="ic_car_pair8">@mipmap/ic_car_phone</item>
+    <item type="drawable" name="ic_car_pair9">@mipmap/ic_car_phone</item>
+    <item type="drawable" name="ic_car_pair10">@mipmap/ic_car_phone</item>
+    <item type="drawable" name="ic_car_pair11">@mipmap/ic_car_phone</item>
+    <item type="drawable" name="ic_car_pair12">@mipmap/ic_car_phone</item>
+</resources>

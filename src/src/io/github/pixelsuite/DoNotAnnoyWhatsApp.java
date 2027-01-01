@@ -46,6 +46,12 @@ final class DoNotAnnoyWhatsApp {
     }
 
     private static volatile Class<?> sVoip, sCallInfo;
+    private static void trace(String s) { Health.trace("DoNotAnnoyWhatsApp", s); }
+    static String state() {
+        Method m = sVoip == null ? null : rejectMethod();
+        return "Do Not Annoy with WhatsApp " + (active() ? "on" : "off") + ", calls " + (sVoip == null ? "NOT FOUND" : sVoip.getSimpleName()) + ", manager " + (sManager == null ? "not seen yet" : sManager.getClass().getSimpleName())
+                + ", call info " + (sCallInfo == null ? "NOT FOUND" : "found") + ", reject " + (m == null ? "NOT FOUND" : m.getParameterTypes().length + " parts") + ", signalling " + (sStanzas == null ? "NOT FOUND" : "found");
+    }
     private static volatile Object sManager, sLatest;
 
     private static final String[] VOIP = {"com.whatsapp.calling.voipcalling.Voip", "com.whatsapp.voipcalling.Voip"};
@@ -63,6 +69,10 @@ final class DoNotAnnoyWhatsApp {
         if (sCallInfo != null) hookCallInfo();
 
         hookStanzas();
+        MAIN.postDelayed(() -> {
+            if (sVoip == null && sCallInfo == null) Health.problem("DoNotAnnoyWhatsApp", "Calls", "WhatsApp's calls weren't found: Block WhatsApp calls may not work");
+            if (sStanzas == null) Health.problem("DoNotAnnoyWhatsApp", "Signalling", "WhatsApp's call signalling wasn't found: callers may not see Unable to call");
+        }, 30000);
         Xp.Callback posted = new Xp.Callback() {
             @Override protected void beforeHookedMethod(Xp.Param p) {
                 try {
@@ -120,14 +130,16 @@ final class DoNotAnnoyWhatsApp {
     }
 
     private static int hookManager() {
-        return Xp.hookAllConstructors(sVoip, new Xp.Callback() {
+        Xp.Callback made = new Xp.Callback() {
             @Override protected void afterHookedMethod(Xp.Param p) { if (p.thisObject != null) found(p.thisObject, "made"); }
-        }).size();
+        };
+        Class<?> own = load(sVoip.getName() + "NativeImpl"); int n = own == null ? 0 : Xp.hookAllConstructors(own, made).size();
+        return n + Xp.hookAllConstructors(sVoip, made).size();
     }
 
     private static void found(Object manager, String how) {
         if (sManager != null || manager == null || (sVoip != null && !sVoip.isInstance(manager))) return;
-        sManager = manager;
+        sManager = manager; trace("call manager found (" + how + ")");
         MAIN.post(DoNotAnnoyWhatsApp::release);
         if (sStanzas == null) new Thread(() -> stanzasFrom(manager), "PixelSuiteDNAwaStanzas").start();
     }
@@ -180,7 +192,7 @@ final class DoNotAnnoyWhatsApp {
     }
 
     private static void offer(Xp.Param p) {
-        if (!active()) return;
+        if (!active()) { trace("a call came in, Do Not Annoy or Block WhatsApp calls is off"); return; }
         String id = null; Object jid = null;
         String nodeId = null;
         for (Object a : p.args) {
@@ -198,13 +210,15 @@ final class DoNotAnnoyWhatsApp {
             for (Object a : p.args) b.append(a == null ? "null" : a.getClass().getSimpleName()).append(' ');
         }
         if (id == null && infoIncoming && infoId != null) id = infoId.toString();
-        if (id == null) return;
+        trace("a call came in: its id " + (id == null ? "NOT FOUND" : "found") + ", " + state());
+        if (id == null) { Health.problem("DoNotAnnoyWhatsApp", "Offer", "A WhatsApp call came in without its id, so it's turned away a moment later"); return; }
         if (jid == null && info != null && id.equals(String.valueOf(infoId))) jid = peerOf(info);
         synchronized (DoNotAnnoyWhatsApp.class) {
             long now = android.os.SystemClock.uptimeMillis();
             if (id.equals(sLastId) && now - sLastAt < 60000) return;
             sTurned.put(id, now);
-            if (!reject(id)) { sTurned.remove(id); return; }
+            if (!reject(id)) { sTurned.remove(id); trace("the call couldn't be turned away at once"); return; }
+            trace("the call was turned away before it rang"); Health.solved("DoNotAnnoyWhatsApp", "Reject");
         }
         Object raw = jid == null ? null : get(jid, "getRawString");
         String r = raw == null ? "" : raw.toString();
@@ -448,7 +462,9 @@ final class DoNotAnnoyWhatsApp {
         long now = android.os.SystemClock.uptimeMillis();
         if (id.equals(sLastId) && now - sLastAt < 60000) return true;
         sTurned.put(id, now);
-        if (!reject(id)) { sTurned.remove(id); return false; }
+        boolean done = reject(id); trace("a ringing call (" + from + ") " + (done ? "was turned away" : "COULDN'T be turned away: " + state()));
+        if (!done) { sTurned.remove(id); Health.problem("DoNotAnnoyWhatsApp", "Reject", "A WhatsApp call rang although Block WhatsApp calls is on"); return false; }
+        Health.solved("DoNotAnnoyWhatsApp", "Reject");
         sLastId = id; sLastAt = now;
         Object jid = peerOf(info);
         Object rawObj = jid == null ? null : get(jid, "getRawString");
@@ -487,11 +503,11 @@ final class DoNotAnnoyWhatsApp {
 
     private static boolean reject(String id) {
         Method m = rejectMethod();
-        if (m == null) { Log.w(TAG, "dna whatsapp: no rejectCall in WhatsApp's call engine"); return false; }
+        if (m == null) {  return false; }
         boolean isStatic = Modifier.isStatic(m.getModifiers());
         if (!isStatic && sManager == null) try { found(managerNear(sStateOwner), "call state's fields"); } catch (Throwable ignored) { }
         Object target = isStatic ? null : sManager;
-        if (!isStatic && target == null) { Log.w(TAG, "dna whatsapp: the call manager isn't known yet"); return false; }
+        if (!isStatic && target == null) {  return false; }
         Class<?>[] t = m.getParameterTypes(); Object[] a = new Object[t.length];
         for (int i = 0; i < t.length; i++) {
             if (t[i] == int.class) a[i] = 0; else if (t[i] == long.class) a[i] = 0L; else if (t[i] == boolean.class) a[i] = false;
@@ -503,7 +519,7 @@ final class DoNotAnnoyWhatsApp {
         StringBuilder shape = new StringBuilder();
         for (Class<?> x : t) shape.append(x.getSimpleName()).append(' ');
         try { m.setAccessible(true); m.invoke(target, a); return true; }
-        catch (Throwable e) { Log.w(TAG, "dna whatsapp: rejectCall", e); return false; }
+        catch (Throwable e) { trace("rejectCall: " + (e.getCause() != null ? e.getCause() : e)); return false; }
     }
 
     private static Object get(Object o, String method) {

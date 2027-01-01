@@ -26,24 +26,24 @@ final class PatronPaper {
         final WaxSeal seal=new WaxSeal(activity,state==2);LinearLayout.LayoutParams sealSize=new LinearLayout.LayoutParams(dp(d,56),dp(d,56));sealSize.gravity=Gravity.CENTER;paper.addView(seal,sealSize);
         String heading=state==2?"✨ Quest Complete!":state==1?"Welcome back!":"📜 A Quest for the Kind-Hearted";
         TextView title=state==0?new QuestTitle(activity,ink):state==2?new CompleteTitle(activity,ink):text(activity,heading,24,ink,true);title.setTypeface(Typeface.create("serif",Typeface.BOLD));title.setGravity(Gravity.CENTER);title.setMaxLines(2);paper.addView(title);paper.title=title;
-        String statusText=error!=null&&!error.equals(PatronAccess.membershipMessage(activity))?error:state==2?"Patron verified":state==1?"Ready to check membership":"No paid membership found. Choose the paid tier to unlock.";
+        String statusText=error!=null&&!error.equals(PatronAccess.membershipMessage(activity))?error:state==2?"Member verified":state==1?"Ready to check membership":"No paid membership found. Choose the paid tier to unlock.";
         TextView status=text(activity,statusText,14,dark?0xffedc78d:0xff805a2e,true);status.setGravity(Gravity.CENTER);status.setMaxLines(2);status.setPadding(dp(d,12),dp(d,7),dp(d,12),dp(d,7));GradientDrawable statusBackground=new GradientDrawable();statusBackground.setCornerRadius(dp(d,18));statusBackground.setColor(dark?0x344e3b27:0x1870482f);status.setBackground(statusBackground);
         LinearLayout.LayoutParams statusSize=new LinearLayout.LayoutParams(-2,-2);statusSize.gravity=Gravity.CENTER;paper.addView(status,statusSize);paper.status=status;
         LinearLayout paragraphs=new LinearLayout(activity);paragraphs.setOrientation(1);paper.paragraphs=paragraphs;
-        String[] copy=state==2?new String[]{"Thank you for supporting Pixel Suite. Your Patreon features are ready."}:state==1?new String[]{"Joined? Tap Unlock to confirm your paid Patreon membership."}:new String[]{
+        String[] copy=state==2?new String[]{"Thank you for supporting Pixel Suite. Everything is unlocked."}:state==1?new String[]{"Joined? Tap Unlock to confirm your paid Patreon membership."}:new String[]{
             "Pixel Suite is built by one person, in spare hours, out of love for Pixel phones.",
-            "Patrons unlock Widgets feed, Chrome+ and Gboard+, the Ad Blocker and VPN, Dark pages in Chrome, call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.",
+            "Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.",
             "Pixel Suite has no ads or trackers. Account and payment details are used only to verify your unlock.",
-            "Join on Patreon to unlock the Patreon features, and thank you for keeping the project alive. 💙"};
+            "Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙"};
         for(String paragraph:copy){TextView body=text(activity,paragraph,15,muted,false);body.setLineSpacing(0,1.3f);body.setGravity(state==0?Gravity.START:Gravity.CENTER);paragraphs.addView(body,new LinearLayout.LayoutParams(-1,-2));}
-        ScrollView bodyScroll=new ScrollView(activity);bodyScroll.setFillViewport(false);bodyScroll.setOverScrollMode(View.OVER_SCROLL_IF_CONTENT_SCROLLS);bodyScroll.setVerticalScrollBarEnabled(false);bodyScroll.addView(paragraphs,new ScrollView.LayoutParams(-1,-2));ToastMotion.watchScroll(bodyScroll);paper.addView(bodyScroll,new LinearLayout.LayoutParams(-1,-2));paper.bodyScroll=bodyScroll;
+        ScrollView bodyScroll=new SpringScroll(activity);bodyScroll.setFillViewport(false);bodyScroll.setVerticalScrollBarEnabled(false);bodyScroll.addView(paragraphs,new ScrollView.LayoutParams(-1,-2));ToastMotion.watchScroll(bodyScroll);paper.addView(bodyScroll,new LinearLayout.LayoutParams(-1,-2));paper.bodyScroll=bodyScroll;
         LinearLayout main=new LinearLayout(activity);main.setGravity(Gravity.CENTER);main.setMinimumHeight(dp(d,52));main.setPadding(dp(d,18),0,dp(d,18),0);
         int buttonInk=dark?0xff302016:0xfffff1d5;GradientDrawable button=new GradientDrawable();button.setCornerRadius(dp(d,28));button.setColor(dark?0xffdec18c:0xff70482f);main.setBackground(button);
-        if(state==0){int id=activity.getResources().getIdentifier("brand_patreon","drawable",activity.getPackageName());if(id!=0){ImageView mark=new ImageView(activity);android.graphics.drawable.Drawable logo=activity.getResources().getDrawable(id,activity.getTheme()).mutate();logo.setTint(buttonInk);mark.setImageDrawable(logo);mark.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);LinearLayout.LayoutParams iconSize=new LinearLayout.LayoutParams(dp(d,22),dp(d,24));iconSize.rightMargin=dp(d,10);main.addView(mark,iconSize);}}
-        String label=state==2?"Let's go":state==1?"Unlock":"Join on Patreon";main.addView(text(activity,label,17,buttonInk,true));main.setContentDescription(I18n.cs(label));main.setClickable(true);main.setFocusable(true);
+        if(state==0)for(String name:new String[]{"brand_patreon","brand_coffee"}){int id=activity.getResources().getIdentifier(name,"drawable",activity.getPackageName());if(id==0)continue;ImageView mark=new ImageView(activity);android.graphics.drawable.Drawable logo=activity.getResources().getDrawable(id,activity.getTheme()).mutate();logo.setTint(buttonInk);mark.setImageDrawable(logo);mark.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);LinearLayout.LayoutParams iconSize=new LinearLayout.LayoutParams(dp(d,20),dp(d,22));iconSize.setMarginEnd(dp(d,name.equals("brand_patreon")?7:11));main.addView(mark,iconSize);}
+        String label=state==2?"Let's go":state==1?"Unlock":"See the plans";main.addView(text(activity,label,17,buttonInk,true));main.setContentDescription(I18n.cs(label));main.setClickable(true);main.setFocusable(true);
         LinearLayout.LayoutParams buttonSize=new LinearLayout.LayoutParams(-1,dp(d,52));buttonSize.topMargin=dp(d,20);paper.addView(main,buttonSize);paper.main=main;
-        main.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dialog.closeWith(new Runnable(){public void run(){if(state==2)return;if(state==1){login(activity);return;}PatronAccess.prefs(activity).edit().putBoolean("join_return",true).apply();join(activity);}});}});
-        if(state==0){TextView unlock=text(activity,"Already a patron? Unlock",14,ink,true);unlock.setGravity(Gravity.CENTER);unlock.setMinHeight(dp(d,48));paper.addView(unlock,new LinearLayout.LayoutParams(-1,-2));paper.unlock=unlock;unlock.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dialog.closeWith(new Runnable(){public void run(){login(activity);}});}});}
+        main.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dialog.closeWith(new Runnable(){public void run(){if(state==2)return;if(state==1){login(activity);return;}JoinBloom.open(activity,null,JoinBloom.WHERE);}});}});
+        if(state==0){TextView unlock=text(activity,"Already a member? Unlock",14,ink,true);unlock.setGravity(Gravity.CENTER);unlock.setMinHeight(dp(d,48));paper.addView(unlock,new LinearLayout.LayoutParams(-1,-2));paper.unlock=unlock;unlock.setOnClickListener(new View.OnClickListener(){public void onClick(View v){dialog.closeWith(new Runnable(){public void run(){JoinBloom.open(activity,null,JoinBloom.UNLOCK);}});}});}
         final ScrollPanel panel=new ScrollPanel(activity,dark,black);panel.addView(paper,new FrameLayout.LayoutParams(-1,-2));FrameLayout.LayoutParams closeSize=new FrameLayout.LayoutParams(dp(d,48),dp(d,48),Gravity.TOP|Gravity.RIGHT);closeSize.topMargin=dp(d,25);closeSize.rightMargin=dp(d,25);panel.addView(close,closeSize);dialog.panel=panel;
         int scrollWidth=activity.getResources().getDisplayMetrics().widthPixels-dp(d,32);
         if(paper.naturalHeightForWidth(scrollWidth)>availableHeight(activity))scrollWidth=activity.getResources().getDisplayMetrics().widthPixels-dp(d,24);
@@ -54,12 +54,14 @@ final class PatronPaper {
         panel.post(new Runnable(){public void run(){if(activity.isFinishing()||activity.isDestroyed())return;panel.reveal(true,new Runnable(){public void run(){if(state==2)seal.celebrate();}});}});
     }
     static boolean motion(Context c){return AppMotion.enabled(c);}
-    static final String JOIN_URL="https://www.patreon.com/checkout/RovianDev?rid=29923672&vanity=16907904";
-    static void join(Activity activity){
-        Intent open=new Intent(Intent.ACTION_VIEW,Uri.parse(JOIN_URL)).addCategory(Intent.CATEGORY_BROWSABLE);
+
+    static void visit(Activity activity,String url){
+        Intent open=new Intent(Intent.ACTION_VIEW,Uri.parse(url)).addCategory(Intent.CATEGORY_BROWSABLE);
         Intent generic=new Intent(Intent.ACTION_VIEW,Uri.parse("https://example.com")).addCategory(Intent.CATEGORY_BROWSABLE);
         android.content.pm.ResolveInfo browser=activity.getPackageManager().resolveActivity(generic,android.content.pm.PackageManager.MATCH_DEFAULT_ONLY);
         if(browser!=null&&browser.activityInfo!=null&&!"android".equals(browser.activityInfo.packageName))open.setPackage(browser.activityInfo.packageName);
+
+        android.os.Bundle own=new android.os.Bundle();own.putBinder("android.support.customtabs.extra.SESSION",null);open.putExtras(own);
         try{activity.startActivity(open);}catch(Exception unavailable){AppToast.makeText(activity,I18n.cs("Open the Pixel Suite paid tier in your browser."),0).show();}
     }
     static void login(final Activity activity){
@@ -73,7 +75,7 @@ final class PatronPaper {
         if(!PatronAccess.configured()){AppToast.makeText(activity,I18n.cs("Patreon sign-in is being set up."),Toast.LENGTH_LONG).show();return;}
         String state=PatronAccess.random();PatronAccess.prefs(activity).edit().putString("nonce",state).putLong("login_at",System.currentTimeMillis()).commit();
         Uri login=Uri.parse(PatronConfig.SERVER+"/login").buildUpon().appendQueryParameter("state",state).appendQueryParameter("device",PatronAccess.device(activity)).build();
-        try{activity.startActivity(new Intent(Intent.ACTION_VIEW,login));}catch(Exception unavailable){AppToast.makeText(activity,I18n.cs("Open a browser to sign in with Patreon."),0).show();}
+        try{activity.startActivity(new Intent(Intent.ACTION_VIEW,login));PatronAccess.await(activity);}catch(Exception unavailable){AppToast.makeText(activity,I18n.cs("Open a browser to sign in with Patreon."),0).show();}
     }
     private static int dp(float d,float n){return Math.round(d*n);}
     private static TextView text(Activity a,String s,int size,int color,boolean bold){TextView t=new TextView(a);t.setText(I18n.cs(s));t.setTextSize(size);t.setTextColor(color);t.setTypeface(Typeface.create("sans-serif",bold?Typeface.BOLD:Typeface.NORMAL));return t;}

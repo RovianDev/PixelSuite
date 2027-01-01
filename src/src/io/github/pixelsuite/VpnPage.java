@@ -55,7 +55,7 @@ final class VpnPage {
 
         explanation("Open-source servers run by volunteers around the world. Pixel Suite connects to the fastest one.");
         explanation("Countries without servers right now show as Unavailable.");
-        explanation("Add the VPN tile to Quick Settings to connect with one tap.");
+        explanation("Add the VPN tile to Quick settings to connect with one tap.");
         explanation("Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.");
 
         status.addOnAttachStateChangeListener(new View.OnAttachStateChangeListener(){
@@ -106,8 +106,8 @@ final class VpnPage {
         }else{
             String error=PixelVpnService.error();
             status.setText(I18n.cs(error!=null?"Couldn't connect":"Not connected"));
-            summary.setText(I18n.cs(error!=null?error:premium()?VpnServers.flag(PixelVpnService.chosen(a))+"  "+place+" is selected":"VPN is part of Patreon premium"));
-            button.setText(I18n.cs(premium()?"Connect":"Unlock with Patreon"));
+            summary.setText(I18n.cs(error!=null?error:premium()?VpnServers.flag(PixelVpnService.chosen(a))+"  "+place+" is selected":"VPN is part of the membership"));
+            button.setText(I18n.cs(premium()?"Connect":"Unlock with a membership"));
         }
         GradientDrawable pill=new GradientDrawable();pill.setCornerRadius(dp(26));
         off.setVisibility(st!=PixelVpnService.OFF&&PixelVpnService.scope()==PixelVpnService.CHROME_ONLY?View.VISIBLE:View.GONE);

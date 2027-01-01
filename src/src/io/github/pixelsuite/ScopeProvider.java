@@ -22,7 +22,7 @@ public final class ScopeProvider extends ContentProvider {
         int uid = Binder.getCallingUid();
         if (uid != 0 && uid != 1000) return null;
         IBinder binder = extras.getBinder("binder");
-        if (binder != null && getContext() != null) GmsScope.onService(getContext().getApplicationContext(), binder);
+        if (binder != null && getContext() != null) { GmsScope.onService(getContext().getApplicationContext(), binder); PixelScope.onService(getContext().getApplicationContext(), binder); }
         return new Bundle();
     }
 }

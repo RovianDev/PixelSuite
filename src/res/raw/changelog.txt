@@ -1,3 +1,169 @@
+## v4.0.0
+🎆 **Happy New Year!** Thank you for an amazing year. This is my biggest update yet, and it's my New Year gift to you.
+
+**💎 Patreon**
+
+🚗 New Android Auto
+• **New design**: Get Google's new Android Auto design today, with maps that fill the whole screen and widgets.
+• **Any app in your car**: Open any app from your phone on your car's screen while you're parked, like YouTube, a browser or a game.
+• **Split view**: Use two apps next to each other. Drag the line between them to resize them. Two videos can play at the same time.
+• **Video while driving**: Apps stay on the car's screen while you drive. It's off by default and at your own risk. Please drive safely.
+• **Your phone in your car**: Shows your whole phone on the car's screen, and you control it by touching the car's screen.
+• **Car keyboard**: A keyboard made for the car's screen, with your Gboard languages. You can resize and move it.
+• **Map card**: The card next to the map can show what's playing on your phone, or a whole app.
+• **My apps**: A tab with only the apps you choose, so you don't scroll through all of them.
+• **Pin apps**: Choose which apps stay on the car's bar, and their order.
+• **Reorder**: Move the tabs, apps and favorite contacts to where you want them.
+• **Hide apps**: Remove apps you don't want to see in your car.
+• **Landscape apps**: Choose apps that open sideways, so they fill the car's screen.
+• **Swipe between tabs**: Swipe left or right to change tabs in the app list and in the phone page.
+• **Dialpad in your car**: The phone page gets a Dial tab that opens the dialpad right away, with round keys that are easier to press.
+• **Back button**: Adds a back button to the car's bar that works like the one on your phone.
+• **Auto hotspot**: Your hotspot turns on when your phone connects to the car, and off when you leave.
+• **No junk on YouTube**: Removes Shorts and community posts, so you only see videos and playlists. Works in your car and on your phone.
+• **Three videos in a row**: YouTube shows three videos next to each other in split view instead of two.
+• **No vibration**: Your phone doesn't vibrate every time you touch the car's screen.
+• **Live preview**: The settings page shows your car's screen, so you see every change before you drive.
+• **No surprise updates**: The Play Store can't update Android Auto or YouTube by itself, because a new version can break these features.
+
+🧩 New feeds, Chrome+, Gboard+ and more
+• **Google feed on both sides**: Open the Google feed from the left or the right, on the home screen and the lock screen.
+• **New way to open the Google feed**: I built a new technique for opening the Google feed. It's much smoother and more consistent than Google's own.
+• **Feeds page**: The settings for your widgets and the Google feed are now on one page.
+• **Smoother feeds**: Your screen switches to up to 120 Hz dynamically, only while you swipe to the Google feed, then drops back to save battery. Your widgets now open smoothly from the first swipe too.
+• **Chrome+ speed dial sync**: Add a website to your speed dial on one phone and it shows up on your other phones.
+• **Chrome+ icons**: Websites have sharper icons, and a new Reset icon button brings back the original one. Your account picture shows in Chrome too.
+• **Gboard+**: The frosted glass is clearer, the keys can be see-through, and you can put < and > next to the space bar on the ?123 page.
+• **Pixel search**: You can now make its background see-through without Frosted Glass too.
+• **Pixel PDF**: Zoom in and move the page in any direction with two fingers.
+
+📞 New Pixel dialer 1.4
+• **Two lines**: If you have two SIMs, hold the call button to choose which one to call with.
+• **Copied recordings**: Copy old recordings to your phone and they show up in the app with their name, date and length.
+• **WhatsApp Calls**: Your WhatsApp call videos get their own album in your gallery.
+• **Faster recordings**: The list loads in seconds, even with thousands of recordings.
+
+💛 New membership
+• **Buy Me a Coffee**: You can now become a member there too, for $5 a month or $50 a year. It unlocks the same features as Patreon.
+• **Automatic unlock**: Pay on Buy Me a Coffee with a Google account that's on your phone, and Pixel Suite opens and unlocks by itself. It works on one phone at a time.
+• **Exclusive code**: Every Buy Me a Coffee member gets a code that never changes. Use it to sign in again with one tap, or to move to a new phone.
+• **Membership dates**: See when you joined and when your membership renews.
+• **Members' Telegram**: A private group for members, which you can join from the app.
+
+✨ New features
+• **Workspace**: Use five apps on one screen. One is big and the other four run below it. Tap a small app to swap it with the big one. You can save up to six sets of apps, like one for work and one for games.
+• **Camera island**: Your calls, timers, music, flashlight and charging show in a small bubble around the front camera. Tap it to control them.
+• **Three finger crop**: Hold three fingers on the screen, draw around the part you want, then save or share only that part.
+• **Touch lock**: Locks the touch screen while a video keeps playing, so your kids or wet hands can't press anything. Press the power or volume button to unlock it.
+• **Shake or twist**: Shake or twist your phone twice to turn on the flashlight, or to open the camera or Wallet. Do it again to close it.
+• **App volume**: Every app that plays sound gets its own volume slider, so you can turn a game down and keep your music loud.
+• **Hotspot with USB**: Plug your phone into a computer to share your internet and still copy files over the same cable.
+• **Edge light**: The edges of your screen glow when a notification arrives. You choose the color.
+• **Keep root**: Install a system update without losing root. Pixel Suite puts it back before you restart.
+• **Share APK**: Hold any app on your home screen and send its APK to a friend.
+
+📶 New status bar
+• **Clock**: Show the day or date next to the time, change its size or make it bold.
+• **Charging power**: See how many watts your phone is charging with or using, and how warm it is.
+• **Battery style**: Change the battery icon to a circle, a circle with the percentage, or only the percentage.
+• **Battery line**: A thin line across the top of the screen gets shorter as your battery drains.
+• **Network speed**: See your download and upload speed live.
+• **Swipe for brightness**: Slide your finger along the status bar to change the brightness.
+• **Double tap to turn off the screen**: Double tap the status bar and your phone locks.
+• **Side spacing**: Move the clock and icons closer to the edges or away from them.
+• **Notification icons**: Choose how many icons show before they turn into a dot.
+• **Hide icons**: Remove icons you don't want to see, like Bluetooth, VPN or roaming. The alarm icon can stay hidden until your alarm is close.
+
+🎛️ New quick settings and notifications
+• **Picture at the top**: Put your wallpaper or any photo behind the clock and buttons.
+• **15 new buttons**: Turn things on and off from the panel, like Touch lock, Workspace, App volume, Screenshot, 5G, Mobile data and Private DNS.
+• **Button layout**: Choose how many buttons and rows you see, their shape and their color.
+• **Volume slider color**: Give the volume sliders any color you like.
+• **Percentages**: See the exact brightness and volume as a number on the sliders.
+• **Mobile data**: See how much data you've used, right under the buttons.
+• **Media player**: Replaces the wavy progress bar with a straight one and makes the speaker button smaller.
+• **Pop-up time**: Choose how long a notification stays on the screen, from 2 seconds to 1 minute.
+• **Expanded notifications**: Notifications open fully by themselves, so you can read them without pulling them down.
+• **Quiet while using your phone**: Notifications don't ring or vibrate while you're on your phone. Calls and alarms still do.
+
+🔒 New lock screen
+• **Charging info**: Shows the watts and temperature next to the charging text.
+• **Cleaner lock screen**: Hide the status bar and the "swipe to unlock" hint.
+• **No PIN every 72 hours**: Android asks for your PIN every 3 days even if you use your fingerprint. This stops it.
+• **No charging animation**: Removes the wave that runs over the screen when you plug in.
+
+🔊 New sound options
+• **Volume keys always control media**: They change the media volume even when nothing is playing.
+• **First press changes the volume**: The first press normally only shows the slider. Now it changes the volume right away.
+• **Volume steps**: Choose how many presses it takes to go from silent to full, for finer control.
+• **Hold to change songs**: With the screen off, hold volume up for the next song or volume down for the previous one.
+• **No loud volume warning**: Removes the message that stops you when you turn your headphones up.
+
+⚙️ New system options
+• **Back swipe**: Choose which part of the edge works for going back, and turn off its vibration.
+• **Gesture bar**: Change the size and color of the line at the bottom of the screen.
+• **Animation speed**: Make animations faster or slower.
+• **Rotation**: Let the screen turn upside down, and hide the small rotate button.
+• **Screen recording**: Starts right away, without the 3 second countdown.
+• **Screenshots**: Take them without the sound and without the status bar in the picture.
+• **Bubbles**: Choose apps that always open in a floating bubble. Links can open in one too.
+• **Open links in any app**: Tap a link and choose from every app that can open it.
+• **Cleaner menus**: Remove apps you never use from the share menu, the Open with menu and the text menu.
+• **Hide apps from recents**: Chosen apps don't show in your recent apps.
+• **Auto turn off**: Bluetooth, Wi-Fi and hotspot turn themselves off when nothing has been connected for a while.
+• **Wi-Fi and Bluetooth buttons**: Android turns them back on the next day. Now off stays off.
+• **Keep widgets up to date**: Widgets no longer go empty after an app update, and they follow light and dark mode.
+• **Fewer pop-ups**: Hides the low battery, device log and clipboard messages.
+• **Battery Saver keeps your theme**: Your phone stays in light mode when Battery Saver turns on.
+• **Touch through overlays**: Buttons keep working when an app like a blue light filter covers the screen.
+• **Settings app**: Adds "Never" to the screen timeout and shows more details about each app.
+
+🔄 Changed
+• **No Annoyance**: It now mutes your whole phone, including media. Only alarms still ring.
+• **Safe versions**: If an app has a version I haven't tested, it's marked Unsafe in red, with a link to the safe version in green.
+• **Slider lock**: Tap the lock on any slider so you don't move it by accident while scrolling.
+• **Simpler settings**: I rewrote more than a hundred names and descriptions, and you no longer tap an arrow to see a feature's options.
+
+🎨 Faster and smoother
+• **Pixel Suite**: Pages open almost instantly, and the app uses less memory.
+• **Springy pages**: Every page and list gives way at the top and bottom and springs back.
+• **Folders**: Their menus open and close as smoothly as the ones for apps.
+• **Health check**: It checks every new feature and tells you if an app update breaks one.
+
+🛠️ Patreon fixes
+• **Sign-in**: Fixes an issue where you had to go back to Pixel Suite yourself after signing in.
+• **Sign-in**: Fixes an issue where, on rare occasions, your features stayed locked after signing in.
+• **Home screen**: Fixes an issue where Pixel dialer and Pixel PDF lost their places after you joined again.
+• **Gboard+**: Fixes an issue where the frosted keyboard changed color while opening or closing.
+• **Gboard+**: Fixes an issue where some of its features were gone after a restart.
+• **Chrome+**: Fixes an issue where the newest Chrome showed two bars at the bottom.
+• **Chrome+**: Fixes an issue where going back from a website closed Chrome.
+• **Chrome+**: Fixes an issue where a website stayed on the speed dial after you moved it into a folder.
+• **Pixel search**: Fixes an issue where long calculations like 2500-120-35 gave no answer.
+• **Pixel search**: Fixes an issue where favorite contacts showed letters instead of their pictures.
+• **Pixel dialer**: Fixes an issue where WhatsApp calls opened WhatsApp but never started.
+• **Pixel dialer**: Fixes an issue where older recordings didn't play or couldn't be shared.
+• **Pixel dialer**: Fixes an issue where recordings inside other folders didn't show up.
+• **Pixel dialer**: Fixes an issue where the sound button showed Phone while a watch or headset was connected.
+• **Pixel dialer**: Fixes an issue where the call bubble stayed on top of the call screen.
+• **Pixel dialer**: Fixes an issue where a new contact's name took a while to show in your calls.
+
+🛠️ Fixed
+• **Do Not Annoy**: Fixes an issue where WhatsApp calls still rang with newer WhatsApp versions.
+• **Do Not Annoy**: Fixes an issue where calling back a blocked number asked which app to use.
+• **Backup & Restore**: Fixes an issue where an app couldn't be restored if its backup had a different signature.
+• **Double-press power button**: Fixes an issue where the first press turned the screen off.
+• **Play Store blocker**: Fixes an issue where it showed the wrong number of blocked apps.
+• **Folders**: Fixes an issue where a folder and its menu had different colors after the December update.
+• **Screen recorder**: Fixes an issue where "Video saved" showed in the wrong color for a moment.
+• **Toasts**: Fixes an issue where the small messages looked gray as they appeared.
+• **Settings**: Fixes an issue where the "Use this SIM" switch flickered while scrolling.
+• **Privacy & Security**: Fixes an issue where the page closed by itself on phones without a screen lock.
+• **Health check**: Fixes an issue where, on rare occasions, it missed problems after a restart.
+• **Arabic, Persian and Hebrew**: Fixes an issue where words in some texts were in the wrong order.
+
+New options are off until you turn them on. Restart your phone after installing.
+
 ## v3.2.8
 ✨ New
 • **Pixel camera keeps your manual settings**: shutter speed, ISO, focus, white balance, exposure and shadows stay as you set them when you reopen the camera. No more setting 1/60 again every time under flickering lights. Set something back to Auto in the camera to forget it. (Miscellaneous › Pixel camera)
@@ -33,248 +199,5 @@ Install over your current version and reboot.
 
 🧪 An attempt to fix
 • **Double tap to sleep** turning the screen off while you type your PIN on the "PIN required for added security" screen (GitHub issue #5). (Gestures › Tap or Double-tap to wake)
-
-Install over your current version and reboot.
-
-## v3.2.6
-🔄 Hold menu changes
-• **Open both at once** and **One panel** are gone: I meant to remove them in 3.2.5, but forgot to take them out in that build. Every hold menu now uses Pixel launcher's separate cards, in your look. (They were in Pixel launcher › Hold menu)
-• **Pixel Suite section**: its switch is now next to **Pixel Suite shortcuts** at the top of the page, and it's on for everyone. Turn it off and Pixel Suite's shortcuts are simply listed in the menu. (Pixel launcher › Hold menu)
-
-🐞 Pixel Suite fixes
-• **Play Store blocker**: with **Unlock OEM apps** on, you can untick WhatsApp and let it update. It stayed locked and couldn't be unticked while **Block WhatsApp calls** was on. (OTA & Store blocker › Play Store blocker › Select apps)
-• **Persian, Arabic, Hebrew**: on Pixel Suite's pages, every option's text sits beside its icon again instead of running under it.
-
-Install over your current version and reboot.
-
-## v3.2.5
-Health check, a hold menu you arrange yourself, Keep sync your way and a call card that stays on top in Pixel dialer, Google Wallet on the power button, and lots of fixes.
-
-✨ New
-• **Health check** (at the bottom of Pixel Suite's main page): every feature now checks itself, so you see at a glance what works on your phone (green), what doesn't (red), what your app version doesn't support (yellow) and your Patreon features (blue). Tap a feature to see where it runs. Tested one yourself and it's fine? Tap the **!** next to it and choose **Mark as normal**. Problems an update has fixed clear by themselves once you install it. It also tells you when LSPosed is in safe mode.
-• **Share report**: something not working? Simply tap **Share report** and send it. It's one file with everything needed to fix it, LSPosed's logs and the full system log included, so there's nothing to share from LSPosed, and you see what it's doing while it prepares the file (Collecting the system log…, Extracting APK…).
-• **Found a bug? Tell me on Telegram**: always share issues and bugs, with your report, in **[Bug reports](https://t.me/RovianDev/5)**, and ask anything in **[Help](https://t.me/RovianDev/7)**.
-• **Only what's needed**: the report holds only logs related to fixes, and no personal data or information is collected. When a feature breaks with your version of an app, that app's APK goes along so it can be fixed; the switch **Share the app APK when needed** decides, and stays on for your first report.
-• **Arrange your hold menu**: two lists, Pixel Suite shortcuts and Pixel launcher shortcuts (App info, Pause app, Widgets, Remove, Bubble). Every shortcut has a switch to hide it and a grip to drag it into place. (Pixel launcher › Hold menu)
-• **Pixel Suite section**: keep Pixel Suite's shortcuts in their own section of the hold menu; tap it to open or close it, and choose whether it can stay open together with Shortcuts. (Pixel launcher › Hold menu)
-• **Open Google Wallet by double-pressing power**: simply choose **Wallet (stock)**. (Buttons › Double-press power button)
-
-💎 Patreon
-• **Pixel dialer: Keep sync, your way**: one switch: on, a note goes to Keep by itself; off, only when you tap the sync icon on the note. Every note has a sync icon and a bin, and the bin asks "Delete from Keep note?", so you decide whether Keep keeps its copy. Your notes always stay in Pixel dialer, and a sync takes under 2 seconds. (Pixel dialer › Settings › Sync to Keep automatically / manually)
-• **Keep shows when it's syncing**: Keep's icon gets a pause mark and "Syncing dialer notes" while Pixel dialer writes a note, and opens again as soon as it's done.
-• **Pixel dialer: your call stays on top**: an incoming or ongoing call shows in the notification panel as the same card with its buttons (answer on speaker, decline, answer, sound, hang up), above every other notification.
-• **Pixel dialer: choose where you hear the call**: hold the sound button and Phone, Speaker and your watch or headphones open out of it; tap one or slide onto it. Or give your watch its own button in place of Hold. (Pixel dialer › Settings › Sound during calls)
-• **Pixel dialer: answer on speaker**: the call card has a speaker button next to Answer. Tap it to answer on the speaker, or hold it to pick your watch instead.
-• **Pixel dialer: arrange the call buttons**: move Mute, Keypad, Notes, Hold, Sound and Record to where you want them. (Pixel dialer › Settings › In-call buttons)
-• **Widgets feed**: pulling down for Pixel search feels cleaner: the menu button follows your finger, and the search opens out of it in one smooth move when you let go. It works from anywhere on the feed, even from the date or the weather.
-• **Pixel dialer**: swiping the search and dial pad buttons away (and back) feels smoother: they follow your finger without squashing, and tuck away in one clean move when you let go.
-• **Pixel dialer**: smooth on 120 Hz screens, with no more small stutters when things open and close.
-• **Pixel dialer**: the sound button changes the instant you tap it, however fast you tap.
-
-🪄 Polish
-• **Stock surface style**: folder menus, One panel and the home screen's hold menu use the same card colour as Pixel launcher's own menus.
-• **Home screen menu**: Frosted Glass rim, like the other menus.
-• **Pixel Suite settings in the home screen's hold menu**: turn it on or off with the new switch at the top of the Pixel launcher page, next to the title. (Pixel launcher)
-• **Hold menu page** tidied: its options are grouped by what you hold (apps, app shortcuts, folders, home screen). (Pixel launcher › Hold menu)
-• **Toasts**: a message that wraps onto two lines is centered.
-
-🛠️ Patreon fixes
-• **Google feed** (Google's own bugs, fixed as part of Patreon support): swiping straight back to the home screen right after opening the feed always works, smoothly and without the feed reloading, and in right-to-left languages a swipe back goes the right way. Swiping to the feed no longer darkens the home screen or shows a white panel before the cards appear, and the feed moves like the Widgets feed: it follows your finger, with the same animation when you let go. All of Pixel Suite's Google feed changes are now part of Patreon; without it, the feed works exactly as Google made it.
-• **Google feed in the dark looks**: opening it right after the Google app has started no longer flashes an empty black page; the cards fade in smoothly.
-• **Chrome+**: take a screenshot in Chrome and **Capture more** is there every time, even after Chrome has been in the background (Chrome's own bug, fixed as part of Patreon support).
-• **Gboard+**: the shortcuts under the toolbar no longer disappear after you copy something or switch language with the globe, and the clipboard icon opens the clipboard even while copied text, a password or another suggestion is shown above the keyboard.
-• **Lock screen Widgets feed**: unlocking with a pattern works again while the feed is on.
-• **Pixel search**: the calculator does subtraction (1318-896), moving the tabs in What to search no longer closes Pixel Suite, the status bar icons switch to the home screen's colour as soon as search closes, and the Edit search bar panel no longer opens with a row cut in half.
-• **Pixel dialer**: switching between Phone, Speaker and your watch or earbuds always lands where you tapped, the dial pad button closes without its edge popping in, after switching a call to your watch you can switch back to the phone, the search bar and both buttons are black in the Black theme and Super Dark, and searching an Arabic name no longer breaks its letters apart.
-• **Pixel PDF**: Smart Scan never saves or shares a blank PDF, and the list of PDFs no longer scrolls into a big empty space.
-• **Ad blocker**: "Block ads in every app" stays on when you turn it on.
-• **Patreon**: after signing out and back in, call recording and Hide ads in Google feed return to how you had them.
-
-🐞 Pixel Suite fixes
-• **Frosted Glass follows your theme colours**: every frosted surface (toasts, search bars, pills, folders, menus, panels, the strip at the top of the app drawer and the soft fade at the top and bottom of pages) takes your theme colour instead of a fixed blue tone. Super Dark stays pure black.
-• **Status bar**: the clock and icons no longer flash white for a moment when you go from page to page, in any app.
-• **Play Store blocker**: apps with an update waiting show it again (the installed version Safe in green, the new one Unsafe in red).
-• **Double-press volume down**: the camera no longer stays hidden behind the lock screen once in a while. (Buttons › Double-press volume down)
-• **App drawer folders**: a folder dragged to the home screen keeps its apps after a restart, and a cancelled back swipe no longer closes the open folder.
-• **Hold menu**: with One panel, the menu of an app high on the home screen opens under the app instead of under the status bar; a menu opened on a search result isn't hidden behind the keyboard; every hold menu has the same colour in each look, pure black in Super Dark. With One panel off, no dark shade shows over the icons behind the gaps between the cards, and the cards' edges no longer flicker when one opens or closes.
-• **Screen recorder**: the "Video saved" message is readable again in light mode and matches your look.
-• **Google Photos**: in the light theme, the "Saving video…" message in the editor is light and readable (it was dark with black text).
-• **Language change**: app names on the home screen and in the app drawer follow the new language right away.
-• **Arabic, Persian, Hebrew**: in the hold menu, Force stop, Change icon, Rename, Lock app and Create folder no longer write over their icons, folder menus have their icons on the right, and choice lists are laid out right-to-left.
-• **Pixel Suite app**: in the light theme, the clock and status bar icons no longer turn white and unreadable while a choice panel is open.
-
-Install over your current version and reboot.
-
-## v3.2.2
-Choose what your hold menu shows, One panel, shortcuts for Pixel dialer and Pixel PDF, smoother app drawer menus, and lots of fixes.
-
-✨ New
-• **Your hold menu, your way**: choose what shows when you hold an app, a folder or the home screen. Simply turn on Clear badge, Force stop, Rename folders, Sort folders or Pixel Suite settings. (Pixel Launcher › Hold menu)
-• **One panel**: prefer Pixel Launcher's original hold menu? Simply turn off One panel: App info, Pause app and Bubble come back as their own rows, and an app's shortcuts get their own card like Google's, all in your look. (Pixel Launcher › Hold menu)
-• **Everything in one place**: hiding app shortcuts (on the home screen or in the app drawer) and Hide Apps list moved to the Hold menu page, next to the menu's options and One panel. (Pixel Launcher › Hold menu)
-
-💎 Patreon
-• **Pixel dialer shortcuts**: hold Pixel dialer's icon to call a favorite right away, or open the dial pad, Recordings, Calls or Contacts. Your favorites show up in the launcher's search too.
-• **Pixel PDF shortcuts**: hold Pixel PDF's icon to jump straight to Smart Scan, Image to PDF, Merge PDF or your files.
-
-🪄 Polish
-• **Smoother app drawer menus**: with Frosted Glass on, holding an app in the app drawer is much smoother.
-• **Fingerprint prompt**: when you lock or unlock an app or folder, the prompt follows your look: frosted glass with rims, black in Super Dark. (Privacy & Security › Apps & folders lock)
-• **Folder hold menu**: every icon matches the menu's colors.
-
-🐞 Pixel Suite fixes
-• **Double-press volume down (security)**: with the phone locked, it always opens the locked camera, and Back goes back to the lock screen. Before, right after you turned the screen off, it could open the normal camera, and Back went to the home screen without your PIN. (Buttons › Double-press volume down)
-• **Back closes the menu first**: with an app's menu open on the home screen, in a folder or in the app drawer, back closes just the menu, and back again closes the folder or the drawer.
-• **Hold menus no longer cover the app you hold**, even in a folder's second row.
-• **Hide search bar** only hides Google's search bar, and Pixel search stays, even after the launcher restarts. (Pixel Launcher › Hide search bar)
-• **Pixel search** keeps the theme you pick: Dark stays dark even with Super Dark on. (Pixel Suite apps › Pixel search)
-• **Lock screen**: tapping the clock, alarm, weather or date does nothing while the phone is locked, and a double tap turns the screen off. (Gestures › Tap or Double-tap to wake › Lock-screen behavior › Pixel Suite)
-• **Double tap to wake**: tapping the clock, alarm or weather on the always-on display no longer opens them, and tap to wake works right after you turn the screen off with a double tap.
-• **Double tap to sleep** no longer turns the screen off when you tap the fingerprint icon twice.
-• **Screen recording**: the X and Start buttons no longer jump when the sheet opens, and all text is now centered.
-• **Lock app** and **Lock folder** only show in hold menus while Apps & folders lock is on. (Privacy & Security › Apps & folders lock)
-
-Install over your current version and reboot.
-
-
-## v3.2.1
-Full support for the November update, Pixel search, Pixel dialer, Pixel PDF, a home screen folder menu, Force stop, Phone check, and lots of fixes.
-
-📱 November update
-• **Android 17 QPR2 (November update)**: Pixel Suite works on the new build, and older builds keep working as before. The update broke the features below, and they all work again:
-• **Super Dark**: true black again in the notification shade, app drawer, folders and everywhere else it applies, also after a restart, with no grey screen while unlocking. (Themes › Super Dark-Mode)
-• **App menus**: holding an app on the home screen or in the app drawer opens its menu every time, as one frosted panel with its rim, its shortcuts and Pixel Suite's options.
-• **Folders**: home screen folders open with the same frosted look, blur and rim as the app drawer's, and the effect when you remove a folder is back.
-• **Several icons at once**: dropping several selected icons on Remove removes them all (Undo brings them all back), and moving several to another page no longer leaves the originals behind.
-• **Screenshots**: the shutter sound plays again, following your ring volume.
-• **App & folder lock**: a locked app asks for your fingerprint before it opens instead of after, and removing a locked app or folder from the home screen asks for your fingerprint again.
-• **Double tap to sleep**: double tapping the alarm, weather or date on the lock screen turns the screen off instead of opening them, and tapping your PIN no longer turns the screen off. (Gestures › Tap or Double-tap to wake › Lock-screen behavior › Pixel Suite)
-• **Screen recording panel**: opens cleanly, without Quick Settings showing through, a flash or a pale card, and its buttons sit in place.
-• **Share menu**: hidden sharing apps stay hidden again, and the Edit button is back when you share from Google Photos.
-• **Toasts**: "Video saved", "Video deleted" and other system toasts are one pill again and follow your theme, Super Dark included.
-• **Also back**: the Pixel Suite row and its icon in the home screen's hold menu, the fingerprint prompt's style, icon shapes, Clear all for app pairs, and hiding shortcuts in the app drawer's menus.
-
-✨ New
-• **Fresh animation for Pixel Suite**: pages, dialogs and menus open and close with an all-new animation, much smoother and built with new techniques.
-• **Phone check**: tap the **!** at the top left of the main page to see your phone, Android version and security update, and whether Pixel Suite is **Safe**, **Untested** or **Unsafe** on it, with quick links to OTA blocker and Telegram.
-• **Home screen folder menu**: hold a folder to Rename it, Sort it (A–Z or your own order), Lock it or Remove it, with the same menu as the app drawer's folders.
-• **Force stop**: hold any app and choose Force stop to close it completely.
-• **Hide app shortcuts** on the home screen, in the app drawer, or both. (Pixel Launcher › App shortcuts)
-• **Paused apps**: holding an app you paused opens its menu with its shortcuts.
-• **Safe and Unsafe versions**: when an app has an update waiting, your installed version shows as Safe in green and the waiting one as Unsafe in red. Tap the safe version to download that exact version. (OTA & Store blocker › Play Store blocker)
-• **Hide Apps list** from the menu you get when you hold an empty spot on the home screen. (Pixel Launcher › Hide Apps list)
-• **Hide swipe-up hint**: no more hint after a few failed swipes to open the app drawer. (App drawer › Hide swipe-up hint)
-• **Seconds** in the status bar clock. (Miscellaneous › Seconds in the status bar)
-• **Fresh start**: on a new install every feature starts off, so you turn on only what you want. Updating keeps your settings as they are.
-
-💎 Patreon
-• **Pixel Suite apps**: Pixel search, Pixel dialer and Pixel PDF, which I've been working on for a long time, are finally here, all in one place. (Pixel Suite apps)
-• **Pixel search**: completely replace the useless Google search bar with one that actually searches your phone. Apps, contacts, settings and files, all found on the phone (only web searches go online). It even finds words and numbers inside your PDFs and your Word, Excel and PowerPoint files. Hold the bar to change its size, colors, theme and buttons. (Pixel Suite apps › Pixel search)
-• **Pixel search, everything inside**: Favorites and favorite contacts behind the heart, currency conversion with flags, a calculator that also converts units (like 5 km in miles), featured apps and recent searches, pins and a search engine button on the bar, your keyboard's word suggestions, closing animations you pick from a live preview, and a home screen widget. Files show when they were last changed and appear as soon as they're added; hold one to share it, show it in its folder or delete it.
-• **Pixel search in the Widgets feed**: the two work together. Pull down in the Widgets feed and Pixel search opens over the blurred feed. (Widgets feed › Pixel search) It's on the lock screen too, where calculations and currency conversions work without unlocking. (Widgets feed › arrow next to Pixel search › Search on the lock screen)
-• **Pixel dialer**: a full phone app made for Pixel Suite. It records every call automatically, both sides, in the quality you choose, and **records WhatsApp voice and video calls** too, saved as a video of the call with both sides' sound. Notes you type during a call are saved to Google Keep, one note per person. It has Favorites, Calls, Contacts and Recordings tabs, lets you answer with a tap or a swipe, and has the Pixel Suite look, Super Dark included. (Pixel Suite apps › Pixel dialer) ***(Recording someone without their knowledge can be against the law where you live. You are responsible for your recordings and how you use them; RovianDev is not.)***
-• **Pixel PDF**: a full PDF app. Scan documents and ID cards, turn images, Word and PowerPoint files into PDFs, and PDFs into Word, PowerPoint or JPG. Merge, compress, lock and unlock PDFs, add text, sign and draw on them, print them, and open PDFs from other apps. (Pixel Suite apps › Pixel PDF)
-• **Lock screen Widgets feed** on the November update: the lock screen moves like a page, and you can swipe the feed open from almost anywhere, even below a notification, without pulling down the shade or setting off the PIN pad, the back arrow or the fingerprint sensor. It bounces like the home screen when it settles and when you swipe past the widgets. (Widgets feed)
-• **Lock screen and fingerprint**: after you leave the Widgets feed, the fingerprint icon shows at once (never a padlock) and your fingerprint unlocks right away. Touching the fingerprint spot right after using the feed doesn't unlock by mistake.
-
-🛠️ Patreon fixes
-• **Lock screen Widgets feed**: with the PIN pad up, swiping sideways no longer slides the feed in behind it, and the feed no longer locks the phone again right after you unlock with your fingerprint.
-• **Gboard+**: tapping the clipboard icon works again right after you copy something, the keys come back after closing the tools panel, voice typing works in Arabic and other languages and no longer leaves the toolbar empty and blue, swipes no longer press toolbar buttons or block the back gesture, and the floating keyboard keeps its layout, also at the top of the screen, with rounded corners and a toolbar that fills it.
-• **Chrome+**: tabs open as soon as you tap them, a tab's picture no longer fades onto a blank page, and a sleeping tab keeps its picture until the page has drawn.
-
-🐞 Pixel Suite fixes
-• **Autofill OTP**: the code sits at the start of the keyboard's suggestion row, never at the top of the screen or over Google's own code suggestion. It works with the floating keyboard, goes away once the code is typed, and codes made only of letters are found too.
-• **Share to Telegram** is back in Pixel Stack, Pixel Blast and Pixel Siege: after a game, share your score to the Telegram group.
-• **Lock screen**: a sideways or diagonal swipe no longer pulls the notification shade down for a moment.
-• **PIN pad**: swiping on a number no longer leaves it highlighted.
-• **App drawer folders**: the hold menu sits right next to a folder, even near the bottom of the drawer.
-• **Do Not Annoy**: "Couldn't reach your watch" no longer shows without a Pixel Watch with LTE, or while that option is off.
-
-Install over your current version and reboot.
-
-
-## v3.2.0
-Widgets feed, Autofill OTP, Block WhatsApp calls, a much bigger Pixel Arcade, feature films, and lots of fixes.
-
-✨ New
-• **Autofill OTP**: one-time codes from SMS, chat apps and email (Outlook included) show above your keyboard and fill in with a tap, or by themselves if you turn that on. Codes with letters and digits work too. (Autofill OTP)
-• **Block WhatsApp calls**: while Do Not Annoy is on, WhatsApp calls never ring and callers see Unable to call. A notification shows who called, with a Call button to call them back. Blocked calls still show in WhatsApp's Calls tab, and messages and your own calls work as usual. (Do Not Annoy)
-• **USB on top**: the USB notification stays pinned at the top and picks File transfer when your phone is unlocked, with USB debugging right under it. (Miscellaneous › USB on top)
-• **Quick USB modes**: switch to File transfer without your fingerprint or PIN, as long as your phone is unlocked. (Miscellaneous › USB on top)
-• **Safe from updates**: an option that works inside an app (like Block WhatsApp calls) keeps that app from updating while it's on, so an update can't break it. (OTA & Store blocker › Play Store blocker)
-• **App lists**: lists where you pick apps now have a proper search bar and a Select all box.
-• **LSPosed scope**: External Storage and WhatsApp now show as recommended, since Files and Block WhatsApp calls need them.
-• **On its side**: Pixel Suite's pages now fit a phone turned on its side.
-• **Feature films**: every feature page now opens with a short film that shows what it does.
-
-💎 Patreon
-• **Widgets feed**: your own page of widgets next to the home screen and the lock screen. Add widgets from the usual picker, move and resize them, and pick its side and how see-through it is. Keep the Google feed on the other side, or leave it out. On the lock screen, widgets can open the apps you pick without unlocking, so choose carefully. (Widgets feed)
-• **Chrome+ tabs**: opening a tab always zooms smoothly now instead of fading, and going back to the tab grid, the tab keeps its whole frame as it shrinks into place, at full frame rate. The colours follow the tab, and your current tab's card is never cut off by the bottom bar. (Chrome+)
-• **Chrome+ back and forward**: the arrows on the bottom bar follow the page's history, so a dim arrow means there's nowhere to go. (Chrome+)
-• **Chrome+ tab switcher**: more space between the plus buttons and the Tabs group on the bottom bar. (Chrome+)
-• **Gboard+ Arabic keys**: the letters ر and ى now trade places on the third row for easier typing, as a Patreon member asked. (Gboard+)
-
-🛠️ Patreon fixes
-• **Chrome+**: the pinned extension button no longer disappears while a page scrolls, the loading circle no longer sits in the new tab page's feed, and the bottom bar stays down on the inactive tabs page, and a site opened from a speed dial folder opens in the same tab again, so back takes you to the new tab page instead of leaving Chrome.
-• **Gboard+**: codes, autofill and copied text show above the keyboard again with Hide suggestion chips on. The toolbar shortcuts no longer stop answering taps, "Clear the clipboard?" no longer sends the keyboard away in Chrome, the copied-text chip no longer runs off the edge, and the clipboard's back arrow is easier to tap.
-
-🕹️ Pixel Arcade
-• **Landscape support**: all three games work in landscape, and side swipes no longer close a game by accident.
-• **Small screens**: game cards now fit on smaller screens and with large text.
-• **Angelic or Demonic** (Pixel Blast): choose a side at the altars and level it up to 10. Angelic laser eyes and Demonic fire breath one-shot more ghosts with every level and every ghost at level 10, hit bosses hard and break through pillars (the laser shatters them, the fire melts them), growing stronger and cooler as you go.
-• **Thunder or Inferno** (Pixel Siege): fit a core after a stage and level it up to 10. Thunder's lightning and Inferno's rockets one-shot more tanks with every level and every tank at level 10 (bosses and warlords aside), and your helper drone and overshield change with your way.
-• **100 stages**: a new named boss every 5 stages and more unique enemies the further you go. Pixel Siege also gets doors between stages, redrawn enemy tanks and 14 fields with fuel drums.
-• **Pixel Siege base**: it gets tougher as you level up, with a health bar, steel corners and a police light when it's hit.
-• **Full screen**: the status bar and home bar hide while you play, and leaving takes a second swipe so you don't exit by accident. The games menu keeps both bars.
-• **Pause and Exit buttons**, damage numbers over every hit and level-up titles. Tapping the field now only picks up power-ups.
-• **New menu**: the games menu bounces on springs, and each game plays its own note as your finger passes over it. The bubble you hold is rounder and bigger, shakes, and has new sounds.
-• **Fixes**: you can come back after losing a life, paused games no longer open blank, every stage has its ghosts and every boss stage its boss, ghosts no longer all look and move alike in later stages, both fingers always count on the controls, a boss no longer takes a hit from every overlapping blast at once, and a new stage no longer starts with you moving or shooting on your own.
-
-🪄 Polish
-• **Unique icons**: rows that shared an icon now each have their own.
-
-🐞 Pixel Suite fixes
-• **Navigation buttons**: the keyboard no longer covers what you type in some apps, like Instagram's comments.
-• **Reduce screenshot delay**: it no longer crashes System UI's screenshot process when System UI isn't ticked in Pixel Suite's scope.
-• **Double-press volume down**: only a real call stops it now, not an app that leaves the phone in call mode or paused audio.
-• **Files › Newest first**: going back into a folder no longer shows it empty.
-• **Search**: long results now end at a whole word instead of being cut off mid-word.
-
-🔧 Google fixes
-• **Files**: folders with thousands of files (like a big Download or Camera folder) now open in about a second instead of staying empty. Tick External Storage in Pixel Suite's LSPosed scope for this.
-• **Google feed**: swiping to it right after closing it no longer does nothing. It opens and follows your finger.
-• **Google feed**: a swipe from the edge no longer closes it as a back gesture, and right after it closes, the back arrow no longer shows up and does nothing.
-
-Install over your current version and reboot.
-
-## v3.1.2
-Two new games land in Pixel Arcade! Plus a reworked Pixel Stack, Hide At a Glance, new Navigation buttons options, and fixes.
-
-🕹️ Pixel Arcade: two more games added!
-• **Hold the logo** at the top of Pixel Suite's home page and pick your game. Every card shows its game playing live!
-• **Pixel Blast (new!)**: bomb your way through crates and ghosts! Kick bombs, grab gems, take down a boss every 5 levels, and turn Evil or Angelic, each with wild powers of its own.
-• **Pixel Siege (new!)**: defend the logo with your tank! It grows through five levels, a boss rolls in every 5 levels, and legendary prizes like Airstrike, Shockwave and the Nuke wait on buttons above your controls.
-• **Pixel Stack, reworked!** Three hearts, golden blocks, a faster gear every 100 points, and every block plays the next note of a piano tune.
-• **Pause and continue**: leave any time and pick up right where you stopped, even after a restart. Backups keep your best scores and paused games.
-• **Show off your score!** Each game has its own score card for our Telegram community.
-
-✨ New
-• 🧹 **Hide At a Glance** (Android 16 and older): removes At a Glance from the home screen and frees its row for your apps, folders and widgets. (Pixel Launcher)
-• 🧭 **Navigation buttons**: choose how far the buttons sit from the gesture bar, and hide the gesture bar while its swipes keep working. (Gestures › Navigation buttons)
-
-💎 Patreon
-• 🌙 **Dark pages**: card numbers are readable on payment pages that forced dark text.
-
-🪄 Polish
-• 🔠 **Persian**: Pixel Suite now uses the Vazirmatn font, with more natural wording throughout.
-• ✂️ **Free screenshot crop and Pixel Studio doodles**: greyed out, with a note, on phones without the screenshot editor (Pixel 9 and newer have it).
-• 🏷️ **LSPosed scope rows**: app names stay as LSPosed shows them, in every language.
-
-🐞 Bug fixes
-• 🧭 **Navigation buttons**: Pixel Launcher could crash on newer versions with the buttons on, and the buttons stayed on screen in a full-screen landscape video.
-• 🗂️ **App drawer**: an app dragged out of an open folder could still show in the old folder.
-• 📦 **Android 16's Pixel Launcher**: moving several apps said "No room on this page", and App drawer folders didn't work.
-• 🔢 **Auto-confirm 4-digit PIN**: it now works on the newer lock screen.
-• 🔍 **Hide search bar**: it works on more Pixel Launcher versions that said it isn't supported.
 
 Install over your current version and reboot.

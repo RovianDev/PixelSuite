@@ -20,8 +20,22 @@ final class Rtl {
     static boolean on() { return I18n.rtl(); }
 
     static void activity(Activity a) {
-        try { Window w = a.getWindow(); if (w != null) window(w); } catch (Throwable ignored) { }
+        try { Window w = a.getWindow(); if (w != null) { window(w); if (a instanceof SettingsActivity) { final View v = w.getDecorView(); v.postDelayed(() -> texts(v), 2500); } } } catch (Throwable ignored) { }
     }
+
+    private static void texts(View decor) {
+        try {
+            if (!decor.isAttachedToWindow()) return;
+            boolean rtl = on();
+            check("Text direction", (decor.getTextDirection() == View.TEXT_DIRECTION_ANY_RTL) == rtl, "Titles that start with a Latin name have their words in the wrong order (direction " + decor.getTextDirection() + ")");
+            CharSequence keys = SettingsText.format("(<>)");
+            check("Signs", !(keys instanceof android.text.Spanned) || ((android.text.Spanned) keys).getSpans(0, keys.length(), android.text.style.ReplacementSpan.class).length == 0, "The sign > is drawn as an arrow in texts about the signs themselves");
+            String plus = I18n.t("From Chrome to Chrome+"); int at = plus.indexOf("Chrome+");
+            check("Plus sign", !rtl || at < 0 || at + 7 < plus.length() && plus.charAt(at + 7) == '\u200E', "The plus of Chrome+ stands on the wrong side of the word");
+        } catch (Throwable t) { Health.caught(t); }
+    }
+
+    private static void check(String key, boolean good, String text) { if (good) Health.solved("SettingsActivity", key); else Health.problem("SettingsActivity", key, text); }
 
     static void dialog(Dialog d) {
         try { Window w = d.getWindow(); if (w != null) window(w); } catch (Throwable ignored) { }
@@ -31,6 +45,8 @@ final class Rtl {
         final View decor = w.getDecorView();
         boolean rtl = on();
         decor.setLayoutDirection(rtl ? View.LAYOUT_DIRECTION_RTL : View.LAYOUT_DIRECTION_LTR);
+
+        decor.setTextDirection(rtl ? View.TEXT_DIRECTION_ANY_RTL : View.TEXT_DIRECTION_INHERIT);
         if (!rtl || decor.getTag(DONE) != null) return;
         decor.setTag(DONE, Boolean.TRUE);
         final boolean[] dirty = {true};

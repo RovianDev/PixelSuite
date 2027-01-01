@@ -76,10 +76,23 @@ public final class DoNotAnnoyReceiver extends BroadcastReceiver {
     }
 
     static PendingIntent callIntent(Context c, String number, int id) {
-        boolean direct = c.checkSelfPermission(android.Manifest.permission.CALL_PHONE) == android.content.pm.PackageManager.PERMISSION_GRANTED;
-        return PendingIntent.getActivity(c, id + 1,
-                new Intent(direct ? Intent.ACTION_CALL : Intent.ACTION_DIAL, Uri.fromParts("tel", number, null)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
-                PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+        return PendingIntent.getActivity(c, id + 1, call(c, number, c.getPackageName()), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+    }
+
+    static Intent call(Context c, String number, String by) {
+        android.content.pm.PackageManager pm = c.getPackageManager();
+        boolean direct = pm.checkPermission(android.Manifest.permission.CALL_PHONE, by) == android.content.pm.PackageManager.PERMISSION_GRANTED;
+        Intent i = new Intent(direct ? Intent.ACTION_CALL : Intent.ACTION_DIAL, Uri.fromParts("tel", number, null)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        String app = "com.android.server.telecom";
+        if (!direct) try { app = ((android.telecom.TelecomManager) c.getSystemService(Context.TELECOM_SERVICE)).getDefaultDialerPackage(); } catch (Throwable t) { app = null; }
+        if (app != null && pm.resolveActivity(i.setPackage(app), android.content.pm.PackageManager.MATCH_DEFAULT_ONLY) == null) i.setPackage(null);
+        return i;
+    }
+
+    static String asks(Context c, String number, String by) {
+        android.content.pm.ResolveInfo to = c.getPackageManager().resolveActivity(call(c, number, by), android.content.pm.PackageManager.MATCH_DEFAULT_ONLY);
+        if (to == null || to.activityInfo == null) return "nothing on this phone answers it";
+        String app = to.activityInfo.packageName; return "android".equals(app) || app.contains("resolver") ? "Android asks which app to use" : null;
     }
 
     private static RemoteViews view(Context c, String title, String body, String number, int id, boolean compact) {

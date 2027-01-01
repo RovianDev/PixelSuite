@@ -634,13 +634,6 @@ final class DrawerFolders {
         try{Object companion=type("popup.PopupContainer").getField("Companion").get(null);return call(companion,"getOpen",a);}catch(Throwable ignored){}
         try{return Xp.callStaticMethod(type("popup.PopupContainer$Companion"),"getOpen",a);}catch(Throwable ignored){return null;}
     }
-    private static View openHomeFolder(Activity a){
-        try{
-            ViewGroup layer=(ViewGroup)call(a,"getDragLayer");
-            for(int i=layer.getChildCount()-1;i>=0;i--){View c=layer.getChildAt(i);if(type("folder.Folder").isInstance(c)&&c.isAttachedToWindow()&&c.isShown())return c;}
-        }catch(Throwable ignored){}
-        return null;
-    }
 
     static boolean closeMenuFirst(){
         boolean over=menuOverFolder();

@@ -81,7 +81,7 @@ final class AdBlockCard extends LinearLayout implements SharedPreferences.OnShar
     @Override public void onSharedPreferenceChanged(SharedPreferences p,String key){refresh();}
     private void refresh(){
         if(!attached)return;
-        if(!PatronAccess.unlocked()){status.setText(I18n.cs("Unlock with Patreon"));warning.setVisibility(GONE);update.setText(I18n.cs("Update lists"));update.setAlpha(.4f);showEvery(false,false);invalidateMark(this);return;}update.setAlpha(1f);invalidateMark(this);
+        if(!PatronAccess.unlocked()){status.setText(I18n.cs("Unlock with a membership"));warning.setVisibility(GONE);update.setText(I18n.cs("Update lists"));update.setAlpha(.4f);showEvery(false,false);invalidateMark(this);return;}update.setAlpha(1f);invalidateMark(this);
         WORK.execute(new Runnable(){public void run(){
             final boolean hosts=AdBlock.hostsOn();
             final String value=AdBlock.status(getContext());

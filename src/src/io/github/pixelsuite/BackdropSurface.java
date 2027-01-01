@@ -129,7 +129,9 @@ final class BackdropSurface extends GradientDrawable {
     BackdropSurface(Context c,float radius){context=c;night=mode();allowed=FrostedSurface.blurEnabled(c)&&c.getPackageName().equals(LAUNCHER);radiusPx=FrostedSurface.depthBlurRadius(c);colors();setOrientation(Orientation.TOP_BOTTOM);setColors(FrostedSurface.colors(c));setCornerRadius(FrostedSurface.dp(c,radius));}
     static final String LAUNCHER="com.google.android.apps.nexuslauncher";
     int mode(){return context.getResources().getConfiguration().uiMode&android.content.res.Configuration.UI_MODE_NIGHT_MASK;}
-    void refresh(){night=mode();allowed=FrostedSurface.blurEnabled(context)&&context.getPackageName().equals(LAUNCHER);radiusPx=FrostedSurface.depthBlurRadius(context);colors();if(failed||!allowed){int color=FrostedSurface.tone(context)|0xff000000;setColors(new int[]{color,color});}else setColors(FrostedSurface.colors(context));invalidateSelf();}
+    private int own;
+    void like(int color){own=color;allowed=true;setColor(color);}
+    void refresh(){if(own!=0){night=mode();if(failed)super.setColor(own|0xff000000);invalidateSelf();return;}night=mode();allowed=FrostedSurface.blurEnabled(context)&&context.getPackageName().equals(LAUNCHER);radiusPx=FrostedSurface.depthBlurRadius(context);colors();if(failed||!allowed){int color=FrostedSurface.tone(context)|0xff000000;setColors(new int[]{color,color});}else setColors(FrostedSurface.colors(context));invalidateSelf();}
     int solid;boolean solidSet;
     int openColor,closedColor;
     @Override public void setColor(int color){solid=color;solidSet=true;super.setColor(failed?color|0xff000000:color);}
@@ -137,11 +139,13 @@ final class BackdropSurface extends GradientDrawable {
 
     float morph(View view){
         if(!solidSet||view==null||!isFolder(view))return -1f;
-        if(DrawerFolders.drawerFolderView(view))return reveal(view);
+
+        if(DrawerFolders.drawerFolderView(view)){float r=reveal(view);if(r>=0f)return r;try{Object state=LauncherFeatures.get(view,"mState");if(state instanceof Integer&&(Integer)state==2)return 1f;}catch(Throwable error){Health.caught(error);}return r;}
         try{if(LauncherFeatures.get(view,"mClipPath")!=null){float r=reveal(view);if(r>=0f)return r;}}catch(Throwable ignored){}
         try{Object state=LauncherFeatures.get(view,"mState");if(state instanceof Integer&&(Integer)state==2)return 1f;}catch(Throwable ignored){}
         return -1f;
     }
+    String look(){return "launcher "+LookCheck.hex(solid)+(solidSet?"":" not set")+", open "+LookCheck.hex(openColor)+", closed "+LookCheck.hex(closedColor)+", drawn "+(morphApplied?LookCheck.hex(morphColor):"the launcher's");}
     float reveal(View view){
         try{
             Object clip=LauncherFeatures.get(view,"mClipPath");
@@ -183,7 +187,13 @@ final class BackdropSurface extends GradientDrawable {
         }
         return strength(view);
     }
-    private void colors(){openColor=FrostedSurface.colors(context)[0];closedColor=FrostedSurface.closedFolderColor(context);}
+    private int launchers;
+    private void colors(){openColor=launchers!=0&&SurfaceStyle.get(context)==SurfaceStyle.STOCK&&!SuperDark.inEffect(context)?launchers:FrostedSurface.colors(context)[0]|(allowed&&!failed?0:0xff000000);closedColor=FrostedSurface.closedFolderColor(context);}
+    boolean keepsLaunchers(){return SurfaceStyle.get(context)==SurfaceStyle.STOCK&&!SuperDark.inEffect(context);}
+    int chosen(int own){launchers=own;colors();return openColor;}
+
+    private boolean alone;
+    void alone(View view){alone=true;}
 
     void bind(final View view){
         if(!allowed)setColor(FrostedSurface.tone(context)|0xff000000);
@@ -203,7 +213,7 @@ final class BackdropSurface extends GradientDrawable {
         View view=host.get();
         float shape=morph(view);
         if(shape>=0f){
-            int color=mix(closedColor,openColor,shape);if(failed||!allowed)color|=0xff000000;
+            int color=mix(closedColor,openColor,shape);if((failed||!allowed)&&!keepsLaunchers())color|=0xff000000;
             if(!morphApplied||color!=morphColor){morphColor=color;morphApplied=true;super.setColor(color);}
         }else morphApplied=false;
         boolean frost=false;
@@ -325,7 +335,7 @@ final class BackdropSurface extends GradientDrawable {
             for(int i=0;i<layer.getChildCount();i++){
                 View child=layer.getChildAt(i);
                 if(!drawnUnder(layer,child,top)||child.getVisibility()!=View.VISIBLE||child.getAlpha()<=0f)continue;
-                if(panels.contains(child)){count+=recordPanel(recording,child);continue;}
+                if(panels.contains(child)){if(!alone)count+=recordPanel(recording,child);continue;}
                 Object childNode=RENDER_NODE.get(child);
                 if(childNode==null)continue;
                 DRAW_NODE.invoke(recording,childNode);count++;

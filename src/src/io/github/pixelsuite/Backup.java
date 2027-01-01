@@ -23,8 +23,8 @@ final class Backup {
     private static final Set<String> LEGACY = new HashSet<String>(Arrays.asList(
             "powertorch_double_press", "threefingershot_enabled", "voldowncam_enabled", "voldowncam_launch_at"));
     private static final Set<String> SKIP = new HashSet<String>(Arrays.asList(
-            "pixelsuite_dna_status", "pixelsuite_super_dark_blur_off", "pixelsuite_super_dark_turned_dark",
-            "pixelsuite_token", "pixelsuite_device_id", "pixelsuite_last_alignment", "pixelsuite_align_pending", "pixelsuite_align_skipped"));
+            "pixelsuite_dna_status", "pixelsuite_no_annoyance", "pixelsuite_super_dark_blur_off", "pixelsuite_super_dark_turned_dark",
+            "pixelsuite_token", "pixelsuite_device_id", "pixelsuite_last_alignment", "pixelsuite_align_pending", "pixelsuite_align_skipped", HomePlaces.KEY));
 
     private static final Set<String> PATREON = new HashSet<String>(Arrays.asList(AdBlock.KEY, GoogleFeedAds.KEY, CallRecording.KEY));
 
@@ -32,7 +32,7 @@ final class Backup {
             "pixelsuite_search_", "pixelsuite_call_recording", "pixelsuite_scan_", "pixelsuite_vpn", "pixelsuite_google_feed", "pixelsuite_suite_"};
 
     static boolean patreon(String key) {
-        if (PatronAccess.protectedKey(key) || key.startsWith(WidgetPanel.KEY) || key.startsWith(WidgetPanel.LOCK_KEY)) return true;
+        if (PatronAccess.protectedKey(key) || key.startsWith(PatronKeep.KEPT) || key.startsWith(WidgetPanel.KEY) || key.startsWith(WidgetPanel.LOCK_KEY)) return true;
         for (String p : PATREON_PREFIXES) if (key.startsWith(p)) return true;
         return false;
     }

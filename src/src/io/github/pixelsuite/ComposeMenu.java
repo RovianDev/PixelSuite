@@ -84,6 +84,9 @@ final class ComposeMenu {
                         HeldIcon.closed(p.thisObject);
                     }
                 });
+                Xp.hookAllMethods(LauncherFeatures.type("popup.ArrowPopup"), "handleClose", new Xp.Callback() {
+                    @Override protected void beforeHookedMethod(Xp.Param p) { if (Boolean.TRUE.equals(Xp.getAdditionalInstanceField(p.thisObject, "pixelsuite_home_folder"))) DrawerFolderMenu.closedWith(p.thisObject); }
+                });
             } catch (Throwable error) { Health.caught(error); }
             try {
                 Xp.hookAllMethods(LauncherFeatures.type("DropTargetBar"), "onDragStart", new Xp.Callback() {
@@ -174,7 +177,7 @@ final class ComposeMenu {
 
             try {
                 ViewGroup legacy = (ViewGroup) LauncherFeatures.get(popup, "systemShortcutContainer");
-                if (legacy != null && (legacy.findViewWithTag("pixelsuite_create") != null || legacy.findViewWithTag("pixelsuite_rename") != null || legacy.findViewWithTag("pixelsuite_icon") != null || legacy.findViewWithTag("pixelsuite_force_stop") != null || legacy.findViewWithTag("pixelsuite_lock") != null)) {
+                if (legacy != null && (legacy.findViewWithTag("pixelsuite_create") != null || legacy.findViewWithTag("pixelsuite_rename") != null || legacy.findViewWithTag("pixelsuite_icon") != null || legacy.findViewWithTag("pixelsuite_force_stop") != null || legacy.findViewWithTag(ShareApk.TAG) != null || legacy.findViewWithTag("pixelsuite_lock") != null)) {
                     Health.trace("ComposeMenu", "menu: rows already added by the old menu path, not adding them again");
                     return;
                 }
@@ -237,7 +240,7 @@ final class ComposeMenu {
             });
             Object made = newItem.newInstance(icon, newString.newInstance(id), action, fixedCategory);
             if (order != null) { byTag.put((String) tag, made); continue; }
-            if ("pixelsuite_badge".equals(tag) || "pixelsuite_customize".equals(tag) || "pixelsuite_force_stop".equals(tag)) { items.add(front++, made); ahead.add(made); } else { items.add(made); after.add(made); }
+            if ("pixelsuite_badge".equals(tag) || "pixelsuite_customize".equals(tag) || "pixelsuite_force_stop".equals(tag) || ShareApk.TAG.equals(tag)) { items.add(front++, made); ahead.add(made); } else { items.add(made); after.add(made); }
         }
         if (order != null) {
             List<Object> stockNow = new ArrayList<Object>(items);
@@ -263,6 +266,7 @@ final class ComposeMenu {
         final View box = (View) popup;
         box.setAlpha(0f);
         box.setVisibility(View.INVISIBLE);
+        try { ((View) LauncherFeatures.get(popup, "mArrow")).setVisibility(View.INVISIBLE); } catch (Throwable ignored) { }
         box.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS);
         final View icon = (View) LauncherFeatures.get(popup, "originalView");
         if (icon == null) return;
@@ -594,9 +598,10 @@ final class ComposeMenu {
         String name = tag.equals("pixelsuite_create") ? "ic_create_new_folder" : tag.equals("pixelsuite_icon") ? "ic_palette"
                 : tag.equals("pixelsuite_rename") ? "ic_create" : tag.equals("pixelsuite_privacy") ? "ic_lock" : tag.equals("pixelsuite_badge") ? "ic_notification_off"
                 : tag.equals("pixelsuite_hide_search") ? "design_ic_visibility_off" : tag.equals("pixelsuite_customize") ? "ic_setting"
-                : tag.equals("pixelsuite_force_stop") ? "ic_block_no_shadow" : tag.equals("pixelsuite_force_stop_alt") ? "mtrl_ic_cancel" : null;
+                : tag.equals("pixelsuite_force_stop") ? "ic_block_no_shadow" : tag.equals("pixelsuite_force_stop_alt") ? "mtrl_ic_cancel" : tag.equals(ShareApk.TAG) ? "ic_share" : null;
         int id = name == null ? 0 : c.getResources().getIdentifier(name, "drawable", c.getPackageName());
         if (id == 0 && tag.equals("pixelsuite_badge")) id = c.getResources().getIdentifier("ic_circle_dismiss", "drawable", c.getPackageName());
+        if (id == 0 && tag.equals(ShareApk.TAG)) { id = c.getResources().getIdentifier("abc_ic_menu_share_mtrl_alpha", "drawable", c.getPackageName()); if (id == 0) Health.problem("ShareApk", "menu icon", "this Pixel launcher has no share icon, so Share APK shows another shortcut's icon"); }
         return id != 0 ? id : fallback;
     }
 

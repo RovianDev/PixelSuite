@@ -200,7 +200,9 @@ final class I18n {
         return null;
     }
 
+    private static final Pattern PLUS = Pattern.compile("([A-Za-z])\\+(?![A-Za-z0-9\u200E])");
     private static void load(Context c, String lang) throws Exception {
+        boolean rtl = "ar".equals(lang) || "fa".equals(lang) || "he".equals(lang) || "iw".equals(lang) || "ur".equals(lang);
         String path = apk(c);
         if (path == null) return;
         ZipFile zip = new ZipFile(path);
@@ -216,6 +218,7 @@ final class I18n {
                 int tab = line.indexOf('\t');
                 if (tab <= 0 || tab == line.length() - 1) continue;
                 String en = unescape(line.substring(0, tab)), tr = unescape(line.substring(tab + 1));
+                if (rtl) tr = PLUS.matcher(tr).replaceAll("$1+\u200E");
                 if (en.contains("{0}")) addPattern(en, tr); else map.put(en, tr);
             }
             r.close();

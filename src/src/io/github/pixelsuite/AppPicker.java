@@ -95,7 +95,7 @@ final class AppPicker {
         pill.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { field.requestFocus(); keyboard(field, true); } });
 
         FrameLayout box = new FrameLayout(a);
-        final ListView list = new ListView(a); list.setDivider(null); list.setVerticalScrollBarEnabled(true);
+        final ListView list = new SpringList(a); list.setDivider(null); list.setVerticalScrollBarEnabled(true);
         list.setClipToPadding(false); list.setPadding(0, 0, 0, dp(a, 8));
         final TextView empty = new TextView(a); empty.setGravity(Gravity.CENTER); empty.setTextSize(15); empty.setTextColor((ink & 0xffffff) | 0x99000000);
         box.addView(list, new FrameLayout.LayoutParams(-1, -1)); box.addView(empty, new FrameLayout.LayoutParams(-1, -1)); list.setEmptyView(empty);

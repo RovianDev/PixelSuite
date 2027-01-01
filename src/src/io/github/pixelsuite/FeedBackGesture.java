@@ -115,6 +115,7 @@ final class FeedBackGesture {
 
     private static boolean block(Object handler, MotionEvent ev) {
         if (!GoogleFeedGate.on()) return false;
+        if (SideFeed.keepsEdges()) return true;
         Context c = context();
         if (c == null) return false;
         ComponentName top = top(c);

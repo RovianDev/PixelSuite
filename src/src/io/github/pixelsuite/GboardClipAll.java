@@ -293,7 +293,8 @@ final class GboardClipAll {
             };
             button.setContentDescription(I18n.cs("Clear clipboard"));
             TypedValue tv = new TypedValue();
-            if (c.getTheme().resolveAttribute(android.R.attr.selectableItemBackgroundBorderless, tv, true)) { try { button.setBackground(c.getDrawable(tv.resourceId)); } catch (Throwable ignored) { } }
+            button.setBackground(GboardFrost.roundPress(c, title != null ? title.getCurrentTextColor() : 0xFF444746, 0.44f));
+            if (!(button.getBackground() instanceof android.graphics.drawable.RippleDrawable)) Health.problem("GboardFrost", "ClearShade", "The clipboard (X) press shade is missing");
             LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(model.getWidth(), model.getHeight());
             if (model.getLayoutParams() instanceof LinearLayout.LayoutParams) {
                 LinearLayout.LayoutParams m = (LinearLayout.LayoutParams) model.getLayoutParams();

@@ -53,6 +53,7 @@ final class UnlockRippleGuard {
         try { node = cl.loadClass(NODE); } catch (Throwable older) { return; }
         sLoader = cl;
         try {
+            if (empty(node)) { Health.solved("UnlockRippleGuard", "unlock effect guard not placed"); return; }
             sProgress = node.getDeclaredField("rawProgress$delegate");
             sProgress.setAccessible(true);
             try { sConfig = node.getDeclaredField("shaderConfig"); sConfig.setAccessible(true); } catch (Throwable none) { }
@@ -88,6 +89,8 @@ final class UnlockRippleGuard {
             });
         } catch (Throwable ignored) { }
     }
+
+    private static boolean empty(Class<?> c) { for (Field f : c.getDeclaredFields()) if (!Modifier.isStatic(f.getModifiers())) return false; return true; }
 
     private static void started(Object node) {
         Run r = new Run();

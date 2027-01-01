@@ -55,11 +55,6 @@ final class MenuSection {
 
     static void noPending() { pendingOpen = false; }
 
-    static boolean stockClosed() {
-        if (pendingOpen) return true;
-        Section s = current.get();
-        return s != null && s.isAttachedToWindow() && s.open;
-    }
 
     static boolean listOpen() {
         Section s = current.get();

@@ -136,7 +136,7 @@ input.setImeOptions(EditorInfo.IME_ACTION_SEARCH);input.setInputType(1|android.t
 
             LinearLayout row=new LinearLayout(activity);row.setGravity(Gravity.CENTER_VERTICAL);row.setMinimumHeight(dp(64));row.setPadding(dp(12),dp(10),dp(12),dp(10));
             int id=getResources().getIdentifier(e.icon,"drawable",activity.getPackageName());boolean hasIcon=id!=0&&!"ic_ps_info".equals(e.icon);
-            if(hasIcon){ImageView icon=new ImageView(activity);icon.setImageResource(id);icon.setColorFilter(host.accent());row.addView(icon,new LinearLayout.LayoutParams(dp(24),dp(24)));}
+            if(hasIcon){ImageView icon=new ImageView(activity);icon.setImageResource(id);if(!(activity.getResources().getDrawable(id,activity.getTheme()) instanceof android.graphics.drawable.BitmapDrawable))icon.setColorFilter(host.accent());row.addView(icon,new LinearLayout.LayoutParams(dp(24),dp(24)));}
             LinearLayout labels=new LinearLayout(activity);labels.setOrientation(1);TextView title=text(e.title,16,host.primary());title.setMaxLines(2);title.setEllipsize(TextUtils.TruncateAt.END);title.setText(I18n.cs(highlight(e.title,q)));labels.addView(title);
             TextView crumb=text(e.breadcrumb,13,host.secondary());crumb.setMaxLines(2);labels.addView(crumb);LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(0,-2,1);lp.leftMargin=hasIcon?dp(12):0;lp.rightMargin=dp(8);row.addView(labels,lp);
             if("TOGGLE".equals(e.kind)){

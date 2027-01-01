@@ -8,18 +8,22 @@ import android.view.Display;
 import android.view.MotionEvent;
 import android.view.View;
 import android.view.WindowManager;
-import android.widget.ScrollView;
 import java.lang.reflect.Method;
 
-final class SmoothScrollView extends ScrollView {
+final class SmoothScrollView extends SpringScroll {
     private final Activity activity;
     private final Method setRate;
     private boolean boosted, touching;
     private float restoreRate, restoreChildRate, windowRate;
+
+    final java.util.ArrayList<Runnable> moved=new java.util.ArrayList<Runnable>();
+
+    float lifted(){return Math.max(0,end.lift());}
+    @Override public void lifted(float by){super.lifted(by);for(int i=0;i<moved.size();i++)moved.get(i).run();}
     private final Runnable idle = new Runnable() { public void run() { if (!touching) release(); } };
 
     SmoothScrollView(Activity activity) {
-        super(activity); this.activity=activity;ToastMotion.watchScroll(this);
+        super(activity); this.activity=activity;always();ToastMotion.watchScroll(this);
         Method method=null;
         try { method=View.class.getMethod("setRequestedFrameRate",float.class); }
         catch (Throwable older) { }
@@ -73,7 +77,7 @@ final class SmoothScrollView extends ScrollView {
         if(action==MotionEvent.ACTION_UP||action==MotionEvent.ACTION_CANCEL){touching=false;settle();}
         return handled;
     }
-    @Override protected void onScrollChanged(int x,int y,int oldX,int oldY){super.onScrollChanged(x,y,oldX,oldY);if(x!=oldX||y!=oldY){boost();settle();}}
+    @Override protected void onScrollChanged(int x,int y,int oldX,int oldY){super.onScrollChanged(x,y,oldX,oldY);if(x!=oldX||y!=oldY){for(int i=0;i<moved.size();i++)moved.get(i).run();boost();settle();}}
     @Override public void onWindowFocusChanged(boolean focus){super.onWindowFocusChanged(focus);if(!focus){touching=false;release();}}
     @Override protected void onWindowVisibilityChanged(int visibility){super.onWindowVisibilityChanged(visibility);if(visibility!=VISIBLE){touching=false;release();}}
     @Override protected void onDetachedFromWindow(){touching=false;release();super.onDetachedFromWindow();}

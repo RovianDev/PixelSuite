@@ -71,6 +71,22 @@ final class ThreeFinger {
             installFallback();
         } catch (Throwable t) {
         }
+        cropAlone(cl);
+    }
+
+    private static void cropAlone(ClassLoader cl) {
+        String missing = null;
+        try {
+            Class<?> policy = Xp.findClass("com.android.server.wm.DisplayPolicy", cl); policy.getDeclaredField("mFocusedWindow");
+            if (Xp.hookAllMethods(policy, "requestTransientBars", new Xp.Callback() { @Override protected void beforeHookedMethod(Xp.Param p) {
+                if (!sHold) return;
+                try {
+                    Object window = Xp.getObjectField(p.thisObject, "mFocusedWindow"); if (window == null) return;
+                    if (PixelCrop.TITLE.contentEquals(((android.view.WindowManager.LayoutParams) Xp.getObjectField(window, "mAttrs")).getTitle())) p.setResult(null);
+                } catch (Throwable t) { Health.problem("kit_hold_crop", "Top edge", "Notifications may still open while you crop: " + t); }
+            } }).size() == 0) missing = "requestTransientBars";
+        } catch (Throwable t) { missing = String.valueOf(t); }
+        if (missing == null) Health.solved("kit_hold_crop", "Top edge"); else Health.problem("kit_hold_crop", "Top edge", "Notifications may still open while you crop, this part of Android changed: " + missing);
     }
 
     private static synchronized void installFallback() {
@@ -137,6 +153,10 @@ final class ThreeFinger {
                             updateMonitor();
                         }
                     });
+            sHold = hold(ctx);
+            ctx.getContentResolver().registerContentObserver(Settings.Secure.getUriFor(PixelCrop.KEY), false, new ContentObserver(sWorker) {
+                @Override public void onChange(boolean selfChange) { sHold = hold(sContext); updateMonitor(); }
+            });
             sInitDone = true;
 
             sWorker.post(new Runnable() {
@@ -149,8 +169,32 @@ final class ThreeFinger {
         }
     }
 
+    private static volatile boolean sHold;
+    private static final long HOLD_MS = 700L; private static final float HOLD_DP = 18f;
+    private static boolean hold(Context c) { return Settings.Secure.getInt(c.getContentResolver(), PixelCrop.KEY, 0) == 1; }
+    private static void crop() {
+        long id = android.os.Binder.clearCallingIdentity();
+        try { sContext.sendBroadcastAsUser(new android.content.Intent(PixelCrop.SHOW).setPackage("com.android.systemui").putExtras(link()).addFlags(android.content.Intent.FLAG_RECEIVER_FOREGROUND), android.os.UserHandle.getUserHandleForUid(0)); Health.solved("kit_hold_crop", "Hold"); }
+        catch (Throwable t) { Health.problem("kit_hold_crop", "Hold", String.valueOf(t)); } finally { android.os.Binder.restoreCallingIdentity(id); }
+    }
+
+    static final String LINK = "link"; private static IBinder sSink; private static final float[] sFrom = new float[4], sBox = new float[4]; private static boolean sUp; private static final android.os.Binder sLink = new android.os.Binder() {
+        @Override protected boolean onTransact(int code, android.os.Parcel in, android.os.Parcel out, int flags) throws android.os.RemoteException { if (code != 1) return super.onTransact(code, in, out, flags); IBinder b = in.readStrongBinder(); synchronized (sFrom) { sSink = b; tell(); } return true; }
+    };
+    private static android.os.Bundle link() { android.os.Bundle b = new android.os.Bundle(); b.putBinder(LINK, sLink); return b; }
+    private static void tell() {
+        IBinder to = sSink; if (to == null) return; android.os.Parcel p = android.os.Parcel.obtain();
+        try { p.writeFloatArray(sFrom); p.writeFloatArray(sBox); p.writeInt(sUp ? 1 : 0); to.transact(1, p, null, IBinder.FLAG_ONEWAY); } catch (Throwable t) { sSink = null; Health.problem("kit_hold_crop", "Drag", "The area doesn't follow the three fingers: " + t); } finally { p.recycle(); }
+    }
+    private static void track(MotionEvent e, boolean first, boolean up) {
+        synchronized (sFrom) {
+            if (!up || first) { float l = Float.MAX_VALUE, t = l, r = -l, b = -l; for (int i = 0; i < e.getPointerCount(); i++) { l = Math.min(l, e.getX(i)); r = Math.max(r, e.getX(i)); t = Math.min(t, e.getY(i)); b = Math.max(b, e.getY(i)); } sBox[0] = l; sBox[1] = t; sBox[2] = r; sBox[3] = b; }
+            if (first) { System.arraycopy(sBox, 0, sFrom, 0, 4); sSink = null; } sUp = up; if (!first) tell(); if (up) sSink = null;
+        }
+    }
+
     private static void updateMonitor() {
-        if (sEnabled) {
+        if (sEnabled || sHold) {
             if (!sMonitorActive) createMonitor(sContext, sThread);
             if (sMonitorActive) {
                 sUseFallback = false;
@@ -265,14 +309,23 @@ final class ThreeFinger {
                     capture(ev, ev.getActionIndex());
                     if (ev.getPointerCount() == FINGERS && mThreeAt == 0) {
                         mThreeAt = ev.getEventTime();
-                        if (canPilfer && sEnabled && !mPilfered) {
+                        if (canPilfer && (sEnabled || sHold) && !mPilfered) {
                             mPilfered = true;
                             pilfer();
                         }
-                    }
+                        if (sHold) { if (mLast != null) mLast.recycle(); mLast = MotionEvent.obtain(ev); sWorker.removeCallbacks(mHeld); sWorker.postDelayed(mHeld, HOLD_MS); }
+                    } else sWorker.removeCallbacks(mHeld);
+                    mFingers = ev.getPointerCount();
+                    break;
+
+                case MotionEvent.ACTION_POINTER_UP:
+                    sWorker.removeCallbacks(mHeld);
+                    if (mAreas) { mAreas = false; track(ev, false, true); }
                     break;
 
                 case MotionEvent.ACTION_MOVE:
+                    if (mAreas) { if (ev.getPointerCount() == FINGERS) track(ev, false, false); break; }
+                    if (sHold && mThreeAt != 0 && !mFired && moved(ev)) sWorker.removeCallbacks(mHeld);
                     if (sEnabled && !mFired && mThreeAt != 0
                             && ev.getPointerCount() == FINGERS) {
                         detect(ev);
@@ -281,6 +334,7 @@ final class ThreeFinger {
 
                 case MotionEvent.ACTION_UP:
                 case MotionEvent.ACTION_CANCEL:
+                    if (mAreas) { mAreas = false; track(ev, false, true); }
                     reset();
                     break;
             }
@@ -307,7 +361,16 @@ final class ThreeFinger {
             takeScreenshot();
         }
 
+        private int mFingers; private boolean mAreas; private MotionEvent mLast;
+        private final Runnable mHeld = new Runnable() { @Override public void run() { if (mFired || mThreeAt == 0 || mFingers != FINGERS || !sHold) return; mFired = true; if (mLast != null) { mAreas = true; track(mLast, true, false); mLast.recycle(); mLast = null; } crop(); } };
+        private boolean moved(MotionEvent ev) {
+            float far = HOLD_DP * sContext.getResources().getDisplayMetrics().density;
+            for (int i = 0; i < ev.getPointerCount(); i++) { int slot = indexOf(ev.getPointerId(i)); if (slot >= 0 && Math.hypot(ev.getX(i) - mDownX[slot], ev.getY(i) - mDownY[slot]) > far) return true; }
+            return false;
+        }
+
         private void reset() {
+            sWorker.removeCallbacks(mHeld); mAreas = false; if (mLast != null) { mLast.recycle(); mLast = null; }
             mCount = 0;
             mThreeAt = 0;
             mPilfered = false;

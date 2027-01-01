@@ -23,9 +23,8 @@ final class FolderOptions {
         final ScrollView dropdown=new ScrollView(c);dropdown.addView(card);dropdown.setVerticalScrollBarEnabled(false);dropdown.setOverScrollMode(View.OVER_SCROLL_NEVER);dropdown.setBackground(FrostedSurface.windowDrawable(c,20));dropdown.setClipToOutline(true);
         dropdown.setElevation(FrostedSurface.dp(c,8));
         final FrameLayout root=new FrameLayout(c);root.addView(dropdown,new FrameLayout.LayoutParams(-1,-2,Gravity.TOP));
-        final PopupWindow window=new PopupWindow(root,FrostedSurface.dp(c,164),-2,true);
+        final MenuWindow window=new MenuWindow(root,FrostedSurface.dp(c,164),true);
         root.setOnClickListener(new View.OnClickListener(){public void onClick(View v){window.dismiss();}});
-        window.setBackgroundDrawable(new ColorDrawable(0));window.setOutsideTouchable(true);window.setInputMethodMode(PopupWindow.INPUT_METHOD_NOT_NEEDED);
         final View.OnAttachStateChangeListener lifecycle=new View.OnAttachStateChangeListener(){public void onViewAttachedToWindow(View v){}public void onViewDetachedFromWindow(View v){window.dismiss();}};
         anchor.addOnAttachStateChangeListener(lifecycle);
         window.setOnDismissListener(new PopupWindow.OnDismissListener(){public void onDismiss(){anchor.removeOnAttachStateChangeListener(lifecycle);}});
@@ -63,8 +62,7 @@ final class FolderOptions {
         int left=Math.max(frame.left+gap,Math.min(xy[0]+anchor.getWidth()-width,frame.right-width-gap));
         int top=Math.max(frame.top+gap,Math.min(xy[1]+anchor.getHeight()+gap,frame.bottom-height));
         window.showAtLocation(anchor.getRootView(),Gravity.TOP|Gravity.LEFT,left,top);
-        FrostedSurface.popupWindow(dropdown,20);
-        dropdown.setAlpha(0);dropdown.setTranslationY(-FrostedSurface.dp(c,8));dropdown.animate().alpha(1).translationY(0).setDuration(150).start();
+        MenuGlass.put(window,dropdown,(View)folder,left,top,width,height,20,Math.max(0,Math.min(width,xy[0]+anchor.getWidth()/2f-left)));
     }
 
     static void sortGroup(final LinearLayout card,boolean auto,Runnable onAuto,Runnable onCustom){

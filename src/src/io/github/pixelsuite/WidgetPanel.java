@@ -193,6 +193,7 @@ final class WidgetPanel {
                     Activity a = (Activity) p.thisObject;
                     apply(a);
                     if (sPanel != null && sPanel.activity == a && sPanel.progress > 0) sPanel.refresh();
+                    warm(a);
                 } catch (Throwable ignored) { }
             }
         });
@@ -207,6 +208,8 @@ final class WidgetPanel {
     static boolean homeNormal() { return sNormal; }
 
     static boolean panelShowing() { Panel p = sPanel; return p != null && !sLock && (p.progress > 0f || p.pulling); }
+
+    static boolean panelInUse() { Panel p = sPanel; return panelShowing() && (p.pulling || p.settle == null || !p.settle.isRunning() || p.settleTarget > 0f); }
 
     static void slideAwayNow() {
         Panel p = sPanel;
@@ -284,7 +287,7 @@ final class WidgetPanel {
         sSeenAt = ev.getEventTime(); sSeenAction = action;
         Panel panel = panel(a);
         if (action == MotionEvent.ACTION_DOWN) {
-            sSelf = false;
+            sSelf = false; sDeskTouch = PixelDesk.homeCorner(ev); if (sDeskTouch) { sSelfOk = false; return; }
             slideAwayNow();
             boolean first = false;
             panel.far = homeFar(a);
@@ -463,12 +466,15 @@ final class WidgetPanel {
             Object manager = Xp.callMethod(a, "getStateManager");
             Class<?> listener = sCl.loadClass("com.android.launcher3.statemanager.StateManager$StateListener");
             final Object normal = sCl.loadClass("com.android.launcher3.LauncherState").getField("NORMAL").get(null);
+            Object found = null; try { found = sCl.loadClass("com.android.launcher3.LauncherState").getField("HINT_STATE").get(null); } catch (Throwable ignored) { }
+            final Object hint = found;
             Object l = Proxy.newProxyInstance(listener.getClassLoader(), new Class<?>[]{listener}, new InvocationHandler() {
                 @Override public Object invoke(Object self, Method m, Object[] args) {
                     if (args != null && args.length == 1 && m.getName().startsWith("onStateTransition")) { sNormal = args[0] == normal; }
                     if ("onStateTransitionStart".equals(m.getName()) && args != null && args.length == 1 && args[0] != normal
                             && sPanel != null && sPanel.activity == a && sPanel.progress > 0) {
                         if ((sPanel.wiggle || sPanel.staying()) && !String.valueOf(args[0]).contains("Overview")) sPanel.home();
+                        else if (args[0] == hint) { Health.problem("WidgetPanel", "Home swipe", "The launcher took the swipe itself, so the feed closes with a simpler animation"); sPanel.leave(); }
                         else sPanel.closeNow();
                     }
                     return basic(self, m, args);
@@ -500,7 +506,7 @@ final class WidgetPanel {
                         if (sPanel == null || sPanel.progress <= 0) return;
                         if (sPanel.wiggle || sPanel.staying()) { sPanel.home(); return; }
                         boolean animate = p.args.length == 1 && (p.args[0] instanceof Boolean ? (Boolean) p.args[0] : ((Integer) p.args[0]) > 0);
-                        if (animate) sPanel.animateTo(0f, 0f); else sPanel.closeNow();
+                        if (animate) sPanel.leave(); else sPanel.closeNow();
                     } catch (Throwable ignored) { }
                 }
             });
@@ -556,8 +562,9 @@ final class WidgetPanel {
 
     private static float sPullX0, sPullBase;
     private static boolean sPullRaw;
+    private static boolean sDeskTouch;
     private static void pulled(Activity a, MotionEvent ev, float distance) {
-        if (a == null || sSelf) return;
+        if (a == null || sSelf || sDeskTouch) return;
         if (!homeEnabled(a)) { apply(a); return; }
         Panel panel = panel(a);
         int action = ev.getActionMasked();
@@ -579,7 +586,7 @@ final class WidgetPanel {
         Object c = sCallbacks;
 
         Panel now = sPanel;
-        if (now != null && !sLock && now.far) {
+        if (now != null && !sLock && (now.far || c == null)) {
             try {
                 Activity l = sLauncher.get();
                 Object ws = l == null ? null : Xp.callMethod(l, "getWorkspace");
@@ -596,6 +603,17 @@ final class WidgetPanel {
             }
             if (sScrolled != null) sScrolled.invoke(c, progress);
         } catch (Throwable ignored) { }
+    }
+
+    private static void warm(final Activity a) {
+        if (sLock || !homeEnabled(a) || sPanel != null && sPanel.activity == a) return;
+        MAIN.postDelayed(() -> {
+            try {
+                if (sPanel != null && sPanel.activity == a || a.isDestroyed() || !a.hasWindowFocus() || !homeEnabled(a)) return;
+                final Panel p = panel(a); listen(a); p.refresh(); p.warm(); FeedBar.Widgets.ask(a);
+                Health.solved("WidgetPanel", "Ready for the first swipe");
+            } catch (Throwable t) { Health.problem("WidgetPanel", "Ready for the first swipe", "The first swipe to the widgets feed can stutter: " + t); }
+        }, 1500);
     }
 
     private static Panel panel(Activity a) {
@@ -1914,7 +1932,7 @@ final class WidgetPanel {
                 if (wiggle) done();
                 build();
                 weatherShown = null;
-                if (progress > 0) { refresh(); root.setVisibility(View.VISIBLE); place(); }
+                if (progress > 0) { refresh(); root.setVisibility(View.VISIBLE); place(); } else warm();
                 bars();
                 return;
             }
@@ -2012,6 +2030,12 @@ final class WidgetPanel {
             updateEmpty();
         }
 
+        void warm() {
+            if (sLock || progress > 0 || pulling) return;
+            place(); layer(true); root.setVisibility(View.VISIBLE);
+            MAIN.postDelayed(() -> { if (progress > 0 || pulling || settle != null && settle.isRunning() || root.getVisibility() != View.VISIBLE) return; layer(false); root.setVisibility(View.INVISIBLE); }, 400);
+        }
+
         void beginPull() {
             if (settle != null) settle.cancel();
             if (!new Look(activity).signature.equals(built)) { build(); weatherShown = null; }
@@ -2062,7 +2086,7 @@ final class WidgetPanel {
             final long ms = (long) Math.max(120, Math.min(900, 1000 * Math.log(Math.max(1.0001, reach)) / a));
             final boolean[] crossed = {target <= 0f || from >= target};
             final boolean[] gone = {false};
-            layer(true);
+            layer(true); if (target <= 0f && !sLock) FeedHome.soon();
             settle = ValueAnimator.ofFloat(0f, 1f);
             settle.setDuration(ms);
             settle.setInterpolator(new android.view.animation.LinearInterpolator());
@@ -2101,7 +2125,36 @@ final class WidgetPanel {
             if (staying()) return;
 
             if (sLock) { if (hub > 0f) Lock.close(); return; }
-            if (progress > 0) animateTo(0f, 0f);
+            if (progress > 0) leave();
+        }
+
+        private boolean leaving;
+
+        private View veil() { try { return (View) Xp.callMethod(activity, "getScrimView"); } catch (Throwable t) { Health.trace("WidgetPanel", "no veil behind the icons: " + t); return null; } }
+        private int hint() { try { Class<?> k = Class.forName("com.android.launcher3.LauncherState", false, activity.getClass().getClassLoader()); return (Integer) Xp.callMethod(k.getField("HINT_STATE").get(null), "getWorkspaceScrimColor", activity); } catch (Throwable t) { Health.trace("WidgetPanel", "no color for the veil behind the icons: " + t); return 0; } }
+        private void veil(View v, int color, float a) { v.setBackgroundColor(a <= 0 ? 0 : color & 0xffffff | Math.round((color >>> 24) * a) << 24); }
+        private float ramp(float t) { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); }
+        void leave() {
+            if (leaving && settle != null && settle.isRunning()) return;
+            final View home; final Object shade;
+            try { home = (View) Xp.callMethod(activity, "getDragLayer"); shade = Xp.callMethod(home, "getAlphaProperty", 0); } catch (Throwable t) { Health.problem("WidgetPanel", "Home swipe", "The feed closes with a simpler animation: " + t); animateTo(0f, 0f); return; }
+            if (sLock || progress < 0.2f || !ValueAnimator.areAnimatorsEnabled()) { animateTo(0f, 0f); return; }
+            if (settle != null) settle.cancel(); if (swing != null) swing.stop(true); settleTarget = 0; leaving = true; layer(true); FeedHome.soon(); final float[] at = {1 - progress, 0, 1, 0}; final View veil = veil(); final int shadeColor = veil == null ? 0 : hint(); final long[] last = {0, 0}; final boolean[] over = {false};
+            final ValueAnimator run = ValueAnimator.ofFloat(0, 1); settle = run; run.setDuration(1500); run.setInterpolator(null);
+            run.addUpdateListener(a -> {
+                if (over[0]) return; long now = android.view.animation.AnimationUtils.currentAnimationTimeMillis(); if (last[0] == 0) last[1] = now; float dt = last[0] == 0 ? 1 / 120f : Math.min(0.032f, (now - last[0]) / 1000f) / 4; if (last[0] == 0) dt /= 4; last[0] = now; float since = (now - last[1]) / 1000f; boolean grow = since > 0.25f; if (!grow) { float s = Math.min(1, since / 0.18f); at[2] = 1 - 0.08f * s * (2 - s); }
+                for (int i = 0; i < 4; i++) { at[1] += (340 * (1 - at[0]) - 34 * at[1]) * dt; at[0] += at[1] * dt; if (grow) { at[3] += (200 * (1 - at[2]) - 19.8f * at[3]) * dt; at[2] += at[3] * dt; } }
+                boolean gone = 1 - at[0] < 0.0006f && Math.abs(at[1]) < 0.02f, still = gone && Math.abs(1 - at[2]) < 0.0004f && Math.abs(at[3]) < 0.01f; float open = still || gone ? 0 : 1 - at[0];
+                setProgress(open);
+                try { Xp.callMethod(shade, "setValue", 1f); home.setScaleX(still ? 1 : at[2]); home.setScaleY(still ? 1 : at[2]); if (shadeColor != 0) veil(veil, shadeColor, still ? 0 : Math.min(ramp((since - 0.13f) / 0.08f), 1 - ramp((since - 0.40f) / 0.22f))); } catch (Throwable t) { Health.problem("WidgetPanel", "Home swipe", String.valueOf(t)); a.cancel(); return; }
+                if (gone && root.getVisibility() == View.VISIBLE) root.setVisibility(View.INVISIBLE); if (still) { over[0] = true; MAIN.post(a::end); }
+            });
+            run.addListener(new AnimatorListenerAdapter() {
+                boolean cancelled; private void done() { leaving = false; home.setScaleX(1); home.setScaleY(1); if (shadeColor != 0) veil(veil, shadeColor, 0); }
+                @Override public void onAnimationCancel(Animator a) { cancelled = true; done(); if (progress > 0 && root.getVisibility() != View.VISIBLE) root.setVisibility(View.VISIBLE); }
+                @Override public void onAnimationEnd(Animator a) { if (cancelled) return; done(); setProgress(0f); layer(false); hidden(); Health.solved("WidgetPanel", "Home swipe"); }
+            });
+            fast(root, true); run.start();
         }
 
         float settleTarget;
@@ -2116,7 +2169,7 @@ final class WidgetPanel {
             if (swing != null && !sLock) swing.stop(true);
 
             long ms = (long) Math.max(220, Math.min(420, 420 * Math.abs(target - from) / Math.max(1f, speed * 0.35f)));
-            layer(true);
+            layer(true); if (target <= 0f && !sLock) FeedHome.soon();
             settle = ValueAnimator.ofFloat(from, target);
             settle.setDuration(ms);
             settle.setInterpolator(new DecelerateInterpolator(speed > 0.6f ? 1.5f : 2.2f));
@@ -2162,9 +2215,18 @@ final class WidgetPanel {
             if (sLock) { own = Math.max(0f, Math.min(1f, p)); lockApply(); return; }
             progress = Math.max(0f, Math.min(1f, p));
             place();
-            scrolled(progress);
+            scrolled(progress); behind();
             bars();
             if (progress >= 1f) backCallback(true);
+        }
+
+        private View homeView; private Object homeShade; private boolean behindOk;
+        private void behind() {
+            if (look == null || look.opacity < 98 || progress >= 1f || !ValueAnimator.areAnimatorsEnabled()) return;
+            try {
+                if (homeView == null) { homeView = (View) Xp.callMethod(activity, "getDragLayer"); homeShade = Xp.callMethod(homeView, "getAlphaProperty", 0); }
+                homeView.setTranslationX(homeView.getTranslationX() * 0.24f); Xp.callMethod(homeShade, "setValue", 1f); if (!behindOk) { behindOk = true; Health.solved("WidgetPanel", "Home screen behind the widgets"); }
+            } catch (Throwable t) { Health.problem("WidgetPanel", "Home screen behind the widgets", String.valueOf(t)); }
         }
 
         void layer(boolean on) {
@@ -2183,7 +2245,9 @@ final class WidgetPanel {
                 final int light = 0x2000 | 0x10;
                 View decor = ((Activity) activity).getWindow().getDecorView();
                 int flags = decor.getSystemUiVisibility();
-                boolean want = progress > 0.5f && root.getVisibility() == View.VISIBLE && look.opacity >= 20;
+
+                boolean solid = look.opacity >= 20, seen = root.getVisibility() == View.VISIBLE, link = FeedBar.Widgets.ready(), home = ((barsOurs ? barsSaved : flags) & 0x2000) != 0; if (link) FeedBar.Widgets.cover(seen ? progress : 0, right(), root.getWidth() > 0 ? root.getWidth() : activity.getResources().getDisplayMetrics().widthPixels, solid ? look.lightBackground() : home, home); else FeedBar.Widgets.ask(activity);
+                boolean want = seen && solid && (link ? progress >= 1f || barsOurs && progress > 0 : progress > 0.5f);
                 if (want) {
                     if (!barsOurs) { barsSaved = flags & light; barsOurs = true; }
                     int next = (flags & ~light) | (look.lightBackground() ? light : 0);
@@ -2397,6 +2461,7 @@ final class WidgetPanel {
             }
             try {
                 if (a == MotionEvent.ACTION_DOWN && sLock && panel.swinging() && panel.swing.target > 0f) { return false; }
+                if (a == MotionEvent.ACTION_DOWN && sLock && SideFeed.sLockGoogle && panel.progress > 0f && Lock.feedLeaving()) { return false; }
 
                 if (a == MotionEvent.ACTION_DOWN && !sLock && panel.settle != null && panel.settle.isRunning() && panel.settleTarget <= 0f && !panel.pulling) { return false; }
                 if (a == MotionEvent.ACTION_DOWN) {
@@ -2821,7 +2886,7 @@ final class WidgetPanel {
                 Xp.hookAllMethods(cl.loadClass("com.android.systemui.statusbar.policy.KeyguardStateControllerImpl"), "notifyKeyguardState", new Xp.Callback() {
                     @Override protected void afterHookedMethod(Xp.Param p) {
                         keyguardState = new java.lang.ref.WeakReference<Object>(p.thisObject);
-                        if (p.args.length >= 2 && p.args[0] instanceof Boolean && p.args[1] instanceof Boolean) occluded = (Boolean) p.args[0] && (Boolean) p.args[1];
+                        if (p.args.length >= 2 && p.args[0] instanceof Boolean && p.args[1] instanceof Boolean) { occluded = (Boolean) p.args[0] && (Boolean) p.args[1]; PixelExtra.lockScreen((Boolean) p.args[0] && !(Boolean) p.args[1]); }
                         if (!occluded && shadeGone) MAIN.post(SHADE_BACK);
                     }
                 });
@@ -3347,7 +3412,7 @@ final class WidgetPanel {
                 if (downEvent == e && downFrom != null) { shadeRecv = new java.lang.ref.WeakReference<Object>(downFrom); shadeFor = e.getDownTime(); }
                 downFrom = null; downEvent = null;
             }
-            int r = ownStep(e);
+            int r = ownStep(e); if (feedShowing()) LockAwake.widgets(sceneRoot.getContext());
             if (r != 0 && patternTouch) patternTaken(e, r);
             if (r == 1) p.setResult(Boolean.TRUE);
             else if (r == 2) p.args[0] = cancelOf(e);
@@ -3381,6 +3446,7 @@ final class WidgetPanel {
             return cancel;
         }
 
+        private static boolean ownStill;
         static int ownStep(MotionEvent e) throws Throwable {
             int out = 0;
             Panel panel = sPanel;
@@ -3392,7 +3458,7 @@ final class WidgetPanel {
                 ownDriving = false; ownCatch = false; ownBlock = false; ownForeign = false;
                 ownDownTime = e.getDownTime();
                 if (ownVt != null) { ownVt.recycle(); ownVt = null; }
-                ownX0 = e.getRawX(); ownY0 = e.getRawY(); ownAt = e.getEventTime();
+                ownX0 = e.getRawX(); ownY0 = e.getRawY(); ownAt = e.getEventTime(); ownStill = true;
                 if (panel != null && wrapper != null && (leadHold || (leadMoving() && leadTarget >= 1f))) {
                     float w0 = sceneRoot.getWidth() > 0 ? sceneRoot.getWidth() : sceneRoot.getResources().getDisplayMetrics().widthPixels;
                     float edge = lockRight(sceneRoot.getContext()) ? w0 * (1f - panel.progress) : w0 * panel.progress;
@@ -3495,6 +3561,7 @@ final class WidgetPanel {
                     if (hubInvolved()) backToLock();
                 } else {
                     if (towards < -slop || Math.abs(dy) > dp(c, 96)) { ownArmed = false; return out; }
+                    if (ownStill && Math.hypot(dx, dy) > slop) { ownStill = false; if (e.getEventTime() - ownAt > android.view.ViewConfiguration.getLongPressTimeout() * 0.95f) { ownArmed = false; return out; } }
                     ownLastTowards = Math.abs(dx) >= Math.abs(dy) ? towards : 0f;
                     float first = ownOnSensor ? dp(c, 20) : slop, bend = ownOnSensor ? dp(c, 40) : 3f * slop;
                     boolean level = towards >= first && Math.abs(dx) >= 1.5f * Math.abs(dy);
@@ -3893,6 +3960,7 @@ final class WidgetPanel {
         }
 
         static void fingerprintPause(boolean on) {
+            if (!on && SideFeed.holdsFingerprint()) return;
             if (fpPaused == on) return;
             fpPaused = on;
             if (!on) fpHeldBack = false;
@@ -3928,6 +3996,13 @@ final class WidgetPanel {
             Panel panel = sPanel;
             return panel != null && wrapper != null && (panel.progress > 0.02f || lead > 0f || ownDriving || leadMoving());
         }
+
+        static boolean feedLeaving() {
+            Panel p = sPanel; if (p == null) return true; if (p.root.tracking) return false; if (leadMoving()) return leadTarget <= 0f;
+            return p.progress <= 0.02f || p.settle != null && p.settle.isRunning() && p.settleTarget <= 0f || p.swinging() && p.swing.target > 0f;
+        }
+
+        static boolean feedHeld() { Panel p = sPanel; return p != null && p.root.tracking || ownDriving; }
 
         static boolean fingerprintQuiet() { return android.os.SystemClock.uptimeMillis() < fpQuietUntil && feedShowing(); }
 

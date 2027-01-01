@@ -9,7 +9,7 @@ import java.lang.reflect.Method;
 final class StatusBarRegions {
     private StatusBarRegions() {}
 
-    private static final long HOLD_MS = 1500;
+    private static final long MOST = 4500; private static volatile long HOLD_MS = 2400;
     private static final java.util.HashMap<Integer, Long> replayedAt = new java.util.HashMap<Integer, Long>();
 
     private static final java.util.HashMap<Integer, Boolean> replayedLocked = new java.util.HashMap<Integer, Boolean>();
@@ -62,7 +62,7 @@ final class StatusBarRegions {
                                     long gap = old != null || shown == null ? -1 : now() - shown;
 
                                     if (gap >= 0 && gap <= 1200 && (lockedThen || locked())) { trace("d" + display + " gap " + gap + " ms on the lock screen: not counted"); gap = -1; }
-                                    if (gap >= 0 && gap <= 1200) Health.problem("StatusBarRegions", "status bar icons flashed", "the status bar was without its icon colours for " + gap + " ms, right after the " + HOLD_MS + " ms cover ran out");
+                                    if (gap >= 0 && gap <= 1200) { long had = HOLD_MS; HOLD_MS = Math.min(MOST, had + gap + 500); trace("waits " + HOLD_MS + " ms from now on"); if (had >= MOST) Health.problem("StatusBarRegions", "status bar icons flashed", "the status bar was without its icon colours for " + gap + " ms, right after the " + had + " ms cover ran out"); } else if (old != null) Health.solved("StatusBarRegions", "status bar icons flashed");
                                 } else { replayedAt.remove(display); replayedLocked.remove(display); }
                                 lastRegions.put(display, regions);
                                 return;

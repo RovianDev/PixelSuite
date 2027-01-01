@@ -6,7 +6,7 @@ import android.provider.Settings;
 
 final class SystemRev {
     private SystemRev() { }
-    static final String REV = "7b8a756bc1a4";
+    static final String REV = "9c41e07ab5d2";
     static final String KEY = "pixelsuite_system_rev";
 
     static void installSystem(ClassLoader cl) {

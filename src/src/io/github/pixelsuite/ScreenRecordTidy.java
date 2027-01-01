@@ -72,11 +72,13 @@ final class ScreenRecordTidy {
         restyle(decor, w);
         decor.post(() -> restyle(decor, w));
         decor.getViewTreeObserver().addOnPreDrawListener(new android.view.ViewTreeObserver.OnPreDrawListener() {
-            int frames;
+            int frames; final long since = android.os.SystemClock.uptimeMillis();
             public boolean onPreDraw() {
-                restyle(decor, w);
-                if (++frames >= 3 || !decor.isAttachedToWindow()) decor.getViewTreeObserver().removeOnPreDrawListener(this);
-                return true;
+                android.view.View host = composed(decor); boolean before = host == null || done(host); restyle(decor, w); boolean ready = host == null || done(host);
+                boolean late = android.os.SystemClock.uptimeMillis() - since > 600; if (!ready && late && host.getAlpha() == 0f) { host.setAlpha(1f); Health.problem("ScreenRecordTidy", "One color", "Video saved and Video deleted may change their color while they come in"); }
+                if (++frames >= 3 && ready || late || !decor.isAttachedToWindow()) decor.getViewTreeObserver().removeOnPreDrawListener(this);
+                if (ready && !before) { Health.solved("ScreenRecordTidy", "One color"); return false; }
+                if (!ready) decor.postInvalidateOnAnimation(); return true;
             }
         });
     }
@@ -124,18 +126,23 @@ final class ScreenRecordTidy {
                 return;
             }
             if (!(root instanceof android.view.ViewGroup) || ((android.view.ViewGroup) root).getChildCount() == 0) return;
-            android.view.View host = ((android.view.ViewGroup) root).getChildAt(0);
-            if (!drawsCompose(host) || host.getWidth() == 0 || host.getHeight() == 0) return;
+            android.view.View host = composed(decor);
+            if (host == null || host.getWidth() == 0 || host.getHeight() == 0) return;
             Object[] was = styled.get(host);
             if (was != null && (Integer) was[0] == now && Boolean.TRUE.equals(was[1])) return;
             if (was == null) { if (now < 0) return; was = new Object[]{now, Boolean.FALSE}; styled.put(host, was); }
+            if ((Integer) was[0] != now) measured.remove(host);
             was[0] = now;
-            if (now < 0) { was[1] = Boolean.TRUE; host.setLayerType(android.view.View.LAYER_TYPE_NONE, null); dropBacking((android.view.ViewGroup) root); return; }
-            was[1] = recolor(host, c);
-            final android.view.View h = host; final android.view.ViewGroup r = (android.view.ViewGroup) root; final android.view.Window win = w;
-            host.postDelayed(() -> measure(h, r, win, 0), 48);
+            if (now < 0) { was[1] = Boolean.TRUE; host.setAlpha(1f); host.setLayerType(android.view.View.LAYER_TYPE_NONE, null); dropBacking((android.view.ViewGroup) root); return; }
+
+            Object[] known = measured.get(host); if (known == null) { known = own(host); if (known != null) measured.put(host, known); }
+            if (known == null) { host.setAlpha(0f); return; }
+            was[1] = Boolean.TRUE; host.setAlpha(1f); back(host, (android.view.ViewGroup) root, (android.graphics.Rect) known[0], (Integer) known[1]);
         } catch (Throwable ignored) { }
     }
+
+    private static android.view.View composed(android.view.View decor) { android.view.View content = decor.findViewById(android.R.id.content), root = content == null ? decor : content; if (SystemToasts.message(root) != null || !(root instanceof android.view.ViewGroup) || ((android.view.ViewGroup) root).getChildCount() == 0) return null; android.view.View b = backings.get(root); for (int i = 0; i < ((android.view.ViewGroup) root).getChildCount(); i++) { android.view.View v = ((android.view.ViewGroup) root).getChildAt(i); if (v != b && drawsCompose(v)) return v; } return null; }
+    private static boolean done(android.view.View host) { if (look(host.getContext()) < 0) return true; Object[] was = styled.get(host); return was != null && Boolean.TRUE.equals(was[1]); }
 
     private static final float LO = 249f, HI = 85f;
     private static final java.util.Map<android.view.ViewGroup, android.view.View> backings = new java.util.WeakHashMap<android.view.ViewGroup, android.view.View>();
@@ -149,53 +156,15 @@ final class ScreenRecordTidy {
 
     private static final java.util.Map<android.view.View, Object[]> measured = new java.util.WeakHashMap<android.view.View, Object[]>();
 
-    private static void measure(final android.view.View host, final android.view.ViewGroup root, final android.view.Window w, final int tries) {
+    private static Object[] own(android.view.View host) {
+        int w = host.getWidth(), h = host.getHeight(); if (w <= 0 || h <= 0) return null; final int S = 3; int sw = Math.max(1, w / S), sh = Math.max(1, h / S); android.graphics.Bitmap bmp = null;
         try {
-            if (!host.isAttachedToWindow() || !(root instanceof android.widget.FrameLayout)) return;
-            Object[] known = measured.get(host);
-            if (known != null) { back(host, root, (android.graphics.Rect) known[0], (Integer) known[1]); return; }
-            final int pillTone = ownTone(host);
-            final android.view.View decor = w.getDecorView();
-            final int dw = decor.getWidth(), dh = decor.getHeight();
-            if (dw <= 0 || dh <= 0) return;
-            final int sw = Math.max(1, dw / 2), sh = Math.max(1, dh / 2);
-            final android.graphics.Bitmap bmp = android.graphics.Bitmap.createBitmap(sw, sh, android.graphics.Bitmap.Config.ARGB_8888);
-            android.view.PixelCopy.request(w, bmp, result -> {
-                try {
-                    if (result != android.view.PixelCopy.SUCCESS) { if (tries < 3) host.postDelayed(() -> measure(host, root, w, tries + 1), 120); return; }
-                    int[] px = new int[sw * sh];
-                    bmp.getPixels(px, 0, sw, 0, 0, sw, sh);
-                    int l = sw, t = sh, r = -1, b = -1;
-                    for (int y = 0; y < sh; y++) for (int x = 0; x < sw; x++) {
-                        if ((px[y * sw + x] >>> 24) < 200) continue;
-                        if (x < l) l = x; if (x > r) r = x; if (y < t) t = y; if (y > b) b = y;
-                    }
-                    if (r - l < 20 || b - t < 8) { if (tries < 3) host.postDelayed(() -> measure(host, root, w, tries + 1), 120); return; }
-                    android.graphics.Rect box = new android.graphics.Rect(l * dw / sw, t * dh / sh, (r + 1) * dw / sw, (b + 1) * dh / sh);
-                    int bg = pillTone >= 0 ? pillTone : (SuperDark.inEffect(host.getContext()) || FrostedSurface.dark(host.getContext()) ? 230 : 40);
-                    measured.put(host, new Object[]{box, bg});
-                    back(host, root, box, bg);
-                } catch (Throwable ignored) {
-                } finally { bmp.recycle(); }
-            }, new android.os.Handler(android.os.Looper.getMainLooper()));
-        } catch (Throwable ignored) { }
-    }
-
-    private static int ownTone(android.view.View host) {
-        int w = host.getWidth(), h = host.getHeight(); if (w <= 0 || h <= 0) return -1;
-        int sw = Math.max(1, w / 3), sh = Math.max(1, h / 3);
-        android.graphics.Bitmap bmp = null;
-        try {
-            bmp = android.graphics.Bitmap.createBitmap(sw, sh, android.graphics.Bitmap.Config.ARGB_8888);
-            android.graphics.Canvas cv = new android.graphics.Canvas(bmp); cv.scale(sw / (float) w, sh / (float) h);
-            host.draw(cv);
-            int[] px = new int[sw * sh]; bmp.getPixels(px, 0, sw, 0, 0, sw, sh);
-            int[] hist = new int[256]; int n = 0;
-            for (int c : px) { if ((c >>> 24) < 230) continue; hist[lum(c)]++; n++; }
-            if (n < 40) return -1;
-            int seen = 0; for (int i = 0; i < 256; i++) { seen += hist[i]; if (seen * 2 >= n) return i; }
-            return -1;
-        } catch (Throwable t) { return -1; } finally { if (bmp != null) bmp.recycle(); }
+            bmp = android.graphics.Bitmap.createBitmap(sw, sh, android.graphics.Bitmap.Config.ARGB_8888); android.graphics.Canvas cv = new android.graphics.Canvas(bmp); cv.scale(sw / (float) w, sh / (float) h); host.draw(cv);
+            int[] px = new int[sw * sh]; bmp.getPixels(px, 0, sw, 0, 0, sw, sh); int[] hist = new int[256]; int n = 0, l = sw, t = sh, r = -1, b = -1;
+            for (int y = 0; y < sh; y++) for (int x = 0; x < sw; x++) { int c = px[y * sw + x]; if ((c >>> 24) < 200) continue; hist[lum(c)]++; n++; if (x < l) l = x; if (x > r) r = x; if (y < t) t = y; if (y > b) b = y; }
+            if (n < 40 || r - l < 14 || b - t < 5) return null; int seen = 0, tone = 0; for (int k = 0; k < 256; k++) { seen += hist[k]; if (seen * 2 >= n) { tone = k; break; } }
+            int[] at = new int[2]; host.getLocationInWindow(at); return new Object[]{new android.graphics.Rect(at[0] + l * w / sw, at[1] + t * h / sh, at[0] + (r + 1) * w / sw, at[1] + (b + 1) * h / sh), tone};
+        } catch (Throwable error) { Health.caught(error); return null; } finally { if (bmp != null) bmp.recycle(); }
     }
 
     private static int lum(int c) { return Math.min(255, Math.round(0.299f * ((c >> 16) & 0xff) + 0.587f * ((c >> 8) & 0xff) + 0.114f * (c & 0xff))); }
@@ -233,26 +202,6 @@ final class ScreenRecordTidy {
         if (v.getClass().getName().contains("Compose")) return true;
         if (v instanceof android.view.ViewGroup) { android.view.ViewGroup g = (android.view.ViewGroup) v; for (int i = 0; i < g.getChildCount(); i++) if (drawsCompose(g.getChildAt(i))) return true; }
         return false;
-    }
-
-    private static boolean recolor(android.view.View host, android.content.Context c) {
-        boolean superDark = SuperDark.inEffect(c);
-        float lo = LO, hi = HI;
-        int bg = superDark ? 0xff000000 : FrostedSurface.tone(c) | 0xff000000;
-        int fg = ink(c);
-        float[] m = new float[20];
-        int[] b = {android.graphics.Color.red(bg), android.graphics.Color.green(bg), android.graphics.Color.blue(bg)};
-        int[] f = {android.graphics.Color.red(fg), android.graphics.Color.green(fg), android.graphics.Color.blue(fg)};
-        for (int ch = 0; ch < 3; ch++) {
-            float a = (f[ch] - b[ch]) / (hi - lo);
-            m[ch * 5] = a * 0.299f; m[ch * 5 + 1] = a * 0.587f; m[ch * 5 + 2] = a * 0.114f;
-            m[ch * 5 + 4] = b[ch] - a * lo;
-        }
-        m[18] = 1f;
-        android.graphics.Paint paint = new android.graphics.Paint();
-        paint.setColorFilter(new android.graphics.ColorMatrixColorFilter(m));
-        host.setLayerType(android.view.View.LAYER_TYPE_HARDWARE, paint);
-        return true;
     }
 
     private static boolean recorderSnackbar(String name) {

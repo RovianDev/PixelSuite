@@ -69,7 +69,7 @@ final class FeedPreview extends View implements Choreographer.FrameCallback {
     private final Rect seen = new Rect();
     private final Path path = new Path();
 
-    private boolean on, other, keepGoogle, noHeader, openUnlocked, sysRtl;
+    private boolean on, other, google, googleRight, noHeader, openUnlocked, sysRtl;
     private int opacity = 100, pages = 3;
     private final Map<String, Long> liveAt = new HashMap<String, Long>();
     private final Map<String, Integer> liveValue = new HashMap<String, Integer>();
@@ -136,8 +136,8 @@ final class FeedPreview extends View implements Choreographer.FrameCallback {
 
     private String[] keys() {
         return mode == HOME
-                ? new String[]{WidgetPanel.KEY, WidgetPanel.SIDE_KEY, WidgetPanel.NO_GOOGLE_KEY, WidgetPanel.HEADER_KEY, WidgetPanel.OPACITY_KEY, WidgetPanel.PAGES_KEY, SurfaceStyle.KEY, SuperDark.KEY}
-                : new String[]{WidgetPanel.LOCK_KEY, WidgetPanel.LOCK_SIDE_KEY, WidgetPanel.LOCK_HEADER_KEY, WidgetPanel.LOCK_OPACITY_KEY, WidgetPanel.LOCK_OPEN_KEY, SurfaceStyle.KEY, SuperDark.KEY};
+                ? new String[]{WidgetPanel.KEY, WidgetPanel.SIDE_KEY, SideFeed.KEY_HOME, SideFeed.SIDE_HOME, WidgetPanel.NO_GOOGLE_KEY, WidgetPanel.HEADER_KEY, WidgetPanel.OPACITY_KEY, WidgetPanel.PAGES_KEY, SurfaceStyle.KEY, SuperDark.KEY}
+                : new String[]{WidgetPanel.LOCK_KEY, WidgetPanel.LOCK_SIDE_KEY, SideFeed.KEY_LOCK, SideFeed.SIDE_LOCK, WidgetPanel.LOCK_HEADER_KEY, WidgetPanel.LOCK_OPACITY_KEY, WidgetPanel.LOCK_OPEN_KEY, SurfaceStyle.KEY, SuperDark.KEY};
     }
 
     private boolean mine(String key) { for (String k : keys()) if (k.equals(key)) return true; return false; }
@@ -155,7 +155,8 @@ final class FeedPreview extends View implements Choreographer.FrameCallback {
         try { demo = !PatronAccess.allowed(getContext(), home ? WidgetPanel.KEY : WidgetPanel.LOCK_KEY); } catch (Throwable ignored) { }
         on = demo || read(home ? WidgetPanel.KEY : WidgetPanel.LOCK_KEY, 0) == 1;
         other = read(home ? WidgetPanel.SIDE_KEY : WidgetPanel.LOCK_SIDE_KEY, 0) == 1;
-        keepGoogle = !home || read(WidgetPanel.NO_GOOGLE_KEY, 0) == 0;
+        int own = read(home ? SideFeed.KEY_HOME : SideFeed.KEY_LOCK, -1); google = own >= 0 ? own == 1 : home && on && read(WidgetPanel.NO_GOOGLE_KEY, 0) == 0;
+        googleRight = read(home ? SideFeed.SIDE_HOME : SideFeed.SIDE_LOCK, 0) == 1;
         noHeader = read(home ? WidgetPanel.HEADER_KEY : WidgetPanel.LOCK_HEADER_KEY, 0) == 1;
         opacity = Math.max(1, Math.min(100, read(home ? WidgetPanel.OPACITY_KEY : WidgetPanel.LOCK_OPACITY_KEY, 100)));
         openUnlocked = !home && read(WidgetPanel.LOCK_OPEN_KEY, 0) == 1;
@@ -167,16 +168,11 @@ final class FeedPreview extends View implements Choreographer.FrameCallback {
 
     private List<String> order() {
         ArrayList<String> l = new ArrayList<String>();
-        if (mode == HOME) {
-            if (on && !other) l.add("F"); else if (!on || keepGoogle) l.add("G");
-            for (int i = 1; i <= pages; i++) l.add("P" + i);
-            if (on && other) l.add("F");
-            if (sysRtl) Collections.reverse(l);
-        } else {
-            boolean right = sysRtl == other;
-            l.add("L");
-            if (on) { if (right) l.add("F"); else l.add(0, "F"); }
-        }
+
+        boolean widgetsRight = mode == HOME ? other != sysRtl : sysRtl == other, right = on ? !widgetsRight : googleRight;
+        if (on && !widgetsRight) l.add("F"); if (google && !right) l.add("G");
+        if (mode == HOME) for (int i = 1; i <= pages; i++) l.add("P" + (sysRtl ? pages + 1 - i : i)); else l.add("L");
+        if (google && right) l.add("G"); if (on && widgetsRight) l.add("F");
         return l;
     }
 
@@ -296,6 +292,7 @@ final class FeedPreview extends View implements Choreographer.FrameCallback {
                 plan.add(new Step(TAP, null, 2300)); plan.add(new Step(HOLD, null, 500));
                 plan.add(new Step(SWIPE, "L", 600));
             }
+            if (item("G") != null) { plan.add(new Step(HOLD, null, 900)); plan.add(new Step(SWIPE, "G", 650)); plan.add(new Step(HOLD, null, 1600)); plan.add(new Step(SWIPE, "L", 600)); }
             return;
         }
         if (f != null) {
@@ -309,8 +306,8 @@ final class FeedPreview extends View implements Choreographer.FrameCallback {
             }
         }
         if (item("G") != null) {
-            plan.add(new Step(HOLD, null, 700)); plan.add(new Step(SWIPE, "G", 650));
-            plan.add(new Step(HOLD, null, 1400)); plan.add(new Step(SWIPE, "P1", 600));
+            boolean near = Math.abs(slotOf("G") - slotOf("P1")) < 1.5f; plan.add(new Step(HOLD, null, 700)); if (!near) for (int i = 2; i <= pages; i++) plan.add(new Step(SWIPE, "P" + i, pages > 3 ? 340 : 430));
+            plan.add(new Step(SWIPE, "G", 650)); plan.add(new Step(HOLD, null, 1400)); plan.add(near ? new Step(SWIPE, "P1", 600) : new Step(GO, "P1", 900));
         }
     }
 

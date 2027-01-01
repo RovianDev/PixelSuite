@@ -5,7 +5,7 @@ Blocks ads in Chrome, Google News and other apps. The lists update daily.	Chrome
 Fewer ads.\nFaster pages.	কম বিজ্ঞাপন।\nদ্রুত পেজ।
 Preparing ad protection…	বিজ্ঞাপন সুরক্ষা তৈরি হচ্ছে…
 Restart the phone once to start blocking.	ব্লক শুরু করতে ফোন একবার রিস্টার্ট করুন।
-Unlock with Patreon	প্যাট্রিয়ন দিয়ে আনলক করুন
+Unlock with a membership	সদস্যপদ নিয়ে আনলক করুন
 Update lists	তালিকা আপডেট করুন
 Updating…	আপডেট হচ্ছে…
 Works in every app and browser, also with Private DNS.	সব অ্যাপ ও ব্রাউজারে কাজ করে, প্রাইভেট DNS-এর সাথেও।
@@ -26,7 +26,7 @@ Couldn't save site settings. Try again.	সাইটের সেটিং স�
 Default for all websites	সব ওয়েবসাইটের জন্য ডিফল্ট
 Enter a domain or an http/https URL	একটি ডোমেন বা http/https URL লিখুন
 Filtering level	ফিল্টারের মাত্রা
-Included with your Patreon unlock	আপনার প্যাট্রিয়ন আনলকে অন্তর্ভুক্ত
+Included with your membership	আপনার সদস্যপদে অন্তর্ভুক্ত
 Loading site settings…	সাইটের সেটিং লোড হচ্ছে…
 No allowed websites	অনুমতি দেওয়া কোনো ওয়েবসাইট নেই
 No filtering	ফিল্টার নেই
@@ -41,7 +41,7 @@ Reset all site settings	সব সাইটের সেটিং রিসে�
 Reset all site settings?	সব সাইটের সেটিং রিসেট করবেন?
 Saving…	সেভ হচ্ছে…
 Tap a website to change its level or use the default.	মাত্রা বদলাতে বা ডিফল্ট ব্যবহার করতে একটি ওয়েবসাইটে ট্যাপ করুন।
-Unlock ad blocking with Patreon	প্যাট্রিয়ন দিয়ে বিজ্ঞাপন ব্লক আনলক করুন
+Unlock ad blocking with a membership	সদস্যপদ নিয়ে বিজ্ঞাপন ব্লক আনলক করুন
 \nDefault for all websites	\nসব ওয়েবসাইটের জন্য ডিফল্ট
 Close	বন্ধ করুন
 Clear search	সার্চ মুছুন
@@ -242,7 +242,7 @@ This purchase pass is not valid for this phone.	এই কেনার পাস
 This purchase was revoked or moved to another phone.	এই কেনাকাটা বাতিল করা হয়েছে বা অন্য ফোনে সরানো হয়েছে।
 Unlock	আনলক করুন
 Unlocking…	আনলক হচ্ছে…
-Yours to keep on this phone. Patreon is not required.	এই ফোনে চিরকালের জন্য আপনার। প্যাট্রিয়ন দরকার নেই।
+Yours to keep on this phone. No membership needed.	এই ফোনে চিরকালের জন্য আপনার। সদস্যপদ দরকার নেই।
 • **Chrome** (com.android.chrome) — Dark pages\n\nRestart Chrome after adding its scope.	• **Chrome** (com.android.chrome) — ডার্ক পেজ\n\nস্কোপ যোগ করার পর Chrome রিস্টার্ট করুন।
 • **Chrome** (com.android.chrome) — ad-box cleanup in articles opened with Chrome\n\nGoogle News (com.google.android.apps.magazines) needs no scope. Ad-domain blocking uses the system-wide blocker.	• **Chrome** (com.android.chrome) — Chrome-এ খোলা আর্টিকেলে বিজ্ঞাপন বক্স পরিষ্কার\n\nGoogle নিউজ (com.google.android.apps.magazines)-এর স্কোপ লাগে না। বিজ্ঞাপন ডোমেন ব্লক সারা সিস্টেমের ব্লকার ব্যবহার করে।
 • **Chrome** (com.android.chrome) — empty ad-box cleanup\n\nRestart Chrome after adding its scope. Ad-domain blocking needs no scope.	• **Chrome** (com.android.chrome) — বিজ্ঞাপনের খালি বক্স পরিষ্কার\n\nস্কোপ যোগ করার পর Chrome রিস্টার্ট করুন। বিজ্ঞাপন ডোমেন ব্লকের স্কোপ লাগে না।
@@ -450,8 +450,8 @@ Welcome back!	আবার স্বাগতম!
 ✨ Quest Complete!	✨ কোয়েস্ট সম্পূর্ণ!
 📜 A Quest for the Kind-Hearted	📜 দয়ালু হৃদয়ের জন্য একটি কোয়েস্ট
 Google apps	Google অ্যাপ
-Patreon feature	প্যাট্রিয়ন ফিচার
-Unlock this feature with Patreon	প্যাট্রিয়ন দিয়ে এই ফিচার আনলক করুন
+Membership feature	সদস্যপদের ফিচার
+Unlock this feature with a membership	সদস্যপদ নিয়ে এই ফিচার আনলক করুন
 Android didn't allow the VPN. Open the VPN page and tap Connect.	Android VPN-এর অনুমতি দেয়নি। VPN পেজ খুলে কানেক্ট করুন-এ ট্যাপ করুন।
 Another VPN took over	অন্য একটি VPN দায়িত্ব নিয়েছে
 Checking that websites open…	ওয়েবসাইট খুলছে কিনা দেখা হচ্ছে…
@@ -467,7 +467,7 @@ Open-source volunteer server	ওপেন-সোর্স স্বেচ্ছ�
 No server answered	কোনো সার্ভার সাড়া দেয়নি
 Server stopped answering	সার্ভার সাড়া দেওয়া বন্ধ করেছে
 Trying the faster UDP connection (up to 30 s)…	দ্রুততর UDP কানেকশন চেষ্টা করা হচ্ছে (৩০ সেকেন্ড পর্যন্ত)…
-VPN is a Patreon feature	VPN একটি প্যাট্রিয়ন ফিচার
+VPN is a membership feature	VPN একটি সদস্যপদের ফিচার
 connections refused	কানেকশন প্রত্যাখ্যাত
 no answer	সাড়া নেই
 Circle to Search isn't available	Circle to Search উপলভ্য নেই
@@ -515,17 +515,14 @@ Call ended	কল শেষ হয়েছে
 Call log: Alex · Blocked	কল লগ: Alex · ব্লক করা
 Call recording	কল রেকর্ডিং
 Camera (stock)	ক্যামেরা (স্টক)
-Centered labels. Clearer view.	মাঝখানে লেবেল। আরও পরিষ্কার দৃশ্য।
 Change icon → Icon pack	আইকন বদলান → আইকন প্যাক
 Change icons	আইকন বদলান
 Choose Icon pack	আইকন প্যাক বেছে নিন
 Choose a pack	একটি প্যাক বেছে নিন
-Choose an image	একটি ছবি বেছে নিন
 Cleaner articles in Chrome	Chrome-এ আরও পরিষ্কার আর্টিকেল
 Clear all	সব মুছুন
 Collections	কালেকশন
 Connected	কানেক্ট করা আছে
-Controls within reach	কন্ট্রোল হাতের নাগালে
 Create	তৈরি করুন
 Crop	ক্রপ করুন
 Crop freely	ইচ্ছেমতো ক্রপ করুন
@@ -536,7 +533,6 @@ Discover	Discover
 Display & touch	ডিসপ্লে ও টাচ
 Do Not Disturb	বিরক্ত করবে না
 Done	হয়ে গেছে
-Dot cleared	বিন্দু মোছা হয়েছে
 Downloads	ডাউনলোড
 Drag to make a folder	ফোল্ডার বানাতে টানুন
 Edit photo	ফটো এডিট করুন
@@ -547,12 +543,10 @@ Erase all data	সব ডেটা মুছুন
 Every tab in view	সব ট্যাব চোখের সামনে
 Example app	উদাহরণ অ্যাপ
 Example pack	উদাহরণ প্যাক
-Factory reset locked	ফ্যাক্টরি রিসেট লক করা
 Father	বাবা
 Fill	পূরণ করুন
 Flashlight	ফ্ল্যাশলাইট
 Folder	ফোল্ডার
-For you	আপনার জন্য
 Fri, Oct 16	শুক্র, ১৬ অক্টো
 Friday, Oct 16	শুক্রবার, ১৬ অক্টো
 Friend	বন্ধু
@@ -566,35 +560,25 @@ Hide several apps	একাধিক অ্যাপ লুকান
 Hold	ধরে রাখুন
 Hold and drag pinned apps	পিন করা অ্যাপ ধরে রেখে টানুন
 Hold to unhide	দেখাতে ধরে রাখুন
-How about this spot?	এই জায়গাটা কেমন?
 Incoming call declined	ইনকামিং কল প্রত্যাখ্যাত
 Incoming call deflected	ইনকামিং কল অন্যদিকে পাঠানো হয়েছে
-Incoming calls quiet	ইনকামিং কল নীরব
 Internet	ইন্টারনেট
-Keep Notes	Keep নোট
-Let's find a new place.	চলুন নতুন জায়গা খুঁজি।
 Lock	লক করুন
 Manage suggested contacts	সাজেস্ট করা পরিচিতি ম্যানেজ করুন
 Message	মেসেজ
 Minus hides the contacts row	মাইনাস পরিচিতির সারি লুকায়
-Mobile bookmarks	মোবাইল বুকমার্ক
 Mobile network	মোবাইল নেটওয়ার্ক
 More of your feed	আপনার ফিডের আরও কিছু
 My folder	আমার ফোল্ডার
 New tab	নতুন ট্যাব
 Newest first	নতুনগুলো আগে
 News article	খবরের আর্টিকেল
-No empty ad boxes	বিজ্ঞাপনের খালি বক্স নেই
 No recent apps	সাম্প্রতিক কোনো অ্যাপ নেই
-No sponsored gaps	স্পনসর করা ফাঁকা জায়গা নেই
 Notifications	বিজ্ঞপ্তি
 OTA blocker	OTA ব্লকার
 Oct 12, 10:20	১২ অক্টো, ১০:২০
 Oct 8, 08:10	৮ অক্টো, ০৮:১০
-One app. Your choice.	একটি অ্যাপ। আপনার পছন্দ।
 Open. Swipe. Close.	খুলুন। সোয়াইপ করুন। বন্ধ করুন।
-Order saved	ক্রম সেভ হয়েছে
-Other bookmarks	অন্য বুকমার্ক
 Packages blocked	প্যাকেজ ব্লক করা হয়েছে
 Perfect. See you there!	দারুণ। ওখানেই দেখা হবে!
 Phone	ফোন
@@ -615,18 +599,15 @@ Recorded	রেকর্ড হয়েছে
 Recording	রেকর্ড হচ্ছে
 Recording saved	রেকর্ডিং সেভ হয়েছে
 Recordings / Calls	Recordings / Calls
-Restricted packages	সীমাবদ্ধ প্যাকেজ
 Scan QR code	QR কোড স্ক্যান করুন
 Scan your carrier's code	আপনার পরিষেবা প্রদানকারীর কোড স্ক্যান করুন
 Screenshot	স্ক্রিনশট
 Screenshot saved	স্ক্রিনশট সেভ হয়েছে
-Scroll to continue	চালিয়ে যেতে স্ক্রল করুন
 Search the web	ওয়েবে খুঁজুন
 Select	বেছে নিন
 Select apps	অ্যাপ বেছে নিন
 Sep 30, 21:00	৩০ সেপ্টে, ২১:০০
 Share or restore hidden apps	লুকানো অ্যাপ শেয়ার করুন বা ফিরিয়ে আনুন
-Show touches	ট্যাপ দেখান
 Sites	সাইট
 Software updates	সফ্টওয়্যার আপডেট
 Sort  ⌄	সাজান  ⌄
@@ -658,7 +639,6 @@ Yes! A coffee sounds good.	হ্যাঁ! কফি ভালোই হবে�
 Yesterday	গতকাল
 Yesterday 18:30	গতকাল ১৮:৩০
 Your Pixel. Your way.	আপনার Pixel. আপনার মতো।
-Your tabs	আপনার ট্যাব
 ‹ Back	‹ ফিরে যান
 ↓ Move to bottom	↓ একদম নিচে সরান
 Lock folder	ফোল্ডার লক করুন
@@ -767,12 +747,12 @@ Ad blocker	বিজ্ঞাপন ব্লকার
 Ad blocking for news browsing	খবর পড়ার সময় বিজ্ঞাপন ব্লক
 Add-ons for Chrome+.	Chrome+-এর অ্যাড-অন।
 Adds Scan QR code to Mobile network when your carrier isn't listed	আপনার পরিষেবা প্রদানকারী তালিকায় না থাকলে মোবাইল নেটওয়ার্কে QR কোড স্ক্যান করুন যোগ করে
-All of Gboard+ at once. Your choices are kept while it's off	পুরো Gboard+ একসাথে। বন্ধ থাকলেও আপনার পছন্দ রাখা থাকে
+Turns all of Gboard+ on or off. Your choices are kept	পুরো Gboard+ একসাথে। বন্ধ থাকলেও আপনার পছন্দ রাখা থাকে
 Allow screenshots of secure screens	সুরক্ষিত স্ক্রিনের স্ক্রিনশট নিতে দিন
 Allow update notifications	আপডেটের বিজ্ঞপ্তি দিতে দিন
 Always show Clear all	সব মুছুন সবসময় দেখান
 Always-on display	সবসময় চালু থাকা ডিসপ্লে
-Always-on display while plugged in	চার্জে থাকলে সবসময় চালু থাকা ডিসপ্লে
+Keeps the always-on display on while your phone is plugged in	চার্জে থাকলে সবসময় চালু থাকা ডিসপ্লে
 Apps & folders lock	অ্যাপ ও ফোল্ডার লক
 App drawer	অ্যাপ ড্রয়ার
 App drawer folders	অ্যাপ ড্রয়ারের ফোল্ডার
@@ -792,7 +772,7 @@ Backup & Restore keeps every saved version, also of uninstalled apps.	ব্য�
 Backup restored	ব্যাকআপ ফিরিয়ে আনা হয়েছে
 Backup saved	ব্যাকআপ সেভ হয়েছে
 Battery saver can still turn it off.	ব্যাটারি সেভার তবুও এটি বন্ধ করতে পারে।
-Block ads, with filtering per site	সাইট অনুযায়ী ফিল্টার সহ বিজ্ঞাপন ব্লক করুন
+Blocks ads, with its own level for each site	সাইট অনুযায়ী ফিল্টার সহ বিজ্ঞাপন ব্লক করুন
 Blocks ads while you read the news.	খবর পড়ার সময় বিজ্ঞাপন ব্লক করে।
 Blur Off	ব্লার বন্ধ
 Blur Off\nNo blur, solid surfaces.\n\nStock\nThe system's own look.\n\nFrosted Glass (Default)\nBlurs what's behind folders, menus and messages.	ব্লার বন্ধ\nঝাপসা নয়, শক্ত সারফেস।\n\nমূল\nসিস্টেমের নিজস্ব লুক।\n\nফ্রস্টেড গ্লাস (ডিফল্ট)\nফোল্ডার, মেনু ও মেসেজের পেছনের জিনিস ঝাপসা করে।
@@ -866,7 +846,7 @@ Draw on screenshots and photos.	স্ক্রিনশট ও ফটোতে 
 Draw shapes and arrows on screenshots.	স্ক্রিনশটে আকৃতি ও তীর আঁকুন।
 Draw shapes on photos: Edit → Doodles. They stay editable.	ফটোতে আকৃতি আঁকুন: এডিট → আঁকিবুঁকি। পরে এডিট করা যায়।
 Ends	শেষ হবে
-Erase all data is greyed out in Settings while OTA blocker is on.	OTA ব্লকার চালু থাকলে সেটিংসে সব ডেটা মুছুন ধূসর থাকে।
+Greys out Erase all data in Settings while OTA blocker is on.	OTA ব্লকার চালু থাকলে সেটিংসে সব ডেটা মুছুন ধূসর থাকে।
 Every feature, fix and release	প্রতিটি ফিচার, সমাধান ও রিলিজ
 Feature preview	ফিচারের প্রিভিউ
 Features preview	ফিচারের প্রিভিউ
@@ -880,13 +860,13 @@ Folder grid	ফোল্ডারের গ্রিড
 Folder sorting	ফোল্ডার সাজানো
 Folders	ফোল্ডার
 Folders first, then your newest files.	আগে ফোল্ডার, তারপর আপনার নতুন ফাইল।
-Folders grow with the number of apps inside. Pick a grid from each folder's three-dot menu.	ভেতরের অ্যাপের সংখ্যার সাথে ফোল্ডার বড় হয়। প্রতিটি ফোল্ডারের তিন-বিন্দু মেনু থেকে গ্রিড বেছে নিন।
+Folders grow as you add apps. Pick a grid from each folder's three-dot menu.	ভেতরের অ্যাপের সংখ্যার সাথে ফোল্ডার বড় হয়। প্রতিটি ফোল্ডারের তিন-বিন্দু মেনু থেকে গ্রিড বেছে নিন।
 Folders, dragging and app shortcuts	ফোল্ডার, টানা ও অ্যাপ শর্টকাট
 Folders, dragging and app shortcuts.	ফোল্ডার, টানা ও অ্যাপ শর্টকাট।
 Folders, drawer, names, search bar and recents	ফোল্ডার, ড্রয়ার, নাম, সার্চ বার ও সাম্প্রতিক অ্যাপ
 Folders, names, search bar and recents.	ফোল্ডার, নাম, সার্চ বার ও সাম্প্রতিক অ্যাপ।
 Follows your dark theme schedule. In light theme, normal colors and blur come back.	আপনার ডার্ক থিমের সময়সূচি অনুসরণ করে। লাইট থিমে স্বাভাবিক রং ও ঝাপসা ফিরে আসে।
-For a Pixel Watch with its own mobile plan: its network goes off too. Needs the Pixel Suite watch app.	নিজস্ব মোবাইল প্ল্যানসহ Pixel Watch-এর জন্য: এর নেটওয়ার্কও বন্ধ হয়। Pixel Suite ওয়াচ অ্যাপ দরকার।
+If your Pixel Watch has its own mobile plan, its network turns off too. Needs the Pixel Suite watch app.	নিজস্ব মোবাইল প্ল্যানসহ Pixel Watch-এর জন্য: এর নেটওয়ার্কও বন্ধ হয়। Pixel Suite ওয়াচ অ্যাপ দরকার।
 For fingerprint or PIN protection, use Privacy & Security.	আঙুলের ছাপ বা পিন সুরক্ষার জন্য গোপনীয়তা ও নিরাপত্তা ব্যবহার করুন।
 Free screenshot crop	স্ক্রিনশট ইচ্ছেমতো ক্রপ
 From Chrome to Chrome+	Chrome থেকে Chrome+
@@ -1006,10 +986,10 @@ Quick actions from your phone's buttons.	ফোনের বোতাম থে�
 Recent	সাম্প্রতিক
 Record and save calls	কল রেকর্ড ও সেভ করুন
 Record calls in the Phone app, in any country, without the announcement	ফোন অ্যাপে যেকোনো দেশে, ঘোষণা ছাড়াই কল রেকর্ড করুন
-Reduce screenshot delay	স্ক্রিনশটের দেরি কমান
+Faster screenshots	স্ক্রিনশটের দেরি কমান
 Refresh rate slider	রিফ্রেশ রেটের স্লাইডার
 Removes sponsored cards from your feed, with no gaps left	আপনার ফিড থেকে স্পনসর করা কার্ড সরায়, কোনো ফাঁক না রেখে
-Removes the search bar from the bottom of the home screen. The dock moves down and the apps use the space.	হোম স্ক্রিনের নিচ থেকে সার্চ বার সরায়। ডক নিচে নামে এবং অ্যাপগুলো জায়গাটি ব্যবহার করে।
+Removes the search bar from the bottom of the home screen, so the dock moves down and your apps get the space.	হোম স্ক্রিনের নিচ থেকে সার্চ বার সরায়। ডক নিচে নামে এবং অ্যাপগুলো জায়গাটি ব্যবহার করে।
 Removing apps from the home screen doesn't uninstall them.	হোম স্ক্রিন থেকে অ্যাপ সরালে আনইনস্টল হয় না।
 Rename apps	অ্যাপের নাম বদলান
 Reopen Settings to see the change.	পরিবর্তন দেখতে সেটিংস আবার খুলুন।
@@ -1047,8 +1027,8 @@ Show toasts	টোস্ট দেখান
 Shows right away everywhere. Tap the reset arrow for the original icon.	সাথে সাথে সব জায়গায় দেখায়। আসল আইকনের জন্য রিসেটের তীরে ট্যাপ করুন।
 Shows right away everywhere. Work profile and Private Space apps keep their names.	সাথে সাথে সব জায়গায় দেখায়। ওয়ার্ক প্রোফাইল ও প্রাইভেট স্পেসের অ্যাপের নাম একই থাকে।
 Silence	সাইলেন্ট
-Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three together.	সাইলেন্ট, বিরক্ত করবে না ও জ্বালাতন নয় ধরে রাখলে চালু হয় এবং পরেরবার ধরে রাখলে বন্ধ হয়। ঝামেলা নেই তিনটি একসাথে করে।
-Silences calls and keeps you connected. Add its Quick Settings tile.	কল নীরব করে এবং আপনাকে কানেক্টেড রাখে। এর দ্রুত সেটিংসের টাইল যোগ করুন।
+Silence, Do Not Disturb and Do Not Annoy turn on with a hold and off with the next one. No Annoyance does all three and mutes everything else too, media included. Only your alarms still ring. Hold again: your sound is back as it was, and Do Not Disturb and Do Not Annoy are off.	সাইলেন্ট, বিরক্ত করবে না ও জ্বালাতন নয় ধরে রাখলে চালু হয় এবং পরেরবার ধরে রাখলে বন্ধ হয়। ঝামেলা নেই তিনটিই করে এবং বাকি সবকিছুও মিউট করে, মিডিয়াসহ। শুধু আপনার অ্যালার্ম বাজবে। আবার ধরে রাখুন: আপনার সাউন্ড আগের মতো হয়ে যায়, আর বিরক্ত করবে না ও জ্বালাতন নয় বন্ধ হয়ে যায়।
+Silences calls and keeps you connected. Add its Quick settings tile.	কল নীরব করে এবং আপনাকে কানেক্টেড রাখে। এর দ্রুত সেটিংসের টাইল যোগ করুন।
 Single tap	একবার ট্যাপ
 Small fixes, simple controls.	ছোট সমাধান, সহজ কন্ট্রোল।
 Smoother hand-crafted animations, built-in extensions, bottom controls and a custom speed dial.	আরও মসৃণ হাতে বানানো অ্যানিমেশন, বিল্ট-ইন এক্সটেনশন, নিচে কন্ট্রোল ও নিজস্ব স্পিড ডায়াল।
@@ -1075,7 +1055,7 @@ Take a screenshot	স্ক্রিনশট নিন
 Tap Extensions on Chrome's new tab page to use them. Tap one for its settings, or hold it to pin it to the toolbar.	ব্যবহার করতে Chrome-এর নতুন ট্যাব পেজে এক্সটেনশনে ট্যাপ করুন। সেটিংসের জন্য একটিতে ট্যাপ করুন, বা টুলবারে পিন করতে ধরে রাখুন।
 Tap Extensions on the new tab page to use them. Hold one to pin it to the toolbar.	ব্যবহার করতে নতুন ট্যাব পেজে এক্সটেনশনে ট্যাপ করুন। টুলবারে পিন করতে একটি ধরে রাখুন।
 Tap an app to see its saved versions.	সেভ করা ভার্সন দেখতে একটি অ্যাপে ট্যাপ করুন।
-Tap or Double-tap to wake	জাগাতে একবার বা দুবার ট্যাপ করুন
+Tap or double tap to wake	জাগাতে একবার বা দুবার ট্যাপ করুন
 Text size	টেক্সটের আকার
 That isn't a Pixel Suite backup	এটি Pixel Suite-এর ব্যাকআপ নয়
 The 3 newest versions of each app are kept.	প্রতিটি অ্যাপের সবচেয়ে নতুন ৩টি ভার্সন রাখা হয়।
@@ -1174,7 +1154,7 @@ Unexpected APK size	APK-এর অপ্রত্যাশিত আকার
 Update could not be downloaded or verified. Check your connection and try again.	আপডেট ডাউনলোড বা যাচাই করা যায়নি। আপনার কানেকশন দেখে আবার চেষ্টা করুন।
 Verified. Opening Android installer…	যাচাই হয়েছে। Android ইনস্টলার খুলছে…
 Verifying the official releases…	অফিসিয়াল রিলিজ যাচাই হচ্ছে…
-Add the VPN tile to Quick Settings to connect with one tap.	এক ট্যাপে কানেক্ট করতে দ্রুত সেটিংসে VPN টাইল যোগ করুন।
+Add the VPN tile to Quick settings to connect with one tap.	এক ট্যাপে কানেক্ট করতে দ্রুত সেটিংসে VPN টাইল যোগ করুন।
 Chrome only: turn on VPN from Chrome's Extensions. Only Chrome uses it, and websites see that country.	শুধু Chrome: Chrome-এর এক্সটেনশন থেকে VPN চালু করুন। শুধু Chrome এটি ব্যবহার করে, আর ওয়েবসাইট সেই দেশ দেখে।
 Connect	কানেক্ট করুন
 Couldn't connect	কানেক্ট করা যায়নি
@@ -1194,7 +1174,7 @@ Refresh servers	সার্ভার রিফ্রেশ করুন
 Tap Refresh servers	সার্ভার রিফ্রেশ করুন-এ ট্যাপ করুন
 Turn off	বন্ধ করুন
 Use for all apps	সব অ্যাপের জন্য ব্যবহার করুন
-VPN is part of Patreon premium	VPN, প্যাট্রিয়ন প্রিমিয়ামের অংশ
+VPN is part of the membership	VPN সদস্যপদের অংশ
 Couldn't ask for VPN permission	VPN-এর অনুমতি চাওয়া যায়নি
 VPN permission is needed to connect	কানেক্ট করতে VPN-এর অনুমতি দরকার
 Russia	রাশিয়া
@@ -1229,7 +1209,7 @@ just now	এইমাত্র
 1 hour ago	১ ঘণ্টা আগে
 1 day ago	১ দিন আগে
 Ad lists: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0). Pixel Suite's own blocker.	বিজ্ঞাপন তালিকা: <a href="https://github.com/hagezi/dns-blocklists-legacy">HaGeZi Multi LIGHT</a> (GPL-3.0) + <a href="https://adaway.org/hosts.txt">AdAway</a> (CC BY 3.0)। Pixel Suite-এর নিজস্ব ব্লকার।
-The Ad blocker is part of Pixel Suite's Patreon features	বিজ্ঞাপন ব্লকার Pixel Suite-এর প্যাট্রিয়ন ফিচারের অংশ
+The Ad blocker is part of the Pixel Suite membership	বিজ্ঞাপন ব্লকার Pixel Suite সদস্যপদের অংশ
 Root access is needed	রুট অ্যাক্সেস দরকার
 Off: ads are no longer blocked	বন্ধ: আর বিজ্ঞাপন ব্লক হবে না
 Couldn't download the ad lists (no connection?). The current list stays.	বিজ্ঞাপন তালিকা ডাউনলোড হয়নি (সংযোগ নেই?)। বর্তমান তালিকাই থাকবে।
@@ -1388,7 +1368,7 @@ Reboot to finish updating. Long-press to hide.	আপডেট শেষ কর�
 Couldn't reboot: root access needed	রিবুট করা যায়নি: রুট অ্যাক্সেস দরকার
 Search in Chrome	Chrome-এ খুঁজুন
 Couldn't refresh: root access needed	রিফ্রেশ করা যায়নি: রুট অ্যাক্সেস দরকার
-See-through keyboard background, with rims	কিনারাসহ স্বচ্ছ কীবোর্ড ব্যাকগ্রাউন্ড
+A see-through keyboard with glowing edges	কিনারাসহ স্বচ্ছ কীবোর্ড ব্যাকগ্রাউন্ড
 The keyboard's background turns to frosted glass: what's behind it shows through, blurred, with the rims. The keys stay as they are.	কীবোর্ডের ব্যাকগ্রাউন্ড ফ্রস্টেড গ্লাস হয়ে যায়: পেছনের জিনিস ঝাপসা হয়ে দেখা যায়, কিনারাসহ। কী-গুলো যেমন ছিল তেমনই থাকে।
 Frosted Gboard	ফ্রস্টেড Gboard
 Follows the phone language	ফোনের ভাষার মতো
@@ -1607,7 +1587,6 @@ Extra life	বাড়তি জীবন
 Bigger blast	বড় বিস্ফোরণ
 Speed up	গতি বাড়ল
 Portal open!	পোর্টাল খুলেছে!
-Weapon upgrade!	অস্ত্র আপগ্রেড!
 Rockets!	রকেট!
 Double points	দ্বিগুণ পয়েন্ট
 Poison bombs!	বিষাক্ত বোমা!
@@ -1682,7 +1661,7 @@ Shown	দেখানো
 Hidden	লুকানো
 Swipe gestures still work, also with the gesture bar hidden.	জেসচার বার লুকানো থাকলেও সোয়াইপ জেসচার কাজ করে।
 Hide At a Glance	এক নজরে লুকান
-Removes At a Glance from the top of the home screen. The row is free for your apps, folders and widgets.	হোম স্ক্রিনের উপর থেকে এক নজরে সরায়। সারিটি আপনার অ্যাপ, ফোল্ডার ও উইজেটের জন্য খালি থাকে।
+Removes At a Glance from the top of the home screen, so you can use the row for apps, folders and widgets.	হোম স্ক্রিনের উপর থেকে এক নজরে সরায়। সারিটি আপনার অ্যাপ, ফোল্ডার ও উইজেটের জন্য খালি থাকে।
 Hold an app, folder or widget and drop it in the free row.	একটি অ্যাপ, ফোল্ডার বা উইজেট ধরে রেখে খালি সারিতে ছাড়ুন।
 For Android 16 and older. Newer versions can remove At a Glance from the home screen itself.	Android 16 ও তার আগের সংস্করণের জন্য। নতুন সংস্করণে হোম স্ক্রিন থেকেই এক নজরে সরানো যায়।
 Code autofill	কোড অটোফিল
@@ -1710,8 +1689,6 @@ Invisible	অদৃশ্য
 Solid	পুরো
 How much of the feed's background shows. The status bar and home bar follow it.	ফিডের ব্যাকগ্রাউন্ড কতটা দেখা যাবে। স্ট্যাটাস বার আর হোম বার এটি মেনে চলে।
 Hold a widget to move, resize or remove widgets, then tap the check mark.	উইজেট সরাতে, আকার বদলাতে বা মুছতে একটি উইজেট ধরে রাখুন, তারপর টিক চিহ্নে ট্যাপ করুন।
-Ditch the Google feed. Build your own.	Google ফিড বাদ দিন। নিজেরটা বানান।
-Strip out the Google feed completely and replace it with a fully customizable page of your own widgets.	Google ফিড পুরোপুরি সরিয়ে দিন এবং তার জায়গায় নিজের উইজেটের সম্পূর্ণ কাস্টমাইজযোগ্য একটি পৃষ্ঠা বসান।
 Home screen	হোম স্ক্রিন
 Your widgets, one swipe from the lock screen. Any app, any size, without unlocking your phone.	লক স্ক্রিন থেকে এক সোয়াইপেই আপনার উইজেট। যেকোনো অ্যাপ, যেকোনো আকার, ফোন আনলক না করেই।
 How much of the feed's background shows.	ফিডের ব্যাকগ্রাউন্ড কতটা দেখা যাবে।
@@ -1721,22 +1698,16 @@ Couldn't add that widget	এই উইজেটটি যোগ করা গে
 Open apps without unlocking	আনলক না করেই অ্যাপ খুলুন
 Saved.	সেভ হয়েছে।
 Pixel Suite and Settings always ask to unlock.	Pixel Suite আর সেটিংস সবসময় আনলক করতে বলে।
-Apps you choose open right on the lock screen, no fingerprint, so choose carefully. Leaving the app goes back to the lock screen.	আপনার বেছে নেওয়া অ্যাপ সরাসরি লক স্ক্রিনেই খোলে, আঙুলের ছাপ ছাড়াই, তাই ভেবেচিন্তে বেছে নিন। অ্যাপ থেকে বেরোলে লক স্ক্রিনে ফিরে যাবেন।
+The apps you choose open right on the lock screen without your fingerprint, so choose carefully. Leave the app and you're back on the lock screen.	আপনার বেছে নেওয়া অ্যাপ সরাসরি লক স্ক্রিনেই খোলে, আঙুলের ছাপ ছাড়াই, তাই ভেবেচিন্তে বেছে নিন। অ্যাপ থেকে বেরোলে লক স্ক্রিনে ফিরে যাবেন।
 Apps that open without unlocking	যেসব অ্যাপ আনলক ছাড়াই খোলে
 Choose which apps open from the lock screen	লক স্ক্রিন থেকে কোন অ্যাপ খুলবে তা বেছে নিন
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking. Swipe right to go back.	লক স্ক্রিনে, আনলক না করেই অ্যাপ খুলুন-এ বেছে না নিলে অ্যাপ আগে আনলক করতে বলে। ফিরে যেতে ডানদিকে সোয়াইপ করুন।
 Your widgets, the weather and the date, one swipe from your home screen.	আপনার উইজেট, আবহাওয়া আর তারিখ, হোম স্ক্রিন থেকে এক সোয়াইপ দূরে।
 Side	দিক
-The feed comes in from this side of your home screen.	ফিডটি আপনার হোম স্ক্রিনের এই দিক থেকে আসে।
-The feed comes in from this side of the lock screen.	ফিডটি লক স্ক্রিনের এই দিক থেকে আসে।
 Keep the Google feed	Google ফিড রাখুন
 Swipe the other way for the Google feed.	Google ফিডের জন্য উল্টো দিকে সোয়াইপ করুন।
-Choose the side for each feed. On the home screen, the Google feed can stay on the other side.	প্রতিটি ফিডের দিক বেছে নিন। হোম স্ক্রিনে Google ফিড অন্য দিকে থাকতে পারে।
 Tap the date for your calendar and the weather for the forecast.	ক্যালেন্ডারের জন্য তারিখে আর পূর্বাভাসের জন্য আবহাওয়ায় ট্যাপ করুন।
-To close a feed, swipe it back the way it came.	ফিড বন্ধ করতে, যেদিক থেকে এসেছে সেদিকেই সোয়াইপ করে ফিরিয়ে দিন।
 On the lock screen, an app asks you to unlock first unless you chose it under Open apps without unlocking.	লক স্ক্রিনে, আনলক না করেই অ্যাপ খুলুন-এ বেছে না নিলে অ্যাপ আগে আনলক করতে বলে।
-A fully customizable page of your own widgets, on the side you choose. Keep the Google feed on the other side, or leave it out.	আপনার নিজের উইজেটের সম্পূর্ণ কাস্টমাইজযোগ্য একটি পৃষ্ঠা, আপনার বেছে নেওয়া দিকে। Google ফিড অন্য দিকে রাখুন, অথবা বাদ দিন।
-Your own widgets, left or right.	আপনার নিজের উইজেট, বাঁদিকে বা ডানদিকে।
 Left	বাঁ
 Right	ডান
 Google feed	Google ফিড
@@ -1748,7 +1719,7 @@ Quick USB modes	দ্রুত USB মোড
 Switch to File transfer, USB tethering and other USB modes without your fingerprint or PIN while your phone is unlocked.	ফোন আনলক থাকলে আঙুলের ছাপ বা পিন ছাড়াই ফাইল ট্রান্সফার, USB টেদারিং ও অন্যান্য USB মোডে বদলান।
 More USB options	আরও USB বিকল্প
 Block WhatsApp calls	WhatsApp কল ব্লক করুন
-While Do Not Annoy is on, WhatsApp calls don't reach you and callers see Unable to call. Messages and your own calls work as usual.	জ্বালাতন নয় চালু থাকলে WhatsApp কল আপনার কাছে আসে না, আর কলকারী দেখেন কল করা যাচ্ছে না। মেসেজ ও আপনার নিজের কল আগের মতোই চলে।
+WhatsApp calls don't reach you while Do Not Annoy is on, and callers see Unable to call. Messages and your own calls work as usual.	জ্বালাতন নয় চালু থাকলে WhatsApp কল আপনার কাছে আসে না, আর কলকারী দেখেন কল করা যাচ্ছে না। মেসেজ ও আপনার নিজের কল আগের মতোই চলে।
 WhatsApp call turned away by Do Not Annoy	জ্বালাতন নয় একটি WhatsApp কল ফিরিয়ে দিয়েছে
 Turns WhatsApp calls away while Do Not Annoy is on, with Block WhatsApp calls turned on. Restart WhatsApp after adding this scope.	জ্বালাতন নয় চালু আর WhatsApp কল ব্লক করুন অন থাকলে WhatsApp কল ফিরিয়ে দেয়। এই স্কোপ যোগ করার পর WhatsApp আবার চালু করুন।
 Opens folders with thousands of files quickly, in every app, without empty folders after going back. Reboot after adding this scope.	হাজার হাজার ফাইলের ফোল্ডার যেকোনো অ্যাপে দ্রুত খোলে, ফিরে গেলে ফোল্ডার খালি দেখায় না। এই স্কোপ যোগ করার পর রিবুট করুন।
@@ -1802,7 +1773,6 @@ Demon Twins	দানব যমজ
 Glitch Emperor	গ্লিচ সম্রাট
 What each extension does	প্রতিটি এক্সটেনশন কী করে
 Kept from updates while {0} is on, so an update can't break it. Turn that off to let it update.	{0} চালু থাকা অবস্থায় আপডেট বন্ধ থাকে, যাতে কোনো আপডেট এটি নষ্ট না করে। আপডেট হতে দিতে ওটি বন্ধ করুন।
-Options that work inside an app, like Block WhatsApp calls, keep that app from updating while they're on. It shows locked here.	যেসব অপশন কোনো অ্যাপের ভেতরে কাজ করে, যেমন "WhatsApp কল ব্লক করুন", সেগুলো চালু থাকলে সেই অ্যাপ আপডেট হয় না। এখানে এটি লক করা দেখায়।
 Its data wasn't found	এর ডেটা পাওয়া যায়নি
 Its saved data is incomplete	এর সেভ করা ডেটা অসম্পূর্ণ
 The app isn't installed	অ্যাপটি ইনস্টল করা নেই
@@ -1818,10 +1788,7 @@ A new search bar on your home screen. Find apps, contacts, files, settings and m
 Look	লুক
 Color	রং
 Blurs what's behind the bar, with glowing edges.	বারের পেছনের অংশ ঝাপসা করে, উজ্জ্বল কিনারাসহ।
-How much of the outer bar shows.	বাইরের বার কতটা দেখা যাবে।
-How much of the search box and side buttons shows.	সার্চ বক্স আর পাশের বোতাম কতটা দেখা যাবে।
 Voice search, Google Lens, Song search	ভয়েস সার্চ, Google Lens, গান খুঁজুন
-Choose and order what shows up	কী দেখাবে আর কোন ক্রমে, তা বেছে নিন
 Web search	ওয়েব সার্চ
 What to search	কী খুঁজবেন
 Search inside files	ফাইলের ভেতরে খুঁজুন
@@ -1851,9 +1818,7 @@ Shortcut	শর্টকাট
 Add a button	একটি বোতাম যোগ করুন
 Choose an app	একটি অ্যাপ বেছে নিন
 Couldn't open your contacts	আপনার পরিচিতি খোলা যায়নি
-Getting the app's shortcuts…	অ্যাপের শর্টকাট আনা হচ্ছে…
 Go to your home screen once, then try again.	একবার হোম স্ক্রিনে যান, তারপর আবার চেষ্টা করুন।
-In the search box	সার্চ বক্সের ভেতরে
 Left side	বাম দিক
 Right side	ডান দিক
 Looking through your files…	আপনার ফাইলগুলো দেখা হচ্ছে…
@@ -1864,8 +1829,6 @@ Move right	ডানে সরান
 Move up	উপরে সরান
 No buttons	কোনো বোতাম নেই
 Preview	প্রিভিউ
-Results show in this order. Turn off what you don't need.	ফলাফল এই ক্রমে দেখায়। যা দরকার নেই তা বন্ধ করুন।
-That side is full	এই দিকটি ভরা
 This app has no shortcuts	এই অ্যাপে কোনো শর্টকাট নেই
 This contact has no phone number	এই পরিচিতির কোনো ফোন নম্বর নেই
 Turn Pixel search off and on again to allow searching your files.	আপনার ফাইলে খোঁজার অনুমতি দিতে Pixel সার্চ বন্ধ করে আবার চালু করুন।
@@ -1957,7 +1920,7 @@ Added to favorite contacts	পছন্দের পরিচিতিতে য
 Hold the search bar and add contacts first	আগে সার্চ বার ধরে রেখে পরিচিতি যোগ করুন
 No favorites in your dialer yet	আপনার ডায়ালারে এখনও কোনো পছন্দের নেই
 Hide swipe-up hint	ওপরে সোয়াইপের ইঙ্গিত লুকান
-Stops the hint that plays after a few short swipes that don't open the drawer.	ড্রয়ার না খোলা কয়েকটি ছোট সোয়াইপের পরে যে ইঙ্গিত দেখায় তা বন্ধ করে।
+Stops the hint that shows after a few short swipes that don't open the drawer.	ড্রয়ার না খোলা কয়েকটি ছোট সোয়াইপের পরে যে ইঙ্গিত দেখায় তা বন্ধ করে।
 Closing animation	বন্ধ হওয়ার অ্যানিমেশন
 Shutter	শাটার
 Glide	গ্লাইড
@@ -2014,13 +1977,9 @@ Calls, contacts, favorites and call recording.	কল, পরিচিতি, �
 Calls, favorites, contacts and recordings	কল, পছন্দের তালিকা, পরিচিতি আর রেকর্ডিং
 Dialer settings	ডায়ালার সেটিংস
 Theme, sounds and call recording	থিম, শব্দ আর কল রেকর্ডিং
-Install the Pixel Suite apps module in your root manager, then restart your phone.	আপনার রুট ম্যানেজারে Pixel Suite Apps মডিউল ইনস্টল করুন, তারপর ফোন রিস্টার্ট করুন।
 Look for new pages	নতুন পাতার লুক
 Open Image to PDF	ছবি থেকে PDF খুলুন
 Open Pixel dialer	Pixel ডায়ালার খুলুন
-Photograph pages or pick photos	পাতার ছবি তুলুন বা ছবি বেছে নিন
-Photograph pages or pick photos, straighten and tidy them, then save or share them as one PDF.	পাতার ছবি তুলুন বা ছবি বেছে নিন, সোজা আর পরিষ্কার করুন, তারপর এক PDF হিসেবে সেভ বা শেয়ার করুন।
-Shows Image to PDF with your apps, with its own icon.	ছবি থেকে PDF আপনার অ্যাপগুলোর মধ্যে নিজের আইকনসহ দেখায়।
 The Scan to PDF button on the search bar is set in Pixel search.	সার্চ বারের "PDF-এ স্ক্যান" বোতামটি Pixel সার্চে সেট করা হয়।
 Turn Pixel dialer on first	আগে Pixel ডায়ালার চালু করুন
 Turn each app on or off and change its settings.	প্রতিটি অ্যাপ চালু বা বন্ধ করুন আর তার সেটিংস বদলান।
@@ -2116,7 +2075,7 @@ Delete these files?	এই ফাইলগুলো মুছবেন?
 Pinned	পিন করা
 Up to 5 apps that always come first in Featured apps. Tap an app to unpin it.	সর্বোচ্চ ৫টি অ্যাপ, যেগুলো ফিচার্ড অ্যাপে সবসময় আগে থাকে। আনপিন করতে অ্যাপে ট্যাপ করুন।
 Seconds in the status bar	স্ট্যাটাস বারে সেকেন্ড
-The clock at the top shows seconds. Uses a little more battery.	ওপরের ঘড়িতে সেকেন্ড দেখায়। ব্যাটারি একটু বেশি খরচ হয়।
+Shows seconds on the clock. Uses a little more battery.	ওপরের ঘড়িতে সেকেন্ড দেখায়। ব্যাটারি একটু বেশি খরচ হয়।
 Pull down at the top of the feed to search. Works even with the search bar off.	খুঁজতে ফিডের একেবারে ওপরে নিচে টানুন। সার্চ বার বন্ধ থাকলেও কাজ করে।
 Use Pixel search on the lock screen?	লক স্ক্রিনে Pixel সার্চ ব্যবহার করবেন?
 Touch the fingerprint sensor to turn it on. Opening apps and other results still asks you to unlock.	চালু করতে ফিঙ্গারপ্রিন্ট সেন্সর ছুঁয়ে দিন। অ্যাপ ও অন্য ফলাফল খুলতে এখনও আনলক করতে হবে।
@@ -2186,24 +2145,18 @@ Clear badge clears the notifications that can be dismissed, and the dot goes awa
 • **Pixel launcher** (com.google.android.apps.nexuslauncher) — the hold menu\n• **System Framework** (system) — Force stop	• **Pixel লঞ্চার** (com.google.android.apps.nexuslauncher) — ধরে রাখার মেনু\n• **সিস্টেম ফ্রেমওয়ার্ক** (system) — জোর করে থামান
 Hold the home screen and choose Pixel Suite settings.	হোম স্ক্রিন ধরে রেখে Pixel Suite সেটিংস বেছে নিন।
 One panel	একটি প্যানেল
-Show hold menus as one panel instead of Pixel launcher's separate cards.	ধরে রাখার মেনুগুলো Pixel লঞ্চারের আলাদা কার্ডের বদলে একটি প্যানেলে দেখান।
-With One panel off, an app's shortcuts get their own card when they aren't hidden.	একটি প্যানেল বন্ধ থাকলে, অ্যাপের শর্টকাটগুলো লুকানো না থাকলে নিজস্ব কার্ডে দেখা যায়।
 Shortcut order	শর্টকাটের ক্রম
 Pixel launcher's own shortcuts	Pixel লঞ্চারের নিজস্ব শর্টকাট
 Shortcut order sets where Pixel Suite's shortcuts sit when you hold an app, above or below Pixel launcher's own.	শর্টকাটের ক্রম ঠিক করে, কোনো অ্যাপ ধরে রাখলে Pixel Suite-এর শর্টকাট Pixel লঞ্চারের নিজস্ব শর্টকাটের উপরে না নিচে দেখাবে।
 Pixel Suite section	Pixel Suite বিভাগ
-Put Pixel Suite's shortcuts in a section of their own. Tap it to open or close it.	Pixel Suite-এর শর্টকাটগুলো আলাদা একটি বিভাগে রাখুন। খুলতে বা বন্ধ করতে সেটিতে ট্যাপ করুন।
 Open both at once	দুটোই একসাথে খুলুন
-Keep the Pixel Suite section open when you open Shortcuts or Actions.	শর্টকাট বা অ্যাকশন খুললেও Pixel Suite বিভাগ খোলা থাকবে।
 Show Pixel Suite shortcuts	Pixel Suite-এর শর্টকাট দেখান
 Turn off any of Pixel launcher's own shortcuts to hide them. With all of them off, Actions goes away.	Pixel লঞ্চারের যেকোনো নিজস্ব শর্টকাট লুকাতে সেটি বন্ধ করুন। সবগুলো বন্ধ থাকলে অ্যাকশন সরে যায়।
 Feature health	ফিচারের অবস্থা
 What an update broke, the moment it does	আপডেট যা ভাঙে, তা সঙ্গে সঙ্গে দেখা যায়
 Something stopped working	কিছু একটা কাজ করা বন্ধ করেছে
 Everything works	সবকিছু কাজ করছে
-Not marked as good yet	এখনও ঠিক হিসেবে চিহ্নিত নয়
 No checks yet	এখনও কোনো পরীক্ষা নেই
-Mark everything as good	সবকিছু ঠিক হিসেবে চিহ্নিত করুন
 Chrome	Chrome
 Pixel Suite	Pixel Suite
 Crash	ক্র্যাশ
@@ -2228,8 +2181,7 @@ Share report	রিপোর্ট শেয়ার করুন
 Working	কাজ করছে
 Errors	ত্রুটি
 Normal features	সাধারণ ফিচার
-Patreon features	Patreon ফিচার
-Collecting logs…	লগ সংগ্রহ করা হচ্ছে…
+Membership features	সদস্যপদের ফিচার
 Analyzes every feature and finds what needs fixing	প্রতিটি ফিচার বিশ্লেষণ করে খুঁজে বের করে কী ঠিক করতে হবে
 Health check	হেলথ চেক
 Pixel Suite health check	Pixel Suite হেলথ চেক
@@ -2245,7 +2197,6 @@ Wallet (stock) opens Google Wallet.	Wallet (স্টক) Google Wallet খো�
 Turn the flashlight on or off, open the camera or Google Wallet (stock), or do nothing.	ফ্ল্যাশলাইট চালু বা বন্ধ করুন, ক্যামেরা বা Google Wallet (স্টক) খুলুন, অথবা কিছুই করবেন না।
 Share the app APK	অ্যাপের APK শেয়ার করুন
 No personal data or information is extracted. Only the app's base APK is shared, nothing else with it. It helps find any incompatibility and fix it.	কোনো ব্যক্তিগত ডেটা বা তথ্য বের করা হয় না। শুধু অ্যাপের বেস APK শেয়ার হয়, সাথে আর কিছু নয়। এটি যেকোনো অসামঞ্জস্য খুঁজে ঠিক করতে সাহায্য করে।
-For Android system features, Android's own system file is shared instead.	Android সিস্টেম ফিচারের ক্ষেত্রে, এর বদলে Android-এর নিজস্ব সিস্টেম ফাইল শেয়ার হয়।
 Android (system)	Android (সিস্টেম)
 Share the Android system file	Android সিস্টেম ফাইল শেয়ার করুন
 No personal data or information is extracted. Only Android's own system file (services.jar) is shared, nothing else with it. It helps find any incompatibility and fix it.	কোনো ব্যক্তিগত ডেটা বা তথ্য বের করা হয় না। শুধু Android-এর নিজস্ব সিস্টেম ফাইল (services.jar) শেয়ার হয়, সাথে আর কিছু নয়। এটি যেকোনো অসামঞ্জস্য খুঁজে ঠিক করতে সাহায্য করে।
@@ -2281,8 +2232,8 @@ Shutter speed, ISO, focus and your other manual settings stay as you set them wh
 Shutter speed shortcut	শাটার স্পিড শর্টকাট
 Your Pixel camera version ({0}) isn't supported yet.	আপনার Pixel ক্যামেরার সংস্করণ ({0}) এখনও সমর্থিত নয়।
 To forget a setting, set it back to Auto in the camera. Resetting them all in the camera forgets them all.	কোনো সেটিং ভুলে যেতে ক্যামেরায় সেটিকে আবার অটো করুন। ক্যামেরায় সবগুলো রিসেট করলে সবই ভুলে যায়।
-The shortcut shows beside the shutter speed control: one tap sets that speed. Its + and − buttons move in smaller steps.	শর্টকাটটি শাটার স্পিড কন্ট্রোলের পাশে দেখা যায়: এক ট্যাপেই সেই স্পিড সেট হয়। এর + ও − বোতাম ছোট ধাপে বদলায়।
 While this is on, the Play Store blocker keeps Pixel camera from updating, so an update can't break it.	এটি চালু থাকলে Play Store ব্লকার Pixel ক্যামেরাকে আপডেট হতে দেয় না, যাতে কোনো আপডেট এটি নষ্ট না করে।
+The Play Store blocker keeps Android Auto from updating, so an update can't break these features.	Play Store ব্লকার Android Auto-কে আপডেট হতে দেয় না, যাতে কোনো আপডেট এই ফিচারগুলো নষ্ট না করে।
 Enter the number after 1/ (1 to 100000). 60 gives 1/60 of a second.	1/-এর পরের সংখ্যাটি লিখুন (1 থেকে 100000)। 60 মানে এক সেকেন্ডের 1/60।
 Enter a number from 1 to 100000	1 থেকে 100000-এর মধ্যে একটি সংখ্যা লিখুন
 • **Pixel camera** (com.google.android.GoogleCamera)\n\nReopen the camera after adding its scope.	• **Pixel ক্যামেরা** (com.google.android.GoogleCamera)\n\nস্কোপ যোগ করার পর ক্যামেরা আবার খুলুন।
@@ -2309,3 +2260,862 @@ Shortcut speed	শর্টকাট স্পিড
 Finer steps	সূক্ষ্ম ধাপ
 The + and − buttons move through more speeds, like 1/50, 1/60 and 1/100.	+ এবং − বোতাম আরও বেশি স্পিডের মধ্য দিয়ে যায়, যেমন 1/50, 1/60 ও 1/100।
 Turning a setting off here forgets it, so the camera uses its own again.	এখানে কোনো সেটিং বন্ধ করলে সেটি ভুলে যায়, আর ক্যামেরা আবার নিজের সেটিং ব্যবহার করে।
+Replace the installed app?	ইনস্টল করা অ্যাপটি বদলাবেন?
+This saved copy is signed differently from the app on your phone, so it can't go over it. Replace removes the installed app first, then puts the saved copy back. Everything the installed app holds now is deleted for good.	এই সেভ করা কপিটি আপনার ফোনের অ্যাপ থেকে আলাদাভাবে সাইন করা, তাই এটি তার উপর বসানো যায় না। বদলান আগে ইনস্টল করা অ্যাপটি সরায়, তারপর সেভ করা কপিটি ফিরিয়ে আনে। ইনস্টল করা অ্যাপে এখন যা আছে সব চিরতরে মুছে যায়।
+Share APK	APK শেয়ার করুন
+Getting the APK ready…	APK প্রস্তুত হচ্ছে…
+This app isn't installed	এই অ্যাপটি ইনস্টল করা নেই
+Couldn't share this APK	এই APK শেয়ার করা যায়নি
+Hold an app and choose Share APK to send it to someone.	একটি অ্যাপ ধরে রেখে কাউকে পাঠাতে APK শেয়ার করুন বেছে নিন।
+Share APK sends an app to someone. Apps made of several parts go out as one .apks file.	APK শেয়ার করুন একটি অ্যাপ কাউকে পাঠায়। কয়েকটি অংশে তৈরি অ্যাপ একটি .apks ফাইল হিসেবে যায়।
+Root	রুট
+Keep root	রুট রাখুন
+Updating anyway? Turn on {0} first.	তবুও আপডেট করছেন? আগে {0} চালু করুন।
+Keep root through system updates.	সিস্টেম আপডেটের পরও রুট রাখুন।
+Keep root through system updates	সিস্টেম আপডেটের পরও রুট রাখুন
+{0} kept through system updates	সিস্টেম আপডেটের পরও {0} থাকে
+Keep root through updates	আপডেটের পরও রুট রাখুন
+Keep {0} through updates	আপডেটের পরও {0} রাখুন
+After a system update, root is put back on the new system before you restart.	সিস্টেম আপডেটের পর, রিস্টার্ট করার আগে নতুন সিস্টেমে রুট ফিরিয়ে দেওয়া হয়।
+APatch isn't supported yet	APatch এখনও সমর্থিত নয়
+No supported root app found	কোনো সমর্থিত রুট অ্যাপ পাওয়া যায়নি
+Couldn't set this up	এটি সেট আপ করা যায়নি
+Off. An update will remove root	বন্ধ। আপডেট রুট সরিয়ে দেবে
+Testing…	পরীক্ষা চলছে…
+Installing to the inactive slot…	নিষ্ক্রিয় স্লটে ইনস্টল হচ্ছে…
+Patching the new system…	নতুন সিস্টেম প্যাচ করা হচ্ছে…
+Finishing the update…	আপডেট শেষ হচ্ছে…
+Getting ready for the update…	আপডেটের জন্য প্রস্তুত হচ্ছে…
+Test passed	পরীক্ষা সফল
+Test failed. Nothing was changed on your system	পরীক্ষা ব্যর্থ। আপনার সিস্টেমে কিছুই বদলায়নি
+Done. Restart to finish	হয়ে গেছে। শেষ করতে রিস্টার্ট করুন
+Couldn't finish. Open {0} before restarting	শেষ করা যায়নি। রিস্টার্ট করার আগে {0} খুলুন
+Update stopped. Root kept on this system	আপডেট থেমে গেছে। এই সিস্টেমে রুট রয়ে গেছে
+Installing the update…	আপডেট ইনস্টল হচ্ছে…
+{0} isn't installed the usual way, so it can't be kept	{0} সাধারণ উপায়ে ইনস্টল করা নেই, তাই রাখা যাবে না
+This system's original image wasn't found	এই সিস্টেমের আসল ইমেজ পাওয়া যায়নি
+Updated with root kept	রুট রেখে আপডেট হয়েছে
+Keep root after the update	আপডেটের পর রুট রাখুন
+Show or hide details	বিবরণ দেখান বা লুকান
+Prepare root for the update	আপডেটের জন্য রুট প্রস্তুত করা
+Install the update	আপডেট ইনস্টল করা
+Patch the new system with {0}	{0} দিয়ে নতুন সিস্টেম প্যাচ করা
+Install to the inactive slot	নিষ্ক্রিয় স্লটে ইনস্টল করা
+Check it and arm the bootloop guard	যাচাই করে বুটলুপ গার্ড চালু করা
+your root app	আপনার রুট অ্যাপ
+Root app	রুট অ্যাপ
+Found on this phone	এই ফোনে পাওয়া গেছে
+Not on this phone	এই ফোনে নেই
+Last update	শেষ আপডেট
+Updated to {0} with root kept.	রুট রেখে {0}-এ আপডেট হয়েছে।
+The update didn't start, so the phone went back to the previous system. Root was kept.	আপডেট চালু হয়নি, তাই ফোন আগের সিস্টেমে ফিরে গেছে। রুট রয়ে গেছে।
+Updated to {0} with root. Some modules were paused to get past a stuck start. Turn them back on in your root app when they support this system.	রুটসহ {0}-এ আপডেট হয়েছে। আটকে যাওয়া স্টার্ট পার করতে কিছু মডিউল থামানো হয়েছে। এই সিস্টেম সমর্থন করলে আপনার রুট অ্যাপে সেগুলো আবার চালু করুন।
+The new system didn't finish starting, even with modules paused.	মডিউল থামানোর পরও নতুন সিস্টেম পুরোপুরি চালু হয়নি।
+No system update since this was turned on	এটি চালু করার পর কোনো সিস্টেম আপডেট হয়নি
+Pixel Suite finds your root app by itself. When a system update installs, it patches the new system the same way that app does, before you restart.	Pixel Suite নিজেই আপনার রুট অ্যাপ খুঁজে নেয়। সিস্টেম আপডেট ইনস্টল হলে, রিস্টার্ট করার আগে সেই অ্যাপ যেভাবে করে ঠিক সেভাবে নতুন সিস্টেম প্যাচ করে।
+Your current system keeps its root, so the phone can always go back to it. The bootloader is never touched.	আপনার বর্তমান সিস্টেমে রুট থেকে যায়, তাই ফোন সবসময় সেখানে ফিরতে পারে। বুটলোডারে কখনও হাত দেওয়া হয় না।
+Hold the card to run a test. It patches the other slot, checks it and puts the original back.	পরীক্ষা চালাতে কার্ডটি ধরে রাখুন। এটি অন্য স্লট প্যাচ করে, যাচাই করে এবং আসলটি ফিরিয়ে দেয়।
+• **System Framework** (system), so a restart waits until root is on the new system	• **System Framework** (system), যাতে নতুন সিস্টেমে রুট না বসা পর্যন্ত রিস্টার্ট অপেক্ষা করে
+System report	সিস্টেম রিপোর্ট
+On all your phones	আপনার সব ফোনে
+Your speed dial is the same on every phone with Chrome+, with sharp, full icons.	Chrome+ থাকা প্রতিটি ফোনে আপনার স্পিড ডায়াল একই থাকে, ধারালো ও পূর্ণ আইকনসহ।
+The other slot can't be tested right now. Nothing was changed	অন্য স্লটটি এখন পরীক্ষা করা যাচ্ছে না। কিছুই বদলায়নি
+Icon reset	আইকন রিসেট হয়েছে
+Gave a website your own picture? Hold it, tap Edit, then Reset icon to get the website's icon back.	কোনো ওয়েবসাইটে নিজের ছবি দিয়েছেন? সেটি ধরে রাখুন, Edit-এ ট্যাপ করুন, তারপর আইকন রিসেট করুন-এ ট্যাপ করে ওয়েবসাইটের আইকন ফিরিয়ে আনুন।
+Date next to the clock	ঘড়ির পাশে তারিখ
+Shows the day or the date next to the time.	স্ট্যাটাস বার সময়ের পাশে দিন বা তারিখ দেখায়।
+Battery power next to the clock	ঘড়ির পাশে ব্যাটারির পাওয়ার
+Shows how many watts your phone is using or charging with, the battery temperature, or both.	আপনার ফোন কত ওয়াট ব্যবহার করে বা চার্জ হয়, ব্যাটারির তাপমাত্রা, অথবা দুটোই।
+Clock size	ঘড়ির আকার
+Make the clock smaller or larger.	স্ট্যাটাস বারের ঘড়ি ছোট বা বড় করে।
+Bold clock	মোটা ঘড়ি
+Makes the clock's numbers thicker.	স্ট্যাটাস বারের ঘড়ির জন্য মোটা সংখ্যা।
+Battery line	ব্যাটারি লাইন
+A thin line along the top of the screen shows your battery level: green while charging, orange and then red when it's low.	উপরের প্রান্তের একটি লাইন দেখায় ব্যাটারি কতটা ভরা। চার্জের সময় সবুজ, কমে গেলে কমলা ও লাল।
+Network speed	নেটওয়ার্কের গতি
+Shows your download and upload speed in the status bar.	আপনার ফোন এখন কত দ্রুত ডাউনলোড ও আপলোড করছে, স্ট্যাটাস বারে।
+Hide low speeds	ধীর নেটওয়ার্কের গতি লুকান
+Shows the speed only when it's faster than this.	নেটওয়ার্কের গতি এর চেয়ে বেশি হলেই দেখা যায়।
+Touches	টাচ
+Double tap to turn off the screen	স্ক্রিন বন্ধ করতে দুবার ট্যাপ
+Double tap the status bar to turn off the screen.	স্ক্রিন বন্ধ করতে স্ট্যাটাস বারে দুবার ট্যাপ করুন।
+Swipe for brightness	উজ্জ্বলতার জন্য স্লাইড
+Swipe along the status bar to change the brightness.	উজ্জ্বলতা বদলাতে স্ট্যাটাস বার বরাবর আঙুল স্লাইড করুন।
+Notification icons	বিজ্ঞপ্তির আইকন
+How many notification icons show before the dot.	বিন্দুর আগে স্ট্যাটাস বার কতগুলো বিজ্ঞপ্তির আইকন দেখাবে।
+Icons to hide	লুকানোর আইকন
+Hides the Bluetooth icon.	ব্লুটুথ আইকন লুকায়।
+Hides the Wi-Fi icon.	Wi-Fi আইকন লুকায়।
+Mobile signal	মোবাইল সিগন্যাল
+Hides the signal bars.	সিগন্যাল বার লুকায়।
+5G and 4G label	5G ও 4G লেবেল
+Hides the network type next to the signal bars.	সিগন্যাল বারের পাশে নেটওয়ার্কের ধরন লুকায়।
+Roaming	রোমিং
+Hides the R shown while you're roaming.	রোমিংয়ের সময় দেখানো R লুকায়।
+Hides the airplane icon.	বিমানের আইকন লুকায়।
+Hides the VPN icon.	VPN আইকন লুকায়।
+Hotspot	হটস্পট
+Hides the hotspot icon.	হটস্পট আইকন লুকায়।
+Modes and Do Not Disturb	মোড ও বিরক্ত করবেন না
+Hides the icon of the mode that's on.	চালু থাকা মোডের আইকন লুকায়।
+Silent and vibrate	সাইলেন্ট ও ভাইব্রেট
+Hides the silent and vibrate icon.	সাইলেন্ট ও ভাইব্রেট আইকন লুকায়।
+Data Saver	ডেটা সেভার
+Hides the Data Saver icon.	ডেটা সেভার আইকন লুকায়।
+Headphones	হেডফোন
+Hides the icon for wired headphones.	তারযুক্ত হেডফোনের আইকন লুকায়।
+Connected display	কানেক্ট করা ডিসপ্লে
+Hides the icon for a connected screen.	কানেক্ট করা স্ক্রিনের আইকন লুকায়।
+Work profile	কাজের প্রোফাইল
+Hides the briefcase shown in work apps.	কাজের অ্যাপে দেখানো ব্রিফকেস লুকায়।
+Alarm icon until it's close	অ্যালার্ম, কাছে না আসা পর্যন্ত
+Shows the alarm icon only when your next alarm is this close.	পরবর্তী অ্যালার্ম এতটা কাছে হলেই অ্যালার্ম আইকন দেখা যায়।
+Quick settings	দ্রুত সেটিংস
+Picture at the top	উপরে ছবি
+A picture behind the clock and buttons that fades into the panel.	ঘড়ি ও বোতামের পেছনে একটি ছবি যা প্যানেলে মিশে যায়।
+Picture strength	ছবির তীব্রতা
+How clear the picture is.	ছবি কতটা পরিষ্কার দেখাবে।
+Mobile data usage	ব্যবহৃত মোবাইল ডেটা
+Shows how much mobile data you've used, under the buttons.	বোতামের নিচে এক লাইনে আপনার ব্যবহৃত মোবাইল ডেটা।
+Buttons per row	এক সারিতে বোতাম
+How many small buttons fit side by side.	পাশাপাশি কতগুলো ছোট বোতাম ধরবে।
+Rows per page	বোতামের সারি
+How many rows of buttons one page shows.	দ্রুত সেটিংসের এক পৃষ্ঠায় কতগুলো সারি দেখাবে।
+Button shape	বোতামের আকৃতি
+Choose one shape for every button in Quick settings.	দ্রুত সেটিংসের প্রতিটি বোতাম এই আকৃতি পায়।
+Show percentages	স্লাইডারে শতাংশ
+Shows the percentage on the brightness and volume sliders.	উজ্জ্বলতা ও ভলিউমের স্লাইডার তাদের শতাংশ দেখায়।
+Close after tapping a button	বোতামে ট্যাপের পরে বন্ধ
+Quick settings closes by itself after you tap a button.	কোনো বোতামে ট্যাপ করার পরে দ্রুত সেটিংস নিজে থেকেই বন্ধ হয়।
+Media player	মিডিয়া প্লেয়ার
+Straight progress bar	সোজা প্রোগ্রেস বার
+Replaces the wavy progress bar with a straight one while music plays.	গান চলার সময় প্রোগ্রেস বারে ঢেউ থাকে না।
+Hide the speaker's name	শুধু স্পিকারের আইকন
+Shows only the icon of your speaker or headphones, so long song names fit better.	স্পিকার বা হেডফোনের নাম লুকায়, যাতে লম্বা গানের নাম ভালোভাবে ধরে।
+How long pop-ups stay	পপ-আপ কতক্ষণ থাকবে
+How long a new notification stays at the top of the screen.	উপরের নতুন বিজ্ঞপ্তি নিজে থেকে চলে যাওয়ার আগের সময়।
+Expanded notifications	বিজ্ঞপ্তি পুরো খোলা
+Shows the whole text of every notification, so you don't have to pull them down one by one.	একটি একটি করে নিচে না টেনেই বিজ্ঞপ্তি তাদের পুরো লেখা দেখায়।
+Quiet while you use your phone	ফোন ব্যবহারের সময় শান্ত
+Notifications stay silent while you're using your phone. Calls and alarms still ring.	স্ক্রিন চালু ও আনলক থাকলে বিজ্ঞপ্তি বাজে না বা কাঁপে না। কল ও অ্যালার্ম আগের মতোই বাজে।
+Charging power and temperature	চার্জিং পাওয়ার ও তাপমাত্রা
+Shows the watts and battery temperature next to the charging text.	লক স্ক্রিনে চার্জিং লেখার পাশে ওয়াট ও ব্যাটারির তাপমাত্রা।
+Double tap an empty spot on the lock screen.	লক স্ক্রিনের ফাঁকা জায়গায় দুবার ট্যাপ করুন।
+Hide the status bar	স্ট্যাটাস বার লুকান
+Removes the carrier, icons and battery from the top of the lock screen.	লক স্ক্রিনের উপরে অপারেটর, আইকন বা ব্যাটারি থাকে না।
+Hide the unlock hint	আনলকের ইঙ্গিত লুকান
+Hides "Swipe up to open" at the bottom of the lock screen.	লক স্ক্রিনের নিচে "খুলতে উপরে সোয়াইপ করুন" লুকায়।
+No PIN every 72 hours	৭২ ঘণ্টার পিন ছাড়া আঙুলের ছাপ
+Your fingerprint keeps working, without the PIN Android asks for every 3 days. It still asks after a restart.	আপনার আঙুলের ছাপ কাজ করতে থাকে। Android প্রতি ৩ দিনে পিন চাইবে না; রিস্টার্টের পরে এখনও চাইবে।
+Volume keys	ভলিউম বোতাম
+Volume keys control media	ভলিউম বোতাম মিডিয়া নিয়ন্ত্রণ করে
+The volume keys always change the media volume, even when nothing's playing. Calls keep their own volume.	কিছু না চললেও ভলিউম বোতাম সবসময় মিডিয়ার ভলিউম বদলায়। কলের নিজস্ব ভলিউম থাকে।
+First press changes the volume	প্রথম চাপে ভলিউম বদলায়
+The first press changes the volume right away, instead of only showing the slider.	প্রথম চাপেই ভলিউম বদলে যায়, শুধু স্লাইডার দেখানোর বদলে।
+Media volume steps	মিডিয়া ভলিউমের ধাপ
+More steps change the volume less with each press. Restart your phone after you change it.	বেশি ধাপে প্রতি চাপে ভলিউম কম বদলায়। বদলানোর পরে ফোন রিস্টার্ট করুন।
+Hold to change songs	গান বদলাতে চেপে ধরুন
+While music plays with the screen off, hold volume up for the next song and volume down for the previous one.	স্ক্রিন বন্ধ ও গান চললে, পরের গানের জন্য ভলিউম বাড়ানোর এবং আগের গানের জন্য কমানোর বোতাম চেপে ধরুন।
+Screenshots	স্ক্রিনশট
+Silent screenshots	শব্দ ছাড়া স্ক্রিনশট
+No camera sound when you take a screenshot.	স্ক্রিনশট নেওয়ার সময় ক্যামেরার শব্দ হয় না।
+No wave when you plug in	প্লাগ লাগালে ঢেউ নেই
+Hides the light that spreads over the screen when your phone starts charging.	ফোন চার্জ শুরু হলে স্ক্রিনে ছড়িয়ে পড়া আলো লুকায়।
+No loud volume warning	জোরালো ভলিউমের সতর্কতা নেই
+Turn your headphones up without the warning. Loud sound over a long time can damage your hearing.	শ্রবণ সতর্কতা ছাড়াই হেডফোনের ভলিউম বাড়ান। দীর্ঘ সময় জোরালো শব্দ আপনার শ্রবণশক্তির ক্ষতি করতে পারে।
+Screen	স্ক্রিন
+Rotate upside down	উল্টো করে ঘোরানো
+With auto-rotate on, the screen also turns when your phone is upside down.	অটো-রোটেট চালু থাকলে, ফোন উল্টো করে ধরলেও স্ক্রিন ঘোরে।
+Hide the rotate button	ঘোরানোর বোতাম লুকান
+Hides the round button that shows up when you turn your phone while rotation is locked.	রোটেশন লক থাকা অবস্থায় ফোন ঘোরালে গোল বোতাম দেখা যায় না।
+Size of the gesture bar	জেসচার বারের আকার
+Changes the line at the bottom of the screen. Gestures still work.	স্ক্রিনের নিচের লাইন। জেসচার কাজ করতে থাকে।
+Color of the gesture bar	জেসচার বারের রঙ
+Colors the line at the bottom of the screen, in every app.	স্ক্রিনের নিচের লাইন সব অ্যাপে এই রঙ পায়।
+Animation speed	সব অ্যানিমেশনের গতি
+How fast windows and pages move, in every app.	সব অ্যাপে উইন্ডো ও পৃষ্ঠা কত দ্রুত নড়ে।
+Battery Saver keeps your theme	ব্যাটারি সেভার আপনার থিম রাখে
+Battery Saver won't switch your phone to the dark theme.	ব্যাটারি সেভার আর গাঢ় থিম চালু করে না।
+Touch through overlays	ওভারলের ভেতর দিয়ে টাচ
+Buttons still work under see-through overlays like screen filters. Android normally blocks those touches.	স্ক্রিন ফিল্টারের মতো স্বচ্ছ ওভারলের নিচেও বোতাম কাজ করে। Android সাধারণত এসব টাচ ব্লক করে।
+Screenshots without the status bar	স্ট্যাটাস বার ছাড়া স্ক্রিনশট
+Leaves the time and icons at the top out of your screenshots.	উপরের সময় ও আইকন আপনার স্ক্রিনশটে আসে না।
+Pop-ups	পপ-আপ
+No low battery message	কম ব্যাটারির মেসেজ নেই
+Hides the pop-up when your battery is low. The battery icon still turns red.	ব্যাটারি কমে গেলে আসা মেসেজ লুকায়। ব্যাটারি আইকন তবুও লাল হয়।
+Skip the device log question	ডিভাইস লগের প্রশ্ন নেই
+Apps you've given log access can read logs without asking every time.	যেসব অ্যাপকে লগ অ্যাক্সেস দিয়েছেন সেগুলো প্রতিবার জিজ্ঞেস না করেই লগ পড়ে।
+No clipboard message	ক্লিপবোর্ডের মেসেজ নেই
+Hides the message that says an app pasted from your clipboard.	কোনো অ্যাপ আপনার ক্লিপবোর্ড থেকে পেস্ট করেছে এমন মেসেজ লুকায়।
+Links and menus	লিঙ্ক ও মেনু
+Open links in any app	লিঙ্ক আপনার অ্যাপে খোলে
+Links offer every app that can open them, not just the ones the website approved.	লিঙ্ক খুলতে পারে এমন সব অ্যাপ দেখানো হয়, শুধু ওয়েবসাইটের অনুমোদিতগুলো নয়।
+Hide apps from every share menu	সব শেয়ার মেনু থেকে অ্যাপ লুকান
+Leave out the apps you never share to.	যেসব অ্যাপে কখনও শেয়ার করেন না সেগুলো বেছে নিন।
+Hide apps from Open with	"এটি দিয়ে খুলুন" থেকে অ্যাপ লুকান
+Leave out the apps you never open files or links with. They still show if nothing else can open a file.	যেসব অ্যাপ দিয়ে কখনও ফাইল বা লিঙ্ক খোলেন না সেগুলো বেছে নিন। অন্য কিছু ফাইলটি খুলতে না পারলে এগুলো তবুও দেখা যাবে।
+Hide apps from the text menu	টেক্সট মেনু থেকে অ্যাপ লুকান
+Leave out the apps that add buttons you don't use when you select text.	টেক্সট বেছে নিলে যেসব অ্যাপ অপ্রয়োজনীয় বোতাম যোগ করে সেগুলো বেছে নিন।
+Workspace	ওয়ার্কস্পেস
+Swipe diagonally from a bottom corner and your last apps open together: a large one and up to four small ones, all live. Tap a small one to swap it, pull it down to close it, swipe up from the bottom to leave. The assistant then uses the other corner.	নিচের কোনা থেকে কোনাকুনি সোয়াইপ করুন, আপনার শেষ অ্যাপগুলো একসঙ্গে খোলে: একটি বড় ও চারটি পর্যন্ত ছোট, সব চালু। বদলাতে ছোটটিতে ট্যাপ করুন, বন্ধ করতে নিচে টানুন। বেরোতে নিচ থেকে উপরে সোয়াইপ করুন। তখন অ্যাসিস্ট্যান্ট অন্য কোনাটি ব্যবহার করে।
+Bubbles	বাবল
+Always open in a bubble	সবসময় বাবলে খুলুন
+The apps you choose open in a bubble over whatever you're doing.	আপনার বেছে নেওয়া অ্যাপ চলমান অ্যাপের উপরে বাবলে খোলে।
+Links open in a bubble	লিঙ্ক বাবলে খোলে
+Links you tap open in a bubble, so you never leave the app you're in.	কোনো অ্যাপে লিঙ্কে ট্যাপ করলে তা বাবলে খোলে, তাই আপনি আগের জায়গায় থাকেন।
+Share in a bubble	বাবলে শেয়ার
+The app you share to opens in a bubble, so you never leave the app you're in.	যে অ্যাপে শেয়ার করেন তা বাবলে খোলে, তাই আপনি আগের জায়গায় থাকেন।
+Private apps	ব্যক্তিগত অ্যাপ
+Hide apps from recents	সাম্প্রতিক থেকে অ্যাপ লুকান
+The apps you choose disappear from recents when you leave them.	বেছে নেওয়া অ্যাপ থেকে বেরোলে সেগুলো সাম্প্রতিক তালিকায় দেখা যায় না।
+Settings app	সেটিংস অ্যাপ
+Never turn off the screen	স্ক্রিন কখনও বন্ধ নয়
+Adds Never to the screen timeout list in Settings.	সেটিংসের স্ক্রিন টাইমআউট তালিকায় "কখনও না" যোগ করে।
+More details in App info	অ্যাপের তথ্যে আরও বিবরণ
+Adds the exact version, the Android it was made for, when it was installed and which app installed it.	অ্যাপের তথ্যের নিচে: সঠিক ভার্সন, কোন Android-এর জন্য তৈরি, কখন ও কোন অ্যাপ দিয়ে ইনস্টল হয়েছে।
+Straight to the app's permission	সরাসরি অ্যাপের অনুমতিতে
+When an app asks to show over other apps, Settings opens its switch instead of the whole list.	কোনো অ্যাপ অন্য অ্যাপের উপরে দেখাতে চাইলে, সেটিংস পুরো তালিকার বদলে সেই অ্যাপের সুইচ খোলে।
+Straight to the accessibility switch	সরাসরি অ্যাক্সেসিবিলিটি সুইচে
+When an app asks for accessibility access, Settings opens its page instead of the whole list.	কোনো অ্যাপ অ্যাক্সেসিবিলিটি অ্যাক্সেস চাইলে, সেটিংস পুরো তালিকার বদলে সেই অ্যাপের পৃষ্ঠা খোলে।
+Turn off by itself	নিজে থেকে বন্ধ
+Private DNS with a VPN	VPN-এর সঙ্গে ব্যক্তিগত DNS
+Turns off while a VPN is connected and comes back afterwards.	VPN কানেক্ট থাকা অবস্থায় বন্ধ থাকে, পরে আবার চালু হয়।
+Turns off after this long with nothing connected.	এতক্ষণ কিছু কানেক্ট না থাকলে বন্ধ হয়।
+Turns off after this long without a connection.	এতক্ষণ কানেক্ট না থাকলে বন্ধ হয়।
+Turns off after nobody was connected for this long.	এতক্ষণ কেউ কানেক্ট না থাকলে বন্ধ হয়।
+Movements	নড়াচড়া
+Shake twice for the flashlight	ফ্ল্যাশলাইটের জন্য দুবার ঝাঁকান
+Two quick chops with your phone in hand turn the flashlight on or off. With the screen off, pick up your phone first.	ফোন হাতে নিয়ে দুবার দ্রুত ঝাঁকালে ফ্ল্যাশলাইট চালু বা বন্ধ হয়। স্ক্রিন বন্ধ থাকলে আগে ফোন তুলুন।
+Twist twice for the camera	ক্যামেরার জন্য দুবার ঘোরান
+Turn your wrist quickly, twice, and the camera opens, also when your phone is locked.	কবজি দ্রুত দুবার ঘোরালে ক্যামেরা খোলে, ফোন লক থাকলেও।
+Movement strength	নড়াচড়া কতটা জোরালো হবে
+Lighter reacts sooner. Stronger avoids accidents.	হালকা দ্রুত সাড়া দেয়। জোরালো ভুল করে সাড়া দেওয়া এড়ায়।
+Touch lock	টাচ লক
+Add its Quick settings tile. One tap and the screen ignores touches, for children, videos and wet hands. Press the power button to unlock it.	এর দ্রুত সেটিংস টাইল যোগ করুন। এক ট্যাপে স্ক্রিন টাচ উপেক্ষা করে, শিশু, ভিডিও ও ভেজা হাতের জন্য। আনলক করতে পাওয়ার বোতাম চাপুন।
+Day	দিন
+Date	তারিখ
+Day and date	দিন ও তারিখ
+Watts	ওয়াট
+Temperature	তাপমাত্রা
+Watts and temperature	ওয়াট ও তাপমাত্রা
+Together	একসঙ্গে
+Upload and download	আপলোড ও ডাউনলোড
+Always shown	সবসময় দেখা যায়
+Only a dot	শুধু একটি বিন্দু
+1 hour	১ ঘণ্টা
+3 hours	৩ ঘণ্টা
+6 hours	৬ ঘণ্টা
+12 hours	১২ ঘণ্টা
+24 hours	২৪ ঘণ্টা
+Your wallpaper	আপনার ওয়ালপেপার
+Your own picture	আপনার নিজের ছবি
+Soft	হালকা
+This week	এই সপ্তাহ
+This month	এই মাস
+Rounded	গোল কোনা
+Squares	চারকোনা
+Round	গোল
+2 seconds	২ সেকেন্ড
+8 seconds	৮ সেকেন্ড
+1 minute	১ মিনিট
+15 steps	১৫ ধাপ
+30 steps	৩০ ধাপ
+50 steps	৫০ ধাপ
+75 steps	৭৫ ধাপ
+Short	ছোট
+Long	লম্বা
+Faster	দ্রুত
+Much faster	অনেক দ্রুত
+Fastest	সবচেয়ে দ্রুত
+Slower	ধীর
+Right corner	ডান কোনা
+Left corner	বাঁ কোনা
+Both corners	দুই কোনা
+Only from its Quick settings button	শুধু দ্রুত সেটিংসের বোতাম থেকে
+Lighter	হালকা
+Stronger	জোরালো
+Teal	টিল
+5 minutes	৫ মিনিট
+10 minutes	১০ মিনিট
+30 minutes	৩০ মিনিট
+2 hours	২ ঘণ্টা
+Saved. The share menu is shorter now.	সেভ হয়েছে। শেয়ার মেনু এখন ছোট।
+Saved. Open with is shorter now.	সেভ হয়েছে। "এটি দিয়ে খুলুন" এখন ছোট।
+Saved. The menu changes the next time an app opens.	সেভ হয়েছে। পরের বার অ্যাপ খুললে মেনু বদলাবে।
+Saved. These apps open in a bubble now.	সেভ হয়েছে। এই অ্যাপগুলো এখন বাবলে খোলে।
+Saved. These apps no longer show up in recents.	সেভ হয়েছে। এই অ্যাপগুলো আর সাম্প্রতিক তালিকায় দেখা যায় না।
+Privacy & Security stayed empty without a screen lock	স্ক্রিন লক ছাড়া গোপনীয়তা ও নিরাপত্তা খালি থাকত
+Status bar	স্ট্যাটাস বার
+Hide icons	আইকন লুকান
+Quick settings and notifications	দ্রুত সেটিংস ও বিজ্ঞপ্তি
+Sound	শব্দ
+System	সিস্টেম
+Movements and Touch lock	নড়াচড়া ও টাচ লক
+The clock, network speed, icons and touches at the top.	উপরের ঘড়ি, নেটওয়ার্কের গতি, আইকন ও টাচ।
+Choose what the status bar doesn't show.	স্ট্যাটাস বার কী দেখাবে না তা বেছে নিন।
+Your picture at the top, data used, extra buttons and pop-ups.	উপরে আপনার ছবি, ব্যবহৃত ডেটা, বাড়তি বোতাম ও পপ-আপ।
+Charging info, double tap and your fingerprint.	চার্জিং তথ্য, দুবার ট্যাপ ও আপনার আঙুলের ছাপ।
+Volume keys and headphones.	ভলিউম বোতাম ও হেডফোন।
+Rotation, gesture bar, animations, pop-ups and menus.	রোটেশন, জেসচার বার, অ্যানিমেশন, পপ-আপ ও মেনু।
+Shake, twist, and a screen that ignores touches.	ঝাঁকানো, ঘোরানো, আর টাচ উপেক্ষা করা স্ক্রিন।
+Icons	আইকন
+Choose what the status bar doesn't show	স্ট্যাটাস বার কী দেখাবে না তা বেছে নিন
+Seconds	সেকেন্ড
+Your picture	আপনার ছবি
+Choose a picture	একটি ছবি বেছে নিন
+For the top of Quick settings	দ্রুত সেটিংসের উপরের অংশের জন্য
+More buttons	আরও বোতাম
+Pull down Quick settings, tap the pencil and add them: Touch lock, Always-on display, Keep screen on, Turn off the screen, Volume slider, Screenshot, Private DNS, Mobile data, Wi-Fi, Pop-ups, Auto-sync, App volume, 5G, Open in a bubble and Workspace.	দ্রুত সেটিংস নিচে টানুন, পেন্সিলে ট্যাপ করুন এবং এগুলো যোগ করুন: টাচ লক, সবসময় চালু থাকা ডিসপ্লে, স্ক্রিন চালু রাখুন, স্ক্রিন বন্ধ করুন, ভলিউম স্লাইডার, স্ক্রিনশট, ব্যক্তিগত DNS, মোবাইল ডেটা, Wi-Fi, পপ-আপ, অটো-সিঙ্ক, অ্যাপ ভলিউম, 5G, বাবলে খুলুন ও ওয়ার্কস্পেস।
+Press the power button. It also ends by itself when a call or an alarm rings.	পাওয়ার বোতাম চাপুন। কল বা অ্যালার্ম বাজলে এটি নিজে থেকেও শেষ হয়।
+Switch (,.) with (<>) on ?123	?123-এ (,.) এর বদলে (<>)
+After tapping ?123, the keys beside space type < and >	?123 ট্যাপ করার পরে, স্পেসের পাশের বোতামগুলো < ও > লেখে
+Shake for the flashlight, twist for the camera	ফ্ল্যাশলাইটের জন্য ঝাঁকান, ক্যামেরার জন্য ঘোরান
+Clock, network speed, icons and touches	ঘড়ি, নেটওয়ার্কের গতি, আইকন ও টাচ
+A picture at the top, data used and pop-ups	উপরে ছবি, ব্যবহৃত ডেটা ও পপ-আপ
+Charging info, double tap and fingerprint	চার্জিং তথ্য, দুবার ট্যাপ ও আঙুলের ছাপ
+Volume keys and headphones	ভলিউম বোতাম ও হেডফোন
+Rotation, animations, pop-ups and menus	রোটেশন, অ্যানিমেশন, পপ-আপ ও মেনু
+Saved. Pull down Quick settings to see it.	সেভ হয়েছে। দেখতে দ্রুত সেটিংস নিচে টানুন।
+This picture couldn't be opened	এই ছবিটি খোলা যায়নি
+Not available on this Android version.	এই Android ভার্সনে পাওয়া যায় না।
+Turn it on in Pixel Suite	Pixel Suite-এ এটি চালু করুন
+Keep screen on	স্ক্রিন চালু রাখুন
+Until you lock your phone	ফোন লক না করা পর্যন্ত
+Volume panel	ভলিউম প্যানেল
+Private DNS	ব্যক্তিগত DNS
+Your provider	আপনার প্রোভাইডার
+Mobile data	মোবাইল ডেটা
+Notifications stay quiet	বিজ্ঞপ্তি শান্ত থাকে
+Turn off the screen	স্ক্রিন বন্ধ করুন
+Open in a bubble	বাবলে খুলুন
+Touch is locked. Press the power button to unlock it	টাচ লক আছে। আনলক করতে পাওয়ার বোতাম চাপুন
+Touch works again	টাচ আবার কাজ করছে
+Never	কখনও না
+Version code {0}	ভার্সন কোড {0}
+Made for Android {0}, needs {1} or newer	Android {0}-এর জন্য তৈরি, {1} বা নতুন দরকার
+Installed {0}	ইনস্টল হয়েছে {0}
+Updated {0}	আপডেট হয়েছে {0}
+Installed by {0}	{0} দিয়ে ইনস্টল হয়েছে
+Pixel Suite options	Pixel Suite-এর বিকল্প
+Share, open and text menus	শেয়ার, খোলা ও টেক্সটের মেনু
+WhatsApp calls from dialer	ফোন অ্যাপ থেকে WhatsApp কল
+Gboard+ after a restart	রিস্টার্টের পরে Gboard+
+Night filter	নাইট ফিল্টার
+Nothing happens: the filter blocks the tap	কিছুই হয় না: ফিল্টার ট্যাপ ব্লক করে
+PIN required after 72 hours	৭২ ঘণ্টা পরে পিন দরকার
+Use this app	এই অ্যাপ ব্যবহার করুন
+Display over other apps	অন্য অ্যাপের উপরে দেখান
+Select some text here	এখানে কিছু টেক্সট বেছে নিন
+Your music	আপনার মিউজিক
+Swipe up to open	খুলতে উপরে সোয়াইপ করুন
+Listening loudly may damage your hearing	জোরে শুনলে আপনার শ্রবণশক্তির ক্ষতি হতে পারে
+Evening drive	সন্ধ্যার ড্রাইভ
+Day {0}	দিন {0}
+Opened	খোলা হয়েছে
+{0} used this week	এই সপ্তাহে {0} ব্যবহৃত
+Media	মিডিয়া
+First press	প্রথম চাপ
+Battery saver	ব্যাটারি সেভার
+Meeting moved to 4 pm	মিটিং বিকেল ৪টায় সরানো হয়েছে
+Open with	এটি দিয়ে খুলুন
+{0} used this month	এই মাসে {0} ব্যবহৃত
+Ringtone	রিংটোন
+Second press	দ্বিতীয় চাপ
+Don't allow	অনুমতি দেবেন না
+Allow once	একবার অনুমতি দিন
+Allow access to all device logs?	ডিভাইসের সব লগে অ্যাক্সেস দেবেন?
+pasted from your clipboard	আপনার ক্লিপবোর্ড থেকে পেস্ট করেছে
+Battery low: 20% left	ব্যাটারি কম: ২০% বাকি
+Morning light	সকালের আলো
+Add an app	অ্যাপ যোগ করুন
+Full screen	পূর্ণ স্ক্রিন
+Close this app	এই অ্যাপটি বন্ধ করুন
+Hide icon: Bluetooth	আইকন লুকান: ব্লুটুথ
+Hide icon: Wi-Fi	আইকন লুকান: ওয়াই-ফাই
+Hide icon: Mobile signal	আইকন লুকান: মোবাইল সিগন্যাল
+Hide icon: Airplane mode	আইকন লুকান: বিমান মোড
+Hide icon: VPN	আইকন লুকান: VPN
+Hide icon: Hotspot	আইকন লুকান: হটস্পট
+Hide icon: Modes and Do Not Disturb	আইকন লুকান: মোড ও বিরক্ত করবেন না
+Hide icon: Silent and vibrate	আইকন লুকান: সাইলেন্ট ও ভাইব্রেট
+Hide icon: Data Saver	আইকন লুকান: ডেটা সেভার
+Hide icon: Headphones	আইকন লুকান: হেডফোন
+Hide icon: Connected display	আইকন লুকান: কানেক্ট করা ডিসপ্লে
+Hide icon: Work profile	আইকন লুকান: কাজের প্রোফাইল
+Side spacing	দুই পাশের ফাঁকা জায়গা
+Move the clock and icons closer to the edges of the screen, or further in.	ঘড়ি ও আইকনগুলোকে স্ক্রিনের কিনারার কাছে বা আরও ভেতরে সরায়।
+Closer to the edges	কিনারার কাছে
+Further in	আরও ভেতরে
+Even further in	আরও বেশি ভেতরে
+Around the camera	ক্যামেরার চারপাশে
+Camera island	ক্যামেরা আইল্যান্ড
+Calls, timers, music, the flashlight and charging show around the camera. Tap it for the controls.	কল, টাইমার, মিউজিক, টর্চ ও চার্জিং ক্যামেরার চারপাশে দেখা যায়। নিয়ন্ত্রণের জন্য ট্যাপ করুন।
+Hides the battery icon. Quick settings still shows it.	ব্যাটারি আইকন লুকায়। দ্রুত সেটিংসে তা দেখা যাবে।
+Active button color	চালু থাকা বোতামের রং
+Buttons you turned on in Quick settings get this color.	দ্রুত সেটিংসে চালু করা বোতামগুলো এই রং পায়।
+Edge light	কিনারার আলো
+Lights up the edge of your screen when a notification arrives.	বিজ্ঞপ্তি ভেসে উঠলে স্ক্রিনের কিনারা জ্বলে ওঠে।
+The app's color	অ্যাপের রং
+Start recordings instantly	স্ক্রিন রেকর্ডিং সঙ্গে সঙ্গে শুরু
+Skips the countdown before a screen recording.	রেকর্ডিংয়ের আগে কাউন্টডাউন নেই।
+Each app	প্রতিটি অ্যাপ
+Volume for each app	প্রতিটি অ্যাপের ভলিউম
+Set how loud every app plays. Add the App volume button to Quick settings, then tap it while something is playing.	প্রতিটি অ্যাপ কত জোরে বাজবে তা ঠিক করুন। দ্রুত সেটিংসে অ্যাপ ভলিউম বোতামটি যোগ করুন, তারপর কিছু বাজার সময় সেটিতে ট্যাপ করুন।
+Back swipe	ফিরে যাওয়ার সোয়াইপ
+Back swipe area	ফিরে যেতে কোথায় সোয়াইপ করবেন
+Swipes on the rest of the edge go to the app, for example to open its menu.	পাশের বাকি অংশের সোয়াইপ অ্যাপে যায়, যেমন তার মেনু খুলতে।
+The whole side	পুরো পাশ
+Lower two thirds	নিচের দুই-তৃতীয়াংশ
+Lower half	নিচের অর্ধেক
+Upper two thirds	উপরের দুই-তৃতীয়াংশ
+Upper half	উপরের অর্ধেক
+Back without vibration	কম্পন ছাড়া ফিরে যাওয়া
+Turns off the vibration when you swipe back.	সোয়াইপ করে ফিরে গেলে আর কম্পন হয় না।
+App volume	অ্যাপ ভলিউম
+Play something first. Every app with sound shows up here.	আগে কিছু চালান। শব্দ আছে এমন প্রতিটি অ্যাপ এখানে দেখা যাবে।
+4G is used	4G ব্যবহার হচ্ছে
+Hang up	কল কাটুন
+Hide icon: Battery	আইকন লুকান: ব্যাটারি
+Hotspot with USB and files	USB ও ফাইলসহ হটস্পট
+While your hotspot is on, a USB cable can share your internet and your files at the same time.	হটস্পট চালু থাকলে একটি USB কেবল একই সঙ্গে ইন্টারনেট ও আপনার ফাইল শেয়ার করে।
+Battery style	ব্যাটারির ধরন
+Choose how the battery looks in the status bar.	স্ট্যাটাস বারে ব্যাটারি কেমন দেখাবে।
+Circle and percentage	বৃত্ত ও শতাংশ
+Percentage	শতাংশ
+{0} (Default)	{0} (ডিফল্ট)
+Pick your own color	নিজের রঙ বেছে নিন
+Color code	রঙের কোড
+Use this color	এই রঙ ব্যবহার করুন
+Color wheel	কালার হুইল
+Brightness	উজ্জ্বলতা
+Wallet	ওয়ালেট
+Hold three fingers to crop	ক্রপ করতে তিন আঙুল ধরে রাখুন
+Draw the area with your finger	আঙুল দিয়ে জায়গাটি আঁকুন
+Share without saving	সেভ না করে শেয়ার করুন
+The picture couldn't be saved	ছবিটি সেভ করা যায়নি
+Open picture	ছবি খুলুন
+Colors the buttons that are on, and the brightness slider.	চালু করা বোতাম ও উজ্জ্বলতার স্লাইডার এই রঙ পায়।
+Volume slider color	ভলিউম স্লাইডারের রঙ
+Colors the volume slider and every slider in the volume panel.	ভলিউম স্লাইডার ও ভলিউম প্যানেলের সব স্লাইডার এই রঙ পায়।
+Hides the wave of light on the lock screen and home screen when you start charging.	ফোন চার্জ হওয়া শুরু হলে স্ক্রিনে ছড়িয়ে পড়া আলো লুকায় (লক স্ক্রিন/হোম স্ক্রিন)।
+Every app that's playing gets its own slider. Press a volume key and tap the button above the slider, or tap App volume in Quick settings.	ভলিউম বোতাম চাপুন ও স্লাইডারের উপরের বোতামে ট্যাপ করুন, অথবা দ্রুত সেটিংসে অ্যাপ ভলিউমে ট্যাপ করুন। শব্দ চালানো প্রতিটি অ্যাপ নিজের স্লাইডার পায়।
+Bluetooth button turns it off completely	ব্লুটুথ বোতাম সত্যিই এটি বন্ধ করে
+Tapping Bluetooth in Quick settings turns it off in Settings too, not just until tomorrow.	দ্রুত সেটিংসে ব্লুটুথে ট্যাপ করলে সেটিংসের সুইচও বন্ধ হয়, শুধু আগামীকাল পর্যন্ত নয়।
+Wi-Fi button turns it off completely	Wi-Fi বোতাম সত্যিই এটি বন্ধ করে
+Tapping Wi-Fi in Quick settings turns it off in Settings too, instead of just leaving the network.	দ্রুত সেটিংসে Wi-Fi-এ ট্যাপ করলে সেটিংসের সুইচও বন্ধ হয়, শুধু নেটওয়ার্ক ছাড়ে না।
+Bluetooth button	ব্লুটুথ বোতাম
+Wi-Fi button	Wi-Fi বোতাম
+Open camera	ক্যামেরা খুলুন
+Open Wallet	ওয়ালেট খুলুন
+Shake twice	দুবার ঝাঁকান
+Make two quick chops with your phone in hand. Shake again to turn it off or close it.	ফোন হাতে নিয়ে দ্রুত দুবার ঝাঁকান। বন্ধ করতে আবার ঝাঁকান।
+Twist twice	দুবার ঘোরান
+Turn your wrist twice, quickly. Twist again to turn it off or close it.	কবজি দ্রুত দুবার ঘোরান। বন্ধ করতে আবার ঘোরান।
+The screen ignores every touch, for kids, videos or wet hands. Add its Quick settings tile to turn it on, and choose below how to end it.	এর দ্রুত সেটিংস টাইল যোগ করুন। এক ট্যাপে স্ক্রিন স্পর্শ উপেক্ষা করে, শিশু, ভিডিও ও ভেজা হাতের জন্য। কীভাবে শেষ হবে তা নিচে বেছে নিন।
+Power button	পাওয়ার বোতাম
+One press ends Touch lock.	টাচ লক শেষ করতে একবার চাপুন।
+Power button twice	পাওয়ার বোতাম দুবার
+The screen stays on. A single press turns it off as usual, and touch stays locked.	স্ক্রিন চালু থাকে। একবার চাপলে আগের মতো বন্ধ হয়, আর টাচ লক থাকে।
+Volume up twice	ভলিউম আপ দুবার
+Press volume up twice quickly.	দ্রুত দুবার ভলিউম আপ চাপুন।
+Volume down twice	ভলিউম ডাউন দুবার
+Press volume down twice quickly.	দ্রুত দুবার ভলিউম ডাউন চাপুন।
+Hold three fingers on the screen, pick an area, then save or share just that part.	স্ক্রিনে তিন আঙুল ধরে রাখুন, একটি জায়গা বেছে নিন, তারপর শুধু সেই অংশ সেভ বা শেয়ার করুন।
+Save without tapping	ট্যাপ ছাড়াই নিন
+Draw the area with your finger. A second and a half after you let go, it's saved by itself.	আঙুল দিয়ে জায়গাটি আঁকুন। ছেড়ে দেওয়ার দেড় সেকেন্ড পরে নিজেই সেভ হয়।
+Google feed on the lock screen	লক স্ক্রিনে Google ফিড
+Open stories without unlocking	আনলক না করে খবর খুলুন
+Volume slider	ভলিউম স্লাইডার
+Run a test	পরীক্ষা চালান
+Shake or twist twice, as fast or as slowly as you like. Keep going and it switches on and off again.	যত দ্রুত বা ধীরে চান, দুবার ঝাঁকান বা ঘোরান। চালিয়ে গেলে এটি বারবার চালু ও বন্ধ হয়।
+Shake or twist again to close the camera or Wallet. You're back where you were, also on the lock screen.	ক্যামেরা বা ওয়ালেট বন্ধ করতে আবার ঝাঁকান বা ঘোরান। আপনি আগের জায়গায় ফিরে যান, লক স্ক্রিনেও।
+With the screen off, pick up your phone first.	স্ক্রিন বন্ধ থাকলে আগে ফোনটি তুলুন।
+Touch lock also ends by itself when a call or an alarm rings. With every way turned off, the power button still ends it.	কল বা অ্যালার্ম বাজলেও টাচ লক নিজে থেকে শেষ হয়। সব উপায় বন্ধ থাকলেও পাওয়ার বোতাম এটি শেষ করে।
+Flashlight: double-press power to turn it on or off, also when locked. Camera opens the camera.	ফ্ল্যাশলাইট: চালু বা বন্ধ করতে পাওয়ার বোতাম দুবার চাপুন, লক থাকলেও। ক্যামেরা ক্যামেরা খোলে।
+Wallet opens Google Wallet.	ওয়ালেট Google Wallet খোলে।
+Hide apps	অ্যাপ লুকান
+Always loaded, one swipe from your home screen.	সবসময় তৈরি, হোম স্ক্রিন থেকে এক সোয়াইপ দূরে।
+The same feed, one swipe from your lock screen.	একই ফিড, লক স্ক্রিন থেকে এক সোয়াইপ দূরে।
+Stories on the lock screen	লক স্ক্রিনে খবর
+Stories and apps from the feed open right on the lock screen, in your default browser. Your Google account picture needs unlocking first.	ফিডের খবর ও অ্যাপ সরাসরি লক স্ক্রিনে আপনার ডিফল্ট ব্রাউজারে খোলে। আপনার Google অ্যাকাউন্টের ছবির জন্য আগে আনলক করতে হবে।
+Leaving a story you opened on the lock screen brings you back to the feed.	লক স্ক্রিনে খোলা খবর ছেড়ে দিলে ফিডে ফিরে যান।
+Choose the side for each feed. The Google feed takes the other side.	প্রতিটি ফিডের পাশ বেছে নিন। Google ফিড অন্য পাশ নেয়।
+Shake or twist for the flashlight, camera or Wallet	ফ্ল্যাশলাইট, ক্যামেরা বা ওয়ালেটের জন্য ঝাঁকান বা ঘোরান
+Always ready, on the home and lock screen	সবসময় তৈরি, হোম ও লক স্ক্রিনে
+More options	আরও বিকল্প
+The same picture as your home screen.	আপনার হোম স্ক্রিনের একই ছবি।
+Remove your picture	আপনার ছবি সরান
+Touch is locked. Press the power button twice to unlock it	টাচ লক আছে। আনলক করতে পাওয়ার বোতাম দুবার চাপুন
+Touch is locked. Press volume up twice to unlock it	টাচ লক আছে। আনলক করতে ভলিউম আপ দুবার চাপুন
+Touch is locked. Press volume down twice to unlock it	টাচ লক আছে। আনলক করতে ভলিউম ডাউন দুবার চাপুন
+Drag handles	টানার হ্যান্ডেল
+Side of the handle	হ্যান্ডেলের দিক
+Both sides	দুই পাশে
+Height of the handle	হ্যান্ডেলের উচ্চতা
+Bottom	নিচে
+Barely visible	প্রায় অদৃশ্য
+Sensitivity	সংবেদনশীলতা
+Longer swipe	লম্বা সোয়াইপ
+Shorter swipe	ছোট সোয়াইপ
+Size of the corner	কোনার মাপ
+Along the bottom	নিচ বরাবর
+Corner only	শুধু কোনা
+To the middle	মাঝ পর্যন্ত
+Up the side	পাশ বেয়ে উপরে
+Past the middle	মাঝের পরেও
+Pull a dragger from the edge and your apps open side by side, all running. Tap the plus to add one, and it keeps the place you give it. Tap a small app to make it large, pull it down to remove it, or hold it to pin it. Swipe the same way, press Back or swipe up to close.	এর যেকোনো হ্যান্ডেল টানুন, আপনার অ্যাপগুলো পাশাপাশি খোলে, সব চালু। প্লাস দিয়ে যোগ করুন: প্রতিটি আপনার দেওয়া জায়গায় থাকে। ছোট একটিতে ট্যাপ করুন বা সেগুলোর ওপর আঙুল বুলান, সেটি সামনে লাফিয়ে আসে; সরাতে নিচে টানুন, পিন করতে ধরে রাখুন। একই সোয়াইপে এটি আবার বন্ধ হয়, পেছনে যাওয়া আর ওপরে সোয়াইপেও। আপনি যেখানে ছিলেন সেখানেই ফেরেন।
+No app found	কোনো অ্যাপ পাওয়া যায়নি
+Calls	কল
+Who you're talking to and for how long.	কার সঙ্গে কতক্ষণ কথা বলছেন।
+Timers and stopwatches	টাইমার ও স্টপওয়াচ
+Music and videos	মিউজিক ও ভিডিও
+What's playing, with its picture.	যা চলছে, ছবিসহ।
+While your flashlight is on.	টর্চ চালু থাকলে।
+Charging	চার্জিং
+Your battery level for a moment when you plug in.	চার্জার লাগালে কিছুক্ষণ ব্যাটারির মাত্রা।
+Shows calls, timers, music, the flashlight and charging around the camera. Tap it for controls, and choose below what it shows.	কল, টাইমার, মিউজিক, টর্চ ও চার্জিং ক্যামেরার চারপাশে দেখা যায়। নিয়ন্ত্রণের জন্য ট্যাপ করুন আর কী দেখাবে তা নিচে বেছে নিন।
+Hold three fingers still until the screen dims, drag them over the area and lift them. Then save or share just that part.	স্ক্রিন আবছা না হওয়া পর্যন্ত তিন আঙুল স্থির রাখুন, জায়গাটির উপর টেনে আঙুল তুলুন। তারপর শুধু সেই অংশ সেভ বা শেয়ার করুন।
+Drag your fingers over the area	জায়গাটির উপর আঙুল টানুন
+More steps mean smaller changes with each press. Works right away.	বেশি ধাপে প্রতি চাপে ভলিউম কম বদলায়। সঙ্গে সঙ্গে কাজ করে।
+Never turn off	কখনও বন্ধ নয়
+Turns off after this long with nobody connected. Choose Never turn off to keep it on until you turn it off.	এতক্ষণ কেউ কানেক্ট না থাকলে বন্ধ হয়। "কখনও বন্ধ নয়" বেছে নিলে আপনি বন্ধ না করা পর্যন্ত চালু থাকে।
+Feeds	ফিড
+Your widgets and the Google feed, left and right	আপনার উইজেট ও Google ফিড, ডানে ও বাঁয়ে
+A page of your own widgets and the Google feed, one swipe from your home screen and lock screen. Use both, one of them or none.	আপনার নিজের উইজেটের একটি পাতা আর Google ফিড, হোম স্ক্রিন ও লক স্ক্রিন থেকে এক সোয়াইপ দূরে। দুটোই, একটি বা কোনোটিই নয়।
+Enable Widgets feed	উইজেট ফিড চালু করুন
+Enable Google feed	Google ফিড চালু করুন
+Without unlocking	আনলক ছাড়াই
+With both feeds on, they sit on opposite sides. Move one and the other changes sides too.	দুটি ফিড চালু থাকলে বিপরীত দুই পাশে থাকে। একটি সরালে অন্যটিও পাশ বদলায়।
+The Google feed takes the other side.	Google ফিড অন্য পাশে থাকে।
+The Google feed comes in from this side.	Google ফিড এই পাশ থেকে আসে।
+The Widgets feed comes in from this side.	উইজেট ফিড এই পাশ থেকে আসে।
+The Widgets feed comes in from this side, the Google feed from the other.	উইজেট ফিড এই পাশ থেকে আর Google ফিড অন্য পাশ থেকে আসে।
+To close a feed, swipe it back the way it came, go back or swipe up.	ফিড বন্ধ করতে যেদিক থেকে এসেছে সেদিকে সোয়াইপ করুন, পিছনে যান বা উপরে সোয়াইপ করুন।
+The Google feed stays ready in the background, so it slides in at once with nothing over your wallpaper.	Google ফিড ব্যাকগ্রাউন্ডে তৈরি থাকে, তাই ওয়ালপেপারের উপর কিছু ছাড়াই সঙ্গে সঙ্গে আসে।
+Stories and apps from the Google feed open right on the lock screen, in your default browser. Your Google account picture still asks you to unlock.	Google ফিডের খবর ও অ্যাপ লক স্ক্রিনেই আপনার ডিফল্ট ব্রাউজারে খোলে। আপনার Google অ্যাকাউন্টের ছবির জন্য আগে আনলক করতে হয়।
+Pull down at the top of the feed to search. Calculations, unit conversions and calls work right away. Opening an app still asks for your fingerprint.	সার্চ করতে ফিডের উপর থেকে নিচে টানুন। হিসাব, একক রূপান্তর ও কল সঙ্গে সঙ্গে কাজ করে। অ্যাপ খুলতে এখনও আঙুলের ছাপ লাগে।
+Tap an app to open it	খুলতে একটি অ্যাপে ট্যাপ করুন
+Keep widgets up to date	উইজেট হালনাগাদ রাখুন
+Widgets follow light and dark mode, stay visible while their app updates, and refresh when they're empty.	প্রতিটি উইজেট হালকা ও গাঢ় মোড অনুসরণ করে, তার অ্যাপ আপডেট হওয়ার সময় যা দেখায় তা ধরে রাখে এবং খালি হলে আবার চাওয়া হয়।
+Widgets	উইজেট
+Light mode	হালকা মোড
+Dark mode, widget too	গাঢ় মোড, উইজেটও
+Dark mode, widget stuck	গাঢ় মোড, উইজেট আটকে আছে
+Lights	আলো
+Door	দরজা
+Heating	হিটিং
+All new	সম্পূর্ণ নতুন
+The NEW Android Auto	নতুন Android Auto
+Google's new look for your car: edge-to-edge maps, widgets, light and dark themes, quick settings and a new Gemini.	Google-এর সম্পূর্ণ নতুন রূপ: প্রান্ত থেকে প্রান্ত পর্যন্ত ম্যাপ, উইজেট, হালকা ও গাঢ়, দ্রুত সেটিংস আর নতুন Gemini।
+Every app	সব অ্যাপ
+Any app in your car	গাড়িতে যেকোনো অ্যাপ
+Every app on your phone opens on your car's screen while you're parked, with its phone layout. Your phone stays free for something else. If you drive off, what you had open comes back when you park again.	গাড়ি থেমে থাকলে ফোনের প্রতিটি অ্যাপ ফোনের লেআউটেই গাড়ির স্ক্রিনে খোলে। আপনার ফোন অন্য কাজের জন্য খালি থাকে। গাড়ি চালানো শুরু করলে, যা খোলা ছিল তা আবার থামলে ফিরে আসে।
+My apps	আমার অ্যাপ
+The apps you choose get their own tab in your car. Needs Any app in your car.	আপনার বেছে নেওয়া অ্যাপ গাড়িতে নিজের ট্যাব পায়। "গাড়িতে যেকোনো অ্যাপ" লাগবে।
+Saved. Your car shows them right away.	সেভ হয়েছে। আপনার গাড়ি সঙ্গে সঙ্গে সেগুলো দেখায়।
+My phone in your car	গাড়িতে আমার ফোন
+Your whole phone on your car's screen, and you use it there by touch. It's called My phone, next to your apps. Needs Any app in your car.	আপনার পুরো ফোন গাড়ির স্ক্রিনে, আর সেখানেই ছুঁয়ে ব্যবহার করুন। এর নাম "আমার ফোন", আপনার অ্যাপের পাশে। "গাড়িতে যেকোনো অ্যাপ" লাগবে।
+Hide car apps	গাড়ির অ্যাপ লুকান
+Choose which apps to leave out of your car's app list, even Google's own.	গাড়ির অ্যাপ তালিকায় কী থাকবে না তা বেছে নিন, Google-এর নিজের আইটেমও।
+Saved. Your car shows it right away.	সেভ হয়েছে। আপনার গাড়ি সঙ্গে সঙ্গে তা দেখায়।
+Landscape apps	ল্যান্ডস্কেপ অ্যাপ
+The apps you choose start sideways in your car and fill its screen, even if they're made for a phone held upright. Needs Any app in your car.	বেছে নেওয়া অ্যাপ গাড়িতে আড়াআড়ি শুরু হয় ও স্ক্রিন ভরে দেয়, খাড়া ফোনের জন্য বানানো হলেও। "গাড়িতে যেকোনো অ্যাপ" লাগবে।
+Saved. It counts the next time you open the app in your car.	সেভ হয়েছে। পরেরবার গাড়িতে অ্যাপটি খুললে কাজ করবে।
+Pin apps	অ্যাপ পিন করুন
+Choose the small apps on your car's bar and put them in any order.	গাড়ির বারের ছোট অ্যাপ: বেছে নিন আর নিজের ক্রমে সাজান।
+Split view	স্প্লিট ভিউ
+Two apps side by side on your car's screen, with one tap. In your car you also make a pair by dropping one app on another. Needs Any app in your car.	এক ট্যাপে গাড়ির স্ক্রিনে পাশাপাশি দুটি অ্যাপ। গাড়িতে একটি অ্যাপ আরেকটির উপর ছেড়েও জোড়া বানানো যায়। "গাড়িতে যেকোনো অ্যাপ" লাগবে।
+Map card	ম্যাপ কার্ড
+Video while driving	চলার সময় ভিডিও
+In the car	গাড়িতে
+Hotspot in your car	গাড়িতে হটস্পট
+Turns on your phone's hotspot when Android Auto connects, and turns it off again when it disconnects.	Android Auto কানেক্ট হলে ফোনের হটস্পট চালু হয়, আর বিচ্ছিন্ন হলে আবার বন্ধ।
+Calls with Gemini	Gemini দিয়ে কল
+Say "Call" and a name, and your own phone app calls.	"কল করো" ও একটি নাম বলুন, আর আপনার নিজের ফোন অ্যাপ কল করে।
+YouTube	YouTube
+No corner, only its button or draggers	কোণ নয়, শুধু বোতাম বা হ্যান্ডেল
+Side draggers	পাশের হ্যান্ডেল
+They light up when you touch them. Pull one out, or just tap it, to open the Workspace.	ছুঁলে জ্বলে ওঠে। একটি টানুন আর ওয়ার্কস্পেস আঙুলের সঙ্গে বেরিয়ে আসে, বা শুধু ট্যাপ করুন।
+Side dragger position	পাশের হ্যান্ডেলের উচ্চতা
+Curved draggers	বাঁকা হ্যান্ডেল
+They follow the round bottom corners of your screen. Pull one out, or just tap it, to open the Workspace.	স্ক্রিনের নিচের গোল কোণ বরাবর থাকে। একটি টানুন আর ওয়ার্কস্পেস তার কোণ থেকে বড় হয়, বা শুধু ট্যাপ করুন।
+Dragger length	হ্যান্ডেলের দৈর্ঘ্য
+Dragger transparency	স্বচ্ছ হ্যান্ডেল
+Time left, or how long it's been running. Works with your Clock app.	বাকি সময়, বা কতক্ষণ ধরে চলছে। শুধু আপনার ঘড়ি অ্যাপ থেকে।
+Drag with the same fingers	একই আঙুলে টানুন
+After holding, keep your fingers down and drag up or down to mark the full width, as short or as tall as you like. Lift them when it fits.	ধরে রাখার পর আঙুল তুলবেন না: উপরে বা নিচে টানলে পুরো প্রস্থ চিহ্নিত হয়, যত কম বা বেশি উঁচু চান। ঠিক হলে তুলুন।
+Saves the picture as soon as you let go. Share, edit or delete it from the corner.	ছেড়ে দিলে ছবি নিজে থেকেই সেভ হয়। কোণ থেকে শেয়ার, এডিট বা মুছুন।
+Drag your fingers up or down	আঙুল উপরে বা নিচে টানুন
+Turn on The NEW Android Auto first.	আগে "নতুন Android Auto" চালু করুন।
+Set up Android Auto on your phone first.	আগে আপনার ফোনে Android Auto সেট আপ করুন।
+Approve it in LSPosed	LSPosed-এ অনুমোদন দিন
+It asks in a notification. Tap here if you don't see it.	এটি একটি বিজ্ঞপ্তিতে জিজ্ঞাসা করে। না দেখলে এখানে ট্যাপ করুন।
+Approve it in LSPosed's notification	LSPosed-এর বিজ্ঞপ্তিতে অনুমোদন দিন
+Android Auto isn't on this phone	এই ফোনে Android Auto নেই
+Tap to get it from the Play Store.	Play Store থেকে পেতে ট্যাপ করুন।
+The Play Store isn't on this phone.	এই ফোনে Play Store নেই।
+Waiting for you	আপনার অপেক্ষায়
+Not needed now	এখন দরকার নেই
+Contacts and calls for the Google app	Google অ্যাপের জন্য পরিচিতি ও কল
+That's all. No developer mode, no unknown sources, and nothing on your car changes.	এটুকুই। ডেভেলপার মোড নয়, অজানা উৎস নয়, আর আপনার গাড়িতে কিছুই বদলায় না।
+Both apps are live and take touches. They open while you're parked, and close when you drive off. Two navigation apps stay open.	দুটি অ্যাপই লাইভ এবং ছোঁয়ায় সাড়া দেয়। গাড়ি থেমে থাকলে খোলে, চললে বন্ধ হয়। দুটি নেভিগেশন অ্যাপ খোলা থাকে।
+An app only runs there while you're parked. When you drive off, the card shows what it plays instead.	অ্যাপ সেখানে শুধু গাড়ি থেমে থাকলে চলে। চলতে শুরু করলে কার্ড তার বদলে যা বাজছে তা দেখায়।
+The NEW look is there the next time your phone connects to your car.	পরেরবার ফোন গাড়ির সঙ্গে কানেক্ট হলে নতুন রূপ দেখা যাবে।
+Car widgets	গাড়ির উইজেট
+Pick up to 6 widgets for your car's screen	গাড়ির স্ক্রিনের জন্য ৬টি পর্যন্ত উইজেট বেছে নিন
+Android Auto settings	Android Auto-র সেটিংস
+Your cars, wireless and what shows on the screen	আপনার গাড়ি, ওয়্যারলেস আর স্ক্রিনে কী দেখাবে
+The first time, connect your phone to your car and follow the steps on both screens.	প্রথমবার ফোন গাড়ির সঙ্গে কানেক্ট করুন আর দুই স্ক্রিনের ধাপগুলো অনুসরণ করুন।
+Android Auto	Android Auto
+Your phone on your car's screen	গাড়ির স্ক্রিনে আপনার ফোন
+The small apps on your car's bar, in your order.	গাড়ির বারের ছোট অ্যাপ, আপনার ক্রমে।
+Two apps side by side. Drag the divider, or tap the arrows to swap them.	পাশাপাশি দুটি অ্যাপ। বিভাজক টানুন, বা জায়গা বদলাতে তীরে ট্যাপ করুন।
+The card next to the map, with what you want in it.	ম্যাপের পাশের কার্ড, তাতে আপনি যা চান।
+Get the NEW Android Auto! Google's all-new look for your car, on your phone today.	নতুন Android Auto নিন! আপনার গাড়ির জন্য Google-এর সম্পূর্ণ নতুন রূপ, আজই আপনার ফোনে।
+Drop it on another app to open them side by side	পাশাপাশি খুলতে আরেকটি অ্যাপের উপর ছাড়ুন
+Twelve of them fit. Remove one in Pixel Suite first.	বারোটি ধরে। আগে Pixel Suite-এ একটি সরান।
+That didn't work. Try again.	কাজ হয়নি। আবার চেষ্টা করুন।
+It's in My apps	এটি "আমার অ্যাপ"-এ আছে
+New pair	নতুন জোড়া
+Your pinned apps. Hold one to move it, tap an app below to pin it.	আপনার পিন করা অ্যাপ। সরাতে একটি ধরে রাখুন, পিন করতে নিচের অ্যাপে ট্যাপ করুন।
+Tap an app below to pin it	পিন করতে নিচের একটি অ্যাপে ট্যাপ করুন
+Car apps	গাড়ির অ্যাপ
+Your phone's apps	আপনার ফোনের অ্যাপ
+Turn on Any app in your car first	আগে "গাড়িতে যেকোনো অ্যাপ" চালু করুন
+Two apps	দুটি অ্যাপ
+Phone app	ফোনের অ্যাপ
+Car app	গাড়ির নিজস্ব অ্যাপ
+Six apps fit on the bar. Take one off first.	বারে ছয়টি অ্যাপ ধরে। আগে একটি সরান।
+Your car's screen. Every option below shows on it.	আপনার গাড়ির স্ক্রিন। নিচের প্রতিটি বিকল্প এতে দেখা যায়।
+Your car's screen	আপনার গাড়ির স্ক্রিন
+Android Auto is off	Android Auto বন্ধ আছে
+Pick an app	একটি অ্যাপ বেছে নিন
+No favorite contacts yet	এখনও কোনো প্রিয় পরিচিতি নেই
+Parked	থেমে আছে
+Driving	চলছে
+My phone	আমার ফোন
+The hotspot turns on with your car	হটস্পট গাড়ির সঙ্গে চালু হয়
+The hotspot stays as it is	হটস্পট যেমন আছে তেমনই থাকে
+You have these two already	এই দুটি আপনার আগে থেকেই আছে
+Twelve pairs fit. Remove one first.	বারোটি জোড়া ধরে। আগে একটি সরান।
+Recents	সাম্প্রতিক
+Turn on Android Auto to start.	শুরু করতে Android Auto চালু করুন।
+The first tab is what the dots open.	বিন্দুগুলো প্রথম ট্যাব খোলে।
+The keyboard keeps this size in your car.	কীবোর্ড গাড়িতে এই আকারেই থাকে।
+Drop it where you want it.	যেখানে চান ছাড়ুন।
+Let go to open them side by side.	পাশাপাশি খুলতে ছেড়ে দিন।
+Drop it on the screen to bring it back.	ফিরিয়ে আনতে স্ক্রিনে ছাড়ুন।
+Drop it on the screen to add it.	যোগ করতে স্ক্রিনে ছাড়ুন।
+Drop it down here to add it to My apps.	"আমার অ্যাপ"-এ যোগ করতে এখানে নিচে ছাড়ুন।
+Drop it anywhere, or down here to hide it.	যেকোনো জায়গায় ছাড়ুন, বা লুকাতে এখানে নিচে।
+Drop it anywhere, or down here to remove it.	যেকোনো জায়গায় ছাড়ুন, বা সরাতে এখানে নিচে।
+Let go to hide it from your car.	গাড়ি থেকে লুকাতে ছেড়ে দিন।
+Let go to remove it.	সরাতে ছেড়ে দিন।
+Let go to bring it back.	ফিরিয়ে আনতে ছেড়ে দিন।
+Let go to add it.	যোগ করতে ছেড়ে দিন।
+Drag the divider, or tap the arrows to swap the two.	বিভাজক টানুন, বা দুটির জায়গা বদলাতে তীরে ট্যাপ করুন।
+Your favorite contacts. Hold one to move it.	আপনার প্রিয় পরিচিতি। সরাতে একটি ধরে রাখুন।
+Drag the keyboard's upper corners to resize it.	আকার বদলাতে কীবোর্ডের উপরের কোণ টানুন।
+Tap the app to see the keyboard.	কীবোর্ড দেখতে অ্যাপে ট্যাপ করুন।
+Apps close when you drive off. Navigation stays open.	গাড়ি চললে অ্যাপ বন্ধ হয়। নেভিগেশন খোলা থাকে।
+Hold an app or a tab to move it. Drop an app down here to hide it.	সরাতে অ্যাপ বা ট্যাব ধরে রাখুন। লুকাতে অ্যাপ এখানে নিচে ছাড়ুন।
+Hidden from your car. Tap an app to bring it back.	গাড়ি থেকে লুকানো। ফিরিয়ে আনতে অ্যাপে ট্যাপ করুন।
+Tap an app to add it, or hold it and drag it where you want it.	যোগ করতে অ্যাপে ট্যাপ করুন, বা ধরে রেখে যেখানে চান টানুন।
+Hold an app on the screen and drop it here to add it to My apps.	"আমার অ্যাপ"-এ যোগ করতে স্ক্রিনে একটি অ্যাপ ধরে এখানে ছাড়ুন।
+Your apps. Hold one on the screen and drop it here to add it.	আপনার অ্যাপ। যোগ করতে স্ক্রিনে একটি ধরে এখানে ছাড়ুন।
+Car apps opens first	আগে "গাড়ির অ্যাপ" খোলে
+My apps opens first	আগে "আমার অ্যাপ" খোলে
+All apps opens first	আগে "সব অ্যাপ" খোলে
+Opens when you're parked	গাড়ি থেমে থাকলে খোলে
+Closed while you drive	গাড়ি চালানোর সময় বন্ধ
+Nothing is playing	কিছু চলছে না
+New	নতুন
+Text	লেখা
+On your car's bar	আপনার গাড়ির বারে
+One tap away, on the left side	বাম দিকে, এক ট্যাপেই
+Remove this pair	এই জোড়া সরান
+Tap again to remove it	সরাতে আবার ট্যাপ করুন
+Two apps side by side in your car. Pick a pair, or make a new one.	গাড়িতে পাশাপাশি দুটি অ্যাপ। একটি জোড়া বেছে নিন, বা নতুন বানান।
+Your pairs	আপনার জোড়া
+Pick two apps	দুটি অ্যাপ বেছে নিন
+Change an app	অ্যাপ বদলান
+This pair	এই জোড়া
+Open My phone on your car's screen.	গাড়ির স্ক্রিনে "আমার ফোন" খুলুন।
+Turn on My phone in Pixel Suite.	Pixel Suite-এ "আমার ফোন" চালু করুন।
+These two apps aren't together anymore.	এই দুটি অ্যাপ আর একসঙ্গে নেই।
+Open it on your car's screen.	এটি গাড়ির স্ক্রিনে খুলুন।
+Open again	আবার খুলুন
+Android Auto's own	Android Auto-র নিজস্ব
+Your music app, as always	আপনার গানের অ্যাপ, সবসময়ের মতো
+What's playing on your phone	আপনার ফোনে যা চলছে
+Its picture, title and buttons, from any app	যেকোনো অ্যাপের ছবি, শিরোনাম ও বোতাম
+An app	একটি অ্যাপ
+Runs in the card while you're parked	গাড়ি থেমে থাকলে কার্ডে চলে
+What the card next to the map shows.	ম্যাপের পাশের কার্ড যা দেখায়।
+From which app	কোন অ্যাপ থেকে
+Which app	কোন অ্যাপ
+Any app	যেকোনো অ্যাপ
+Gemini no longer opens with a swipe from the corner you use here. Everywhere else it works as usual.	এখানে যে কোণ ব্যবহার করেন সেখান থেকে সোয়াইপে Gemini আর খোলে না। বাকি সব জায়গায় আগের মতোই কাজ করে।
+Sets	সেট
+Set 2	সেট ২
+Set 3	সেট ৩
+Set 4	সেট ৪
+Set 5	সেট ৫
+Set 6	সেট ৬
+Your sets	আপনার সেট
+Opens from	যেখান থেকে খোলে
+Draggers	হ্যান্ডেল
+Swipe from a corner	কোনা থেকে সোয়াইপ
+Work	কাজ
+Different apps for work, home or anything else	কাজ, বাড়ি বা অন্য কিছুর জন্য আলাদা অ্যাপ
+Your apps side by side, in sets with their own name	আপনার অ্যাপ পাশাপাশি, নিজের নামের সেটে
+Your apps side by side, one swipe away.	আপনার অ্যাপ পাশাপাশি, মাত্র এক সোয়াইপ দূরে।
+A name and apps for each one, and what opens it.	প্রতিটির নাম ও অ্যাপ, আর কী দিয়ে খোলে।
+Tap an app to open it large. Hold it to move it.	বড় করে খুলতে অ্যাপে ট্যাপ করুন। সরাতে ধরে রাখুন।
+Add an app below	নিচে থেকে অ্যাপ যোগ করুন
+The app you tap opens here	আপনি যে অ্যাপে ট্যাপ করবেন তা এখানে খুলবে
+Remove this set	এই সেট সরান
+Four apps fit. Take one out first.	চারটি অ্যাপ ধরে। আগে একটি বের করুন।
+Six sets fit. Remove one first.	ছয়টি সেট রাখা যায়। আগে একটি সরান।
+Left dragger	বাঁ হ্যান্ডেল
+Right dragger	ডান হ্যান্ডেল
+Left curve	বাঁ বাঁক
+Right curve	ডান বাঁক
+Quick settings button	কুইক সেটিংস বোতাম
+The sets of your Workspace. Pick one, or make a new one.	আপনার ওয়ার্কস্পেসের সেট। একটি বেছে নিন বা নতুন তৈরি করুন।
+Name of this set. Tap to change it.	এই সেটের নাম। বদলাতে ট্যাপ করুন।
+New set	নতুন সেট
+Pick your favorites and they get their own tab in your car.	আপনার বেছে নেওয়া অ্যাপ গাড়িতে নিজের ট্যাব পায়।
+Use your whole phone on your car's screen, by touch. You'll find it next to your apps as My phone.	আপনার পুরো ফোন গাড়ির স্ক্রিনে, আর সেখানেই ছুঁয়ে ব্যবহার করুন। এর নাম "আমার ফোন", আপনার অ্যাপের পাশে।
+The apps you pick open sideways and fill your car's screen, even ones made for upright phones.	বেছে নেওয়া অ্যাপ গাড়িতে আড়াআড়ি শুরু হয় ও স্ক্রিন ভরে দেয়, খাড়া ফোনের জন্য বানানো হলেও।
+Open two apps side by side with one tap. You can also make a pair in your car: just drop one app on another.	এক ট্যাপে গাড়ির স্ক্রিনে পাশাপাশি দুটি অ্যাপ। গাড়িতে একটি অ্যাপ আরেকটির উপর ছেড়েও জোড়া বানানো যায়।
+Show more than your music app next to the map: whatever's playing on your phone, or any app you like.	ম্যাপের পাশের কার্ড গানের অ্যাপের বদলে আপনার পছন্দ দেখায়: ফোনে যা চলছে, বা যেকোনো অ্যাপ।
+Open any app from your phone on your car's screen while you're parked. It closes when you drive off and comes back when you park again. Swipe left or right to switch tabs.	গাড়ি থেমে থাকলে ফোনের প্রতিটি অ্যাপ ফোনের লেআউটেই গাড়ির স্ক্রিনে খোলে। গাড়ি চালানো শুরু করলে, যা খোলা ছিল তা আবার থামলে ফিরে আসে। ট্যাব বদলাতে বাঁ বা ডান দিকে সোয়াইপ করুন।
+Apps in your car	আপনার গাড়িতে অ্যাপ
+Turned on for you	আপনার জন্য নিজে থেকেই চালু
+Nothing to set here. These turn on by themselves when an option above needs them.	এখানে কিছু সেট করতে হবে না। উপরের কোনো অপশনের দরকার হলে এগুলো নিজে থেকেই চালু হয়।
+LSPosed asks you once. Tap Approve.	LSPosed একবার জিজ্ঞেস করবে। Approve-এ ট্যাপ করুন।
+So you can say "Call" and a name to Gemini.	যাতে আপনি Gemini-কে "কল করো" আর একটি নাম বলতে পারেন।
+Only with Hotspot in your car.	শুধু "গাড়িতে হটস্পট"-এর সঙ্গে।
+Use it at your own risk	নিজ দায়িত্বে ব্যবহার করুন
+RovianDev isn't responsible for any damage, accident or fine it may cause. If you turn it on, you're responsible.	এর কারণে কোনো ক্ষতি, দুর্ঘটনা বা জরিমানা হলে RovianDev দায়ী নয়। আপনি চালু করলে দায়িত্ব আপনার।
+Turn on Video while driving?	"চলার সময় ভিডিও" চালু করবেন?
+Apps on your car's screen stay on while you drive, videos too. Please drive safely.	গাড়ি চালানোর সময়েও গাড়ির স্ক্রিনের অ্যাপগুলো চালু থাকে, ভিডিওসহ। অনুগ্রহ করে নিরাপদে গাড়ি চালান।
+Back button above the dots	বিন্দুগুলোর উপরে ফিরে যাওয়ার বোতাম
+Adds a Back button to your car's bar, right above the dots. It works like Back on your phone.	আপনার গাড়ির বারে বিন্দুগুলোর ঠিক উপরে ফিরে যাওয়ার বোতাম, আপনার ফোনের অ্যাপের জন্য। এটি ফোনের ফিরে যাওয়ার মতোই কাজ করে।
+Maps next to another app	অন্য অ্যাপের পাশে Maps
+While you navigate, Maps keeps its map on your car's screen.	নেভিগেশনের সময় Maps আপনার গাড়ির স্ক্রিনে তার ম্যাপ রেখে দেয়।
+So it keeps its map next to another app.	যাতে অন্য অ্যাপের পাশেও তার ম্যাপ থাকে।
+Fast app list in your car	আপনার গাড়িতে দ্রুত অ্যাপ তালিকা
+Steady picture in your car	আপনার গাড়িতে স্থির ছবি
+Always show the buttons	বোতাম সবসময় থাকে
+Back and the dots stay on your car's screen, even over full-screen videos.	ভিডিও পুরো স্ক্রিনে থাকলেও ব্যাক বোতাম আর বিন্দুগুলো আপনার গাড়ির স্ক্রিন থেকে কখনও সরে না।
+They stay, in full screen too	পুরো স্ক্রিনেও এগুলো থাকে
+In full screen they go away	পুরো স্ক্রিনে এগুলো সরে যায়
+Drop on another app to pair, or on the bin to remove	জোড়া করতে অন্য অ্যাপের ওপর ছাড়ুন, বা সরাতে বিনে ফেলুন
+Could not remove this shortcut	এই শর্টকাটটি সরানো যায়নি
+Drag either corner for width or the middle handle for height.	প্রস্থের জন্য যেকোনো কোণা বা উচ্চতার জন্য মাঝের হ্যান্ডেল টানুন।
+Car keyboard	গাড়ির কীবোর্ড
+A keyboard made for your car, with your Gboard languages and colors	আপনার Gboard ভাষা, থিম এবং ফ্রি ড্র্যাগার সহ আলাদা গাড়ির কীবোর্ড
+A keyboard made for your car's screen, with your Gboard languages, and the size and look you like.	আপনার গাড়ির স্ক্রিনের জন্য আলাদা কীবোর্ড, Gboard ভাষা, থিম এবং ফ্রি ড্র্যাগার সহ।
+Only appears on your car screen. Your phone keyboard stays untouched, and your enabled Gboard languages sync automatically.	শুধুমাত্র আপনার গাড়ির স্ক্রিনে দেখা যায়। ফোনের কীবোর্ড অপরিবর্তিত থাকে এবং Gboard ভাষা স্বয়ংক্রিয়ভাবে সিঙ্ক হয়।
+Choose how your car keyboard looks and works.	আপনার আলাদা Android Auto গাড়ির কীবোর্ড কাস্টমাইজ করুন।
+Appearance	চেহারা
+System accent color	সিস্টেম অ্যাকসেন্ট রঙ
+Uses your phone's colors	আপনার ফোনের ডায়নামিক থিম অনুসরণ করে
+Background	ব্যাকগ্রাউন্ড
+Glass	গ্লাস
+Key shape	কী-এর আকার
+Sharp	শার্প
+Pill	পিল
+Key borders	কী বর্ডার
+Size and draggers	আকার ও ড্র্যাগার
+Letters and icons	অক্ষর ও আইকন
+Corners	কোণগুলো
+Free position	ফ্রি অবস্থান
+Drag the keyboard anywhere on your car screen	কীবোর্ডটি আপনার গাড়ির স্ক্রিনের যেকোনো জায়গায় টেনে আনুন
+Reset size and position	আকার ও অবস্থান রিসেট করুন
+Keyboard size and position reset	কীবোর্ডের আকার ও অবস্থান রিসেট হয়েছে
+Typing and layout	টাইপিং ও লেআউট
+Number row	সংখ্যা সারি
+Always show 1–0 above the letters	সর্বদা অক্ষরের উপরে 1–0 দেখান
+Key pop-ups	কী পপ-আপ
+Haptic feedback	হ্যাপটিক ফিডব্যাক
+Languages from Gboard	Gboard-এর ভাষাসমূহ
+Manage languages in Gboard	Gboard-এ ভাষা পরিচালনা করুন
+Your car keyboard uses every language you turn on in Gboard	আপনার গাড়ির কীবোর্ড Gboard-এ চালু করা প্রতিটি ভাষা অনুসরণ করে
+Open Gboard settings to manage languages.	ভাষা পরিচালনা করতে Gboard সেটিংস খুলুন।
+Tap keys to test	পরীক্ষা করতে কী চাপুন
+Tap to open keyboard	কীবোর্ড খুলতে ট্যাপ করুন
+Type on the keys to test	পরীক্ষা করতে কী-গুলোতে টাইপ করুন
+Drag any corner or handle to resize, or type to test.	আকার বদলাতে যেকোনো কোণ বা হ্যান্ডেল টানুন, অথবা পরীক্ষা করতে টাইপ করুন।
+Patreon sign-in	Patreon সাইন-ইন
+No favorites in your dialer yet. Hold the search bar to add contacts	আপনার ডায়ালারে এখনও কোনো পছন্দের পরিচিতি নেই। পরিচিতি যোগ করতে সার্চ বার ধরে রাখুন
+No junk on YouTube	YouTube-এ বাজে জিনিস নয়
+Hides Shorts and community posts with their photos, polls and comments, so only videos and playlists are left. YouTube restarts when you change this. Supports both YouTube & Morphe YouTube.	Shorts এবং ছবি, পোল ও মন্তব্যসহ কমিউনিটি পোস্ট লুকায়, তাই শুধু ভিডিও ও প্লেলিস্ট থাকে। এটি বদলালে YouTube আবার চালু হয়। YouTube ও Morphe YouTube দুটোতেই কাজ করে।
+Only with No junk on YouTube. Supports both YouTube & Morphe YouTube.	শুধু "YouTube-এ বাজে জিনিস নয়" চালু থাকলে। YouTube ও Morphe YouTube দুটোতেই কাজ করে।
+Lock the slider	স্লাইডার লক করুন
+Unlock Pixel Suite	Pixel Suite আনলক করুন
+Where did you join?	আপনি কোথায় যোগ দিয়েছিলেন?
+Sign in the same way, and everything unlocks.	একইভাবে সাইন ইন করুন, সবকিছু আনলক হয়ে যাবে।
+Both unlock everything. Choose where you'd like to join.	দুটোতেই সবকিছু আনলক হয়। কোথায় যোগ দিতে চান তা বেছে নিন।
+Already a member? Unlock	আগে থেকেই সদস্য? আনলক করুন
+Choose your plan	আপনার প্ল্যান বেছে নিন
+On the page, tap Join and choose Pay annually or Pay monthly.	পেজে Join ট্যাপ করে বার্ষিক বা মাসিক পেমেন্ট বেছে নিন।
+Unlock your membership	আপনার সদস্যপদ আনলক করুন
+Enter your code	আপনার কোড লিখুন
+Check your inbox and Junk/Spam folder. No code? Make sure it's the address you joined with.	ইনবক্স ও স্প্যাম ফোল্ডার দেখুন। কোড নেই? ঠিকানাটি যোগ দেওয়ার সময়ের কিনা দেখুন।
+Send code	কোড পাঠান
+Send a new code	নতুন কোড পাঠান
+1 month free	১ মাস ফ্রি
+{0} months free	{0} মাস ফ্রি
+Save {0}%	{0}% সাশ্রয়
+Yearly	বার্ষিক
+Monthly	মাসিক
+a year	প্রতি বছর
+a month	প্রতি মাসে
+Only {0} a month	মাসে মাত্র {0}
+Cancel anytime	যেকোনো সময় বাতিল করুন
+Join or sign in	যোগ দিন বা সাইন ইন করুন
+See the plans	প্ল্যান দেখুন
+Sign in with Buy Me a Coffee	Buy Me a Coffee দিয়ে সাইন ইন করুন
+Member ✓	সদস্য ✓
+Member verified	সদস্যপদ যাচাই হয়েছে
+Account	অ্যাকাউন্ট
+Thank you for supporting Pixel Suite. Everything is unlocked.	Pixel Suite-কে সমর্থনের জন্য ধন্যবাদ। সবকিছু আনলক হয়েছে।
+Join on Patreon or Buy Me a Coffee to unlock everything, and thank you for keeping the project alive. 💙	সবকিছু আনলক করতে Patreon বা Buy Me a Coffee-তে যোগ দিন, আর প্রকল্পটিকে বাঁচিয়ে রাখার জন্য ধন্যবাদ। 💙
+Sign-in expired. Please sign in again.	সাইন-ইনের মেয়াদ শেষ। আবার সাইন ইন করুন।
+The code is incorrect or expired. Request a new code.	কোডটি ভুল বা মেয়াদোত্তীর্ণ। নতুন কোড নিন।
+This membership is no longer active.	এই সদস্যপদ আর সক্রিয় নেই।
+Couldn’t send the email. Please try again in a minute.	ইমেল পাঠানো যায়নি। এক মিনিট পরে আবার চেষ্টা করুন।
+Members unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+ and Gboard+, the Ad Blocker and VPN, Pixel dialer with call recording and an ad-free Google feed. Every bit of support goes straight back into the app: keeping up with Android and Google app updates, fixing what they break, and building new features.	সদস্যরা গাড়িতে যেকোনো অ্যাপসহ নতুন Android Auto, Widgets feed, Pixel search, Chrome+ ও Gboard+, বিজ্ঞাপন ব্লকার ও VPN, কল রেকর্ডিংসহ Pixel dialer এবং বিজ্ঞাপনমুক্ত Google ফিড আনলক করেন। সব সমর্থন সরাসরি অ্যাপে ফেরে: Android ও Google অ্যাপের আপডেটের সঙ্গে তাল মেলানো, যা ভাঙে তা ঠিক করা এবং নতুন ফিচার বানানো।
+Unlock the NEW Android Auto with any app in your car, Widgets feed, Pixel search, Chrome+, Gboard+, the Ad Blocker, VPN, call recording and an ad-free Google feed.	গাড়িতে যেকোনো অ্যাপসহ নতুন Android Auto, Widgets feed, Pixel search, Chrome+, Gboard+, বিজ্ঞাপন ব্লকার, VPN, কল রেকর্ডিং এবং বিজ্ঞাপনমুক্ত Google ফিড আনলক করুন।
+Upgrade to yearly	বার্ষিক প্ল্যানে আপগ্রেড করুন
+Only for members: pay for {0} months, get {1}.	শুধু সদস্যদের জন্য: {0} মাসের দাম দিন, {1} মাস পান।
+On Patreon, choose Annual and confirm. We add the extra month for you.	Patreon-এ বার্ষিক পেমেন্ট বেছে নিয়ে নিশ্চিত করুন। বাড়তি মাসটি আমরা যোগ করে দেব।
+for {0} months	{0} মাসের জন্য
+Yearly member ✓	বার্ষিক সদস্য ✓
+Unsafe versions	অনিরাপদ সংস্করণ
+Some features may not work with these versions. Tap the green one to get the version that was tested.	এই সংস্করণগুলোতে কিছু ফিচার কাজ নাও করতে পারে। পরীক্ষিত সংস্করণ পেতে সবুজটিতে ট্যাপ করুন।
+Join the members' Telegram	সদস্যদের টেলিগ্রামে যোগ দিন
+Opening Telegram…	টেলিগ্রাম খোলা হচ্ছে…
+Install Telegram first.	আগে টেলিগ্রাম ইনস্টল করুন।
+The members' Telegram opens soon.	সদস্যদের টেলিগ্রাম শীঘ্রই খুলবে।
+This group is for members.	এই গ্রুপটি সদস্যদের জন্য।
+Sign in again, then try once more.	আবার সাইন ইন করে চেষ্টা করুন।
+Your membership couldn't be checked. Try again shortly.	আপনার সদস্যপদ যাচাই করা যায়নি। একটু পরে আবার চেষ্টা করুন।
+Try again in an hour.	এক ঘণ্টা পরে আবার চেষ্টা করুন।
+Member since {0}	{0} থেকে সদস্য
+Renews on {0}	{0} তারিখে নবায়ন হবে
+Paid until {0}	{0} পর্যন্ত পরিশোধিত
+If you stop, you get 1 more month for free.	বন্ধ করলে আরও ১ মাস বিনামূল্যে পাবেন।
+Monthly or yearly	মাসিক বা বার্ষিক
+One plan, everything unlocked	এক প্ল্যানেই সব আনলক
+Prefer to pay yearly? {0} a year on Buy Me a Coffee	বার্ষিক দিতে চান? Buy Me a Coffee-তে বছরে {0}
+Don't share your code with anyone. It also works on a new phone, and using it signs you out on your other phones.	আপনার কোড কারও সাথে শেয়ার করবেন না। এটি নতুন ফোনেও কাজ করে, আর ব্যবহার করলে অন্য ফোনগুলো থেকে আপনি সাইন আউট হয়ে যাবেন।
+Use an email address instead	বরং ইমেল ঠিকানা ব্যবহার করুন
+Enter the email address you joined with on Buy Me a Coffee, or your exclusive code.	Buy Me a Coffee-তে যে ইমেল দিয়ে যোগ দিয়েছেন সেটি বা আপনার নিজস্ব কোড লিখুন।
+Check your exclusive code and try again.	আপনার নিজস্ব কোডটি দেখে আবার চেষ্টা করুন।
+Code found	কোড পাওয়া গেছে
+Do you want to sign in?	সাইন ইন করতে চান?
+Sign in	সাইন ইন

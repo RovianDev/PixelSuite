@@ -72,7 +72,7 @@ final class AdBlockerPage {
     }
     private static String name(int level){return level==0?"No filtering":level==1?"Basic":level==3?"Complete":"Optimal";}
     private void render(){
-        status.setText(I18n.cs(PatronAccess.unlocked()?"Included with your Patreon unlock":"Unlock ad blocking with Patreon"));
+        status.setText(I18n.cs(PatronAccess.unlocked()?"Included with your membership":"Unlock ad blocking with a membership"));
         website.setFocusable(PatronAccess.unlocked());website.setFocusableInTouchMode(PatronAccess.unlocked());
         if(!busy)count.setText(I18n.cs(data.count()+" website"+(data.count()==1?"":"s")+" with custom settings"));
         defaultRow.setText(I18n.cs(name(data.defaultLevel)+"\nDefault for all websites"));

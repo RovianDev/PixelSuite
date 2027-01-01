@@ -83,6 +83,7 @@ final class Defaults {
 
     static void decide() {
         try {
+            Context c = (Context) Class.forName("android.app.ActivityThread").getMethod("currentApplication").invoke(null); String known = c == null ? null : Settings.Secure.getString(c.getContentResolver(), KEY); if (OLD.equals(known) || NEW.equals(known)) { remember(OLD.equals(known)); return; }
             List<String> got = Root.run("settings get secure " + KEY);
             if (got == null) return;
             String v = got.isEmpty() ? "" : got.get(0).trim();

@@ -194,7 +194,7 @@ final class SearchDock extends View implements Choreographer.FrameCallback {
     }
 
     boolean widget;
-    private static final java.util.WeakHashMap<View, SearchDock> WIDGETS = new java.util.WeakHashMap<View, SearchDock>();
+    private static final OwnMap<View, SearchDock> WIDGETS = new OwnMap<View, SearchDock>();
 
     private static void installWidget() {
         try {
@@ -751,13 +751,20 @@ final class SearchDock extends View implements Choreographer.FrameCallback {
         final Paint fill = new Paint(Paint.ANTI_ALIAS_FLAG), text = new Paint(Paint.ANTI_ALIAS_FLAG), image = new Paint(Paint.ANTI_ALIAS_FLAG);
         final String letter; Bitmap bitmap; final Matrix m = new Matrix();
         Avatar(final Context c, PixelSearch.Slot s, int ink) {
-            String name = s.label.trim();
+            final String name = s.label.trim(), number = contactNumber(s);
             letter = name.isEmpty() ? "#" : name.substring(0, name.offsetByCodePoints(0, 1)).toUpperCase();
             fill.setColor(PixelSearch.mix(ink, Color.TRANSPARENT, 0.75f));
             text.setColor(ink); text.setTextAlign(Paint.Align.CENTER); text.setFakeBoldText(true);
-            final String id = contactId(s);
-            if (id != null) new Thread(new Runnable() { public void run() {
-                try (InputStream in = c.getContentResolver().openInputStream(Uri.parse("content://" + PixelSearch.AUTHORITY + "/photo/" + id))) {
+            this.c = c; this.name = name; this.number = number; id = contactId(s);
+            load();
+        }
+
+        private final Context c; private final String id, name, number; private long asked;
+        void load() {
+            if (id == null) return;
+            asked = android.os.SystemClock.uptimeMillis();
+            new Thread(new Runnable() { public void run() {
+                try (InputStream in = c.getContentResolver().openInputStream(Uri.parse("content://" + PixelSearch.AUTHORITY + "/photo/" + id).buildUpon().appendQueryParameter("number", number).appendQueryParameter("name", name).build())) {
                     final Bitmap b = BitmapFactory.decodeStream(in);
                     if (b != null) MAIN.post(new Runnable() { public void run() { bitmap = b; image.setShader(new BitmapShader(b, Shader.TileMode.CLAMP, Shader.TileMode.CLAMP)); invalidateSelf(); } });
                 } catch (Throwable ignored) { }
@@ -772,6 +779,7 @@ final class SearchDock extends View implements Choreographer.FrameCallback {
                 c.drawCircle(b.exactCenterX(), b.exactCenterY(), r, image);
                 return;
             }
+            if (id != null && android.os.SystemClock.uptimeMillis() - asked > 15000) load();
             c.drawCircle(b.exactCenterX(), b.exactCenterY(), r, fill);
             text.setTextSize(r * 1.05f);
             c.drawText(letter, b.exactCenterX(), b.exactCenterY() - (text.descent() + text.ascent()) / 2, text);
@@ -1162,6 +1170,12 @@ final class SearchDock extends View implements Choreographer.FrameCallback {
     }
 
     @Override protected void onAttachedToWindow() { super.onAttachedToWindow(); blur = null; }
+
+    @Override protected void onWindowVisibilityChanged(int v) {
+        super.onWindowVisibilityChanged(v);
+        if (v != VISIBLE || zones == null) return;
+        for (Zone z : zones) if (z.icon instanceof Avatar && ((Avatar) z.icon).bitmap == null) { invalidate(); return; }
+    }
 
     RectF shell() { return shell; }
 

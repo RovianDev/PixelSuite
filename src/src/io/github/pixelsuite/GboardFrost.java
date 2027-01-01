@@ -27,7 +27,7 @@ final class GboardFrost {
     private GboardFrost() { }
     static final String KEY = "pixelsuite_gboard_frost";
     private static final Handler MAIN = new Handler(Looper.getMainLooper());
-    private static final Map<View, Glass> GLASS = new WeakHashMap<View, Glass>();
+    private static final OwnMap<View, Glass> GLASS = new OwnMap<View, Glass>();
     private static final Map<Drawable, Boolean> CLEARED = new WeakHashMap<Drawable, Boolean>();
     private static final Map<Drawable, Boolean> IGNORES = new WeakHashMap<Drawable, Boolean>();
     private static boolean sInstalled;
@@ -52,6 +52,9 @@ final class GboardFrost {
                 } catch (Throwable ignored) { }
             }
         });
+
+        for (final String m : new String[] { "requestHideSelf", "onFinishInputView", "onWindowHidden", "onStartInputView" }) Xp.hookAllMethods(InputMethodService.class, m, new Xp.Callback() { @Override protected void beforeHookedMethod(Xp.Param p) { sign((InputMethodService) p.thisObject, m, !m.equals("onStartInputView")); } });
+        try { Class<?> impl = Class.forName("android.inputmethodservice.InputMethodService$InputMethodImpl"); for (final java.lang.reflect.Method m : impl.getDeclaredMethods()) if (m.getName().contains("SoftInput")) Xp.hookAllMethods(impl, m.getName(), new Xp.Callback() { @Override protected void beforeHookedMethod(Xp.Param p) { try { sign((InputMethodService) Xp.getObjectField(p.thisObject, "this$0"), m.getName(), m.getName().startsWith("hide")); } catch (Throwable t) { Health.caught(t); } } }); } catch (Throwable t) { Health.caught(t); }
         Xp.hookAllMethods(InputMethodService.class, "showWindow", new Xp.Callback() {
             @Override protected void afterHookedMethod(Xp.Param p) {
                 final InputMethodService ims = (InputMethodService) p.thisObject;
@@ -59,6 +62,65 @@ final class GboardFrost {
                 MAIN.post(new Runnable() { public void run() { try { apply(ims); } catch (Throwable t) { } } });
             }
         });
+    }
+
+    private static final String LEAVES = "io.github.roviandev.KEYBOARD_LEAVES"; private static boolean sListens;
+    private static void listen(final InputMethodService ims) {
+        if (sListens) return; sListens = true;
+        try {
+            android.os.HandlerThread beside = new android.os.HandlerThread("KeyboardStill"); beside.start();
+            Context.class.getMethod("registerReceiver", android.content.BroadcastReceiver.class, android.content.IntentFilter.class, String.class, Handler.class, int.class).invoke(ims.getApplicationContext(), new android.content.BroadcastReceiver() { @Override public void onReceive(Context c, android.content.Intent i) {
+                KeyStill s = KeyStill.of(i); long at = i.getLongExtra("at", 0); if (i.getBooleanExtra("later", false)) { sSettled = s; sSettledAt = at; } else { if (i.getBooleanExtra("away", false)) sLeaving = s; else sComing = s; sStillAt = at; } MAIN.postAtFrontOfQueue(new Runnable() { public void run() { synchronized (OPEN) { for (Glass g : OPEN.keySet()) { g.invalidateSelf(); g.decor.invalidate(); } } } }); } }, new android.content.IntentFilter(STILL), "android.permission.INJECT_EVENTS", new Handler(beside.getLooper()), 2);
+        } catch (Throwable t) { Health.problem("GboardFrost", "Glass at once", "The frosted keyboard shows a plain color for a moment when it opens: " + t); }
+        try { Context.class.getMethod("registerReceiver", android.content.BroadcastReceiver.class, android.content.IntentFilter.class, String.class, Handler.class, int.class).invoke(ims.getApplicationContext(), new android.content.BroadcastReceiver() { @Override public void onReceive(Context c, android.content.Intent i) { boolean away = i.getBooleanExtra("away", true); java.util.ArrayList<Glass> all; synchronized (OPEN) { all = new java.util.ArrayList<Glass>(OPEN.keySet()); } if (i.getBooleanExtra("covered", false)) { covered(all); return; } sCovered = 0; for (Glass g : all) if (away) g.hiding(); else g.showing(); } }, new android.content.IntentFilter(LEAVES), "android.permission.INJECT_EVENTS", MAIN, 2); }
+        catch (Throwable t) { Health.problem("GboardFrost", "SteadyColor", "The keyboard's color jumps when it closes: " + t); }
+    }
+
+    private static long sCovered;
+    private static void covered(final java.util.ArrayList<Glass> all) {
+        final long at = sCovered = android.os.SystemClock.uptimeMillis(); final java.util.ArrayList<Glass> went = new java.util.ArrayList<Glass>();
+        for (Glass g : all) if (!g.hidden) { g.hiding(); went.add(g); }
+        if (went.isEmpty()) return;
+        MAIN.postDelayed(new Runnable() { public void run() { if (sCovered == at) for (Glass g : went) if (g.hidden) g.showing(); } }, 700);
+    }
+    private static final Map<Glass, Boolean> OPEN = new WeakHashMap<Glass, Boolean>();
+
+    static void system(final Context c, ClassLoader cl) {
+        pages(c, cl);
+        try {
+            if (Xp.hookAllMethods(Xp.findClass("com.android.server.wm.WindowState", cl), "setRequestedVisibleTypes", new Xp.Callback() {
+                private int types(Object w) { try { return (Integer) Xp.callMethod(w, "getRequestedVisibleTypes"); } catch (Throwable t) { return -1; } }
+                @Override protected void beforeHookedMethod(Xp.Param p) { sWas.set(types(p.thisObject)); }
+                @Override protected void afterHookedMethod(Xp.Param p) { Integer was = sWas.get(); int now = types(p.thisObject); if (was == null || was == -1 || now == -1 || ((was ^ now) & 8) == 0) return; final boolean away = (now & 8) == 0; try { still(c, Xp.callMethod(p.thisObject, "getDisplayContent"), away); } catch (Throwable t) { Health.caught(t); } new Handler(Looper.getMainLooper()).post(new Runnable() { public void run() { tell(c, away); } }); }
+            }).isEmpty()) throw new NoSuchMethodException("setRequestedVisibleTypes");
+        } catch (Throwable t) { Health.problem("GboardFrost", "SteadyColor", "The keyboard's color jumps when it closes: " + t); }
+    }
+    static void pages(final Context c, ClassLoader cl) {
+        try {
+            if (Xp.hookAllMethods(Xp.findClass("com.android.server.wm.TransitionController", cl), "requestStartTransition", new Xp.Callback() {
+                @Override protected void beforeHookedMethod(Xp.Param p) {
+                    try { Object d = Xp.callMethod(Xp.getObjectField(Xp.getObjectField(p.thisObject, "mAtm"), "mRootWindowContainer"), "getDefaultDisplay"), ime; try { ime = Xp.getObjectField(d, "mImeWindow"); } catch (Throwable older) { ime = Xp.getObjectField(d, "mInputMethodWindow"); } if (ime == null || !Boolean.TRUE.equals(Xp.callMethod(ime, "isVisible"))) return; still(c, d, true); }
+                    catch (Throwable t) { Health.problem("GboardFrost", "Pages", "The frosted keyboard turns gray when another page opens: " + t); return; }
+                    new Handler(Looper.getMainLooper()).postAtFrontOfQueue(new Runnable() { public void run() { tell(c, true, true); } }); Health.solved("GboardFrost", "Pages");
+                }
+            }).isEmpty()) throw new NoSuchMethodException("requestStartTransition");
+        } catch (Throwable t) { Health.problem("GboardFrost", "Pages", "The frosted keyboard turns gray when another page opens: " + t); }
+    }
+
+    private static void still(final Context c, Object display, boolean away) {
+        KeyStill.take(c, display, away, Math.round(90 * c.getResources().getDisplayMetrics().density), new KeyStill.Send() { @Override public void send(android.content.Intent i) throws Throwable {
+            i.setAction(STILL).setPackage("com.google.android.inputmethod.latin").addFlags(0x50000000); Context.class.getMethod("sendBroadcastAsUser", android.content.Intent.class, android.os.UserHandle.class).invoke(c, i, android.os.UserHandle.class.getField("CURRENT").get(null)); } });
+    }
+    private static final String STILL = "io.github.roviandev.KEYBOARD_STILL"; private static volatile KeyStill sComing, sLeaving, sSettled; private static volatile long sStillAt, sSettledAt;
+    private static final ThreadLocal<Integer> sWas = new ThreadLocal<Integer>();
+    private static void tell(Context c, boolean away) { tell(c, away, false); }
+    private static void tell(Context c, boolean away, boolean covered) {
+        try { if (android.provider.Settings.Secure.getInt(c.getContentResolver(), KEY, 0) != 1) return; android.content.Intent i = new android.content.Intent(LEAVES).setPackage("com.google.android.inputmethod.latin").addFlags(0x50000000).putExtra("away", away).putExtra("covered", covered); Context.class.getMethod("sendBroadcastAsUser", android.content.Intent.class, android.os.UserHandle.class).invoke(c, i, android.os.UserHandle.class.getField("CURRENT").get(null)); }
+        catch (Throwable t) { Health.caught(t); }
+    }
+
+    private static void sign(InputMethodService ims, String what, boolean away) {
+        try { android.app.Dialog dg = ims.getWindow(); View dec = dg == null || dg.getWindow() == null ? null : dg.getWindow().peekDecorView(); Glass g; synchronized (GLASS) { g = dec == null ? null : GLASS.get(dec); } if (g == null) return; sCovered = 0; Health.trace("GboardFrost", what); final Glass one = g; if (Looper.myLooper() == Looper.getMainLooper()) { if (away) one.hiding(); else one.showing(); } else MAIN.post(new Runnable() { public void run() { if (away) one.hiding(); else one.showing(); } }); } catch (Throwable t) { Health.caught(t); }
     }
 
     private static boolean ours(Window w) {
@@ -80,6 +142,7 @@ final class GboardFrost {
         if (g == null) {
             g = new Glass(ims, decor);
             synchronized (GLASS) { GLASS.put(decor, g); }
+            listen(ims);
             try { w.setFormat(PixelFormat.TRANSLUCENT); } catch (Throwable ignored) { }
             try { w.setNavigationBarColor(Color.TRANSPARENT); } catch (Throwable ignored) { }
             try { Window.class.getMethod("setNavigationBarContrastEnforced", boolean.class).invoke(w, false); } catch (Throwable ignored) { }
@@ -95,6 +158,47 @@ final class GboardFrost {
         } else g.clearLayers();
         g.showing();
         g.follow();
+    }
+
+    static boolean on(View v) {
+        try { View root = v.getRootView(); synchronized (GLASS) { return GLASS.containsKey(root); } } catch (Throwable t) { return false; }
+    }
+
+    private static final Map<Paint, float[]> GLASS_KEYS = new WeakHashMap<Paint, float[]>();
+    static volatile int sGlassKeys;
+    static void glassKey(Canvas c, RectF r, float radius, float d, boolean dark, boolean function, boolean pressed, Paint face, Paint shade) {
+        int top, bottom;
+        if (dark) {
+            if (pressed) { top = 0x66FFFFFF; bottom = 0x57FFFFFF; }
+            else if (function) { top = 0x21FFFFFF; bottom = 0x17FFFFFF; }
+            else { top = 0x45FFFFFF; bottom = 0x33FFFFFF; }
+        } else {
+            if (pressed) { top = function ? 0xE6FFFFFF : 0x8CFFFFFF; bottom = function ? 0xD9FFFFFF : 0x7AFFFFFF; }
+            else if (function) { top = 0x66FFFFFF; bottom = 0x4DFFFFFF; }
+            else { top = 0xEBFFFFFF; bottom = 0xBFFFFFFF; }
+        }
+        float[] k;
+        synchronized (GLASS_KEYS) { k = GLASS_KEYS.get(face); }
+        if (k == null || k[0] != r.top || k[1] != r.bottom || k[2] != top || k[3] != bottom) {
+            face.setShader(new android.graphics.LinearGradient(0, r.top, 0, r.bottom, top, bottom, android.graphics.Shader.TileMode.CLAMP));
+            face.setDither(true);
+            synchronized (GLASS_KEYS) { GLASS_KEYS.put(face, new float[] { r.top, r.bottom, top, bottom }); }
+        }
+        if (!dark) {
+            shade.setShader(null);
+            shade.setColor(0x24000000);
+            c.drawRoundRect(r.left, r.top + 1f * d, r.right, r.bottom + 1f * d, radius, radius, shade);
+        }
+        face.setColor(0xFFFFFFFF);
+        c.drawRoundRect(r, radius, radius, face);
+        shade.setShader(null);
+        shade.setStyle(Paint.Style.STROKE);
+        shade.setStrokeWidth(0.8f * d);
+        shade.setColor(dark ? 0x26FFFFFF : 0x80FFFFFF);
+        float in = 0.4f * d;
+        c.drawRoundRect(r.left + in, r.top + in, r.right - in, r.bottom - in, radius - in, radius - in, shade);
+        shade.setStyle(Paint.Style.FILL);
+        sGlassKeys++;
     }
 
     static View panel(View decor) {
@@ -127,6 +231,68 @@ final class GboardFrost {
         try { return v.getResources().getResourceEntryName(v.getId()); } catch (Throwable t) { return "#" + Integer.toHexString(v.getId()); }
     }
 
+    static Drawable roundPress(Context c, int ink, final float share) {
+        Drawable mask = new Drawable() {
+            final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+            @Override public void draw(Canvas k) {
+                android.graphics.Rect b = getBounds();
+                p.setColor(0xff000000);
+                k.drawCircle(b.exactCenterX(), b.exactCenterY(), Math.min(Math.min(b.width(), b.height()) * share, Math.min(b.width(), b.height()) / 2f - 2), p);
+            }
+            @Override public void setAlpha(int a) { }
+            @Override public void setColorFilter(ColorFilter f) { }
+            @Override public int getOpacity() { return PixelFormat.TRANSLUCENT; }
+        };
+        return new android.graphics.drawable.RippleDrawable(android.content.res.ColorStateList.valueOf((ink & 0x00ffffff) | 0x3d000000), null, mask);
+    }
+
+    static final class PillPress extends android.graphics.drawable.RippleDrawable {
+        PillPress(int ink) { super(android.content.res.ColorStateList.valueOf(ink), null, new PillMask()); }
+    }
+    static final class PillMask extends Drawable {
+        final Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
+        final RectF box = new RectF();
+        @Override public void draw(Canvas k) {
+            Rect b = getBounds();
+            if (b.isEmpty()) return;
+            box.set(b);
+            float r = Math.min(b.width(), b.height()) / 2f;
+            p.setColor(0xff000000);
+            k.drawRoundRect(box, r, r, p);
+        }
+        @Override public void setAlpha(int a) { }
+        @Override public void setColorFilter(ColorFilter f) { }
+        @Override public int getOpacity() { return PixelFormat.TRANSLUCENT; }
+    }
+    static volatile int sPills;
+
+    static int pressInk(View v) {
+        boolean night = (v.getResources().getConfiguration().uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK)
+                == android.content.res.Configuration.UI_MODE_NIGHT_YES;
+        return night ? 0x33ffffff : 0x29000000;
+    }
+
+    static boolean pills(View item) {
+        if (!(item instanceof ViewGroup)) return false;
+        ViewGroup g = (ViewGroup) item;
+        boolean kept = false;
+        for (int i = 0; i < g.getChildCount(); i++) {
+            View c = g.getChildAt(i);
+            Drawable bg = c.getBackground();
+            if (bg instanceof android.graphics.drawable.StateListDrawable && !(bg instanceof PillPress)) {
+                c.setBackground(new PillPress(pressInk(c)));
+                sPills++;
+            }
+            if (c.getBackground() instanceof PillPress) {
+                kept = true;
+                if (!c.isPressed()) for (int st : c.getBackground().getState())
+                    if (st == android.R.attr.state_pressed) { Health.problem("GboardFrost", "ToolbarShadeStuck", "A toolbar button's press shade stayed on after the tap"); break; }
+            }
+            if (c instanceof ViewGroup && pills(c)) kept = true;
+        }
+        return kept;
+    }
+
     static final class Glass extends Drawable {
         final InputMethodService ims; final View decor; final Context c;
         final float d;
@@ -139,19 +305,45 @@ final class GboardFrost {
         GlassRim rim;
         final int[] at = new int[2], decorAt = new int[2];
         private long shownAt = android.os.SystemClock.uptimeMillis();
-        private boolean hidden;
+        private boolean hidden = true;
         private int lastColor;
-        static final long HOLD = 180, FADE = 220;
-        void showing() { shownAt = android.os.SystemClock.uptimeMillis(); hidden = false; invalidateSelf(); decor.invalidate(); }
-        void hiding() { hidden = true; invalidateSelf(); decor.invalidate(); }
-        float seeThrough() {
-            if (true) return 1f;
-            if (hidden) return 0f;
-            long t = android.os.SystemClock.uptimeMillis() - shownAt;
-            if (t <= HOLD) return 0f;
-            float f = Math.min(1f, (t - HOLD) / (float) FADE);
-            return f * f * (3f - 2f * f);
+        static final long HOLD = 560, FADE = 320, AWAY = 16, WAIT = 48;
+        void showing() {
+            if (hidden) { glassFrom = android.os.SystemClock.uptimeMillis() - hidAt < AWAY ? glassNow : 0f; shownAt = android.os.SystemClock.uptimeMillis(); fadeAt = 0; hidden = false; } invalidateSelf(); decor.invalidate();
+            MAIN.postDelayed(new Runnable() { public void run() {
+                try {
+                    if (hidden || superDark || sGlassKeys > 0) return;
+                    if (android.provider.Settings.Secure.getInt(decor.getContext().getContentResolver(), "pixelsuite_gboard_ios_keys", 0) != 1) return;
+                    Health.problem("GboardFrost", "GlassKeys", "The keys on the frosted keyboard aren't drawn as glass");
+                } catch (Throwable ignored) { }
+            }}, 3000);
         }
+        void hiding() { if (!hidden) { glassFrom = glassNow; hidAt = android.os.SystemClock.uptimeMillis(); hidden = true; } invalidateSelf(); decor.invalidate(); }
+
+        private float glassFrom, glassNow; private long hidAt;
+        private final int[] onScreen = new int[2];
+
+        private KeyStill still() {
+            if (ims == null) return null; KeyStill in = sComing, out = sLeaving; if (kept != null) { if (in == null || in == kept) return kept; kept = null; }
+            return hidden ? out != null && out.at >= hidAt - 250 ? out : null : in != null && in.at >= shownAt - 3000 ? in : null;
+        }
+
+        private KeyStill kept;
+        private long fadeAt;
+
+        private long starts(long now) {
+            if (fadeAt != 0 || now - shownAt < HOLD - 40) return fadeAt; KeyStill s = still(), l = sSettled;
+            if (s != null && sSettledAt >= s.at) { if (l != null && l.flat && s.differs(l.plain, Math.round(shape.top))) { kept = s; Health.solved("GboardFrost", "SteadyColor"); return 0; } }
+            else if (s != null && now - shownAt < HOLD + 240) return 0;
+            return now - shownAt < HOLD ? 0 : (fadeAt = now);
+        }
+
+        private boolean waits(long now) { return hidden && now - hidAt < WAIT && still() == null && sStillAt < hidAt - 250 && glassFrom > 0f; }
+        float seeThrough() {
+            long now = android.os.SystemClock.uptimeMillis(), t = hidden ? now - hidAt + 8 : 0; if (!hidden) { long from = starts(now); t = from == 0 ? 0 : now - from; } if (kept != null) return glassNow = 0f; if (waits(now)) return glassNow = glassFrom; float f = Math.max(0f, Math.min(1f, t / (float) (hidden ? AWAY : FADE))); f = f * f * (3f - 2f * f);
+            glassNow = hidden ? glassFrom * (1f - f) : glassFrom + (1f - glassFrom) * f; return glassNow;
+        }
+        boolean changing() { if (kept != null) return false; return (hidden ? glassNow > 0f : glassNow < 1f); }
         int toneNow(float k) {
             int a = Color.alpha(tone);
             return (tone & 0xffffff) | (Math.round(255 + (a - 255) * k) << 24);
@@ -159,7 +351,7 @@ final class GboardFrost {
         private long lastClear; private int reclears;
 
         Glass(InputMethodService ims, View decor) {
-            this.ims = ims; this.decor = decor; c = ims;
+            synchronized (OPEN) { OPEN.put(this, Boolean.TRUE); } this.ims = ims; this.decor = decor; c = ims;
             d = c.getResources().getDisplayMetrics().density;
             look(SuperDark.inEffect(c));
         }
@@ -182,7 +374,7 @@ final class GboardFrost {
             dark = superDark || FrostedSurface.dark(c);
             int base = superDark ? Color.BLACK : dark ? LauncherFeatures.surface(c, "system_surface_container_high_dark", 0xff303137)
                     : FrostedSurface.composite(FrostedSurface.resourceColor(c, "blur_shade_panel_fg", 0x66dedee8), FrostedSurface.resourceColor(c, "blur_shade_panel_bg", 0x66f9f9fe));
-            int density = superDark ? 0xd9 : 0xcc;
+            int density = tune("pixelsuite_gboard_frost_alpha", superDark ? 0xe0 : dark ? 0xd8 : 0xb8);
             tone = (base & 0xffffff) | (density << 24);
             rim = new GlassRim(24 * d, Math.max(1f, 1.5f * d), dark);
             rim.context = c;
@@ -199,7 +391,7 @@ final class GboardFrost {
             try {
                 Object root = Xp.callMethod(decor, "getViewRootImpl");
                 Drawable b = (Drawable) Xp.callMethod(root, "createBackgroundBlurDrawable");
-                Xp.callMethod(b, "setBlurRadius", Math.max(0, FrostedSurface.depthBlurRadius(c)));
+                Xp.callMethod(b, "setBlurRadius", Math.max(0, Math.round(tune("pixelsuite_gboard_frost_radius_dp", 90) * d)));
                 Xp.callMethod(b, "setColor", tone);
                 blur = b;
             } catch (Throwable t) { blur = null; }
@@ -322,11 +514,12 @@ final class GboardFrost {
             if (blurOn) { makeBlur(); if (blur != null && blur.getBounds().isEmpty()) setBoundsFromShape(); }
             try { checkLook(); } catch (Throwable ignored) { }
             float k = seeThrough();
-            if (k < 1f) decor.postInvalidateOnAnimation();
+            if (changing()) { if (!hidden && android.os.SystemClock.uptimeMillis() - shownAt < HOLD - 20) decor.postInvalidateDelayed(40); else decor.postInvalidateOnAnimation(); }
             if (blurOn && blur != null) {
-                int col = toneNow(k);
-                if (col != lastColor) { lastColor = col; try { Xp.callMethod(blur, "setColor", col); } catch (Throwable ignored) { } }
+                KeyStill s = still(); int col = s != null ? tone : toneNow(k);
+                if (col != lastColor) { lastColor = col; try { Xp.callMethod(blur, "setColor", col); if (k == 1f) Health.solved("GboardFrost", "SteadyColor"); } catch (Throwable t) { Health.problem("GboardFrost", "SteadyColor", "The keyboard's color jumps while it opens or closes: " + t); } }
                 blur.draw(canvas);
+                if (s != null && k < 1f) { float b = openBottom ? 0 : radius; android.graphics.Path p = new android.graphics.Path(); p.addRoundRect(shape, new float[] { radius, radius, radius, radius, b, b, b, b }, android.graphics.Path.Direction.CW); decor.getLocationOnScreen(onScreen); s.draw(canvas, p, tone, 1f - k, onScreen[0], onScreen[1]); if (!hidden) Health.solved("GboardFrost", "Glass at once"); }
             }
             else {
                 solid.setColor(tone | 0xff000000);
@@ -335,8 +528,59 @@ final class GboardFrost {
                 p.addRoundRect(shape, new float[] { radius, radius, radius, radius, b, b, b, b }, android.graphics.Path.Direction.CW);
                 canvas.drawPath(p, solid);
             }
+            sheen(canvas);
             float extra = openBottom ? radius + 8 * d : 0;
             rim.draw(canvas, shape.left, shape.top, shape.right, shape.bottom + extra, radius, 255);
+        }
+
+        private final Paint sheenPaint = new Paint(Paint.ANTI_ALIAS_FLAG);
+        private float sheenTop = -1, sheenH = -1; private int sheenA = -1;
+        static volatile String sSheenInfo = "";
+        private void sheen(Canvas canvas) {
+            if (superDark) return;
+            int a = tune("pixelsuite_gboard_frost_sheen", dark ? 0x14 : 0x30);
+            if (a <= 0) return;
+            float h = Math.min(shape.height(), 140 * d);
+            if (sheenTop != shape.top || sheenH != h || sheenA != a) {
+                sheenTop = shape.top; sheenH = h; sheenA = a;
+                int bh = Math.max(2, Math.round(h)), bw = 96;
+                int[] px = new int[bw * bh];
+                java.util.Random rnd = new java.util.Random(0x5eed);
+                for (int y = 0; y < bh; y++) {
+                    float t = 1f - y / (float) (bh - 1);
+                    float v = a * t * t * (3 - 2 * t);
+                    int lo = (int) v; float f = v - lo;
+                    for (int x = 0; x < bw; x++) {
+                        int al = lo + (rnd.nextFloat() < f ? 1 : 0);
+                        px[y * bw + x] = (al << 24) | 0xffffff;
+                    }
+                }
+                float worst = 0, prev = -1;
+                for (int y = 0; y < bh; y++) {
+                    long sum = 0; for (int x = 0; x < bw; x++) sum += px[y * bw + x] >>> 24;
+                    float mean = sum / (float) bw;
+                    if (prev >= 0) worst = Math.max(worst, Math.abs(mean - prev) - a * 3f / bh);
+                    prev = mean;
+                }
+                if (worst > 1.5f) io.github.pixelsuite.Health.problem("GboardFrost", "SmoothLight", "The keyboard's top light shows steps (" + worst + ")");
+                android.graphics.Bitmap bmp = android.graphics.Bitmap.createBitmap(px, bw, bh, android.graphics.Bitmap.Config.ARGB_8888);
+                android.graphics.BitmapShader sh = new android.graphics.BitmapShader(bmp, android.graphics.Shader.TileMode.REPEAT, android.graphics.Shader.TileMode.CLAMP);
+                android.graphics.Matrix m = new android.graphics.Matrix(); m.setTranslate(0, shape.top); sh.setLocalMatrix(m);
+                sheenPaint.setShader(sh);
+                sSheenInfo = "grain " + bw + "x" + bh + " a=" + a;
+
+            }
+            float b = openBottom ? 0 : radius;
+            android.graphics.Path p = new android.graphics.Path();
+            p.addRoundRect(shape, new float[] { radius, radius, radius, radius, b, b, b, b }, android.graphics.Path.Direction.CW);
+            canvas.save(); canvas.clipRect(shape.left, shape.top, shape.right, shape.top + h);
+            canvas.drawPath(p, sheenPaint);
+            canvas.restore();
+        }
+
+        private int tune(String key, int fallback) {
+            try { String v = android.provider.Settings.Global.getString(c.getContentResolver(), key); if (v != null && !v.isEmpty()) return Integer.decode(v.trim()); } catch (Throwable ignored) { }
+            return fallback;
         }
 
         void clearLayers() {
@@ -365,6 +609,8 @@ final class GboardFrost {
                 ImageView iv = (ImageView) v;
                 if (iv.getDrawable() != null && iv.getImageAlpha() != 0) iv.setImageAlpha(0);
             }
+            if (key && cls.endsWith("AccessPointsBarItemSoftKeyView") && !pills(v) && v.getWidth() > 0)
+                Health.problem("GboardFrost", "ToolbarShade", "A toolbar button's press shade can't be kept inside it");
             if (key) return;
             if (v instanceof ViewGroup) {
                 ViewGroup g = (ViewGroup) v;

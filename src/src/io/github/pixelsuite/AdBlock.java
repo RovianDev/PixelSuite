@@ -62,7 +62,7 @@ final class AdBlock {
 
     static Result setHosts(Context c, boolean on) {
         Result r = new Result();
-        if (on && !entitled(c)) { r.message = "The Ad blocker is part of Pixel Suite's Patreon features"; return r; }
+        if (on && !entitled(c)) { r.message = "The Ad blocker is part of the Pixel Suite membership"; return r; }
         if (Root.run("settings put secure " + HOSTS_KEY + (on ? " 1" : " 0")) == null) { r.message = "Root access is needed"; return r; }
         if (!on) { removeModule(c); r.ok = true; return r; }
         prefs(c).edit().putBoolean("module", false).apply();
@@ -101,7 +101,7 @@ final class AdBlock {
         Result r = new Result();
         if (on && !entitled(c)) {
             cancel(c);
-            r.message = "The Ad blocker is part of Pixel Suite's Patreon features";
+            r.message = "The Ad blocker is part of the Pixel Suite membership";
             return r;
         }
         if (Root.run("settings put secure " + KEY + (on ? " 1" : " 0")) == null) {
@@ -140,13 +140,17 @@ final class AdBlock {
         try { if (installed()) removeModule(c); } catch (Throwable ignored) { }
     }
 
+    static boolean fresh(Context c) {
+        return System.currentTimeMillis() - prefs(c).getLong("updated", 0) < 20L * 3600 * 1000 && Cosmetic.present(c) && (!hostsOn() || installed());
+    }
+
     static Result update(Context c) {
         return update(c, false);
     }
 
     static Result update(Context c, boolean asked) {
         Result r = new Result();
-        if (!entitled(c)) { stop(c); r.message = "The Ad blocker is part of Pixel Suite's Patreon features"; return r; }
+        if (!entitled(c)) { stop(c); r.message = "The Ad blocker is part of the Pixel Suite membership"; return r; }
         Set<String> domains = new LinkedHashSet<String>(240000);
         int listsOk = 0;
         for (String url : LISTS) if (download(url, domains)) listsOk++;
